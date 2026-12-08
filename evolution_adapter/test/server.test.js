@@ -275,7 +275,9 @@ test('POST /send-message com image_url chama sendMedia', async () => {
   assert.equal(call.body.number, '120363000000001@g.us');
   assert.equal(call.body.caption, 'Oferta imagem');
   assert.equal(call.body.media, 'https://example.com/foto.png');
-  assert.equal(call.body.mimetype, 'image/png');
+  // A Evolution reconverte para JPEG e tira o mimetype final da extensão do fileName.
+  assert.equal(call.body.mimetype, 'image/jpeg');
+  assert.equal(call.body.fileName, 'foto.jpg');
 });
 
 test('POST /send-message converte image_url sem extensão para base64', async () => {

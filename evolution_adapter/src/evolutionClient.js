@@ -11,12 +11,20 @@ export async function sendMedia(config, number, caption, mediaUrl) {
   const payload = await callEvolution(config, `/message/sendMedia/${encodeURIComponent(config.instanciaEnvio)}`, {
     number,
     mediatype: 'image',
-    mimetype: mediaInput.mimetype,
+    mimetype: 'image/jpeg',
     caption,
     media: mediaInput.media,
-    fileName: mediaInput.fileName,
+    fileName: evolutionImageFileName(mediaInput.fileName),
   });
   return toSendMessageResult(payload);
+}
+
+// A Evolution (v2.3.x) reconverte toda imagem para JPEG com sharp, mas deriva o
+// `mimetype` da mensagem final da extensão de `fileName`: um `.webp` fazia o JPEG
+// chegar ao WhatsApp rotulado como image/webp. O nome enviado precisa ser `.jpg`.
+export function evolutionImageFileName(fileName) {
+  const base = String(fileName || '').replace(/\.[^./]*$/, '') || 'offer';
+  return `${base}.jpg`;
 }
 
 export async function getConnectionStatus(config) {

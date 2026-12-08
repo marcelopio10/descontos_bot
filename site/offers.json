@@ -1,9 +1,281 @@
 {
   "version": "2.0",
-  "generated_at": "2026-12-08T22:28:34.934303+00:00",
+  "generated_at": "2026-12-08T22:33:40.922746+00:00",
   "site_base_url": "https://descontos-bot.vercel.app",
   "disclosure": "Como Associado da Amazon, ganho por compras qualificadas.",
   "offers": [
+    {
+      "id": 32,
+      "slug": "echo-dot-geracao-mais-recente-smart-speaker-com-alexa-som-vibrante-e-potente-wi-fi-e-bluetooth-cor-branca-32",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Echo Dot Smart speaker com Alexa, som vibrante e potente, Wi-Fi e Bluetooth | Cor Branca, com Acesso Antecipado à Alexa+",
+      "short_description": "",
+      "current_price": "389.00",
+      "original_price": "649.00",
+      "discount_pct": "40.00",
+      "image_url": "https://m.media-amazon.com/images/I/71YVBa7zc5L._AC_UL320_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B09B8XVSDP?linkCode=sl2&tag=desconto.bot-20&linkId=bf603974b9e9bb37e87c6ff75f028d49&th=1",
+      "detail_url": "/oferta?slug=echo-dot-geracao-mais-recente-smart-speaker-com-alexa-som-vibrante-e-potente-wi-fi-e-bluetooth-cor-branca-32",
+      "price_collected_at": "2026-12-08T22:33:07.298948+00:00"
+    },
+    {
+      "id": 24774,
+      "slug": "deo-parfum-essencial-sentir-intenso-masculino-100ml-natura-24774",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Deo Parfum Essencial Sentir Intenso Masculino 100ml - Natura",
+      "short_description": "",
+      "current_price": "182.00",
+      "original_price": "269.00",
+      "discount_pct": "32.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_963433-MLA120423056752_112026-O.webp",
+      "affiliate_link": "https://meli.la/1VUdXSb",
+      "detail_url": "/oferta?slug=deo-parfum-essencial-sentir-intenso-masculino-100ml-natura-24774",
+      "price_collected_at": "2026-12-08T22:33:00.947348+00:00"
+    },
+    {
+      "id": 24775,
+      "slug": "kerastase-elixir-ultime-lhuile-originale-oleo-capilar-nutricao-profunda-brilho-protecao-termica-antifrizz-e-maciez-par-24775",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Kérastase Elixir Ultime L'Huile Originale, Óleo Capilar Nutrição Profunda, Brilho Proteção Térmica, Antifrizz e Maciez par...",
+      "short_description": "",
+      "current_price": "316.42",
+      "original_price": "459.00",
+      "discount_pct": "31.00",
+      "image_url": "https://m.media-amazon.com/images/I/61nHG4vAw6L._AC_UL320_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0D2LV7DHF?linkCode=sl2&tag=desconto.bot-20&linkId=bd9037aaed205a571ae68221a37cb826&th=1",
+      "detail_url": "/oferta?slug=kerastase-elixir-ultime-lhuile-originale-oleo-capilar-nutricao-profunda-brilho-protecao-termica-antifrizz-e-maciez-par-24775",
+      "price_collected_at": "2026-12-08T22:32:53.959422+00:00"
+    },
+    {
+      "id": 24576,
+      "slug": "cozinha-modulada-compacta-suspensa-220cm-milano-multimoveis-mp2411-24576",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Cozinha Modulada Compacta Suspensa 220cm Milano Multimóveis MP2411",
+      "short_description": "",
+      "current_price": "1087.00",
+      "original_price": "1535.00",
+      "discount_pct": "29.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_979959-MLA112387521931_052026-O.webp",
+      "affiliate_link": "https://meli.la/29T4NTR",
+      "detail_url": "/oferta?slug=cozinha-modulada-compacta-suspensa-220cm-milano-multimoveis-mp2411-24576",
+      "price_collected_at": "2026-12-08T22:32:51.440959+00:00"
+    },
+    {
+      "id": 10461,
+      "slug": "caixa-de-som-pcx6700-amplificada-650w-de-potencia-ex-bass-philco-10461",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Caixa de Som Philco PCX6700 Amplificada 650W Ex Bass",
+      "short_description": "",
+      "current_price": "569.00",
+      "original_price": "899.00",
+      "discount_pct": "36.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_977921-MLA96972461760_112025-O.webp",
+      "affiliate_link": "https://meli.la/1jXG7xS",
+      "detail_url": "/oferta?slug=caixa-de-som-pcx6700-amplificada-650w-de-potencia-ex-bass-philco-10461",
+      "price_collected_at": "2026-12-08T22:32:44.467311+00:00"
+    },
+    {
+      "id": 24776,
+      "slug": "nivea-desodorante-antitranspirante-roll-on-pearl-beauty-50ml-protecao-72h-previne-irritacoes-contra-suor-e-odores-ax-24776",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "NIVEA Desodorante Antitranspirante Roll-on Pearl & Beauty 50ml, Proteção 72h, Previne Irritações, Contra Suor e Odores, Ax...",
+      "short_description": "",
+      "current_price": "7.99",
+      "original_price": "10.30",
+      "discount_pct": "22.00",
+      "image_url": "https://m.media-amazon.com/images/I/51P5UGqoVNL._AC_UL320_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B009Z8SAIW?linkCode=sl2&tag=desconto.bot-20&linkId=9162a618972f06f440e8f6a98d120750&th=1",
+      "detail_url": "/oferta?slug=nivea-desodorante-antitranspirante-roll-on-pearl-beauty-50ml-protecao-72h-previne-irritacoes-contra-suor-e-odores-ax-24776",
+      "price_collected_at": "2026-12-08T22:32:42.587168+00:00"
+    },
+    {
+      "id": 24705,
+      "slug": "notebook-vaio-fe16-amd-ryzen-3-7330u-linux-8gb-ram-256gb-ssd-16-ips-full-hd-antirreflexo-permite-expansao-de-ram-e-ssd-cinza-grafite-24705",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Notebook VAIO FE16 AMD Ryzen 3-7330U Linux 8GB RAM 256GB SSD 16\" IPS Full HD Antirreflexo - Permite expansão de RAM e SSD - Cinza Grafite",
+      "short_description": "",
+      "current_price": "2659.00",
+      "original_price": "3999.00",
+      "discount_pct": "33.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_704811-MLA118636981993_102026-O.webp",
+      "affiliate_link": "https://meli.la/21eQhXY",
+      "detail_url": "/oferta?slug=notebook-vaio-fe16-amd-ryzen-3-7330u-linux-8gb-ram-256gb-ssd-16-ips-full-hd-antirreflexo-permite-expansao-de-ram-e-ssd-cinza-grafite-24705",
+      "price_collected_at": "2026-12-08T22:32:34.394853+00:00"
+    },
+    {
+      "id": 24777,
+      "slug": "freezer-horizontal-electrolux-400l-smart-bivolt-hi440t-cor-branco-24777",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Freezer horizontal Electrolux 400L Smart bivolt hi440t cor branco",
+      "short_description": "",
+      "current_price": "2199.00",
+      "original_price": "3599.00",
+      "discount_pct": "38.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_861343-MLA113346359792_072026-O.webp",
+      "affiliate_link": "https://meli.la/1ULRUDj",
+      "detail_url": "/oferta?slug=freezer-horizontal-electrolux-400l-smart-bivolt-hi440t-cor-branco-24777",
+      "price_collected_at": "2026-12-08T22:32:31.165814+00:00"
+    },
+    {
+      "id": 24778,
+      "slug": "vonixx-revox-500ml-24778",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "vonixx REVOX 500ML",
+      "short_description": "",
+      "current_price": "34.32",
+      "original_price": "42.90",
+      "discount_pct": "20.00",
+      "image_url": "https://m.media-amazon.com/images/I/51vUKfQAMEL._AC_UL320_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B07Y5M2YXJ?linkCode=sl2&tag=desconto.bot-20&linkId=9834936a610a25c76f4882094cf58b1a&th=1",
+      "detail_url": "/oferta?slug=vonixx-revox-500ml-24778",
+      "price_collected_at": "2026-12-08T22:32:28.514093+00:00"
+    },
+    {
+      "id": 3521,
+      "slug": "cooktop-4-bocas-de-inducao-even-pro-midea-cor-preto-220v-3521",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Cooktop 4 Bocas De Indução Even Pro Midea Cor Preto",
+      "short_description": "",
+      "current_price": "1088.00",
+      "original_price": "1899.00",
+      "discount_pct": "42.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_641064-MLA99395512516_112025-O.webp",
+      "affiliate_link": "https://meli.la/1nwe5U8",
+      "detail_url": "/oferta?slug=cooktop-4-bocas-de-inducao-even-pro-midea-cor-preto-220v-3521",
+      "price_collected_at": "2026-12-08T22:32:23.140035+00:00"
+    },
+    {
+      "id": 24779,
+      "slug": "vonder-parafusadeira-a-bateria-36-v-carregador-bivolt-jogo-com-12-24779",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Vonder, Parafusadeira a Bateria 3,6 V, Carregador Bivolt, Jogo com 12",
+      "short_description": "",
+      "current_price": "94.88",
+      "original_price": "157.12",
+      "discount_pct": "40.00",
+      "image_url": "https://m.media-amazon.com/images/I/71ZQEMq8N7L._AC_UL320_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0BGNMF1WW?linkCode=sl2&tag=desconto.bot-20&linkId=f1b90f19a6f7751e6c24a8ee4d0ce328&th=1",
+      "detail_url": "/oferta?slug=vonder-parafusadeira-a-bateria-36-v-carregador-bivolt-jogo-com-12-24779",
+      "price_collected_at": "2026-12-08T22:32:19.062658+00:00"
+    },
+    {
+      "id": 8109,
+      "slug": "amazon-fire-tv-stick-hd-modelo-mais-recente-controle-remoto-por-voz-com-alexa-alimentado-pela-tv-com-configuracao-sim-8109",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Amazon Fire TV Stick HD (modelo mais recente), Controle Remoto por Voz com Alexa, alimentado pela TV, com configuração sim...",
+      "short_description": "",
+      "current_price": "299.00",
+      "original_price": "479.00",
+      "discount_pct": "38.00",
+      "image_url": "https://m.media-amazon.com/images/I/614YeT6MRAL._AC_UL320_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0DVK166SV?linkCode=sl2&tag=desconto.bot-20&linkId=b6f33db6529f0d7774c248f4a14b24cd&th=1",
+      "detail_url": "/oferta?slug=amazon-fire-tv-stick-hd-modelo-mais-recente-controle-remoto-por-voz-com-alexa-alimentado-pela-tv-com-configuracao-sim-8109",
+      "price_collected_at": "2026-12-08T22:32:06.446695+00:00"
+    },
+    {
+      "id": 24780,
+      "slug": "kit-relogio-dumont-feminino-lady-dourado-para-mulheres-elegantes-24780",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Kit Relógio Dumont Feminino Lady Dourado, para Mulheres Elegantes",
+      "short_description": "",
+      "current_price": "179.00",
+      "original_price": "319.00",
+      "discount_pct": "43.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_712673-MLA99514782556_112025-O.webp",
+      "affiliate_link": "https://meli.la/1GpCgLv",
+      "detail_url": "/oferta?slug=kit-relogio-dumont-feminino-lady-dourado-para-mulheres-elegantes-24780",
+      "price_collected_at": "2026-12-08T22:31:59.809068+00:00"
+    },
+    {
+      "id": 3015,
+      "slug": "purificador-de-agua-ibbl-e-due-prata-79073001-127220v-3015",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Purificador De Água Ibbl E-due Prata 79073001",
+      "short_description": "",
+      "current_price": "541.00",
+      "original_price": "609.00",
+      "discount_pct": "11.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_620308-MLA99408879964_112025-O.webp",
+      "affiliate_link": "https://meli.la/21kTPcX",
+      "detail_url": "/oferta?slug=purificador-de-agua-ibbl-e-due-prata-79073001-127220v-3015",
+      "price_collected_at": "2026-12-08T22:31:55.818302+00:00"
+    },
+    {
+      "id": 17321,
+      "slug": "perfume-rayhaan-corium-for-him-eau-de-parfum-amadeirado-100ml-17321",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Rayhaan Corium for Him Eau de Parfum Amadeirado 100ml",
+      "short_description": "",
+      "current_price": "219.00",
+      "original_price": "379.00",
+      "discount_pct": "42.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_937496-MLA114336760089_072026-O.webp",
+      "affiliate_link": "https://meli.la/1QhuWxW",
+      "detail_url": "/oferta?slug=perfume-rayhaan-corium-for-him-eau-de-parfum-amadeirado-100ml-17321",
+      "price_collected_at": "2026-12-08T22:31:38.862934+00:00"
+    },
+    {
+      "id": 24728,
+      "slug": "jogo-6-copos-diamond-300ml-vidro-grosso-diamante-luxo-moderno-resistente-buffet-casual-baixos-transparente-vyrox-24728",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Jogo 6 Copos Diamond 300ml Vidro Grosso Diamante Luxo Moderno Resistente Buffet Casual Baixos Transparente VYROX",
+      "short_description": "",
+      "current_price": "25.00",
+      "original_price": "42.00",
+      "discount_pct": "39.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_626574-MLA107247857346_032026-O.webp",
+      "affiliate_link": "https://meli.la/2ggjbz9",
+      "detail_url": "/oferta?slug=jogo-6-copos-diamond-300ml-vidro-grosso-diamante-luxo-moderno-resistente-buffet-casual-baixos-transparente-vyrox-24728",
+      "price_collected_at": "2026-12-08T22:31:33.103538+00:00"
+    },
     {
       "id": 24768,
       "slug": "gillette-desodorante-antitranspirante-em-gel-cool-wave-113-g-24768",
@@ -9015,23 +9287,6 @@
       "price_collected_at": "2026-12-08T22:08:09.576025+00:00"
     },
     {
-      "id": 24728,
-      "slug": "jogo-6-copos-diamond-300ml-vidro-grosso-diamante-luxo-moderno-resistente-buffet-casual-baixos-transparente-vyrox-24728",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Jogo 6 Copos Diamond 300ml Vidro Grosso Diamante Luxo Moderno Resistente Buffet Casual Baixos Transparente VYROX",
-      "short_description": "",
-      "current_price": "25.00",
-      "original_price": "42.00",
-      "discount_pct": "39.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_626574-MLA107247857346_032026-O.webp",
-      "affiliate_link": "https://meli.la/2ggjbz9",
-      "detail_url": "/oferta?slug=jogo-6-copos-diamond-300ml-vidro-grosso-diamante-luxo-moderno-resistente-buffet-casual-baixos-transparente-vyrox-24728",
-      "price_collected_at": "2026-12-08T22:08:03.588617+00:00"
-    },
-    {
       "id": 9927,
       "slug": "pilha-recarregavel-aaa-1000mah-elgin-com-4-unidades-palito-9927",
       "marketplace": {
@@ -9814,23 +10069,6 @@
       "price_collected_at": "2026-12-08T21:23:18.685880+00:00"
     },
     {
-      "id": 17321,
-      "slug": "perfume-rayhaan-corium-for-him-eau-de-parfum-amadeirado-100ml-17321",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Perfume Rayhaan Corium for Him Eau de Parfum Amadeirado 100ml",
-      "short_description": "",
-      "current_price": "181.00",
-      "original_price": "299.00",
-      "discount_pct": "39.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_937496-MLA114336760089_072026-O.webp",
-      "affiliate_link": "https://meli.la/1mAgMN9",
-      "detail_url": "/oferta?slug=perfume-rayhaan-corium-for-him-eau-de-parfum-amadeirado-100ml-17321",
-      "price_collected_at": "2026-12-08T21:23:14.276588+00:00"
-    },
-    {
       "id": 24702,
       "slug": "kit-tons-pastel-faber-castell-kitpastel-lapis-de-cor-canetinhas-borracha-apontador-grafite-24702",
       "marketplace": {
@@ -9948,23 +10186,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B0CMXYD9JQ?linkCode=sl2&tag=desconto.bot-20&linkId=5d81b13ef0f2361bc35f5993dd577dda&th=1",
       "detail_url": "/oferta?slug=anuncio-patrocinado-heineken-cerveja-lager-sem-alcool-lata-269ml-pack-8-unidades-14088",
       "price_collected_at": "2026-12-08T21:22:46.972284+00:00"
-    },
-    {
-      "id": 24705,
-      "slug": "notebook-vaio-fe16-amd-ryzen-3-7330u-linux-8gb-ram-256gb-ssd-16-ips-full-hd-antirreflexo-permite-expansao-de-ram-e-ssd-cinza-grafite-24705",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Notebook VAIO FE16 AMD Ryzen 3-7330U Linux 8GB RAM 256GB SSD 16\" IPS Full HD Antirreflexo - Permite expansão de RAM e SSD - Cinza Grafite",
-      "short_description": "",
-      "current_price": "2659.00",
-      "original_price": "3999.00",
-      "discount_pct": "33.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_704811-MLA118636981993_102026-O.webp",
-      "affiliate_link": "https://meli.la/21eQhXY",
-      "detail_url": "/oferta?slug=notebook-vaio-fe16-amd-ryzen-3-7330u-linux-8gb-ram-256gb-ssd-16-ips-full-hd-antirreflexo-permite-expansao-de-ram-e-ssd-cinza-grafite-24705",
-      "price_collected_at": "2026-12-08T21:22:41.495672+00:00"
     },
     {
       "id": 16994,
@@ -12483,23 +12704,6 @@
       "price_collected_at": "2026-12-08T19:42:46.873587+00:00"
     },
     {
-      "id": 24622,
-      "slug": "geladeira-inteligente-b-smart-brastemp-frost-free-inverse-500l-branca-bre66ab-bivolt-24622",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Geladeira Inteligente B= Smart Brastemp Frost Free Inverse 500L Branca - BRE66AB Bivolt",
-      "short_description": "",
-      "current_price": "3497.89",
-      "original_price": "4749.00",
-      "discount_pct": "26.00",
-      "image_url": "https://m.media-amazon.com/images/I/31KJ4qmPc1L._AC_UL320_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B0GL3P9P61?linkCode=sl2&tag=desconto.bot-20&linkId=99bb7121c40dfdc450f28a512e746a53&th=1",
-      "detail_url": "/oferta?slug=geladeira-inteligente-b-smart-brastemp-frost-free-inverse-500l-branca-bre66ab-bivolt-24622",
-      "price_collected_at": "2026-12-08T19:42:41.146127+00:00"
-    },
-    {
       "id": 7970,
       "slug": "carregador-portatil-power-bank-i2go-10000mah-cor-preto-7970",
       "marketplace": {
@@ -12515,6 +12719,23 @@
       "affiliate_link": "https://meli.la/2c8Ev7h",
       "detail_url": "/oferta?slug=carregador-portatil-power-bank-i2go-10000mah-cor-preto-7970",
       "price_collected_at": "2026-12-08T19:42:19.495336+00:00"
+    },
+    {
+      "id": 24622,
+      "slug": "geladeira-inteligente-b-smart-brastemp-frost-free-inverse-500l-branca-bre66ab-bivolt-24622",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Geladeira Inteligente B= Smart Brastemp Frost Free Inverse 500L Branca - BRE66AB Bivolt",
+      "short_description": "",
+      "current_price": "3497.89",
+      "original_price": "4749.00",
+      "discount_pct": "26.00",
+      "image_url": "https://m.media-amazon.com/images/I/31KJ4qmPc1L._AC_UL320_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0GL3P9P61?linkCode=sl2&tag=desconto.bot-20&linkId=99bb7121c40dfdc450f28a512e746a53&th=1",
+      "detail_url": "/oferta?slug=geladeira-inteligente-b-smart-brastemp-frost-free-inverse-500l-branca-bre66ab-bivolt-24622",
+      "price_collected_at": "2026-12-08T19:42:11.585356+00:00"
     },
     {
       "id": 75,
@@ -13433,23 +13654,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B0FY6Y9WZT?linkCode=sl2&tag=desconto.bot-20&linkId=3b435e0cd2d896ba73e9d8ecb3cf0c46&th=1",
       "detail_url": "/oferta?slug=controle-sem-fio-playstation-dualsensetm-midnight-black-4910",
       "price_collected_at": "2026-12-08T19:19:38.063880+00:00"
-    },
-    {
-      "id": 8109,
-      "slug": "amazon-fire-tv-stick-hd-modelo-mais-recente-controle-remoto-por-voz-com-alexa-alimentado-pela-tv-com-configuracao-sim-8109",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Amazon Fire TV Stick HD (modelo mais recente), Controle Remoto por Voz com Alexa, alimentado pela TV, com configuração sim...",
-      "short_description": "",
-      "current_price": "299.00",
-      "original_price": "479.00",
-      "discount_pct": "38.00",
-      "image_url": "https://m.media-amazon.com/images/I/614YeT6MRAL._AC_UL320_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B0DVK166SV?linkCode=sl2&tag=desconto.bot-20&linkId=b6f33db6529f0d7774c248f4a14b24cd&th=1",
-      "detail_url": "/oferta?slug=amazon-fire-tv-stick-hd-modelo-mais-recente-controle-remoto-por-voz-com-alexa-alimentado-pela-tv-com-configuracao-sim-8109",
-      "price_collected_at": "2026-12-08T19:19:38.056060+00:00"
     },
     {
       "id": 9512,
@@ -15611,23 +15815,6 @@
       "price_collected_at": "2026-12-08T17:01:48.544736+00:00"
     },
     {
-      "id": 24576,
-      "slug": "cozinha-modulada-compacta-suspensa-220cm-milano-multimoveis-mp2411-24576",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Cozinha Modulada Compacta Suspensa 220cm Milano Multimóveis MP2411",
-      "short_description": "",
-      "current_price": "761.00",
-      "original_price": "1535.00",
-      "discount_pct": "50.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_979959-MLA112387521931_052026-O.webp",
-      "affiliate_link": "https://produto.mercadolivre.com.br/MLB-6861355042",
-      "detail_url": "/oferta?slug=cozinha-modulada-compacta-suspensa-220cm-milano-multimoveis-mp2411-24576",
-      "price_collected_at": "2026-12-08T17:01:39.196337+00:00"
-    },
-    {
       "id": 24577,
       "slug": "relogio-inteligente-samsung-galaxy-watch8-bluetooth-44-mm-preto-grafite-preto-milanes-preto-preto-24577",
       "marketplace": {
@@ -17360,23 +17547,6 @@
       "affiliate_link": "https://meli.la/2d5zwsX",
       "detail_url": "/oferta?slug=versace-dylan-blue-pour-homme-edt-perfume-masculino-100ml-24591",
       "price_collected_at": "2026-12-08T14:04:43.504908+00:00"
-    },
-    {
-      "id": 3521,
-      "slug": "cooktop-4-bocas-de-inducao-even-pro-midea-cor-preto-220v-3521",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Cooktop 4 Bocas De Indução Even Pro Midea Cor Preto",
-      "short_description": "",
-      "current_price": "1088.00",
-      "original_price": "1899.00",
-      "discount_pct": "42.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_641064-MLA99395512516_112025-O.webp",
-      "affiliate_link": "https://meli.la/1nwe5U8",
-      "detail_url": "/oferta?slug=cooktop-4-bocas-de-inducao-even-pro-midea-cor-preto-220v-3521",
-      "price_collected_at": "2026-12-08T14:04:39.333799+00:00"
     },
     {
       "id": 743,
@@ -20388,23 +20558,6 @@
       "price_collected_at": "2026-12-08T09:29:38.443065+00:00"
     },
     {
-      "id": 24513,
-      "slug": "oculos-de-sol-hexagonal-uv400-masculino-premium-original-24513",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Óculos De Sol Hexagonal Uv400 Masculino Premium Original",
-      "short_description": "",
-      "current_price": "79.00",
-      "original_price": "99.00",
-      "discount_pct": "20.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_787896-MLB113444454464_072026-V-oculos-de-sol-hexagonal-uv400-masculino-premium-original.webp",
-      "affiliate_link": "https://meli.la/2jjWn3X",
-      "detail_url": "/oferta?slug=oculos-de-sol-hexagonal-uv400-masculino-premium-original-24513",
-      "price_collected_at": "2026-12-08T09:29:25.055339+00:00"
-    },
-    {
       "id": 5641,
       "slug": "kit-8-camisas-sandrini-dry-fit-masculina-caminhada-academia-5641",
       "marketplace": {
@@ -20454,6 +20607,23 @@
       "affiliate_link": "https://meli.la/1YgLwm1",
       "detail_url": "/oferta?slug=tenis-new-balance-fresh-foam-520-v9-masculino-verde-claro-24429",
       "price_collected_at": "2026-12-08T09:04:46.330669+00:00"
+    },
+    {
+      "id": 24513,
+      "slug": "oculos-de-sol-hexagonal-uv400-masculino-premium-original-24513",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Óculos De Sol Hexagonal Uv400 Masculino Premium Original",
+      "short_description": "",
+      "current_price": "79.00",
+      "original_price": "99.00",
+      "discount_pct": "20.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_787896-MLB113444454464_072026-V-oculos-de-sol-hexagonal-uv400-masculino-premium-original.webp",
+      "affiliate_link": "https://meli.la/2jjWn3X",
+      "detail_url": "/oferta?slug=oculos-de-sol-hexagonal-uv400-masculino-premium-original-24513",
+      "price_collected_at": "2026-12-08T09:04:36.826088+00:00"
     },
     {
       "id": 7283,

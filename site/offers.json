@@ -1,9 +1,570 @@
 {
   "version": "2.0",
-  "generated_at": "2026-12-08T21:03:40.518855+00:00",
+  "generated_at": "2026-12-08T21:23:40.792605+00:00",
   "site_base_url": "https://descontos-bot.vercel.app",
   "disclosure": "Como Associado da Amazon, ganho por compras qualificadas.",
   "offers": [
+    {
+      "id": 5415,
+      "slug": "ralphs-club-new-york-eau-de-parfum-110ml-5415",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Ralph's Club New York Eau De Parfum 110ml",
+      "short_description": "",
+      "current_price": "537.00",
+      "original_price": "919.00",
+      "discount_pct": "41.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_854620-MLA91562643946_092025-O.webp",
+      "affiliate_link": "https://meli.la/342ZoCR",
+      "detail_url": "/oferta?slug=ralphs-club-new-york-eau-de-parfum-110ml-5415",
+      "price_collected_at": "2026-12-08T21:23:18.685880+00:00"
+    },
+    {
+      "id": 17321,
+      "slug": "perfume-rayhaan-corium-for-him-eau-de-parfum-amadeirado-100ml-17321",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Rayhaan Corium for Him Eau de Parfum Amadeirado 100ml",
+      "short_description": "",
+      "current_price": "181.00",
+      "original_price": "299.00",
+      "discount_pct": "39.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_937496-MLA114336760089_072026-O.webp",
+      "affiliate_link": "https://meli.la/1mAgMN9",
+      "detail_url": "/oferta?slug=perfume-rayhaan-corium-for-him-eau-de-parfum-amadeirado-100ml-17321",
+      "price_collected_at": "2026-12-08T21:23:14.276588+00:00"
+    },
+    {
+      "id": 24702,
+      "slug": "kit-tons-pastel-faber-castell-kitpastel-lapis-de-cor-canetinhas-borracha-apontador-grafite-24702",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Kit Tons Pastel, Faber-Castell, KIT/PASTEL, Lápis de Cor + Canetinhas + Borracha + Apontador + Grafite",
+      "short_description": "",
+      "current_price": "35.13",
+      "original_price": "47.19",
+      "discount_pct": "26.00",
+      "image_url": "https://m.media-amazon.com/images/I/81Msf1fachL._AC_UL320_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B08HCL8TR4?linkCode=sl2&tag=desconto.bot-20&linkId=dc4b69c9834549404450325e71834ede&th=1",
+      "detail_url": "/oferta?slug=kit-tons-pastel-faber-castell-kitpastel-lapis-de-cor-canetinhas-borracha-apontador-grafite-24702",
+      "price_collected_at": "2026-12-08T21:23:11.158078+00:00"
+    },
+    {
+      "id": 13392,
+      "slug": "monitor-gamer-phillips-24-evnia-ips-144hz-05ms-wide-fullhd-preto-127220v-13392",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Monitor Gamer Phillips 24 Evnia Ips 144hz 0.5ms Wide Fullhd Preto 127/220v",
+      "short_description": "",
+      "current_price": "530.00",
+      "original_price": "999.00",
+      "discount_pct": "46.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_774386-MLA109634002575_032026-O.webp",
+      "affiliate_link": "https://meli.la/1KNmdWw",
+      "detail_url": "/oferta?slug=monitor-gamer-phillips-24-evnia-ips-144hz-05ms-wide-fullhd-preto-127220v-13392",
+      "price_collected_at": "2026-12-08T21:23:07.989840+00:00"
+    },
+    {
+      "id": 24545,
+      "slug": "camiseta-guess-masculina-foil-logo-print-branca-24545",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Camiseta Guess Masculina Foil Logo Print Branca",
+      "short_description": "",
+      "current_price": "109.00",
+      "original_price": "267.00",
+      "discount_pct": "58.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_821350-MLB84504940160_052025-V-camiseta-guess-masculina-foil-logo-print-branca.webp",
+      "affiliate_link": "https://meli.la/1wg8sZ2",
+      "detail_url": "/oferta?slug=camiseta-guess-masculina-foil-logo-print-branca-24545",
+      "price_collected_at": "2026-12-08T21:23:04.001148+00:00"
+    },
+    {
+      "id": 24703,
+      "slug": "philips-depilador-feminino-eletrico-serie-2000-pele-macia-por-ate-4-semanas-compacto-remove-pelos-curtos-bre22900-24703",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Philips Depilador Feminino Elétrico Série 2000 | Pele macia por até 4 semanas | Compacto | Remove pelos curtos | BRE229/00",
+      "short_description": "",
+      "current_price": "150.00",
+      "original_price": "299.90",
+      "discount_pct": "50.00",
+      "image_url": "https://m.media-amazon.com/images/I/71O455yOSOL._AC_UL320_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0F1Z3K835?linkCode=sl2&tag=desconto.bot-20&linkId=33a0e8210b60e27790b128d415d8a689&th=1",
+      "detail_url": "/oferta?slug=philips-depilador-feminino-eletrico-serie-2000-pele-macia-por-ate-4-semanas-compacto-remove-pelos-curtos-bre22900-24703",
+      "price_collected_at": "2026-12-08T21:22:58.739731+00:00"
+    },
+    {
+      "id": 12097,
+      "slug": "jean-paul-gaultier-le-beau-perfume-eau-de-parfum-intense-125-ml-12097",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Jean Paul Gaultier Le Beau Perfume Eau De Parfum Intense 125 ml",
+      "short_description": "",
+      "current_price": "704.00",
+      "original_price": "928.00",
+      "discount_pct": "24.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_739181-MLA93896048973_102025-O.webp",
+      "affiliate_link": "https://meli.la/2MGZHmB",
+      "detail_url": "/oferta?slug=jean-paul-gaultier-le-beau-perfume-eau-de-parfum-intense-125-ml-12097",
+      "price_collected_at": "2026-12-08T21:22:55.474630+00:00"
+    },
+    {
+      "id": 24704,
+      "slug": "glamour-fever-desodorante-colonia-75ml-volume-da-unidade-75-ml-24704",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Glamour Fever Desodorante Colônia 75ml Volume da unidade 75 mL",
+      "short_description": "",
+      "current_price": "167.00",
+      "original_price": "167.00",
+      "discount_pct": "0.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_968741-MLA84841643411_052025-O.webp",
+      "affiliate_link": "https://meli.la/1s5eNax",
+      "detail_url": "/oferta?slug=glamour-fever-desodorante-colonia-75ml-volume-da-unidade-75-ml-24704",
+      "price_collected_at": "2026-12-08T21:22:47.252109+00:00"
+    },
+    {
+      "id": 14088,
+      "slug": "anuncio-patrocinado-heineken-cerveja-lager-sem-alcool-lata-269ml-pack-8-unidades-14088",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Heineken Cerveja Lager, Sem Alcool Lata 269ml, Pack 8 Unidades",
+      "short_description": "",
+      "current_price": "33.52",
+      "original_price": "33.52",
+      "discount_pct": "0.00",
+      "image_url": "https://m.media-amazon.com/images/I/71pk7z000HL._AC_UL320_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0CMXYD9JQ?linkCode=sl2&tag=desconto.bot-20&linkId=5d81b13ef0f2361bc35f5993dd577dda&th=1",
+      "detail_url": "/oferta?slug=anuncio-patrocinado-heineken-cerveja-lager-sem-alcool-lata-269ml-pack-8-unidades-14088",
+      "price_collected_at": "2026-12-08T21:22:46.972284+00:00"
+    },
+    {
+      "id": 24705,
+      "slug": "notebook-vaio-fe16-amd-ryzen-3-7330u-linux-8gb-ram-256gb-ssd-16-ips-full-hd-antirreflexo-permite-expansao-de-ram-e-ssd-cinza-grafite-24705",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Notebook VAIO FE16 AMD Ryzen 3-7330U Linux 8GB RAM 256GB SSD 16\" IPS Full HD Antirreflexo - Permite expansão de RAM e SSD - Cinza Grafite",
+      "short_description": "",
+      "current_price": "2659.00",
+      "original_price": "3999.00",
+      "discount_pct": "33.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_704811-MLA118636981993_102026-O.webp",
+      "affiliate_link": "https://meli.la/21eQhXY",
+      "detail_url": "/oferta?slug=notebook-vaio-fe16-amd-ryzen-3-7330u-linux-8gb-ram-256gb-ssd-16-ips-full-hd-antirreflexo-permite-expansao-de-ram-e-ssd-cinza-grafite-24705",
+      "price_collected_at": "2026-12-08T21:22:41.495672+00:00"
+    },
+    {
+      "id": 16994,
+      "slug": "perfume-rabanne-invictus-parfum-edp-100ml-16994",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Rabanne Invictus Parfum Edp 100ml",
+      "short_description": "",
+      "current_price": "518.00",
+      "original_price": "849.00",
+      "discount_pct": "38.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_884495-MLA84562552453_052025-O.webp",
+      "affiliate_link": "https://meli.la/1b5tBUP",
+      "detail_url": "/oferta?slug=perfume-rabanne-invictus-parfum-edp-100ml-16994",
+      "price_collected_at": "2026-12-08T21:22:39.475907+00:00"
+    },
+    {
+      "id": 24706,
+      "slug": "australia-granola-chocolate-belga-com-aveia-e-amendoas-sem-gluten-300g-com-nibs-de-cacau-belga-e-coco-zero-lactose-24706",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "AUSTRALIA Granola Chocolate Belga, com Aveia e Amêndoas, Sem Glúten, 300g | Com nibs de cacau belga e coco, zero lactose, ...",
+      "short_description": "",
+      "current_price": "39.88",
+      "original_price": "44.90",
+      "discount_pct": "11.00",
+      "image_url": "https://m.media-amazon.com/images/I/81ibcX3bvZL._AC_UL320_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B08CJPKF3L?linkCode=sl2&tag=desconto.bot-20&linkId=f424cb917194ee00cb2e6caa2d80113c&th=1",
+      "detail_url": "/oferta?slug=australia-granola-chocolate-belga-com-aveia-e-amendoas-sem-gluten-300g-com-nibs-de-cacau-belga-e-coco-zero-lactose-24706",
+      "price_collected_at": "2026-12-08T21:22:34.495700+00:00"
+    },
+    {
+      "id": 24707,
+      "slug": "lego-technic-carro-mclaren-mcl39-f1-42228-1675-pecas-24707",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "LEGO Technic Carro McLaren MCL39 F1 42228 (1.675 Peças)",
+      "short_description": "",
+      "current_price": "1314.69",
+      "original_price": "1999.99",
+      "discount_pct": "34.00",
+      "image_url": "https://m.media-amazon.com/images/I/81IZdBparJL._AC_UL320_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0FMZRRYFP?linkCode=sl2&tag=desconto.bot-20&linkId=f022e40ffd92970d2cda1b76e696f771&th=1",
+      "detail_url": "/oferta?slug=lego-technic-carro-mclaren-mcl39-f1-42228-1675-pecas-24707",
+      "price_collected_at": "2026-12-08T21:22:23.173314+00:00"
+    },
+    {
+      "id": 847,
+      "slug": "buddemeyer-jogo-de-toalhas-florentina-extra-soft-banho-bege-4-pecas-847",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Buddemeyer Jogo de toalhas Florentina Extra Soft Banho Bege 4 peças",
+      "short_description": "",
+      "current_price": "169.89",
+      "original_price": "229.90",
+      "discount_pct": "26.00",
+      "image_url": "https://m.media-amazon.com/images/I/71GhHWgT7hL._AC_UL320_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B08FK58K8P?linkCode=sl2&tag=desconto.bot-20&linkId=0be80d316be67c01e43d735ddbc21a60&th=1",
+      "detail_url": "/oferta?slug=buddemeyer-jogo-de-toalhas-florentina-extra-soft-banho-bege-4-pecas-847",
+      "price_collected_at": "2026-12-08T21:22:11.661002+00:00"
+    },
+    {
+      "id": 24696,
+      "slug": "sabao-liquido-omo-lavagem-perfeita-refil-900ml-24696",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Sabão Líquido OMO Lavagem Perfeita, Refil, 900ml",
+      "short_description": "",
+      "current_price": "12.99",
+      "original_price": "16.90",
+      "discount_pct": "23.00",
+      "image_url": "https://m.media-amazon.com/images/I/71qkBCkm+dL._AC_UL320_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B07QCVG94Q?linkCode=sl2&tag=desconto.bot-20&linkId=c93c9b0b2a5e6f3684447fa9894d986e&th=1",
+      "detail_url": "/oferta?slug=sabao-liquido-omo-lavagem-perfeita-refil-900ml-24696",
+      "price_collected_at": "2026-12-08T21:18:06.443842+00:00"
+    },
+    {
+      "id": 19908,
+      "slug": "kit-starlink-mini-x-internet-via-satelite-com-antena-mini-e-roteador-wi-fi-6-19908",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Starlink Mini X Internet Via Satélite Com Antena Mini E Roteador Wi-fi 6",
+      "short_description": "",
+      "current_price": "417.00",
+      "original_price": "474.00",
+      "discount_pct": "12.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_906463-MLA118742749100_102026-O.webp",
+      "affiliate_link": "https://meli.la/1RpYZNi",
+      "detail_url": "/oferta?slug=kit-starlink-mini-x-internet-via-satelite-com-antena-mini-e-roteador-wi-fi-6-19908",
+      "price_collected_at": "2026-12-08T21:17:59.620214+00:00"
+    },
+    {
+      "id": 24643,
+      "slug": "max-titanium-top-whey-bar-12-unidades-de-41g-doce-de-leite-24643",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Max Titanium Top Whey Bar 12 Unidades De 41G (Doce De Leite)",
+      "short_description": "",
+      "current_price": "62.00",
+      "original_price": "62.00",
+      "discount_pct": "0.00",
+      "image_url": "https://m.media-amazon.com/images/I/61QREL6o6ML._AC_UL320_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0B3241KVW?linkCode=sl2&tag=desconto.bot-20&linkId=fe9783d30478e3b24dcf787b37b322ee&th=1",
+      "detail_url": "/oferta?slug=max-titanium-top-whey-bar-12-unidades-de-41g-doce-de-leite-24643",
+      "price_collected_at": "2026-12-08T21:17:53.780149+00:00"
+    },
+    {
+      "id": 18315,
+      "slug": "perfume-212-vip-black-200-ml-carolina-herrera-edp-masculino-18315",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume 212 Vip Black 200 Ml Carolina Herrera Edp Masculino",
+      "short_description": "",
+      "current_price": "628.00",
+      "original_price": "1049.00",
+      "discount_pct": "40.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_815585-MLU75635112205_042024-O.webp",
+      "affiliate_link": "https://meli.la/2j4w2LD",
+      "detail_url": "/oferta?slug=perfume-212-vip-black-200-ml-carolina-herrera-edp-masculino-18315",
+      "price_collected_at": "2026-12-08T21:17:46.749637+00:00"
+    },
+    {
+      "id": 24697,
+      "slug": "mondial-liquidificador-turbo-glass-jarra-de-vidro-pretoinox-1400w-110v-l-1400-gi-24697",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "MONDIAL Liquidificador Turbo Glass Jarra de Vidro, Preto/Inox, 1400W, 110V - L-1400 GI",
+      "short_description": "",
+      "current_price": "189.00",
+      "original_price": "399.90",
+      "discount_pct": "53.00",
+      "image_url": "https://m.media-amazon.com/images/I/51CZumi93HL._AC_UL320_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0C6FTC1Q8?linkCode=sl2&tag=desconto.bot-20&linkId=2e44cc536cc292e7676fb0310bbc7529&th=1",
+      "detail_url": "/oferta?slug=mondial-liquidificador-turbo-glass-jarra-de-vidro-pretoinox-1400w-110v-l-1400-gi-24697",
+      "price_collected_at": "2026-12-08T21:17:41.196070+00:00"
+    },
+    {
+      "id": 184,
+      "slug": "creatina-monohidratada-pura-500g-dark-lab-unidade-sem-sabor-184",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Creatina Dark Lab Premium Pure em pó Sem sabor x 500g",
+      "short_description": "",
+      "current_price": "49.00",
+      "original_price": "99.00",
+      "discount_pct": "50.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_734286-MLA115263082370_082026-O.webp",
+      "affiliate_link": "https://meli.la/2xTDT3e",
+      "detail_url": "/oferta?slug=creatina-monohidratada-pura-500g-dark-lab-unidade-sem-sabor-184",
+      "price_collected_at": "2026-12-08T21:17:35.258037+00:00"
+    },
+    {
+      "id": 24698,
+      "slug": "maquina-de-lavar-electrolux-145kg-branca-efficient-cesto-inox-jetclean-127v-lee15-24698",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Máquina de Lavar Electrolux 14,5kg Branca Efficient Cesto Inox Jet&Clean 127v LEE15",
+      "short_description": "",
+      "current_price": "1595.92",
+      "original_price": "1768.35",
+      "discount_pct": "10.00",
+      "image_url": "https://m.media-amazon.com/images/I/41d1RrSx5kL._AC_UL320_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0F9FWT62G?linkCode=sl2&tag=desconto.bot-20&linkId=0556a4af5540cc7f7083a765afeccd18&th=1",
+      "detail_url": "/oferta?slug=maquina-de-lavar-electrolux-145kg-branca-efficient-cesto-inox-jetclean-127v-lee15-24698",
+      "price_collected_at": "2026-12-08T21:17:31.051563+00:00"
+    },
+    {
+      "id": 24699,
+      "slug": "armario-de-cozinha-completo-140cm-aereo-e-balcao-10-portas-e-gavetas-funcional-para-cozinhas-ou-planejada-compacta-suspenso-de-parede-ripado-3d-off-white-bela-24699",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Armário De Cozinha Completo 140cm Aéreo E Balcão, 10 Portas E Gavetas, Funcional Para Cozinhas Ou Planejada Compacta Suspenso De Parede Ripado 3D Off White Bela",
+      "short_description": "",
+      "current_price": "484.00",
+      "original_price": "799.00",
+      "discount_pct": "39.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_942697-MLA115542678832_082026-O.webp",
+      "affiliate_link": "https://meli.la/22sMQQ5",
+      "detail_url": "/oferta?slug=armario-de-cozinha-completo-140cm-aereo-e-balcao-10-portas-e-gavetas-funcional-para-cozinhas-ou-planejada-compacta-suspenso-de-parede-ripado-3d-off-white-bela-24699",
+      "price_collected_at": "2026-12-08T21:17:25.267110+00:00"
+    },
+    {
+      "id": 24700,
+      "slug": "isdin-protetor-solar-compacto-bronze-fps-50-10g-24700",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "ISDIN Protetor Solar Compacto Bronze FPS 50-10g",
+      "short_description": "",
+      "current_price": "108.61",
+      "original_price": "131.90",
+      "discount_pct": "18.00",
+      "image_url": "https://m.media-amazon.com/images/I/717IHt517aL._AC_UL320_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B079VVB88V?linkCode=sl2&tag=desconto.bot-20&linkId=f2a55891104e2fdbe56e35109abce9c2&th=1",
+      "detail_url": "/oferta?slug=isdin-protetor-solar-compacto-bronze-fps-50-10g-24700",
+      "price_collected_at": "2026-12-08T21:17:21.506755+00:00"
+    },
+    {
+      "id": 24701,
+      "slug": "kit-6-pecas-conjunto-de-roupas-infantil-menina-sortida-verao-24701",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Kit 6 Peças Conjunto De Roupas Infantil Menina Sortida Verão",
+      "short_description": "",
+      "current_price": "48.00",
+      "original_price": "77.00",
+      "discount_pct": "37.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_713611-MLB90663031267_082025-V-kit-6-pecas-conjunto-de-roupas-infantil-menina-sortida-vero.webp",
+      "affiliate_link": "https://meli.la/1i6NirN",
+      "detail_url": "/oferta?slug=kit-6-pecas-conjunto-de-roupas-infantil-menina-sortida-verao-24701",
+      "price_collected_at": "2026-12-08T21:17:16.115664+00:00"
+    },
+    {
+      "id": 2715,
+      "slug": "sierra-batuco-vinho-tinto-chileno-cabernet-sauvignon-seco-750ml-2715",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Sierra Batuco Vinho Tinto Chileno Cabernet Sauvignon, seco, 750Ml",
+      "short_description": "",
+      "current_price": "35.00",
+      "original_price": "35.00",
+      "discount_pct": "0.00",
+      "image_url": "https://m.media-amazon.com/images/I/61eVN+Ff39L._AC_UL320_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0BNQSFV8T?linkCode=sl2&tag=desconto.bot-20&linkId=4a703df3ba20ec4dc4687903c927f9a6&th=1",
+      "detail_url": "/oferta?slug=sierra-batuco-vinho-tinto-chileno-cabernet-sauvignon-seco-750ml-2715",
+      "price_collected_at": "2026-12-08T21:17:10.804035+00:00"
+    },
+    {
+      "id": 23084,
+      "slug": "perfume-arabe-liquid-brun-masculino-eau-de-parfum-100ml-23084",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Arabe Liquid Brun Masculino Eau De Parfum 100ml",
+      "short_description": "",
+      "current_price": "272.00",
+      "original_price": "469.00",
+      "discount_pct": "42.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_791420-MLA121468757706_122026-O.webp",
+      "affiliate_link": "https://meli.la/1VVqHBq",
+      "detail_url": "/oferta?slug=perfume-arabe-liquid-brun-masculino-eau-de-parfum-100ml-23084",
+      "price_collected_at": "2026-12-08T21:17:04.221367+00:00"
+    },
+    {
+      "id": 154,
+      "slug": "tenis-casual-kappa-zenit-masculino-unissex-conforto-154",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Tênis Casual Kappa Zenit Masculino Unissex Conforto",
+      "short_description": "",
+      "current_price": "89.00",
+      "original_price": "229.00",
+      "discount_pct": "60.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_692628-MLB119722648743_102026-V-tnis-casual-kappa-zenit-masculino-unissex-conforto.webp",
+      "affiliate_link": "https://meli.la/2vhJT9W",
+      "detail_url": "/oferta?slug=tenis-casual-kappa-zenit-masculino-unissex-conforto-154",
+      "price_collected_at": "2026-12-08T21:12:44.470914+00:00"
+    },
+    {
+      "id": 24694,
+      "slug": "notebook-positivo-vision-c14-intel-celeron-linux-4gb-128gb-emmc-14-hd-lumina-bar-cinza-24694",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Notebook Positivo Vision C14 Intel® Celeron® Linux 4GB 128GB eMMC 14” HD Lumina BAR – Cinza",
+      "short_description": "",
+      "current_price": "1629.00",
+      "original_price": "2999.00",
+      "discount_pct": "45.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_930963-MLA99519718170_112025-O.webp",
+      "affiliate_link": "https://meli.la/2C6gLs4",
+      "detail_url": "/oferta?slug=notebook-positivo-vision-c14-intel-celeron-linux-4gb-128gb-emmc-14-hd-lumina-bar-cinza-24694",
+      "price_collected_at": "2026-12-08T21:12:33.613993+00:00"
+    },
+    {
+      "id": 24695,
+      "slug": "perfume-arabe-afnan-turathi-electric-90ml-unissex-24695",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Árabe Afnan Turathi Electric (90ml) Unissex",
+      "short_description": "",
+      "current_price": "267.00",
+      "original_price": "399.00",
+      "discount_pct": "33.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_671525-MLA116161726192_092026-O.webp",
+      "affiliate_link": "https://meli.la/1T84mz1",
+      "detail_url": "/oferta?slug=perfume-arabe-afnan-turathi-electric-90ml-unissex-24695",
+      "price_collected_at": "2026-12-08T21:12:12.436856+00:00"
+    },
+    {
+      "id": 24692,
+      "slug": "deoparfum-masculino-natura-homem-coragio-100-ml-24692",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Deoparfum Masculino Natura Homem Cor.agio 100 Ml",
+      "short_description": "",
+      "current_price": "120.00",
+      "original_price": "120.00",
+      "discount_pct": "0.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_632666-MLA122289947901_112026-O.webp",
+      "affiliate_link": "https://meli.la/2358Vow",
+      "detail_url": "/oferta?slug=deoparfum-masculino-natura-homem-coragio-100-ml-24692",
+      "price_collected_at": "2026-12-08T21:07:57.338406+00:00"
+    },
+    {
+      "id": 24693,
+      "slug": "xiaomi-redmi-note-17-pro-5g-dual-sim-256gb-8gb-preto-24693",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Xiaomi Redmi Note 17 Pro 5g Dual Sim 256gb 8gb - Preto",
+      "short_description": "",
+      "current_price": "2479.00",
+      "original_price": "2479.00",
+      "discount_pct": "0.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_858239-MLA118965182036_112026-O.webp",
+      "affiliate_link": "https://meli.la/1f3cX3M",
+      "detail_url": "/oferta?slug=xiaomi-redmi-note-17-pro-5g-dual-sim-256gb-8gb-preto-24693",
+      "price_collected_at": "2026-12-08T21:07:46.559061+00:00"
+    },
+    {
+      "id": 22448,
+      "slug": "perfume-arabe-afnan-turathi-blue-edp-90ml-22448",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "PERFUME ARABE AFNAN TURATHI BLUE EDP 90ML",
+      "short_description": "",
+      "current_price": "296.00",
+      "original_price": "399.00",
+      "discount_pct": "25.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_747112-MLA118591165179_102026-O.webp",
+      "affiliate_link": "https://meli.la/1BnJPSe",
+      "detail_url": "/oferta?slug=perfume-arabe-afnan-turathi-blue-edp-90ml-22448",
+      "price_collected_at": "2026-12-08T21:07:36.133311+00:00"
+    },
+    {
+      "id": 5479,
+      "slug": "camiseta-masculina-basica-slim-algodao-varias-cores-ogochi-5479",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Camiseta Masculina Básica Slim Algodão - Várias Cores Ogochi",
+      "short_description": "",
+      "current_price": "53.00",
+      "original_price": "69.00",
+      "discount_pct": "24.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_951368-MLB107638587427_022026-V-camiseta-masculina-basica-slim-algodo-varias-cores-ogochi.webp",
+      "affiliate_link": "https://meli.la/23bGNxr",
+      "detail_url": "/oferta?slug=camiseta-masculina-basica-slim-algodao-varias-cores-ogochi-5479",
+      "price_collected_at": "2026-12-08T21:07:05.447213+00:00"
+    },
     {
       "id": 24685,
       "slug": "philips-oneblade-barbeador-e-aparador-eletrico-para-rosto-e-corpo-barbeia-e-apara-rosto-e-corpo-sem-irritar-uso-a-seco-24685",
@@ -1144,23 +1705,6 @@
       "price_collected_at": "2026-12-08T20:32:46.251597+00:00"
     },
     {
-      "id": 24429,
-      "slug": "tenis-new-balance-fresh-foam-520-v9-masculino-verde-claro-24429",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Tênis New Balance Fresh Foam 520 V9 Masculino Verde-claro",
-      "short_description": "",
-      "current_price": "274.00",
-      "original_price": "549.00",
-      "discount_pct": "50.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_748609-MLB107093616141_022026-V-tnis-new-balance-fresh-foam-520-v9-masculino-verde-claro.webp",
-      "affiliate_link": "https://meli.la/1YgLwm1",
-      "detail_url": "/oferta?slug=tenis-new-balance-fresh-foam-520-v9-masculino-verde-claro-24429",
-      "price_collected_at": "2026-12-08T20:32:26.767414+00:00"
-    },
-    {
       "id": 2057,
       "slug": "kit-2-short-duplo-compressao-fitness-bermuda-treino-feminino-2057",
       "marketplace": {
@@ -1516,23 +2060,6 @@
       "affiliate_link": "https://meli.la/2iUitRX",
       "detail_url": "/oferta?slug=kit-9-pares-meias-puma-sapatilha-soquete-invisivel-original-640",
       "price_collected_at": "2026-12-08T20:18:33.776570+00:00"
-    },
-    {
-      "id": 24643,
-      "slug": "max-titanium-top-whey-bar-12-unidades-de-41g-doce-de-leite-24643",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Max Titanium Top Whey Bar 12 Unidades De 41G (Doce De Leite)",
-      "short_description": "",
-      "current_price": "62.00",
-      "original_price": "62.00",
-      "discount_pct": "0.00",
-      "image_url": "https://m.media-amazon.com/images/I/61QREL6o6ML._AC_UL320_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B0B3241KVW?linkCode=sl2&tag=desconto.bot-20&linkId=fe9783d30478e3b24dcf787b37b322ee&th=1",
-      "detail_url": "/oferta?slug=max-titanium-top-whey-bar-12-unidades-de-41g-doce-de-leite-24643",
-      "price_collected_at": "2026-12-08T20:18:02.482639+00:00"
     },
     {
       "id": 17241,
@@ -3352,23 +3879,6 @@
       "affiliate_link": "https://meli.la/32FZSjX",
       "detail_url": "/oferta?slug=shampoo-redutor-de-grisalhos-grecin-control-gx-para-todas-os-tons-cabelo-118ml-1372",
       "price_collected_at": "2026-12-08T19:22:25.041278+00:00"
-    },
-    {
-      "id": 23084,
-      "slug": "perfume-arabe-liquid-brun-masculino-eau-de-parfum-100ml-23084",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Perfume Arabe Liquid Brun Masculino Eau De Parfum 100ml",
-      "short_description": "",
-      "current_price": "294.00",
-      "original_price": "469.00",
-      "discount_pct": "37.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_791420-MLA121468757706_122026-AB.webp",
-      "affiliate_link": "https://meli.la/1VVqHBq",
-      "detail_url": "/oferta?slug=perfume-arabe-liquid-brun-masculino-eau-de-parfum-100ml-23084",
-      "price_collected_at": "2026-12-08T19:22:25.035361+00:00"
     },
     {
       "id": 5633,
@@ -12670,23 +13180,6 @@
       "price_collected_at": "2026-12-08T16:15:07.290682+00:00"
     },
     {
-      "id": 154,
-      "slug": "tenis-casual-kappa-zenit-masculino-unissex-conforto-154",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Tênis Casual Kappa Zenit Masculino Unissex Conforto",
-      "short_description": "",
-      "current_price": "89.00",
-      "original_price": "229.00",
-      "discount_pct": "60.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_692628-MLB119722648743_102026-V-tnis-casual-kappa-zenit-masculino-unissex-conforto.webp",
-      "affiliate_link": "https://produto.mercadolivre.com.br/MLB-5408593708-tnis-casual-kappa-zenit-masculino-unissex-conforto-_JM",
-      "detail_url": "/oferta?slug=tenis-casual-kappa-zenit-masculino-unissex-conforto-154",
-      "price_collected_at": "2026-12-08T16:15:02.903728+00:00"
-    },
-    {
       "id": 24182,
       "slug": "tenis-masculino-minimalista-casual-sofisticado-osklen-24182",
       "marketplace": {
@@ -14217,23 +14710,6 @@
       "price_collected_at": "2026-12-08T14:25:30.893149+00:00"
     },
     {
-      "id": 24545,
-      "slug": "camiseta-guess-masculina-foil-logo-print-branca-24545",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Camiseta Guess Masculina Foil Logo Print Branca",
-      "short_description": "",
-      "current_price": "103.00",
-      "original_price": "267.00",
-      "discount_pct": "61.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_821350-MLB84504940160_052025-V-camiseta-guess-masculina-foil-logo-print-branca.webp",
-      "affiliate_link": "https://produto.mercadolivre.com.br/MLB-5250625998-camiseta-guess-masculina-foil-logo-print-branca-_JM",
-      "detail_url": "/oferta?slug=camiseta-guess-masculina-foil-logo-print-branca-24545",
-      "price_collected_at": "2026-12-08T14:25:22.990139+00:00"
-    },
-    {
       "id": 24546,
       "slug": "brinquedo-infantil-posto-gasolina-3-andares-pais-filhos-pista-carro-24546",
       "marketplace": {
@@ -14453,23 +14929,6 @@
       "affiliate_link": "https://meli.la/1e2Bgk9",
       "detail_url": "/oferta?slug=kit-6-cuecas-boxer-lupo-poliamida-sem-costura-box-original-743",
       "price_collected_at": "2026-12-08T14:04:33.935454+00:00"
-    },
-    {
-      "id": 5415,
-      "slug": "ralphs-club-new-york-eau-de-parfum-110ml-5415",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Ralph's Club New York Eau De Parfum 110ml",
-      "short_description": "",
-      "current_price": "537.00",
-      "original_price": "919.00",
-      "discount_pct": "41.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_854620-MLA91562643946_092025-O.webp",
-      "affiliate_link": "https://meli.la/342ZoCR",
-      "detail_url": "/oferta?slug=ralphs-club-new-york-eau-de-parfum-110ml-5415",
-      "price_collected_at": "2026-12-08T14:04:26.506113+00:00"
     },
     {
       "id": 24592,
@@ -15541,23 +16000,6 @@
       "affiliate_link": "https://meli.la/2y2JHg1",
       "detail_url": "/oferta?slug=chinelo-havaianas-brasil-bandeira-bandeirinha-original-cores-17061",
       "price_collected_at": "2026-12-08T12:57:50.129589+00:00"
-    },
-    {
-      "id": 19908,
-      "slug": "kit-starlink-mini-x-internet-via-satelite-com-antena-mini-e-roteador-wi-fi-6-19908",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Starlink Mini X Internet Via Satélite Com Antena Mini E Roteador Wi-fi 6",
-      "short_description": "",
-      "current_price": "442.00",
-      "original_price": "599.00",
-      "discount_pct": "26.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_906463-MLA118742749100_102026-O.webp",
-      "affiliate_link": "https://meli.la/1qicdCK",
-      "detail_url": "/oferta?slug=kit-starlink-mini-x-internet-via-satelite-com-antena-mini-e-roteador-wi-fi-6-19908",
-      "price_collected_at": "2026-12-08T12:57:40.493799+00:00"
     },
     {
       "id": 24529,
@@ -17685,23 +18127,6 @@
       "price_collected_at": "2026-12-08T10:35:40.309259+00:00"
     },
     {
-      "id": 18315,
-      "slug": "perfume-212-vip-black-200-ml-carolina-herrera-edp-masculino-18315",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Perfume 212 Vip Black 200 Ml Carolina Herrera Edp Masculino",
-      "short_description": "",
-      "current_price": "628.00",
-      "original_price": "1049.00",
-      "discount_pct": "40.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_815585-MLU75635112205_042024-O.webp",
-      "affiliate_link": "https://meli.la/2j4w2LD",
-      "detail_url": "/oferta?slug=perfume-212-vip-black-200-ml-carolina-herrera-edp-masculino-18315",
-      "price_collected_at": "2026-12-08T10:35:36.093487+00:00"
-    },
-    {
       "id": 438,
       "slug": "jogo-toalhas-banho-grossas-macias-algodao-4pc-absorventes-438",
       "marketplace": {
@@ -17887,6 +18312,23 @@
       "affiliate_link": "https://meli.la/1iJFLLA",
       "detail_url": "/oferta?slug=sunga-boxer-mash-lisa-cordao-de-regulagem-original-forrada-24515",
       "price_collected_at": "2026-12-08T09:28:31.258650+00:00"
+    },
+    {
+      "id": 24429,
+      "slug": "tenis-new-balance-fresh-foam-520-v9-masculino-verde-claro-24429",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Tênis New Balance Fresh Foam 520 V9 Masculino Verde-claro",
+      "short_description": "",
+      "current_price": "327.00",
+      "original_price": "549.00",
+      "discount_pct": "40.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_748609-MLB107093616141_022026-V-tnis-new-balance-fresh-foam-520-v9-masculino-verde-claro.webp",
+      "affiliate_link": "https://meli.la/1YgLwm1",
+      "detail_url": "/oferta?slug=tenis-new-balance-fresh-foam-520-v9-masculino-verde-claro-24429",
+      "price_collected_at": "2026-12-08T09:04:46.330669+00:00"
     },
     {
       "id": 24516,
@@ -23395,23 +23837,6 @@
       "affiliate_link": "https://meli.la/14ouRTv",
       "detail_url": "/oferta?slug=calca-masculina-social-bolso-faca-embutido-lycra-sarja-slim-20913",
       "price_collected_at": "2026-12-07T11:06:23.955055+00:00"
-    },
-    {
-      "id": 16994,
-      "slug": "perfume-rabanne-invictus-parfum-edp-100ml-16994",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Perfume Rabanne Invictus Parfum Edp 100ml",
-      "short_description": "",
-      "current_price": "534.00",
-      "original_price": "849.00",
-      "discount_pct": "37.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_884495-MLA84562552453_052025-O.webp",
-      "affiliate_link": "https://meli.la/1b5tBUP",
-      "detail_url": "/oferta?slug=perfume-rabanne-invictus-parfum-edp-100ml-16994",
-      "price_collected_at": "2026-12-07T11:06:23.939853+00:00"
     },
     {
       "id": 24365,

@@ -76,11 +76,20 @@ DEFAULT_JACOTEI = {
 }
 
 DEFAULT_CADENCE = {
-    'max_per_run': 2,
+    # Lote por envio: de min_per_run a max_per_run ofertas (dono, 08/12: 2 a 5).
+    # Com menos de min_per_run prontas, nada sai e elas esperam o próximo envio.
+    'max_per_run': 5,
+    'min_per_run': 2,
     'max_per_hour': 6,
     'max_per_day': 90,
     'min_gap_minutes': 6,
     'max_resolutions_per_run': 8,
+    # Proporção entre lojas nos envios (dono, 08/12: a mesma da rotina catalog,
+    # 3 Amazon para 5 ML). Loja fora do mapa (ou com peso 0) só completa o lote
+    # quando as do mapa não têm candidato pronto. A conta usa as últimas
+    # `mix_window` publicações do dia mais o lote em montagem.
+    'marketplace_mix': {'amazon': 3, 'mercadolivre': 5},
+    'mix_window': 8,
     # Guarda de fonte seca: sem nenhuma publicação por N minutos dentro da
     # janela aberta, alerta o operador e (se auto_fallback) volta ao catalog
     # para o grupo não ficar mudo. A volta para groups é manual.
@@ -118,6 +127,9 @@ class GroupCadence:
     max_resolutions_per_run: int
     dry_fallback_minutes: int
     auto_fallback: bool
+    min_per_run: int = 1
+    marketplace_mix: dict = field(default_factory=dict)
+    mix_window: int = 8
     raw: dict = field(default_factory=dict)
 
 
@@ -162,16 +174,32 @@ def get_filters() -> GroupFilters:
 
 def get_cadence() -> GroupCadence:
     raw = _merged(CADENCE_SETTING, DEFAULT_CADENCE)
+    max_per_run = max(0, int(raw['max_per_run']))
     return GroupCadence(
-        max_per_run=max(0, int(raw['max_per_run'])),
+        max_per_run=max_per_run,
         max_per_hour=max(0, int(raw['max_per_hour'])),
         max_per_day=max(0, int(raw['max_per_day'])),
         min_gap_minutes=max(0, int(raw['min_gap_minutes'])),
         max_resolutions_per_run=max(0, int(raw['max_resolutions_per_run'])),
         dry_fallback_minutes=max(30, int(raw['dry_fallback_minutes'])),
         auto_fallback=bool(raw['auto_fallback']),
+        min_per_run=min(max(1, int(raw['min_per_run'])), max(1, max_per_run)),
+        marketplace_mix=_mix_weights(raw['marketplace_mix']),
+        mix_window=max(0, int(raw['mix_window'])),
         raw=raw,
     )
+
+
+def _mix_weights(value) -> dict[str, int]:
+    if not isinstance(value, dict):
+        return {}
+    weights = {}
+    for code, weight in value.items():
+        try:
+            weights[str(code)] = max(0, int(weight))
+        except (TypeError, ValueError):
+            continue
+    return {code: weight for code, weight in weights.items() if weight > 0}
 
 
 def get_telegram_channels() -> list[str]:

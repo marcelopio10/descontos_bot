@@ -1,16 +1,19 @@
 """Publica no grupo os melhores candidatos do dia, dentro da cadência.
 
 Ordem por execução: janela de silêncio → estratégia ativa → cadência (por
-execução, hora, dia e intervalo mínimo) → candidatos pendentes por score →
-recorrência → preço reverificado se a verificação envelheceu → link de
-afiliado validado → envio pelo mesmo caminho de entrega do resto do bot
-(`deliver_offer_to_channel`: mesma reserva idempotente, rate limiter, `Delivery`).
+execução, hora, dia e intervalo mínimo) → montagem do lote (2 a 5 ofertas,
+cada vaga para a loja mais atrasada na proporção `marketplace_mix`, dentro da
+loja por score) → recorrência → preço reverificado se a verificação envelheceu
+→ link de afiliado validado → envio do lote pelo mesmo caminho de entrega do
+resto do bot (`deliver_offer_to_channel`: mesma reserva idempotente, rate
+limiter, `Delivery`). Lote abaixo do mínimo não sai.
 """
 
 from __future__ import annotations
 
 import json
 import logging
+import math
 import os
 import urllib.request
 from dataclasses import dataclass, field
@@ -46,6 +49,9 @@ from apps.group_sourcing.services.selection import _filter_reason, today_brt
 from apps.market_intel.models import ObservedOfferLink
 
 log = logging.getLogger(__name__)
+
+# Candidatos examinados por loja numa execução (cada exame pode abrir página).
+PER_MARKETPLACE_QUEUE = 25
 
 
 @dataclass
@@ -268,6 +274,96 @@ def apply_jacotei(candidate: GroupOfferCandidate) -> str:
     return ''
 
 
+def batch_caps(weights: dict[str, int], room: int) -> dict[str, int]:
+    """Teto de cada loja do mapa dentro de um lote de `room` vagas (fatia arredondada para cima).
+
+    Sem o teto, o histórico atrasado de uma loja faria o lote inteiro sair dela
+    (ex.: 5 Amazon seguidas depois de 8 ML) e os lotes alternariam entre lojas.
+    """
+    total = sum(weight for weight in weights.values() if weight > 0)
+    if total <= 0 or room <= 0:
+        return {}
+    return {code: math.ceil(weight / total * room) for code, weight in weights.items() if weight > 0}
+
+
+def mix_order(
+    weights: dict[str, int],
+    counts: dict[str, int],
+    available: list[str],
+    batch_counts: dict[str, int] | None = None,
+    caps: dict[str, int] | None = None,
+) -> list[str]:
+    """Ordem das lojas para a próxima vaga do lote.
+
+    Lojas do mapa de proporção vêm primeiro, da mais atrasada em relação à sua
+    fatia para a mais adiantada (empate: maior peso); a que já usou o teto do
+    lote (`caps`) só entra depois das outras do mapa. As fora do mapa só
+    completam o lote, na ordem em que vieram em `available`.
+    """
+    batch_counts = batch_counts or {}
+    caps = caps or {}
+    weighted = [code for code in available if weights.get(code, 0) > 0]
+    fillers = [code for code in available if weights.get(code, 0) <= 0]
+    total_weight = sum(weights[code] for code in weighted)
+    if not weighted or total_weight <= 0:
+        return fillers
+    slots = sum(counts.get(code, 0) for code in weighted) + 1
+
+    def deficit(code: str) -> tuple[float, int]:
+        return (weights[code] / total_weight * slots - counts.get(code, 0), weights[code])
+
+    ranked = sorted(weighted, key=deficit, reverse=True)
+    open_ = [code for code in ranked if code not in caps or batch_counts.get(code, 0) < caps[code]]
+    capped = [code for code in ranked if code not in open_]
+    return open_ + capped + fillers
+
+
+def recent_mix_counts(day, window: int) -> dict[str, int]:
+    """Lojas das últimas `window` publicações do dia (base da proporção)."""
+    if window <= 0:
+        return {}
+    codes = (
+        GroupOfferCandidate.objects
+        .filter(day=day, status=GroupOfferCandidate.Status.PUBLISHED)
+        .order_by('-published_at')
+        .values_list('marketplace_code', flat=True)[:window]
+    )
+    counts: dict[str, int] = {}
+    for code in codes:
+        counts[code] = counts.get(code, 0) + 1
+    return counts
+
+
+def prepare_amazon_bridge(limit: int = 5) -> bool:
+    """Publica no site as Amazon do topo que ainda não têm ponte /r.
+
+    A ponte /r só existe depois que a oferta entra no offers.json do site; sem
+    isto a Amazon escolhida num envio só sairia no envio seguinte. Roda também
+    nas execuções sem vaga, para a ponte já estar no ar quando a vaga abrir.
+    """
+    global _live_site_slugs
+    slugs = [
+        slug for slug in GroupOfferCandidate.objects
+        .filter(day=today_brt(), marketplace_code='amazon', offer__isnull=False,
+                status__in=[GroupOfferCandidate.Status.PENDING, GroupOfferCandidate.Status.DEFERRED])
+        .order_by('-score', '-last_seen_at')
+        .values_list('offer__slug', flat=True)[:limit]
+        if slug
+    ]
+    if not slugs:
+        return False
+    _live_site_slugs = None
+    try:
+        live = _site_slugs()
+    except Exception as exc:
+        log.warning('group_publisher.amazon_bridge offers.json indisponível: %s', exc)
+        return False
+    if all(slug in live for slug in slugs):
+        return False
+    _publish_site()
+    return True
+
+
 def publish(channel: SocialChannel, filters: GroupFilters, cadence: GroupCadence, *, send: bool, limit: int | None = None) -> PublishReport:
     global _live_site_slugs
     _live_site_slugs = None
@@ -281,8 +377,14 @@ def publish(channel: SocialChannel, filters: GroupFilters, cadence: GroupCadence
         room = min(room, limit) if send else limit
     if not send and room == 0:
         room = limit or cadence.max_per_run or 1
+    min_batch = min(cadence.min_per_run, limit) if limit is not None else cadence.min_per_run
+    if send and 0 < room < min_batch:
+        why = f'só {room} vaga(s) na cadência, abaixo do lote mínimo de {min_batch}'
+        room = 0
     if room <= 0:
         report.stop_reason = why or 'sem espaço na cadência'
+        if send and 'amazon' in filters.marketplaces:
+            prepare_amazon_bridge()
         return report
 
     if send:
@@ -295,86 +397,68 @@ def publish(channel: SocialChannel, filters: GroupFilters, cadence: GroupCadence
             report.stop_reason = 'sessão do WhatsApp não conectada'
             return report
 
-    max_age = timedelta(minutes=filters.verified_max_age_minutes)
     scrapers = _Scrapers()
-    needs_site_publish = False
-    pending = list(
+    # Fila por loja, cada uma na ordem de score. Um corte global por score
+    # deixaria a Amazon (score menor que o do ML, em média) fora da disputa.
+    pending = (
         GroupOfferCandidate.objects
         .select_related('offer', 'offer__marketplace')
         .filter(day=today_brt(), status__in=[GroupOfferCandidate.Status.PENDING, GroupOfferCandidate.Status.DEFERRED], offer__isnull=False)
-        .order_by('-score', '-last_seen_at')[:40]
+        .order_by('-score', '-last_seen_at')
     )
+    queues: dict[str, list[GroupOfferCandidate]] = {}
     for candidate in pending:
-        if len(report.sent) + len(report.preview) >= room:
+        queue = queues.setdefault(candidate.marketplace_code, [])
+        if len(queue) < PER_MARKETPLACE_QUEUE:
+            queue.append(candidate)
+    counts = recent_mix_counts(today_brt(), cadence.mix_window)
+    caps = batch_caps(cadence.marketplace_mix, room)
+    batch_counts: dict[str, int] = {}
+
+    # 1) Monta o lote: cada vaga vai para a loja mais atrasada na proporção (sem
+    #    passar da fatia dela no lote); candidato que não passa nas checagens
+    #    cede a vaga ao próximo da mesma loja e, esgotada a loja, à seguinte.
+    ready: list[tuple[GroupOfferCandidate, dict]] = []
+    needs_site_publish = False
+    while len(ready) < room:
+        picked = None
+        available = [code for code, queue in queues.items() if queue]
+        for code in mix_order(cadence.marketplace_mix, counts, available, batch_counts, caps):
+            while queues[code] and picked is None:
+                candidate = queues[code].pop(0)
+                entry, site_publish = _prepare_candidate(candidate, channel, filters, scrapers, ready, send, report)
+                needs_site_publish = needs_site_publish or site_publish
+                if entry is not None:
+                    picked = (candidate, entry)
+            if picked is not None:
+                break
+        if picked is None:
             break
-        info = {'candidate': candidate.id, 'item': f'{candidate.marketplace_code}:{candidate.item_key}', 'title': candidate.title[:80]}
+        ready.append(picked)
+        code = picked[0].marketplace_code
+        counts[code] = counts.get(code, 0) + 1
+        batch_counts[code] = batch_counts.get(code, 0) + 1
 
-        allowed, note = recurrence_decision(candidate, channel, filters)
-        if not allowed:
-            _set_status(candidate, GroupOfferCandidate.Status.SKIPPED, note, send)
-            report.skipped.append({**info, 'reason': note})
-            continue
+    if needs_site_publish:
+        _publish_site()
 
-        if candidate.verified_at is None or timezone.now() - candidate.verified_at > max_age:
-            failure = reverify(candidate, scrapers)
-            if failure:
-                _set_status(candidate, GroupOfferCandidate.Status.FILTERED, f'reverificação: {failure}'[:300], send)
-                report.skipped.append({**info, 'reason': f'reverificação: {failure}'})
-                continue
-            candidate.save()
-
-        from apps.group_sourcing.services.selection import Aggregate
-
-        agg = Aggregate(candidate.marketplace_code, candidate.item_key, latest=None,
-                        sources=set(candidate.source_names), announced_price=candidate.announced_price,
-                        announced_with_coupon=candidate.announced_with_coupon)
-        reason = _filter_reason(filters, agg, candidate.verified_price, Decimal(candidate.discount_pct or 0),
-                                Decimal(candidate.score), candidate.category_code)
-        if reason:
-            _set_status(candidate, GroupOfferCandidate.Status.FILTERED, reason, send)
-            report.skipped.append({**info, 'reason': reason})
-            continue
-
-        blocked = apply_jacotei(candidate)
-        if blocked:
-            _set_status(candidate, GroupOfferCandidate.Status.FILTERED, blocked, send, save_all=True)
-            report.skipped.append({**info, 'reason': blocked})
-            continue
-
-        valid, validation, defer = validate_affiliate(candidate, channel, scrapers)
-        candidate.affiliate_url = candidate.offer.affiliate_link[:1500]
-        candidate.affiliate_validated = valid
-        candidate.affiliate_validation = validation[:300]
-        if not valid:
-            if defer:
-                needs_site_publish = needs_site_publish or 'offers.json' in validation
-                _set_status(candidate, GroupOfferCandidate.Status.DEFERRED, validation, send, save_all=True)
-                report.deferred.append({**info, 'reason': validation})
-            else:
-                _set_status(candidate, GroupOfferCandidate.Status.FAILED, validation, send, save_all=True)
-                report.skipped.append({**info, 'reason': validation})
-            continue
-
-        message = build_offer_message(candidate.offer, channel)
-        entry = {
-            **info,
-            'score': str(candidate.score),
-            'sources': candidate.source_count,
-            'verified_price': str(candidate.verified_price),
-            'announced_price': str(candidate.announced_price) if candidate.announced_price else None,
-            'final_url': get_final_url(candidate.offer, channel),
-            'affiliate_url': candidate.affiliate_url,
-            'validation': validation,
-            'history_limitation': candidate.history_limitation,
-            'jacotei': (candidate.history_json or {}).get('jacotei'),
-            'message': message,
-            'republish_note': note,
-        }
-        if not send:
+    if not send:
+        for candidate, entry in ready:
             candidate.save()
             report.preview.append(entry)
-            continue
+        return report
 
+    if len(ready) < min_batch:
+        # Lote abaixo do mínimo: nada sai; as prontas continuam pendentes (com a
+        # verificação de preço gravada) e entram no próximo envio.
+        for candidate, _entry in ready:
+            candidate.save()
+        report.stop_reason = f'lote mínimo não atingido: {len(ready)} pronta(s) de {min_batch}'
+        return report
+
+    # 2) Envia o lote na ordem montada (lojas já intercaladas).
+    for candidate, entry in ready:
+        note = entry['republish_note']
         if note.startswith('republicação'):
             # A reserva de envio só republica com queda de 10%; aqui a regra é a
             # da estratégia (Setting), então liberamos a reserva explicitamente.
@@ -406,12 +490,98 @@ def publish(channel: SocialChannel, filters: GroupFilters, cadence: GroupCadence
         else:
             candidate.status = GroupOfferCandidate.Status.SKIPPED
             candidate.status_reason = (result.delivery.error_message or 'entrega recusada pela reserva')[:300]
-            report.skipped.append({**info, 'reason': candidate.status_reason})
+            report.skipped.append({**candidate_info(candidate), 'reason': candidate.status_reason})
+        candidate.save()
+    return report
+
+
+def candidate_info(candidate: GroupOfferCandidate) -> dict:
+    return {'candidate': candidate.id, 'item': f'{candidate.marketplace_code}:{candidate.item_key}', 'title': candidate.title[:80]}
+
+
+def _prepare_candidate(
+    candidate: GroupOfferCandidate,
+    channel: SocialChannel,
+    filters: GroupFilters,
+    scrapers: _Scrapers,
+    ready: list[tuple[GroupOfferCandidate, dict]],
+    send: bool,
+    report: PublishReport,
+) -> tuple[dict | None, bool]:
+    """Checa um candidato para o lote. (entrada pronta ou None, precisa publicar o site)."""
+    info = candidate_info(candidate)
+
+    if candidate.family_key:
+        in_batch = sum(1 for other, _entry in ready if other.family_key == candidate.family_key)
+        published = GroupOfferCandidate.objects.filter(
+            day=candidate.day, status=GroupOfferCandidate.Status.PUBLISHED, family_key=candidate.family_key,
+        ).count()
+        if in_batch and published + in_batch >= filters.family_daily_cap:
+            # Teto da família ocupado pelo próprio lote: fica pendente para outro envio.
+            return None, False
+
+    allowed, note = recurrence_decision(candidate, channel, filters)
+    if not allowed:
+        _set_status(candidate, GroupOfferCandidate.Status.SKIPPED, note, send)
+        report.skipped.append({**info, 'reason': note})
+        return None, False
+
+    max_age = timedelta(minutes=filters.verified_max_age_minutes)
+    if candidate.verified_at is None or timezone.now() - candidate.verified_at > max_age:
+        failure = reverify(candidate, scrapers)
+        if failure:
+            _set_status(candidate, GroupOfferCandidate.Status.FILTERED, f'reverificação: {failure}'[:300], send)
+            report.skipped.append({**info, 'reason': f'reverificação: {failure}'})
+            return None, False
         candidate.save()
 
-    if needs_site_publish:
-        _publish_site()
-    return report
+    from apps.group_sourcing.services.selection import Aggregate
+
+    agg = Aggregate(candidate.marketplace_code, candidate.item_key, latest=None,
+                    sources=set(candidate.source_names), announced_price=candidate.announced_price,
+                    announced_with_coupon=candidate.announced_with_coupon)
+    reason = _filter_reason(filters, agg, candidate.verified_price, Decimal(candidate.discount_pct or 0),
+                            Decimal(candidate.score), candidate.category_code)
+    if reason:
+        _set_status(candidate, GroupOfferCandidate.Status.FILTERED, reason, send)
+        report.skipped.append({**info, 'reason': reason})
+        return None, False
+
+    blocked = apply_jacotei(candidate)
+    if blocked:
+        _set_status(candidate, GroupOfferCandidate.Status.FILTERED, blocked, send, save_all=True)
+        report.skipped.append({**info, 'reason': blocked})
+        return None, False
+
+    valid, validation, defer = validate_affiliate(candidate, channel, scrapers)
+    candidate.affiliate_url = candidate.offer.affiliate_link[:1500]
+    candidate.affiliate_validated = valid
+    candidate.affiliate_validation = validation[:300]
+    if not valid:
+        if defer:
+            _set_status(candidate, GroupOfferCandidate.Status.DEFERRED, validation, send, save_all=True)
+            report.deferred.append({**info, 'reason': validation})
+            return None, 'offers.json' in validation
+        _set_status(candidate, GroupOfferCandidate.Status.FAILED, validation, send, save_all=True)
+        report.skipped.append({**info, 'reason': validation})
+        return None, False
+
+    entry = {
+        **info,
+        'marketplace': candidate.marketplace_code,
+        'score': str(candidate.score),
+        'sources': candidate.source_count,
+        'verified_price': str(candidate.verified_price),
+        'announced_price': str(candidate.announced_price) if candidate.announced_price else None,
+        'final_url': get_final_url(candidate.offer, channel),
+        'affiliate_url': candidate.affiliate_url,
+        'validation': validation,
+        'history_limitation': candidate.history_limitation,
+        'jacotei': (candidate.history_json or {}).get('jacotei'),
+        'message': build_offer_message(candidate.offer, channel),
+        'republish_note': note,
+    }
+    return entry, False
 
 
 def _set_status(candidate, status, reason, persist: bool, save_all: bool = False) -> None:

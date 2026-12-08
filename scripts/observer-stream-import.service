@@ -1,0 +1,13 @@
+[Unit]
+Description=descontos.bot - Importa as mensagens novas do observer contínuo (incremental)
+After=network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=/home/marce/apps/descontos_bot
+EnvironmentFile=/home/marce/apps/descontos_bot/.env
+Environment=PATH=/home/marce/apps/descontos_bot/.venv/bin:/home/marce/.local/bin:/usr/local/bin:/usr/bin:/bin
+Environment=PYTHONUNBUFFERED=1
+ExecStart=/home/marce/apps/descontos_bot/.venv/bin/python3 manage.py import_observer_stream
+StandardOutput=append:/home/marce/apps/descontos_bot/logs/observer-stream-import.log
+StandardError=append:/home/marce/apps/descontos_bot/logs/observer-stream-import.log

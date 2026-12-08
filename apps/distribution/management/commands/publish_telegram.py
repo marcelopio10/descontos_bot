@@ -6,6 +6,11 @@ from django.core.management.base import BaseCommand, CommandError
 
 from apps.curation.models import CurationRun
 from apps.curation.services.curated_batch_reader import get_ready_curated_batch
+from apps.curation.services.curation_engine import (
+    ENGINE_DETERMINISTIC,
+    deterministic_prepare_args,
+    get_curation_engine,
+)
 from apps.curation.services.selector import (
     get_selection_config,
     select_offers_for_channel,
@@ -158,7 +163,14 @@ class Command(BaseCommand):
             logger.info('telegram.cycle_skipped_silence channel=%s', channel.code)
             return
 
-        if prepare_ai_curation:
+        if prepare_ai_curation and get_curation_engine() == ENGINE_DETERMINISTIC:
+            self.stdout.write('Preparando lote com curadoria determinística (IA só nas legendas).')
+            try:
+                call_command(*deterministic_prepare_args(channel.code, dry_run=dry_run), stdout=self.stdout)
+            except CommandError as exc:
+                logger.error('telegram.deterministic_curation.prepare_failed channel=%s erro=%s', channel.code, exc)
+                self.stdout.write(self.style.ERROR(f'Preparação determinística falhou: {exc}'))
+        elif prepare_ai_curation:
             self.stdout.write('Preparando lote de curadoria IA antes do consumo.')
             prepare_args = [
                 'prepare_ai_curation_batch',

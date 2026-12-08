@@ -57,6 +57,9 @@ de Esportes entram por ali, classificados como `outros`, sem teto nenhum.
 from dataclasses import dataclass
 
 
+AMAZON_BLACK_FRIDAY_LABEL = 'Black Friday Amazon'
+
+
 @dataclass(frozen=True)
 class CategoryTarget:
     marketplace: str
@@ -70,68 +73,83 @@ CATEGORY_TARGETS: dict[str, dict[str, dict]] = {
     'amazon': {
         'casa_cozinha': {
             'urls': [
+                # 2026-11-05: página da Black Friday/pré-Black Friday, a fonte com
+                # mais desconto em novembro. Primeira da lista para ser lida antes
+                # das demais; mistura categorias, então vai sem category_hint
+                # (o classifier decide pelo título) e passa pelas mesmas regras
+                # de segurança, blacklist e tetos. Bônus de ranking até a data de
+                # `amazon_black_friday_until` (deterministic_curator).
+                (AMAZON_BLACK_FRIDAY_LABEL, 'https://www.amazon.com.br/blackfriday', False),
                 ('Casa e Cozinha', 'https://www.amazon.com.br/s?k=casa&i=kitchen&deal-type=eligible'),
                 ('Cozinha Utensílios', 'https://www.amazon.com.br/s?k=utensilios+cozinha&i=kitchen&deal-type=eligible'),
             ],
             'priority_brands': ('tramontina', 'oster', 'mondial', 'arno', 'philips walita', 'electrolux'),
             'min_discount': 15,
             'max_price': 800.0,  # 600 → 800 (2026-08-23): cozinha paga 16,8%
-            'cycle_limit': 25,
+            'cycle_limit': 35,  # 25 → 35 (2026-11-03): mix alinhado aos grupos concorrentes
             'fallback': 'generic',
         },
         'moda_feminina': {
             'urls': [
                 ('Moda Feminina', 'https://www.amazon.com.br/s?k=moda+feminina&i=apparel&deal-type=eligible'),
                 ('Calçados Femininos', 'https://www.amazon.com.br/s?k=tenis+feminino&i=shoes&deal-type=eligible'),
+                # 2026-11-03: moda é 42% das mensagens nos grupos concorrentes.
+                ('Vestidos', 'https://www.amazon.com.br/s?k=vestido+feminino&i=apparel&deal-type=eligible'),
+                ('Bolsas Femininas', 'https://www.amazon.com.br/s?k=bolsa+feminina&deal-type=eligible'),
             ],
             'priority_brands': ('nike', 'adidas', 'mizuno', 'olympikus', 'havaianas', 'colcci'),
             'min_discount': 20,
             'max_price': 600.0,  # 500 → 600 (2026-08-23): moda paga 16–26%
-            'cycle_limit': 20,
+            'cycle_limit': 35,  # 20 → 35 (2026-11-03): mix alinhado aos grupos concorrentes
             'fallback': 'generic',
         },
         'moda_masculina': {
             'urls': [
                 ('Moda Masculina', 'https://www.amazon.com.br/s?k=camiseta+masculina&i=apparel&deal-type=eligible'),
                 ('Calçados Masculinos', 'https://www.amazon.com.br/s?k=tenis+masculino&i=shoes&deal-type=eligible'),
+                ('Bermudas e Cuecas', 'https://www.amazon.com.br/s?k=bermuda+masculina&i=apparel&deal-type=eligible'),
+                # Esporte (11% nos concorrentes) não tem categoria própria: sem hint, o classifier decide.
+                ('Roupas Fitness', 'https://www.amazon.com.br/s?k=roupa+academia&i=apparel&deal-type=eligible', False),
             ],
             'priority_brands': ('insider', 'nike', 'adidas', 'puma', 'fila', 'mizuno', 'asics', 'new balance', 'under armour', 'oakley', 'vans', 'converse', 'calvin klein', 'tommy hilfiger'),
             'min_discount': 15,
             'max_price': 600.0,  # 500 → 600 (2026-08-23): moda paga 16–26%
-            'cycle_limit': 20,
+            'cycle_limit': 35,  # 20 → 35 (2026-11-03): mix alinhado aos grupos concorrentes
             'fallback': 'generic',
         },
         'infantil': {
             'urls': [
                 ('Brinquedos', 'https://www.amazon.com.br/s?k=brinquedos&i=toys&deal-type=eligible'),
-                ('Infantil', 'https://www.amazon.com.br/s?k=produtos+bebe&i=baby&deal-type=eligible'),
+                # ('Infantil', ...produtos+bebe...) removido em 2026-11-03: infantil dominava o lote.
             ],
             'priority_brands': ('mattel', 'hasbro', 'lego', 'fisher-price', 'estrela'),
             'min_discount': 15,
             'max_price': 500.0,  # 400 → 500 (2026-08-23): brinquedo paga 11–16%, colecionável só 6%
-            'cycle_limit': 15,
+            'cycle_limit': 6,  # 15 → 6 (2026-11-03): mix alinhado aos grupos concorrentes
             'fallback': 'generic',
         },
         'tecnologia_cotidiana': {
             'urls': [
                 ('Eletrônicos', 'https://www.amazon.com.br/s?i=aps&deal-type=eligible&rh=n%3A1229514011'),
                 ('Acessórios Celular', 'https://www.amazon.com.br/s?k=carregador+celular&deal-type=eligible'),
+                ('Fones e Relógios', 'https://www.amazon.com.br/s?k=fone+bluetooth&deal-type=eligible'),
             ],
             'priority_brands': ('samsung', 'xiaomi', 'jbl', 'sony', 'logitech', 'tcl', 'lg'),
             'min_discount': 15,
             'max_price': 500.0,  # 800 → 500 (2026-08-23): era o teto mais alto do arquivo servindo a 2,5–6,8% de comissão
-            'cycle_limit': 20,
+            'cycle_limit': 30,  # 20 → 30 (2026-11-03): mix alinhado aos grupos concorrentes
             'fallback': 'generic',
         },
         'beleza_cuidados': {
             'urls': [
                 ('Beleza', 'https://www.amazon.com.br/s?k=beleza&i=beauty&deal-type=eligible'),
                 ('Cuidados Pessoais', 'https://www.amazon.com.br/s?k=skincare&i=beauty&deal-type=eligible'),
+                ('Perfumes', 'https://www.amazon.com.br/s?k=perfume&i=beauty&deal-type=eligible'),
             ],
             'priority_brands': ('avon', 'natura', 'eudora', 'o boticario', 'loreal', 'elseve', 'oral-b', 'colgate', 'taiff', 'kerastase'),
             'min_discount': 20,
             'max_price': 800.0,  # 400 → 800 (2026-08-23): perfumaria paga 16% com ticket de R$ 416
-            'cycle_limit': 15,
+            'cycle_limit': 30,  # 15 → 30 (2026-11-03): mix alinhado aos grupos concorrentes
             'fallback': 'generic',
         },
         'saude_suplementacao': {
@@ -160,7 +178,7 @@ CATEGORY_TARGETS: dict[str, dict[str, dict]] = {
             'priority_brands': ('tramontina', 'mondial', 'oster', 'brastemp', 'electrolux'),
             'min_discount': 20,
             'max_price': 800.0,  # 600 → 800 (2026-08-23): teto mordia — máx. coletado caiu de R$ 5.299 para R$ 642
-            'cycle_limit': 25,
+            'cycle_limit': 35,  # 25 → 35 (2026-11-03): mix alinhado aos grupos concorrentes
             'fallback': 'generic',
         },
         'moda_feminina': {
@@ -175,7 +193,7 @@ CATEGORY_TARGETS: dict[str, dict[str, dict]] = {
             # trust_hint=False, então não passa por _apply_category_filters.
             # Alinhado com os demais para o dia em que o hint voltar a existir.
             'max_price': 600.0,
-            'cycle_limit': 40,
+            'cycle_limit': 50,  # 40 → 50 (2026-11-03): mix alinhado aos grupos concorrentes
             'fallback': 'generic',
         },
         'moda_masculina': {
@@ -185,18 +203,18 @@ CATEGORY_TARGETS: dict[str, dict[str, dict]] = {
             'priority_brands': ('insider', 'nike', 'adidas', 'mizuno', 'fila'),
             'min_discount': 20,
             'max_price': 600.0,  # 500 → 600 (2026-08-23): moda paga 16–26%
-            'cycle_limit': 20,
+            'cycle_limit': 35,  # 20 → 35 (2026-11-03): mix alinhado aos grupos concorrentes
             'fallback': 'generic',
         },
         'infantil': {
             'urls': [
                 ('Brinquedos e Hobbies', 'https://www.mercadolivre.com.br/ofertas?category=MLB1132'),
-                ('Bebês', 'https://www.mercadolivre.com.br/ofertas?category=MLB1384'),
+                # ('Bebês', MLB1384) removido em 2026-11-03: infantil dominava o lote.
             ],
             'priority_brands': ('mattel', 'hasbro', 'lego', 'estrela', 'fisher-price'),
             'min_discount': 25,
             'max_price': 500.0,  # 400 → 500 (2026-08-23): teto mordia — máx. coletado caiu de R$ 1.549 para R$ 399
-            'cycle_limit': 15,
+            'cycle_limit': 6,  # 15 → 6 (2026-11-03): mix alinhado aos grupos concorrentes
             'fallback': 'generic',
         },
         'tecnologia_cotidiana': {
@@ -207,7 +225,7 @@ CATEGORY_TARGETS: dict[str, dict[str, dict]] = {
             'priority_brands': ('xiaomi', 'samsung', 'jbl', 'sony', 'motorola'),
             'min_discount': 20,
             'max_price': 500.0,  # 700 → 500 (2026-08-23): celular pagou 5% num ticket de R$ 637 — pior relação do arquivo
-            'cycle_limit': 20,
+            'cycle_limit': 30,  # 20 → 30 (2026-11-03): mix alinhado aos grupos concorrentes
             'fallback': 'generic',
         },
         'beleza_cuidados': {
@@ -220,7 +238,7 @@ CATEGORY_TARGETS: dict[str, dict[str, dict]] = {
             # de oferta de beleza coletada no ML caiu de R$ 819 (maio) para R$ 299,
             # e o kit de perfume que rendeu R$ 94,16 a 16% custava R$ 717.
             'max_price': 800.0,
-            'cycle_limit': 15,
+            'cycle_limit': 30,  # 15 → 30 (2026-11-03): mix alinhado aos grupos concorrentes
             'fallback': 'generic',
         },
         'saude_suplementacao': {
@@ -245,7 +263,7 @@ CATEGORY_TARGETS: dict[str, dict[str, dict]] = {
             'priority_brands': ('tramontina', 'mondial', 'oster', 'arno', 'electrolux'),
             'min_discount': 15,
             'max_price': 800.0,  # 600 → 800 (2026-08-23): cozinha paga 16,8%
-            'cycle_limit': 25,
+            'cycle_limit': 35,  # 25 → 35 (2026-11-03): mix alinhado aos grupos concorrentes
             'fallback': 'generic',
         },
         'tecnologia_cotidiana': {
@@ -257,7 +275,7 @@ CATEGORY_TARGETS: dict[str, dict[str, dict]] = {
             'priority_brands': ('samsung', 'xiaomi', 'jbl', 'sony', 'logitech'),
             'min_discount': 15,
             'max_price': 500.0,  # 800 → 500 (2026-08-23): comissão de eletrônico é 2,5–6,8%
-            'cycle_limit': 20,
+            'cycle_limit': 30,  # 20 → 30 (2026-11-03): mix alinhado aos grupos concorrentes
             'fallback': 'generic',
         },
         'beleza_cuidados': {
@@ -267,7 +285,7 @@ CATEGORY_TARGETS: dict[str, dict[str, dict]] = {
             'priority_brands': ('avon', 'natura', 'eudora', 'o boticario', 'loreal', 'elseve', 'oral-b', 'taiff', 'lattafa', 'afnan', 'armaf', 'rasasi', 'al haramain', 'maison alhambra', 'swiss arabian', 'khadlaj', 'fragrance world', 'paris corner', 'asdaaf', 'ajmal', 'al wataniah', 'ard al zaafaran'),
             'min_discount': 20,
             'max_price': 800.0,  # 400 → 800 (2026-08-23): perfumaria paga 16% com ticket de R$ 416
-            'cycle_limit': 15,
+            'cycle_limit': 30,  # 15 → 30 (2026-11-03): mix alinhado aos grupos concorrentes
             'fallback': 'generic',
         },
         'moda_feminina': {
@@ -278,7 +296,7 @@ CATEGORY_TARGETS: dict[str, dict[str, dict]] = {
             'priority_brands': ('nike', 'adidas', 'mizuno', 'havaianas'),
             'min_discount': 20,
             'max_price': 600.0,  # 500 → 600 (2026-08-23): moda paga 16–26%
-            'cycle_limit': 20,
+            'cycle_limit': 35,  # 20 → 35 (2026-11-03): mix alinhado aos grupos concorrentes
             'fallback': 'generic',
         },
         'moda_masculina': {
@@ -295,19 +313,19 @@ CATEGORY_TARGETS: dict[str, dict[str, dict]] = {
             'priority_brands': ('insider', 'nike', 'adidas', 'puma', 'fila', 'mizuno', 'asics', 'new balance', 'under armour', 'oakley', 'vans', 'converse', 'calvin klein', 'tommy hilfiger'),
             'min_discount': 20,
             'max_price': 600.0,  # 500 → 600 (2026-08-23): moda paga 16–26%
-            'cycle_limit': 20,
+            'cycle_limit': 35,  # 20 → 35 (2026-11-03): mix alinhado aos grupos concorrentes
             'fallback': 'generic',
         },
         'infantil': {
             'urls': [
                 ('Brinquedos e Hobbies', 100639),
                 ('Bebês', 100632),
-                ('Moda Bebê', 100633),
+                # ('Moda Bebê', 100633) removido em 2026-11-03: infantil dominava o lote.
             ],
             'priority_brands': ('mattel', 'hasbro', 'lego', 'fisher-price'),
             'min_discount': 15,
             'max_price': 500.0,  # 400 → 500 (2026-08-23): brinquedo paga 11–16%
-            'cycle_limit': 15,
+            'cycle_limit': 6,  # 15 → 6 (2026-11-03): mix alinhado aos grupos concorrentes
             'fallback': 'generic',
         },
         'saude_suplementacao': {

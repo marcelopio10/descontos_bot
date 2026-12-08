@@ -12,6 +12,11 @@ from apps.analytics.services.alertas import enviar_alerta_operador
 from apps.curation.models import CurationRun
 from apps.curation.services.blacklist import filter_blacklisted_offers
 from apps.curation.services.curated_batch_reader import get_ready_curated_batch
+from apps.curation.services.curation_engine import (
+    ENGINE_DETERMINISTIC,
+    deterministic_prepare_args,
+    get_curation_engine,
+)
 from apps.curation.services.message_builder import build_curated_offer_message, build_offer_message, get_final_url
 from apps.curation.services.selector import get_selection_config, select_offers_for_channel
 from apps.curation.services.settings import get_bool_setting
@@ -27,6 +32,7 @@ from apps.distribution.services.execution_window import (
     is_distribution_silenced,
 )
 from apps.distribution.services.whatsapp_client import WhatsAppClientError
+from apps.group_sourcing.services.config import groups_strategy_active
 from apps.marketplaces.models import Marketplace
 from apps.offers.models import Offer
 from apps.orchestration.services.offer_publication import (
@@ -293,6 +299,18 @@ class Command(BaseCommand):
             )
             self._generate_instagram_posts_for_new_offers()
 
+        if channel.code in PRODUCTION_WHATSAPP_CHANNEL_CODES and groups_strategy_active():
+            # 2026-12-08: com offer_strategy=groups quem publica no grupo
+            # principal é `run_group_strategy`. O ciclo segue coletando (pool do
+            # Telegram e retorno rápido ao catalog), mas não prepara nem envia.
+            self.stdout.write(self.style.WARNING(
+                'Estratégia de grupos ativa (Setting offer_strategy=groups): ciclo só coleta; '
+                'o envio ao grupo principal fica com run_group_strategy.',
+            ))
+            log.info('offer_strategy.groups_active ciclo_sem_envio canal=%s', channel.code)
+            self._write_healthcheck()
+            return
+
         if prepare_ai_curation:
             self._prepare_ai_curation(channel=channel, dry_run=dry_run)
 
@@ -413,6 +431,16 @@ class Command(BaseCommand):
         Retorna True na primeira tentativa que preparar o lote sem erro; False se
         todas falharem (o chamador então cai no selector legado).
         """
+        if get_curation_engine() == ENGINE_DETERMINISTIC:
+            self.stdout.write('Preparando lote com curadoria determinística (IA só nas legendas).')
+            try:
+                call_command(*deterministic_prepare_args(channel.code, dry_run=dry_run), stdout=self.stdout)
+            except CommandError as exc:
+                log.error('deterministic_curation.prepare_failed canal=%s erro=%s', channel.code, exc)
+                self.stdout.write(self.style.ERROR(f'Preparação determinística falhou: {exc}'))
+                return False
+            log.info('deterministic_curation.prepare_ok canal=%s', channel.code)
+            return True
         for label, model_override, provider_override in _ai_curation_attempts():
             prepare_args = [
                 'prepare_ai_curation_batch',

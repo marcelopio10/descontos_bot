@@ -1,0 +1,23 @@
+[Unit]
+Description=descontos.bot - Observer contínuo dos grupos de promoção (Baileys, sem silenciar o celular)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/home/marce/apps/descontos_bot
+EnvironmentFile=/home/marce/apps/descontos_bot/.env
+Environment=PATH=/home/marce/apps/descontos_bot/.venv/bin:/home/marce/.local/bin:/usr/local/bin:/usr/bin:/bin
+ExecStart=/bin/bash /home/marce/apps/descontos_bot/scripts/observer_stream.sh
+# Quedas de rede são reconectadas dentro do processo. 3 = não pareado,
+# 4 = desvinculado: não adianta reiniciar, o importador alerta o operador.
+Restart=on-failure
+RestartSec=30
+RestartPreventExitStatus=3 4
+KillSignal=SIGTERM
+TimeoutStopSec=20
+StandardOutput=append:/home/marce/apps/descontos_bot/logs/observer-stream.log
+StandardError=append:/home/marce/apps/descontos_bot/logs/observer-stream.log
+
+[Install]
+WantedBy=default.target

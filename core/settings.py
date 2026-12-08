@@ -264,6 +264,7 @@ INSTALLED_APPS = [
     'apps.analytics',
     'apps.market_intel',
     'apps.coupons',
+    'apps.group_sourcing',
 ]
 
 MIDDLEWARE = [

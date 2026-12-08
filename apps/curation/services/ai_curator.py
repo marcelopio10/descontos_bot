@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import json
+import logging
 from dataclasses import dataclass
 from decimal import Decimal
 from pathlib import Path
@@ -15,11 +16,14 @@ from apps.curation.models import CuratedBatch, CuratedBatchItem, CurationBlackli
 from apps.curation.services.ai_prompt import build_ai_curation_payload
 from apps.curation.services.ai_schema import validate_agent_input, validate_agent_output
 from apps.curation.services.batch_optimizer import DEFAULT_TARGET_DISTRIBUTION, optimize_curation_batch
+from apps.curation.services.blacklist import is_valid_blacklist_term
 from apps.curation.services.blacklist_updates import add_curation_blacklist_term
 from apps.curation.services.hermes_runner import FakeHermesRunner, HermesRunner, HermesRunnerError
 from apps.curation.services.product_family import offer_family_key
 from apps.distribution.models import SocialChannel
 from apps.offers.models import Offer
+
+logger = logging.getLogger(__name__)
 
 DEFAULT_AUDIT_DIR = Path('runtime/curation/ai_runs')
 
@@ -143,8 +147,17 @@ def prepare_ai_curation_batch(
 
         run.status = CurationRun.Status.COMPLETED
         run.selected_count = len(optimized.selected)
+        run.ai_selected_count = len(optimized.selected)
+        run.deterministic_selected_count = 0
         run.actual_distribution_json = optimized.actual_distribution
-        run.save(update_fields=['status', 'selected_count', 'actual_distribution_json', 'updated_at'])
+        run.save(update_fields=[
+            'status',
+            'selected_count',
+            'ai_selected_count',
+            'deterministic_selected_count',
+            'actual_distribution_json',
+            'updated_at',
+        ])
 
     run.refresh_from_db()
     batch.refresh_from_db()
@@ -175,6 +188,7 @@ def _persist_decisions(
         decision = CurationDecision.objects.create(
             run=run,
             offer=offer,
+            decision_source=CurationDecision.DecisionSource.AI,
             marketplace_code=str(raw_decision.get('marketplace_code') or (offer.marketplace.code if offer.marketplace_id else '')),
             baseline_score=_decimal_or_none(baseline.get('score')),
             baseline_classification=str(baseline.get('classification') or ''),
@@ -255,6 +269,11 @@ def _apply_blacklist_actions(run: CurationRun, decision: CurationDecision, raw_d
             term = str(action or '').strip()
             source = CurationBlacklistTerm.Source.AI_TEXT_MODERATION
         if not term:
+            continue
+        if not is_valid_blacklist_term(term):
+            # Código de ação ou instrução no lugar do termo: não bloqueia nada
+            # e não deve derrubar o run.
+            logger.warning('Curadoria IA: ação de blacklist ignorada (termo inválido): %s', term[:80])
             continue
         add_curation_blacklist_term(
             term=term,

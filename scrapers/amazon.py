@@ -18,6 +18,7 @@ except ImportError:
     pass
 
 from scrapers.base import build_impersonated_session
+from scrapers.coupon_parsing import parse_amazon_coupon
 from apps.marketplaces.services.search_provenance import sanitize_search_provenance
 
 log = logging.getLogger(__name__)
@@ -77,8 +78,16 @@ class AmazonOffer:
     source_label: str = ''
     review_rating: float = 0.0
     review_count: int = 0
+    # Cupom exibido no card da busca (2026-11-04, ver scrapers/coupon_parsing.py).
+    cupom: Optional[dict] = None
 
     def to_dict(self) -> dict:
+        data = self._base_dict()
+        if self.cupom:
+            data['cupom'] = self.cupom
+        return data
+
+    def _base_dict(self) -> dict:
         return {
             'id': self.id,
             'nome': self.nome,
@@ -253,7 +262,7 @@ class AmazonScraper:
 
         return all_offers
 
-    def _extract_cards(self, html: str) -> list['AmazonOffer']:
+    def _extract_cards(self, html: str, min_discount: int = MIN_DISCOUNT) -> list['AmazonOffer']:
         soup = BeautifulSoup(html, 'html.parser')
 
         # fallback 1: cards dcl-product (ofertasmensais e páginas de evento)
@@ -270,12 +279,12 @@ class AmazonScraper:
         log.info('%d cards Amazon encontrados', len(items))
         offers = []
         for card in items:
-            offer = self._parse_item(card)
+            offer = self._parse_item(card, min_discount=min_discount)
             if offer:
                 offers.append(offer)
         return offers
 
-    def _parse_item(self, card) -> Optional['AmazonOffer']:
+    def _parse_item(self, card, min_discount: int = MIN_DISCOUNT) -> Optional['AmazonOffer']:
         try:
             # ASIN — 3 níveis de fallback
             # fallback 1: href do link principal do produto (dcl-product-link)
@@ -423,7 +432,10 @@ class AmazonScraper:
             if discount_pct > 0 and original_price <= price:
                 discount_pct = 0
 
-            if discount_pct < MIN_DISCOUNT:
+            # `min_discount` existe para a verificação de preço da estratégia de
+            # grupos (2026-12-08), que precisa do preço mesmo sem desconto de
+            # página; a coleta própria segue com o piso padrão.
+            if discount_pct < min_discount:
                 return None
 
             # Imagem
@@ -443,6 +455,11 @@ class AmazonScraper:
             # Rating e quantidade de avaliações — listagem expõe sem requests extras.
             review_rating, review_count = self._extract_reviews(card)
 
+            coupon_text = ' '.join(
+                el.get_text(' ', strip=True) for el in card.select('[class*="s-coupon"]')
+            )
+            cupom = parse_amazon_coupon(coupon_text, price, original_price) if coupon_text else None
+
             return AmazonOffer(
                 id=asin,
                 nome=title,
@@ -458,6 +475,7 @@ class AmazonScraper:
                 data=datetime.now(timezone(BRT_OFFSET)).strftime('%Y-%m-%d'),
                 review_rating=review_rating,
                 review_count=review_count,
+                cupom=cupom,
             )
         except Exception as exc:
             log.debug('Erro ao parsear card Amazon: %s', exc)

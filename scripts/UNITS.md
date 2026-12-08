@@ -10,7 +10,7 @@ avisar, porque o guard de produção só exige confirmação em canal de produç
 ## Convenção
 
 - **Caminhos absolutos, não `%h`.** É um deploy de máquina única
-  (`/mnt/c/Users/marce/Documents/Projetos/descontos.bot`), e `%h` deu a falsa
+  (`/home/marce/apps/descontos_bot`), e `%h` deu a falsa
   impressão de portabilidade enquanto escondia divergência.
 - **Comentário mora no lado versionado.** Produção manda em `ExecStart`,
   caminhos e agendamento; o repositório guarda o porquê. `check-units-drift.sh`
@@ -24,6 +24,7 @@ avisar, porque o guard de produção só exige confirmação em canal de produç
 |---|---|
 | `run-bot.service` | Scheduler local: scraping, curadoria e envio. Roda com `--ai-curation-required` desde 2026-08-23 |
 | `evolution-adapter.service` | Bridge WhatsApp entre o `run_bot` e a Evolution API |
+| `observer-stream.service` | Observer contínuo dos grupos (Baileys, sessão `auth_state_observer`, `markOnlineOnConnect=false` + presença `unavailable`, não silencia o celular). Grava `runtime/observer/stream/spool-*.jsonl`. Desde 2026-12-08; substitui `observer-window.timer` (desabilitado) |
 
 ## Timers
 
@@ -38,6 +39,8 @@ avisar, porque o guard de produção só exige confirmação em canal de produç
 | `coupons-daily.timer` | 09:15 BRT | Pipeline diário de cupons |
 | `market-intel.timer` | 22:00 BRT | Relatório diário de market intel |
 | `radar-concorrente.timer` | 20 min | Resolve links dos grupos observados |
+| `observer-stream-import.timer` | 5 min, 24h | Importa só as mensagens gravadas pelo observer desde a última leitura (cursor por arquivo/byte) e alerta se o observer cair |
+| `group-strategy.timer` | 5 min, 08:02-22:57 | Estratégia de grupos (`run_group_strategy`); só publica com a Setting `offer_strategy=groups` |
 | `processar-fila-envio.timer` | 30 min | Processa a fila desacoplada |
 | `publish-telegram.timer` | 30 min | Publica no canal Telegram |
 | `fetch-clicks.timer` | 30 min | Sincroniza cliques do Vercel KV |

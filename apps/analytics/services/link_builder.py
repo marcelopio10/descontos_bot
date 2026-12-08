@@ -64,6 +64,9 @@ def resolve_destination_url(offer: Offer, channel_code: str | None = None) -> st
 
     base_url = offer.affiliate_link
     if channel_code and offer.marketplace.code == ML_MARKETPLACE_CODE:
+        if _is_affiliate_short_link(base_url):
+            # meli.la descarta a query no redirecionamento: SubID aqui não chega ao ML.
+            return base_url
         subid = build_ml_subid(channel_code, offer.id)
         return _append_utm_params(base_url, **{ML_SUBID_PARAM: subid})
     if channel_code and offer.marketplace.code == SHOPEE_MARKETPLACE_CODE:
@@ -76,6 +79,14 @@ def resolve_destination_url(offer: Offer, channel_code: str | None = None) -> st
 def build_ml_subid(channel_code: str, offer_id: int) -> str:
     """Gera SubID Mercado Livre no padrão dbot_{canal}_{offer_id}."""
     return f'dbot_{channel_code}_{offer_id}'
+
+
+AFFILIATE_SHORT_HOSTS = ('meli.la', 's.shopee.com.br')
+
+
+def _is_affiliate_short_link(url: str) -> bool:
+    host = (urlsplit(url or '').netloc or '').lower()
+    return host in AFFILIATE_SHORT_HOSTS
 
 
 def _resolve_shopee_tracked_url(offer: Offer, channel_code: str) -> str | None:
@@ -128,9 +139,20 @@ def _resolve_shopee_tracked_url(offer: Offer, channel_code: str) -> str | None:
 
 
 def build_tracked_url(offer: Offer, channel: SocialChannel) -> str:
-    """Constrói URL final para canais WhatsApp/Telegram com UTMs."""
+    """Constrói URL final para canais WhatsApp/Telegram com UTMs.
+
+    Link curto de afiliado (meli.la, s.shopee.com.br) vai limpo, sem nada
+    anexado (2026-12-08, pedido do dono: link encurtado na mensagem). Medido
+    no redirecionamento: o meli.la descarta a query e sempre entrega
+    `matt_word=<tag do afiliado>`, então SubID e UTMs anexados nunca chegavam
+    ao ML; o s.shopee ignora as UTMs e mantém os subIds embutidos na geração
+    do link. A ponte /r (Amazon) segue com UTMs: é ela que registra o clique
+    por canal.
+    """
     channel_code = _short_channel_code(channel)
     base_url = resolve_destination_url(offer, channel_code=channel_code)
+    if _is_affiliate_short_link(base_url):
+        return base_url
     utm_source, utm_medium = _utm_params_for_channel(channel)
     return _append_utm_params(
         base_url,

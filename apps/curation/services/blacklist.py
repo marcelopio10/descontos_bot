@@ -125,6 +125,28 @@ def get_blacklist_terms() -> tuple[str, ...]:
     return _normalize_terms((*raw, *SAFETY_BLACKLIST_TERMS))
 
 
+# A curadoria IA devolvia códigos de ação no lugar do termo ("add_term:baofeng",
+# "block_theme_camera_seguranca", "adicionar termo para auditoria: ..."). Esses
+# valores nunca casam com título e escondem o termo real que se queria bloquear.
+_TERM_ALLOWED_RE = re.compile(r"^[a-z0-9+][a-z0-9 +\-.&']*$")
+_TERM_INSTRUCTION_RE = re.compile(
+    r'^(?:adicionar|avaliar|bloquear|block|nao selecionar|incluir|remover|revisar)\b'
+)
+MAX_TERM_WORDS = 6
+
+
+def is_valid_blacklist_term(term: str) -> bool:
+    """Termo é palavra/expressão de título, não instrução nem código de ação."""
+    value = _strip_accents(str(term or '')).strip().lower()
+    if len(value) < 3 or len(value) > 80:
+        return False
+    if not _TERM_ALLOWED_RE.match(value):
+        return False
+    if _TERM_INSTRUCTION_RE.match(value):
+        return False
+    return len(value.split()) <= MAX_TERM_WORDS
+
+
 def is_blacklisted(offer: Offer, terms: tuple[str, ...] | None = None) -> bool:
     terms = terms if terms is not None else get_blacklist_terms()
     if not terms:
@@ -160,7 +182,10 @@ def apply_blacklist_exclusion(
 
     exclusion = Q()
     for term in terms:
-        exclusion |= Q(title__icontains=term) | Q(normalized_title__icontains=term)
+        # Palavra inteira (2026-11-03): icontains bloqueava "armário" por "arma".
+        # No SQLite o Django registra REGEXP com o `re` do Python.
+        pattern = r'\b' + re.escape(term) + r'\b'
+        exclusion |= Q(title__iregex=pattern) | Q(normalized_title__iregex=pattern)
     return queryset.exclude(exclusion)
 
 

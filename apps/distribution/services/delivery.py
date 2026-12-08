@@ -27,6 +27,10 @@ from apps.offers.models import Offer
 PENDING_STALE_AFTER = timedelta(minutes=15)
 REPUBLISH_COOLDOWN = timedelta(hours=12)
 REPUBLISH_MIN_PRICE_DROP = Decimal('0.10')
+# 2026-11-03: grupos de oferta reciclam mais vendidos. Com valor > 0, uma oferta
+# já enviada volta a ser elegível depois de N dias, mesmo sem queda de preço.
+# 0 (padrão) mantém o comportamento anterior: só republica com queda material.
+RESEND_AFTER_DAYS_SETTING = 'resend_after_days'
 PRICE_RE = re.compile(r'R\$\s*([0-9.]+,[0-9]{2}|[0-9]+(?:\.[0-9]{2})?)', re.IGNORECASE)
 
 
@@ -319,15 +323,24 @@ def _reserve_delivery_for_send(
 
 
 def _should_republish_after_improvement(delivery: Delivery, offer: Offer, message: str) -> bool:
-    """Permite uma nova publicação somente por melhoria material e com cooldown."""
+    """Permite nova publicação por melhoria material (com cooldown) ou por idade."""
     if not delivery.sent_at or timezone.now() - delivery.sent_at < REPUBLISH_COOLDOWN:
         return False
+    resend_after_days = _resend_after_days()
+    if resend_after_days > 0 and timezone.now() - delivery.sent_at >= timedelta(days=resend_after_days):
+        return True
     previous_price = _last_message_price(delivery.message)
     current_price = _last_message_price(message) or offer.current_price
     if previous_price is None or current_price is None or previous_price <= 0:
         return False
     drop = (previous_price - Decimal(current_price)) / previous_price
     return drop >= REPUBLISH_MIN_PRICE_DROP
+
+
+def _resend_after_days() -> int:
+    from apps.curation.services.settings import get_integer_setting
+
+    return max(0, get_integer_setting(RESEND_AFTER_DAYS_SETTING, 0))
 
 
 def _last_message_price(message: str) -> Decimal | None:

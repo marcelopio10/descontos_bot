@@ -16,6 +16,7 @@ data/*.db
 data/*.db-*
 data/*.sqlite3
 data/exports/
+docs/whatsapp_exports/
 data/logs/
 data/last_cycle.txt
 logs/
@@ -28,6 +29,7 @@ site/curation-public/
 wa_service/auth_state/
 wa_service/auth_state.bak.*/
 wa_service/auth_state_backup_*/
+wa_service/auth_state_observer/
 wa_service/wa_session/
 wa_service/dist/
 evolution_adapter/config/group_map.json
@@ -52,3 +54,4 @@ media/instagram/**
 .DS_Store
 ._*
 .worktrees/
+.vercel

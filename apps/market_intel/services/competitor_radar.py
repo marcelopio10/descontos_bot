@@ -367,7 +367,12 @@ def resolve_candidates(
         payload = None
         failure = ''
         try:
-            payload = scraper.scrape_social_card(url)
+            if message.parsed_coupon:
+                # Com cupom na mensagem, o desconto de página não decide sozinho:
+                # build_radar_payloads avalia com o preço final do cupom.
+                payload = scraper.scrape_social_card(url, min_discount=0)
+            else:
+                payload = scraper.scrape_social_card(url)
         except Exception as exc:  # o lote não pode cair por causa de um link
             failure = f'{type(exc).__name__}: {exc}'[:300]
             log.warning('competitor_radar_erro url=%s', url, exc_info=True)
@@ -422,6 +427,7 @@ def _store_resolution(
             'original_price': _decimal_or_none(payload.get('preco_original')),
             'discount_pct': _decimal_or_none(payload.get('desconto_pct')),
             'affiliate_url': str(payload.get('link_afiliado') or '')[:1500],
+            'coupon_json': payload.get('cupom') if isinstance(payload.get('cupom'), dict) else {},
         })
     link, _ = ObservedOfferLink.objects.update_or_create(
         message=message,
@@ -452,6 +458,7 @@ def build_radar_payloads(
 
     links = (
         ObservedOfferLink.objects
+        .select_related('message')
         .filter(
             marketplace_code=marketplace_code,
             status=ObservedOfferLink.Status.RESOLVED,
@@ -460,6 +467,7 @@ def build_radar_payloads(
         .exclude(external_item_id='')
         .order_by('-resolved_at')
     )
+    code_counts = _todays_coupon_code_counts()
 
     payloads: list[dict] = []
     seen_items: set[str] = set()
@@ -471,12 +479,13 @@ def build_radar_payloads(
             continue
         seen_items.add(link.external_item_id)
 
-        recusa = _category_rule_violation(marketplace_code, link)
+        cupom = competitor_coupon(link, code_counts)
+        recusa = _category_rule_violation(marketplace_code, link, coupon=cupom)
         if recusa:
             dropped[recusa] = dropped.get(recusa, 0) + 1
             continue
 
-        payloads.append({
+        payload = {
             'id': link.external_item_id,
             'nome': link.title,
             'preco': float(link.current_price or 0),
@@ -494,7 +503,10 @@ def build_radar_payloads(
                 'source_kind': 'competitor_radar',
                 'marketplace': marketplace_code,
             },
-        })
+        }
+        if cupom:
+            payload['cupom'] = cupom
+        payloads.append(payload)
     log.info(
         'competitor_radar_payloads marketplace=%s links=%d payloads=%d frescor_h=%d dropped=%s',
         marketplace_code, links.count(), len(payloads), freshness, dropped,
@@ -502,7 +514,71 @@ def build_radar_payloads(
     return payloads
 
 
-def _category_rule_violation(marketplace_code: str, link: ObservedOfferLink) -> str:
+# Palavra capturada como "código" quando a mensagem só diz "use o cupom de 20%".
+GENERIC_COUPON_WORDS = frozenset({'CUPOM', 'CUPONS', 'HTTPS', 'HTTP', 'MERCADO', 'DER', 'OFF', 'DESCONTO', 'PIX', 'AQUI', 'LINK'})
+MIN_CODE_MESSAGES_TODAY = 2
+
+
+def _today_start_brt():
+    local_now = timezone.localtime()
+    return local_now.replace(hour=0, minute=0, second=0, microsecond=0)
+
+
+def _todays_coupon_code_counts() -> dict[str, int]:
+    """Quantas mensagens de hoje (BRT) citam cada código de cupom."""
+    counts: dict[str, int] = {}
+    codes = (
+        ObservedWhatsAppMessage.objects
+        .filter(sent_at__gte=_today_start_brt())
+        .exclude(parsed_coupon='')
+        .values_list('parsed_coupon', flat=True)
+    )
+    for code in codes:
+        key = str(code).strip().upper()
+        counts[key] = counts.get(key, 0) + 1
+    return counts
+
+
+def competitor_coupon(link: ObservedOfferLink, code_counts: dict[str, int]) -> dict | None:
+    """Cupom que acompanha a oferta do radar: código do dia ou cupom do card.
+
+    Código só entra se a mensagem é de hoje e o código apareceu em pelo menos
+    duas mensagens hoje (cupom de campanha esgota; código visto uma vez pode
+    ser erro de digitação ou cupom pessoal). O preço final é o que o grupo
+    anunciou, quando é menor que o preço de página.
+    """
+    from scrapers.coupon_parsing import build_coupon, today_brt
+
+    page_price = float(link.current_price or 0)
+    original = float(link.original_price or link.current_price or 0)
+    message = link.message
+    sent_today = bool(message and message.sent_at and message.sent_at >= _today_start_brt())
+    code = str(getattr(message, 'parsed_coupon', '') or '').strip().upper()
+    if (
+        sent_today
+        and len(code) >= 4
+        and code not in GENERIC_COUPON_WORDS
+        and re.fullmatch(r'[A-Z0-9]{4,25}', code)
+        and code_counts.get(code, 0) >= MIN_CODE_MESSAGES_TODAY
+    ):
+        announced = float(message.parsed_price) if message.parsed_price else None
+        coupon = None
+        if announced:
+            coupon = build_coupon(
+                source='competitor', kind='code', code=code, final_price=announced,
+                page_price=page_price, original_price=original, label='cupom divulgado em grupos',
+            )
+        return coupon or build_coupon(
+            source='competitor', kind='code', code=code,
+            page_price=page_price, original_price=original, label='cupom divulgado em grupos',
+        )
+    card = link.coupon_json if isinstance(link.coupon_json, dict) else {}
+    if card and card.get('seen_at') == today_brt():
+        return card
+    return None
+
+
+def _category_rule_violation(marketplace_code: str, link: ObservedOfferLink, coupon: dict | None = None) -> str:
     """Aplica ao radar as mesmas regras de categoria da coleta própria.
 
     Os payloads do radar não têm `category_hint` — a oferta não veio de uma URL
@@ -536,6 +612,8 @@ def _category_rule_violation(marketplace_code: str, link: ObservedOfferLink) -> 
         }
 
     discount = float(link.discount_pct or 0)
+    if coupon and coupon.get('effective_discount_pct'):
+        discount = max(discount, float(coupon['effective_discount_pct']))
     price = float(link.current_price or 0)
     if discount < rules.get('min_discount', 0):
         return 'min_discount'

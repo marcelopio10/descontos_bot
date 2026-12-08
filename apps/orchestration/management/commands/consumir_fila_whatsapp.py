@@ -14,6 +14,7 @@ from apps.distribution.services.delivery import (
     get_whatsapp_session_status,
 )
 from apps.distribution.services.whatsapp_client import WhatsAppClientError
+from apps.group_sourcing.services.config import groups_strategy_active
 from apps.orchestration.services.scheduler import apply_channel_cadence
 
 
@@ -89,6 +90,11 @@ class Command(BaseCommand):
         allowed_modes: list[str] | None,
     ) -> None:
         result = get_ready_curated_batch(channel, allowed_modes=allowed_modes)
+        if not dry_run and channel.code in PRODUCTION_WHATSAPP_CHANNEL_CODES and groups_strategy_active():
+            # 2026-12-08: só uma estratégia publica no grupo principal por vez.
+            self.stdout.write(self.style.WARNING('Estratégia de grupos ativa (offer_strategy=groups): lote do catalog não é consumido.'))
+            log.info('consumir_fila_whatsapp.groups_strategy_active channel=%s', channel.code)
+            return
         if not result.has_batch:
             self.stdout.write(self.style.WARNING(result.reason or 'Nenhum lote curado pronto.'))
             log.info('consumir_fila_whatsapp.paused channel=%s reason=%s', channel.code, result.reason)

@@ -7,7 +7,12 @@ from django.db import transaction
 from django.utils import timezone
 
 from apps.curation.models import CurationBlacklistTerm, CurationDecision, CurationRun
-from apps.curation.services.blacklist import BLACKLIST_SETTING_KEY, DEFAULT_BLACKLIST_TERMS, _strip_accents
+from apps.curation.services.blacklist import (
+    BLACKLIST_SETTING_KEY,
+    DEFAULT_BLACKLIST_TERMS,
+    _strip_accents,
+    is_valid_blacklist_term,
+)
 from apps.offers.models import Offer
 from apps.panel.models import Setting
 
@@ -37,6 +42,8 @@ def add_curation_blacklist_term(
     normalized = normalize_blacklist_term(clean_term)
     if not normalized:
         raise ValueError('termo obrigatório')
+    if not is_valid_blacklist_term(normalized):
+        raise ValueError(f'termo inválido para blacklist: {normalized[:60]}')
 
     with transaction.atomic():
         setting_terms = _load_setting_terms_for_update()

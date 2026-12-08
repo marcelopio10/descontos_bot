@@ -1,0 +1,11 @@
+[Unit]
+Description=descontos.bot - Coleta incremental dos grupos a cada 5 min (24h)
+
+[Timer]
+OnCalendar=*-*-* *:00/5:00
+AccuracySec=10s
+Persistent=false
+Unit=observer-stream-import.service
+
+[Install]
+WantedBy=timers.target

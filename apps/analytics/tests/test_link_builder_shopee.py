@@ -77,7 +77,8 @@ class ShopeeSubidLinkBuilderTests(TestCase):
 
         mocked_resolve.assert_not_called()
         self.assertTrue(tracked.startswith(self.offer.affiliate_link))
-        self.assertIn('utm_source=whatsapp', tracked)
+        # 2026-12-08: link curto de afiliado vai limpo (s.shopee ignora UTMs).
+        self.assertEqual(tracked, self.offer.affiliate_link)
 
     @override_settings(SHOPEE_AFFILIATE_ENABLED=False)
     def test_shopee_explicitly_disabled_returns_affiliate_link(self):

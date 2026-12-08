@@ -6,6 +6,7 @@ import textwrap
 from django.conf import settings
 
 from apps.curation.services.ad_disclosure import ad_disclosure_prefix
+from apps.curation.services.offer_coupon import coupon_line
 from apps.curation.services.message_builder import (
     _build_agent_highlight,
     _select_badge_variant,
@@ -92,6 +93,7 @@ def _build_curated_caption(item: CuratedBatchItem, max_len: int) -> str:
         f'<b>📦 {escape(title)}</b>\n\n'
         f'{badge}\n'
         f'{agent_highlight}\n\n'
+        f'{_coupon_block(offer)}'
         f'💰 <s>De {_format_brl(original_price)}</s>\n'
         f'✅ <b>Por apenas {_format_brl(offer.current_price)}</b>\n'
         f'🏷️ <b>{discount_pct}% OFF</b>\n\n'
@@ -100,6 +102,13 @@ def _build_curated_caption(item: CuratedBatchItem, max_len: int) -> str:
         f'🤖 @descontosbotlgm'
     )
     return _truncate_caption(caption, max_len)
+
+
+def _coupon_block(offer) -> str:
+    # coupon_line já escapa nada de usuário: só valores numéricos e o código
+    # (A-Z0-9) entram no texto, então é seguro como HTML.
+    line = coupon_line(offer, html=True)
+    return f'{line}\n' if line else ''
 
 
 def _truncate_caption(caption: str, max_len: int) -> str:
@@ -145,6 +154,7 @@ def _render(offer: Offer, title_width: int) -> str:
         f'{disclosure}'
         f'<b>📦 {escape(short_title)}</b>\n\n'
         f'{badge}\n\n'
+        f'{_coupon_block(offer)}'
         f'💰 <s>De {_format_brl(original_price)}</s>\n'
         f'✅ <b>Por apenas {_format_brl(offer.current_price)}</b>\n'
         f'🏷️ <b>{discount_pct}% OFF</b>\n\n'

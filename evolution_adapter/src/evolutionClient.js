@@ -58,15 +58,33 @@ async function callEvolution(config, path, body) {
   const text = await response.text();
   const payload = text ? safeJson(text) : {};
   if (!response.ok) {
-    const detail = payload?.error ?? payload?.message;
-    const message = typeof detail === 'string'
-      ? detail
-      : detail
-        ? JSON.stringify(detail)
-        : `Evolution API retornou HTTP ${response.status}`;
-    throw new Error(message);
+    throw new Error(evolutionErrorMessage(response.status, payload));
   }
   return payload;
+}
+
+// A Evolution responde 500 com `error: "Internal Server Error"` e a causa real em
+// `response.message` (ex.: Prisma "Can't reach database server at postgres:5432").
+// Só repassar `error` escondeu por um dia inteiro que o problema era a rede do
+// Docker, não a sessão do WhatsApp: o status HTTP e a causa precisam chegar ao alerta.
+export function evolutionErrorMessage(status, payload) {
+  const detail = payload?.error ?? payload?.message;
+  const base = typeof detail === 'string'
+    ? detail
+    : detail
+      ? JSON.stringify(detail)
+      : 'erro sem detalhe';
+  const cause = errorCauseExcerpt(payload?.response?.message);
+  const message = `Evolution API HTTP ${status}: ${base}`;
+  return cause && !base.includes(cause) ? `${message} — ${cause}` : message;
+}
+
+function errorCauseExcerpt(raw) {
+  const asText = (item) => (typeof item === 'string' ? item : JSON.stringify(item));
+  const text = Array.isArray(raw) ? raw.map(asText).join('\n') : (typeof raw === 'string' ? raw : '');
+  const lines = text.split('\n').map((line) => line.trim())
+    .filter((line) => line && line.length <= 200 && !/^(\d|→|at\s)/.test(line));
+  return lines.slice(-2).join(' ').slice(0, 300);
 }
 
 function safeJson(text) {

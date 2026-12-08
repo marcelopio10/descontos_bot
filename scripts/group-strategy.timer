@@ -1,0 +1,15 @@
+[Unit]
+Description=descontos.bot - Disparo da estratégia de grupos (a cada 5 min, 08:02-22:57)
+
+[Timer]
+# 2026-12-08: cadência de *execução*. Quantas ofertas saem por execução, por
+# hora e por dia é Setting (`groups_cadence`), não este timer. A janela de
+# silêncio 23:00-08:00 é checada também dentro do comando.
+# Dois minutos depois da importação do observer (observer-stream-import, :00/5).
+OnCalendar=*-*-* 08..22:02/5:00 America/Sao_Paulo
+AccuracySec=15s
+Persistent=false
+Unit=group-strategy.service
+
+[Install]
+WantedBy=timers.target

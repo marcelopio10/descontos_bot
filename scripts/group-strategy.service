@@ -1,0 +1,17 @@
+[Unit]
+Description=descontos.bot - Estratégia de grupos (coleta nos grupos/canais, verificação de preço, link de afiliado e publicação)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=/home/marce/apps/descontos_bot
+EnvironmentFile=/home/marce/apps/descontos_bot/.env
+Environment=PATH=/home/marce/apps/descontos_bot/.venv/bin:/home/marce/.local/bin:/usr/local/bin:/usr/bin:/bin
+Environment=PYTHONUNBUFFERED=1
+# Sai na hora quando offer_strategy=catalog (nada coletado nem publicado).
+# Rollback: `manage.py offer_strategy set catalog` (não precisa parar o timer).
+ExecStart=/home/marce/apps/descontos_bot/.venv/bin/python3 manage.py run_group_strategy
+TimeoutStartSec=20min
+StandardOutput=append:/home/marce/apps/descontos_bot/logs/group-strategy.log
+StandardError=append:/home/marce/apps/descontos_bot/logs/group-strategy.log

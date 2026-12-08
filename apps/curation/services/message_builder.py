@@ -5,6 +5,7 @@ import textwrap
 
 from apps.analytics.services.link_builder import build_referral_suffix, build_tracked_url
 from apps.curation.services.ad_disclosure import ad_disclosure_prefix
+from apps.curation.services.offer_coupon import coupon_line
 from apps.offers.models import Offer
 from apps.distribution.models import SocialChannel
 
@@ -43,6 +44,8 @@ def _build_offer_template(
     )
     badge = _build_badge(discount_pct, offer.id)
     highlight_block = _build_highlight_block(highlight)
+    coupon_text = coupon_line(offer)
+    coupon_block = f'{coupon_text}\n' if coupon_text else ''
 
     referral_suffix = build_referral_suffix(offer, channel)
     disclosure = ad_disclosure_prefix(offer.marketplace.code)
@@ -51,6 +54,7 @@ def _build_offer_template(
         f'📦 *{short_title}*\n\n'
         f'{badge}\n'
         f'{highlight_block}'
+        f'{coupon_block}'
         f'💰 ~De {_format_brl(original_price)}~\n'
         f'✅ *Por apenas {_format_brl(offer.current_price)}*\n'
         f'🏷️ *{discount_pct}% OFF*\n\n'

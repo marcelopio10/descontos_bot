@@ -7,7 +7,7 @@ from urllib.parse import urlparse
 # Marketplace detection (P1-5: mais players brasileiros)
 # ---------------------------------------------------------------------------
 MARKETPLACE_DOMAINS = {
-    'amazon': ('amazon.', 'amzn.to'),
+    'amazon': ('amazon.', 'amzn.to', 'link.amazon', 'amzlink.to'),
     'mercadolivre': ('mercadolivre.', 'mercadolivre.com', 'meli.la'),
     'shopee': ('shopee.',),
     'magalu': ('magazineluiza.', 'magalu.'),
@@ -499,20 +499,25 @@ def _detect_uppercase(text: str) -> bool | None:
 
 def _marketplace_with_domain(urls: list[str]) -> tuple[str, str]:
     """Return (marketplace, unknown_domain). unknown_domain is '' when classified."""
+    # Olha todas as URLs antes de desistir: grupos costumam abrir com o link
+    # de convite/redirecionador e só depois trazer o link da loja.
+    first_unknown = ''
     for url in urls:
         host = urlparse(url).netloc.lower()
         for marketplace, domains in MARKETPLACE_DOMAINS.items():
             if any(domain in host for domain in domains):
                 return marketplace, ''
-        # If URL exists but no known marketplace matched, record the domain
-        if host:
-            # Try to extract the main domain (e.g., 'www.example.com' → 'example.com')
+        if host and not first_unknown:
             parts = host.split('.')
-            if len(parts) >= 2:
-                domain = '.'.join(parts[-2:]) if parts[-1] not in ('com', 'co', 'io') else '.'.join(parts[-3:]) if len(parts) >= 3 else host
+            # 'redirect.popbot.com.br' -> 'popbot.com.br' (não 'com.br').
+            if len(parts) >= 3 and parts[-2] in ('com', 'net', 'org', 'co') and len(parts[-1]) == 2:
+                first_unknown = '.'.join(parts[-3:])
+            elif len(parts) >= 2:
+                first_unknown = '.'.join(parts[-2:])
             else:
-                domain = host
-            return 'desconhecido', domain
+                first_unknown = host
+    if first_unknown:
+        return 'desconhecido', first_unknown
     return '', ''
 
 

@@ -138,6 +138,8 @@ class ObservedOfferLink(models.Model):
     original_price = models.DecimalField(max_digits=10, decimal_places=2, null=True, blank=True)
     discount_pct = models.DecimalField(max_digits=6, decimal_places=2, null=True, blank=True)
     affiliate_url = models.CharField(max_length=1500, blank=True)
+    # Cupom exibido no card da vitrine no momento da resolução (2026-11-04).
+    coupon_json = models.JSONField(default=dict, blank=True, verbose_name='cupom do card')
     resolved_at = models.DateTimeField(null=True, blank=True)
 
     created_at = models.DateTimeField(auto_now_add=True)

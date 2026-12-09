@@ -1,9 +1,94 @@
 {
   "version": "2.0",
-  "generated_at": "2026-12-09T18:03:08.538784+00:00",
+  "generated_at": "2026-12-09T18:07:46.077652+00:00",
   "site_base_url": "https://descontos-bot.vercel.app",
   "disclosure": "Como Associado da Amazon, ganho por compras qualificadas.",
   "offers": [
+    {
+      "id": 25204,
+      "slug": "samsung-smart-tv-50-crystal-uhd-4k-u8600f-2025-25204",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Samsung Smart TV 50\" Crystal UHD 4K U8600F 2025",
+      "short_description": "",
+      "current_price": "2099.00",
+      "original_price": "2599.99",
+      "discount_pct": "19.00",
+      "image_url": "https://m.media-amazon.com/images/I/71iGUDQvOYL._AC_UL320_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0F5X4LL89?linkCode=sl2&tag=desconto.bot-20&linkId=ac5295d5d3499678a5fee544a9abe92f&th=1",
+      "detail_url": "/oferta?slug=samsung-smart-tv-50-crystal-uhd-4k-u8600f-2025-25204",
+      "price_collected_at": "2026-12-09T18:07:19.756249+00:00"
+    },
+    {
+      "id": 25205,
+      "slug": "tenis-under-armour-charged-endless-25205",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Tênis Under Armour Charged Endless",
+      "short_description": "",
+      "current_price": "254.90",
+      "original_price": "499.99",
+      "discount_pct": "49.00",
+      "image_url": "https://m.media-amazon.com/images/I/71ic6FcZo6L._AC_UL320_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0H3QS2729?linkCode=sl2&tag=desconto.bot-20&linkId=06456b73bbabc2387c8327b7e1c164ee&th=1",
+      "detail_url": "/oferta?slug=tenis-under-armour-charged-endless-25205",
+      "price_collected_at": "2026-12-09T18:07:13.617662+00:00"
+    },
+    {
+      "id": 11992,
+      "slug": "shampoo-anticaspa-cabelos-normais-a-oleosos-dercos-ds-vichy-200g-11992",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Shampoo Anticaspa Cabelos Normais a Oleosos, Dercos DS Vichy, 200g",
+      "short_description": "",
+      "current_price": "69.00",
+      "original_price": "98.00",
+      "discount_pct": "29.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_686877-MLA114006261577_072026-O.webp",
+      "affiliate_link": "https://meli.la/1JPQ7KF",
+      "detail_url": "/oferta?slug=shampoo-anticaspa-cabelos-normais-a-oleosos-dercos-ds-vichy-200g-11992",
+      "price_collected_at": "2026-12-09T18:06:39.352821+00:00"
+    },
+    {
+      "id": 22800,
+      "slug": "protein-crisp-bar-creme-de-coco-12-und-integralmedica-22800",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Protein Crisp Bar Creme de Coco 12 und Integralmédica",
+      "short_description": "",
+      "current_price": "75.00",
+      "original_price": "154.00",
+      "discount_pct": "51.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_792552-MLA99515059811_112025-O.webp",
+      "affiliate_link": "https://meli.la/2SyDspy",
+      "detail_url": "/oferta?slug=protein-crisp-bar-creme-de-coco-12-und-integralmedica-22800",
+      "price_collected_at": "2026-12-09T18:06:34.353238+00:00"
+    },
+    {
+      "id": 23041,
+      "slug": "mykonos-glitch-extrait-de-parfum-100ml-perfumes-de-seda-23041",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Mykonos Glitch Extrait De Parfum 100ml Perfumes de Seda",
+      "short_description": "",
+      "current_price": "299.00",
+      "original_price": "349.00",
+      "discount_pct": "14.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_706920-MLA117176056989_092026-O.webp",
+      "affiliate_link": "https://meli.la/2wwRojK",
+      "detail_url": "/oferta?slug=mykonos-glitch-extrait-de-parfum-100ml-perfumes-de-seda-23041",
+      "price_collected_at": "2026-12-09T18:06:26.924974+00:00"
+    },
     {
       "id": 24573,
       "slug": "perfume-mykonos-reflection-edp-100-ml-24573",

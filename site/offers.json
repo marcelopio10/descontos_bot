@@ -1,9 +1,485 @@
 {
   "version": "2.0",
-  "generated_at": "2026-12-09T15:08:31.779497+00:00",
+  "generated_at": "2026-12-09T15:29:44.466482+00:00",
   "site_base_url": "https://descontos-bot.vercel.app",
   "disclosure": "Como Associado da Amazon, ganho por compras qualificadas.",
   "offers": [
+    {
+      "id": 24988,
+      "slug": "garrafa-termica-kouda-660ml-azul-ladakh-24988",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Garrafa Térmica Kouda 660ml Azul- Ladakh",
+      "short_description": "",
+      "current_price": "129.80",
+      "original_price": "190.97",
+      "discount_pct": "32.00",
+      "image_url": "https://m.media-amazon.com/images/I/41rDAIQt4RL._AC_UL320_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0BKCLK2MG?linkCode=sl2&tag=desconto.bot-20&linkId=506b650b537b6485b27c7d999fc5d95d&th=1",
+      "detail_url": "/oferta?slug=garrafa-termica-kouda-660ml-azul-ladakh-24988",
+      "price_collected_at": "2026-12-09T15:28:44.465024+00:00"
+    },
+    {
+      "id": 24964,
+      "slug": "philips-colgate-escova-de-dente-eletrica-sonicpro-50-remove-placa-gengivas-saudaveis-recarregavel-3-cabecas-estojo-d-24964",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Philips Colgate Escova de Dente Elétrica SonicPro 50 - Remove Placa, Gengivas Saudáveis, Recarregável, 3 Cabeças, Estojo d...",
+      "short_description": "",
+      "current_price": "345.00",
+      "original_price": "713.38",
+      "discount_pct": "52.00",
+      "image_url": "https://m.media-amazon.com/images/I/61V6xO-n7VL._AC_UL320_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B09GL5MXNV?linkCode=sl2&tag=desconto.bot-20&linkId=88b8ff4946ddd42d7e36dc67f7f64748&th=1",
+      "detail_url": "/oferta?slug=philips-colgate-escova-de-dente-eletrica-sonicpro-50-remove-placa-gengivas-saudaveis-recarregavel-3-cabecas-estojo-d-24964",
+      "price_collected_at": "2026-12-09T15:28:41.720070+00:00"
+    },
+    {
+      "id": 24626,
+      "slug": "hidratante-corporal-neutrogena-hydro-boost-water-gel-2-unidades-de-400ml-24626",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Hidratante Corporal Neutrogena Hydro Boost Water Gel, 2 Unidades de 400ml",
+      "short_description": "",
+      "current_price": "61.54",
+      "original_price": "136.50",
+      "discount_pct": "55.00",
+      "image_url": "https://m.media-amazon.com/images/I/71-o07gmbdL._AC_UL320_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0HFYP1X31?linkCode=sl2&tag=desconto.bot-20&linkId=6043090ef2319e3b1371faece729c473&th=1",
+      "detail_url": "/oferta?slug=hidratante-corporal-neutrogena-hydro-boost-water-gel-2-unidades-de-400ml-24626",
+      "price_collected_at": "2026-12-09T15:28:39.254941+00:00"
+    },
+    {
+      "id": 25137,
+      "slug": "jogo-de-panela-tramontina-revestimento-ceramico-cor-cinza-25137",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Jogo De Panela Tramontina Revestimento Cerâmico Cor Cinza",
+      "short_description": "",
+      "current_price": "451.00",
+      "original_price": "474.00",
+      "discount_pct": "5.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_958969-MLA99586902570_122025-O.webp",
+      "affiliate_link": "https://meli.la/27ij4Ek",
+      "detail_url": "/oferta?slug=jogo-de-panela-tramontina-revestimento-ceramico-cor-cinza-25137",
+      "price_collected_at": "2026-12-09T15:27:44.192622+00:00"
+    },
+    {
+      "id": 21305,
+      "slug": "jogo-de-panelas-brinox-ceramico-5-pcs-carbon-ceramic-inducao-cor-preto-21305",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Jogo De Panelas Brinox Cerâmico 5 Pçs Carbon Ceramic Indução Cor Preto",
+      "short_description": "",
+      "current_price": "387.00",
+      "original_price": "429.00",
+      "discount_pct": "9.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_877108-MLA96151131073_102025-O.webp",
+      "affiliate_link": "https://meli.la/1hsxDiQ",
+      "detail_url": "/oferta?slug=jogo-de-panelas-brinox-ceramico-5-pcs-carbon-ceramic-inducao-cor-preto-21305",
+      "price_collected_at": "2026-12-09T15:27:40.334437+00:00"
+    },
+    {
+      "id": 25139,
+      "slug": "penteadeira-camarim-inova-nina-glamour-com-espelho-led-e-2-gavetas-branca-25139",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Penteadeira Camarim Inova Nina Glamour Com Espelho LED e 2 Gavetas Branca",
+      "short_description": "",
+      "current_price": "436.00",
+      "original_price": "1099.00",
+      "discount_pct": "60.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_944875-MLA117145026611_092026-O.webp",
+      "affiliate_link": "https://meli.la/2bxBUgN",
+      "detail_url": "/oferta?slug=penteadeira-camarim-inova-nina-glamour-com-espelho-led-e-2-gavetas-branca-25139",
+      "price_collected_at": "2026-12-09T15:27:30.548816+00:00"
+    },
+    {
+      "id": 24898,
+      "slug": "conjunto-de-construcao-lego-editions-capacete-do-ayrton-senna-numero-do-conjunto-43024-24898",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Conjunto de Construção LEGO Editions Capacete do Ayrton Senna | Número do conjunto 43024",
+      "short_description": "",
+      "current_price": "495.88",
+      "original_price": "799.99",
+      "discount_pct": "38.00",
+      "image_url": "https://m.media-amazon.com/images/I/81l0NMO1ONL._AC_UL320_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0G5QFZLS7?linkCode=sl2&tag=desconto.bot-20&linkId=23386d24b66d2ceb456deea445dd2557&th=1",
+      "detail_url": "/oferta?slug=conjunto-de-construcao-lego-editions-capacete-do-ayrton-senna-numero-do-conjunto-43024-24898",
+      "price_collected_at": "2026-12-09T15:27:24.587724+00:00"
+    },
+    {
+      "id": 24588,
+      "slug": "amazon-alexa-show-5-3a-geracao-cor-preto-24588",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Amazon Alexa Show 5 3a Geração Cor Preto",
+      "short_description": "",
+      "current_price": "633.00",
+      "original_price": "849.00",
+      "discount_pct": "25.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_876529-MLA111154245448_052026-O.webp",
+      "affiliate_link": "https://meli.la/2Xu62N7",
+      "detail_url": "/oferta?slug=amazon-alexa-show-5-3a-geracao-cor-preto-24588",
+      "price_collected_at": "2026-12-09T15:27:16.598347+00:00"
+    },
+    {
+      "id": 25140,
+      "slug": "mixer-mallory-trikxer-pratic-3-em-1-220v-25140",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Mixer Mallory Trikxer Pratic- 3 EM 1-220V",
+      "short_description": "",
+      "current_price": "106.78",
+      "original_price": "239.00",
+      "discount_pct": "55.00",
+      "image_url": "https://m.media-amazon.com/images/I/517oYyHm-IL._AC_UL320_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0BT56FZRL?linkCode=sl2&tag=desconto.bot-20&linkId=59d7d0983303f72798ea2950880c313d&th=1",
+      "detail_url": "/oferta?slug=mixer-mallory-trikxer-pratic-3-em-1-220v-25140",
+      "price_collected_at": "2026-12-09T15:27:11.321365+00:00"
+    },
+    {
+      "id": 3997,
+      "slug": "tenis-lacoste-t-base-lancamento-3997",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Tênis Lacoste T-base Lancamento",
+      "short_description": "",
+      "current_price": "216.00",
+      "original_price": "489.00",
+      "discount_pct": "55.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_618359-MLB120871248993_112026-V-tnis-lacoste-t-base-lancamento.webp",
+      "affiliate_link": "https://meli.la/2UTTn8x",
+      "detail_url": "/oferta?slug=tenis-lacoste-t-base-lancamento-3997",
+      "price_collected_at": "2026-12-09T15:27:04.079407+00:00"
+    },
+    {
+      "id": 25135,
+      "slug": "jogo-de-panelas-ceramico-brinox-8-pecas-inducao-cor-vermelho-e-cinza-25135",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Jogo De Panelas Cerâmico Brinox - 8 Peças - Indução Cor Vermelho E Cinza",
+      "short_description": "",
+      "current_price": "397.00",
+      "original_price": "439.00",
+      "discount_pct": "9.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_747360-MLA95844153741_102025-O.webp",
+      "affiliate_link": "https://meli.la/1iqUBdB",
+      "detail_url": "/oferta?slug=jogo-de-panelas-ceramico-brinox-8-pecas-inducao-cor-vermelho-e-cinza-25135",
+      "price_collected_at": "2026-12-09T15:22:55.279207+00:00"
+    },
+    {
+      "id": 3470,
+      "slug": "tenis-kappa-pulse-rx-unissex-corrida-conforto-3470",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Tênis Kappa Pulse Rx Unissex Corrida Conforto",
+      "short_description": "",
+      "current_price": "119.00",
+      "original_price": "289.00",
+      "discount_pct": "58.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_698189-MLB117166353073_092026-V-tnis-kappa-pulse-rx-unissex-corrida-conforto.webp",
+      "affiliate_link": "https://meli.la/2WE83NY",
+      "detail_url": "/oferta?slug=tenis-kappa-pulse-rx-unissex-corrida-conforto-3470",
+      "price_collected_at": "2026-12-09T15:22:50.456015+00:00"
+    },
+    {
+      "id": 2056,
+      "slug": "lavadora-de-alta-pressao-compacta-wap-wl-1800-1400w-1500psi-360lh-220v-amarelo-60-hz-2056",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Lavadora de Alta Pressão Compacta WAP WL 1800 1400W 1500PSI 360L/h 220V",
+      "short_description": "",
+      "current_price": "309.00",
+      "original_price": "575.00",
+      "discount_pct": "46.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_969245-MLA99639655414_122025-O.webp",
+      "affiliate_link": "https://meli.la/1HQxMPd",
+      "detail_url": "/oferta?slug=lavadora-de-alta-pressao-compacta-wap-wl-1800-1400w-1500psi-360lh-220v-amarelo-60-hz-2056",
+      "price_collected_at": "2026-12-09T15:22:45.173112+00:00"
+    },
+    {
+      "id": 19809,
+      "slug": "parafusadeira-e-furadeira-de-impacto-wap-wf-700fe-mandril-de-38-700w-cinza-e-amarela-19809",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Parafusadeira e Furadeira de Impacto WAP WF 700FE Mandril de 3/8'' 700W Cinza e Amarela",
+      "short_description": "",
+      "current_price": "119.00",
+      "original_price": "218.00",
+      "discount_pct": "44.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_818602-MLA99932761929_112025-O.webp",
+      "affiliate_link": "https://meli.la/1VahkFA",
+      "detail_url": "/oferta?slug=parafusadeira-e-furadeira-de-impacto-wap-wf-700fe-mandril-de-38-700w-cinza-e-amarela-19809",
+      "price_collected_at": "2026-12-09T15:22:33.292016+00:00"
+    },
+    {
+      "id": 24756,
+      "slug": "apple-iphone-17-pro-max-1-tb-laranja-cosmico-24756",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Apple iPhone 17 Pro Max (1 TB) - Laranja cósmico",
+      "short_description": "",
+      "current_price": "11918.73",
+      "original_price": "15499.00",
+      "discount_pct": "23.00",
+      "image_url": "https://m.media-amazon.com/images/I/51k0qRQFcuL._AC_UL320_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0FQHGM3B1?linkCode=sl2&tag=desconto.bot-20&linkId=dd7c8d06bf9f591a5d3a3b344ed80352&th=1",
+      "detail_url": "/oferta?slug=apple-iphone-17-pro-max-1-tb-laranja-cosmico-24756",
+      "price_collected_at": "2026-12-09T15:22:25.506981+00:00"
+    },
+    {
+      "id": 25116,
+      "slug": "console-nintendo-switch-super-mario-bros-wonder-3-meses-de-assinatura-nintendo-switch-online-nt000054nsw-25116",
+      "marketplace": {
+        "code": "shopee",
+        "name": "Shopee"
+      },
+      "title": "Console Nintendo Switch + Super Mario Bros. Wonder + 3 Meses de Assinatura Nintendo Switch Online - NT000054NSW",
+      "short_description": "",
+      "current_price": "1699.00",
+      "original_price": "1699.00",
+      "discount_pct": "0.00",
+      "image_url": "https://cf.shopee.com.br/file/sg-11134201-8259m-muaxxiam3chx4c",
+      "affiliate_link": "https://s.shopee.com.br/70MLEjdrE6",
+      "detail_url": "/oferta?slug=console-nintendo-switch-super-mario-bros-wonder-3-meses-de-assinatura-nintendo-switch-online-nt000054nsw-25116",
+      "price_collected_at": "2026-12-09T15:22:09.211467+00:00"
+    },
+    {
+      "id": 25136,
+      "slug": "rifaaqat-paris-corner-eau-de-parfum-25136",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Rifaaqat Paris Corner Eau De Parfum",
+      "short_description": "",
+      "current_price": "259.00",
+      "original_price": "259.00",
+      "discount_pct": "0.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_812466-MLU74618882312_022024-O.webp",
+      "affiliate_link": "https://meli.la/1NdQHE1",
+      "detail_url": "/oferta?slug=rifaaqat-paris-corner-eau-de-parfum-25136",
+      "price_collected_at": "2026-12-09T15:22:04.976900+00:00"
+    },
+    {
+      "id": 8283,
+      "slug": "eudora-club-6-voyage-deo-colonia-95ml-para-masculino-8283",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Club 6 Voyage Desodorante Colônia 95ml",
+      "short_description": "",
+      "current_price": "104.00",
+      "original_price": "109.00",
+      "discount_pct": "5.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_888890-MLA109484188480_042026-O.webp",
+      "affiliate_link": "https://meli.la/2ENyhoJ",
+      "detail_url": "/oferta?slug=eudora-club-6-voyage-deo-colonia-95ml-para-masculino-8283",
+      "price_collected_at": "2026-12-09T15:17:34.527464+00:00"
+    },
+    {
+      "id": 999,
+      "slug": "kit-2-calcas-jogger-tactel-com-elastano-impulse-999",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Kit 2 Calças Jogger Tactel Com Elastano Impulse",
+      "short_description": "",
+      "current_price": "59.00",
+      "original_price": "112.00",
+      "discount_pct": "46.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_664658-MLB96932532195_112025-V-kit-2-calcas-jogger-tactel-com-elastano-impulse.webp",
+      "affiliate_link": "https://meli.la/2pJJ1HJ",
+      "detail_url": "/oferta?slug=kit-2-calcas-jogger-tactel-com-elastano-impulse-999",
+      "price_collected_at": "2026-12-09T15:17:03.793928+00:00"
+    },
+    {
+      "id": 1279,
+      "slug": "top-lupo-loba-fitness-confortavel-otima-sustentacao-academia-1279",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Top Lupo Loba Fitness Confortável Ótima Sustentação Academia",
+      "short_description": "",
+      "current_price": "38.00",
+      "original_price": "78.00",
+      "discount_pct": "51.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_690710-MLB118739205774_102026-V-top-lupo-loba-fitness-confortavel-otima-sustentaco-academia.webp",
+      "affiliate_link": "https://meli.la/1bwxTzf",
+      "detail_url": "/oferta?slug=top-lupo-loba-fitness-confortavel-otima-sustentacao-academia-1279",
+      "price_collected_at": "2026-12-09T15:12:36.861868+00:00"
+    },
+    {
+      "id": 24367,
+      "slug": "perfume-lattafa-fahad-masculino-arabe-original-80ml-24367",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Lattafa Fahad Masculino Árabe Original 80ml",
+      "short_description": "",
+      "current_price": "246.00",
+      "original_price": "319.00",
+      "discount_pct": "22.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_643981-MLA118521093641_092026-O.webp",
+      "affiliate_link": "https://meli.la/1bcVoGC",
+      "detail_url": "/oferta?slug=perfume-lattafa-fahad-masculino-arabe-original-80ml-24367",
+      "price_collected_at": "2026-12-09T15:12:29.068829+00:00"
+    },
+    {
+      "id": 25132,
+      "slug": "perfume-jean-paul-gaultier-scandal-absolu-parfum-concentre-for-him-100-ml-masculino-25132",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Jean Paul Gaultier Scandal Absolu Parfum Concentré For Him 100 ml Masculino",
+      "short_description": "",
+      "current_price": "714.00",
+      "original_price": "979.00",
+      "discount_pct": "27.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_749534-MLA93478248568_102025-O.webp",
+      "affiliate_link": "https://meli.la/2BApysB",
+      "detail_url": "/oferta?slug=perfume-jean-paul-gaultier-scandal-absolu-parfum-concentre-for-him-100-ml-masculino-25132",
+      "price_collected_at": "2026-12-09T15:12:15.478967+00:00"
+    },
+    {
+      "id": 16360,
+      "slug": "perfume-spectre-ghost-fragrance-world-eau-de-parfum-80ml-masculino-16360",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Spectre Ghost Fragrance World Eau De Parfum 80ml Masculino",
+      "short_description": "",
+      "current_price": "279.00",
+      "original_price": "499.00",
+      "discount_pct": "44.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_671121-MLA110259877252_052026-O.webp",
+      "affiliate_link": "https://meli.la/1WnBtyr",
+      "detail_url": "/oferta?slug=perfume-spectre-ghost-fragrance-world-eau-de-parfum-80ml-masculino-16360",
+      "price_collected_at": "2026-12-09T15:12:11.380212+00:00"
+    },
+    {
+      "id": 438,
+      "slug": "jogo-toalhas-banho-grossas-macias-algodao-4pc-absorventes-438",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Jogo Toalhas Banho Grossas Macias Algodão 4pç Absorventes",
+      "short_description": "",
+      "current_price": "74.00",
+      "original_price": "139.00",
+      "discount_pct": "46.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_651891-MLB89374143383_082025-V-jogo-toalhas-banho-grossas-macias-algodo-4pc-absorventes.webp",
+      "affiliate_link": "https://meli.la/19WA7RQ",
+      "detail_url": "/oferta?slug=jogo-toalhas-banho-grossas-macias-algodao-4pc-absorventes-438",
+      "price_collected_at": "2026-12-09T15:10:06.193922+00:00"
+    },
+    {
+      "id": 25133,
+      "slug": "men-only-desodorante-colonia-100ml-25133",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Men Only Desodorante Colônia 100ml",
+      "short_description": "",
+      "current_price": "119.00",
+      "original_price": "174.00",
+      "discount_pct": "31.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_737936-MLA73022595039_112023-O.webp",
+      "affiliate_link": "https://meli.la/1coKDFj",
+      "detail_url": "/oferta?slug=men-only-desodorante-colonia-100ml-25133",
+      "price_collected_at": "2026-12-09T15:10:01.439230+00:00"
+    },
+    {
+      "id": 25134,
+      "slug": "controle-nintendo-switch-pro-25134",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Controle Nintendo Switch Pro",
+      "short_description": "",
+      "current_price": "305.00",
+      "original_price": "399.00",
+      "discount_pct": "23.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_901414-MLA99504976988_112025-O.webp",
+      "affiliate_link": "https://meli.la/1aNbCrT",
+      "detail_url": "/oferta?slug=controle-nintendo-switch-pro-25134",
+      "price_collected_at": "2026-12-09T15:09:55.526725+00:00"
+    },
+    {
+      "id": 5512,
+      "slug": "cooktop-5-bocas-a-gas-electrolux-mesa-de-vidro-efficient-grade-de-aco-fosco-ke5gr-bivolt-5512",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Cooktop 5 Bocas a Gás Electrolux Mesa de Vidro Efficient Grade de Aço Fosco (KE5GR) Bivolt",
+      "short_description": "",
+      "current_price": "544.00",
+      "original_price": "629.00",
+      "discount_pct": "13.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_720909-MLA99966292541_112025-O.webp",
+      "affiliate_link": "https://meli.la/2zt5PB5",
+      "detail_url": "/oferta?slug=cooktop-5-bocas-a-gas-electrolux-mesa-de-vidro-efficient-grade-de-aco-fosco-ke5gr-bivolt-5512",
+      "price_collected_at": "2026-12-09T15:09:50.096608+00:00"
+    },
+    {
+      "id": 18694,
+      "slug": "body-splash-masculino-vibration-200ml-primacial-perfume-bergamota-fresco-18694",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Body Splash Masculino Vibration 200ml - Primacial Perfume Bergamota Fresco",
+      "short_description": "",
+      "current_price": "35.00",
+      "original_price": "69.00",
+      "discount_pct": "48.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_617155-MLA118231595864_102026-O.webp",
+      "affiliate_link": "https://meli.la/1ubbfb8",
+      "detail_url": "/oferta?slug=body-splash-masculino-vibration-200ml-primacial-perfume-bergamota-fresco-18694",
+      "price_collected_at": "2026-12-09T15:09:41.942155+00:00"
+    },
     {
       "id": 25129,
       "slug": "stanley-quencher-termico-protour-d-pine-118l-25129",
@@ -241,23 +717,6 @@
       "affiliate_link": "https://meli.la/2SEJS3W",
       "detail_url": "/oferta?slug=eau-de-parfum-yves-saint-laurent-and-edp-100-ml-para-homens-21185",
       "price_collected_at": "2026-12-09T14:48:05.442326+00:00"
-    },
-    {
-      "id": 3470,
-      "slug": "tenis-kappa-pulse-rx-unissex-corrida-conforto-3470",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Tênis Kappa Pulse Rx Unissex Corrida Conforto",
-      "short_description": "",
-      "current_price": "119.00",
-      "original_price": "289.00",
-      "discount_pct": "58.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_698189-MLB117166353073_092026-V-tnis-kappa-pulse-rx-unissex-corrida-conforto.webp",
-      "affiliate_link": "https://meli.la/2WE83NY",
-      "detail_url": "/oferta?slug=tenis-kappa-pulse-rx-unissex-corrida-conforto-3470",
-      "price_collected_at": "2026-12-09T14:48:00.460913+00:00"
     },
     {
       "id": 25123,
@@ -532,23 +991,6 @@
       "price_collected_at": "2026-12-09T14:37:29.838436+00:00"
     },
     {
-      "id": 999,
-      "slug": "kit-2-calcas-jogger-tactel-com-elastano-impulse-999",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Kit 2 Calças Jogger Tactel Com Elastano Impulse",
-      "short_description": "",
-      "current_price": "59.00",
-      "original_price": "112.00",
-      "discount_pct": "46.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_664658-MLB96932532195_112025-V-kit-2-calcas-jogger-tactel-com-elastano-impulse.webp",
-      "affiliate_link": "https://meli.la/2pJJ1HJ",
-      "detail_url": "/oferta?slug=kit-2-calcas-jogger-tactel-com-elastano-impulse-999",
-      "price_collected_at": "2026-12-09T14:37:24.635970+00:00"
-    },
-    {
       "id": 19435,
       "slug": "kit-2-chinelos-estampados-polo-wear-19435",
       "marketplace": {
@@ -632,23 +1074,6 @@
       "affiliate_link": "https://meli.la/1fCvWM7",
       "detail_url": "/oferta?slug=creatina-hardcore-100-pura-120-capsulas-energia-e-forca-integralmedica-sem-sabor-4726",
       "price_collected_at": "2026-12-09T14:32:17.253662+00:00"
-    },
-    {
-      "id": 25116,
-      "slug": "console-nintendo-switch-super-mario-bros-wonder-3-meses-de-assinatura-nintendo-switch-online-nt000054nsw-25116",
-      "marketplace": {
-        "code": "shopee",
-        "name": "Shopee"
-      },
-      "title": "Console Nintendo Switch + Super Mario Bros. Wonder + 3 Meses de Assinatura Nintendo Switch Online - NT000054NSW",
-      "short_description": "",
-      "current_price": "1699.00",
-      "original_price": "1699.00",
-      "discount_pct": "0.00",
-      "image_url": "https://cf.shopee.com.br/file/sg-11134201-8259m-muaxxiam3chx4c",
-      "affiliate_link": "https://s.shopee.com.br/70MLEjdrE6",
-      "detail_url": "/oferta?slug=console-nintendo-switch-super-mario-bros-wonder-3-meses-de-assinatura-nintendo-switch-online-nt000054nsw-25116",
-      "price_collected_at": "2026-12-09T14:32:08.622152+00:00"
     },
     {
       "id": 25117,
@@ -13928,23 +14353,6 @@
       "price_collected_at": "2026-12-09T11:36:06.515120+00:00"
     },
     {
-      "id": 24988,
-      "slug": "garrafa-termica-kouda-660ml-azul-ladakh-24988",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Garrafa Térmica Kouda 660ml Azul- Ladakh",
-      "short_description": "",
-      "current_price": "129.80",
-      "original_price": "190.97",
-      "discount_pct": "32.00",
-      "image_url": "https://m.media-amazon.com/images/I/41rDAIQt4RL._AC_UL320_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B0BKCLK2MG?linkCode=sl2&tag=desconto.bot-20&linkId=506b650b537b6485b27c7d999fc5d95d&th=1",
-      "detail_url": "/oferta?slug=garrafa-termica-kouda-660ml-azul-ladakh-24988",
-      "price_collected_at": "2026-12-09T11:32:07.915581+00:00"
-    },
-    {
       "id": 1559,
       "slug": "kit-com-5-cuecas-boxer-masculina-microfibra-original-1559",
       "marketplace": {
@@ -14266,23 +14674,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B0F8P16K2L?linkCode=sl2&tag=desconto.bot-20&linkId=0841a25a4dec23e9d80fda9e56f57bc7&th=1",
       "detail_url": "/oferta?slug=nautica-classic-men-red-edt-100ml-24829",
       "price_collected_at": "2026-12-09T11:09:30.015730+00:00"
-    },
-    {
-      "id": 24626,
-      "slug": "hidratante-corporal-neutrogena-hydro-boost-water-gel-2-unidades-de-400ml-24626",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Hidratante Corporal Neutrogena Hydro Boost Water Gel, 2 Unidades de 400ml",
-      "short_description": "",
-      "current_price": "61.54",
-      "original_price": "136.50",
-      "discount_pct": "55.00",
-      "image_url": "https://m.media-amazon.com/images/I/71-o07gmbdL._AC_UL320_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B0HFYP1X31?linkCode=sl2&tag=desconto.bot-20&linkId=6043090ef2319e3b1371faece729c473&th=1",
-      "detail_url": "/oferta?slug=hidratante-corporal-neutrogena-hydro-boost-water-gel-2-unidades-de-400ml-24626",
-      "price_collected_at": "2026-12-09T11:08:55.336479+00:00"
     },
     {
       "id": 24577,
@@ -14914,23 +15305,6 @@
       "price_collected_at": "2026-12-09T11:03:02.643792+00:00"
     },
     {
-      "id": 24964,
-      "slug": "philips-colgate-escova-de-dente-eletrica-sonicpro-50-remove-placa-gengivas-saudaveis-recarregavel-3-cabecas-estojo-d-24964",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Philips Colgate Escova de Dente Elétrica SonicPro 50 - Remove Placa, Gengivas Saudáveis, Recarregável, 3 Cabeças, Estojo d...",
-      "short_description": "",
-      "current_price": "345.00",
-      "original_price": "713.38",
-      "discount_pct": "52.00",
-      "image_url": "https://m.media-amazon.com/images/I/61V6xO-n7VL._AC_UL320_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B09GL5MXNV?linkCode=sl2&tag=desconto.bot-20&linkId=88b8ff4946ddd42d7e36dc67f7f64748&th=1",
-      "detail_url": "/oferta?slug=philips-colgate-escova-de-dente-eletrica-sonicpro-50-remove-placa-gengivas-saudaveis-recarregavel-3-cabecas-estojo-d-24964",
-      "price_collected_at": "2026-12-09T11:02:47.450000+00:00"
-    },
-    {
       "id": 24970,
       "slug": "dover-roll-odor-defense-banheiro-pia-rosa-rolo-com-50-sacos-para-lixo-flower-power-24970",
       "marketplace": {
@@ -15184,23 +15558,6 @@
       "affiliate_link": "https://meli.la/1bKd49t",
       "detail_url": "/oferta?slug=locao-hidratante-corporal-o-boticario-cuide-se-bem-nuvem-400ml-24949",
       "price_collected_at": "2026-12-09T01:57:04.972656+00:00"
-    },
-    {
-      "id": 438,
-      "slug": "jogo-toalhas-banho-grossas-macias-algodao-4pc-absorventes-438",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Jogo Toalhas Banho Grossas Macias Algodão 4pç Absorventes",
-      "short_description": "",
-      "current_price": "74.00",
-      "original_price": "139.00",
-      "discount_pct": "46.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_651891-MLB89374143383_082025-V-jogo-toalhas-banho-grossas-macias-algodo-4pc-absorventes.webp",
-      "affiliate_link": "https://meli.la/19WA7RQ",
-      "detail_url": "/oferta?slug=jogo-toalhas-banho-grossas-macias-algodao-4pc-absorventes-438",
-      "price_collected_at": "2026-12-09T01:52:21.183292+00:00"
     },
     {
       "id": 2344,
@@ -18110,23 +18467,6 @@
       "price_collected_at": "2026-12-09T00:33:01.190859+00:00"
     },
     {
-      "id": 24898,
-      "slug": "conjunto-de-construcao-lego-editions-capacete-do-ayrton-senna-numero-do-conjunto-43024-24898",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Conjunto de Construção LEGO Editions Capacete do Ayrton Senna | Número do conjunto 43024",
-      "short_description": "",
-      "current_price": "495.88",
-      "original_price": "799.99",
-      "discount_pct": "38.00",
-      "image_url": "https://m.media-amazon.com/images/I/81l0NMO1ONL._AC_UL320_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B0G5QFZLS7?linkCode=sl2&tag=desconto.bot-20&linkId=23386d24b66d2ceb456deea445dd2557&th=1",
-      "detail_url": "/oferta?slug=conjunto-de-construcao-lego-editions-capacete-do-ayrton-senna-numero-do-conjunto-43024-24898",
-      "price_collected_at": "2026-12-09T00:32:55.871767+00:00"
-    },
-    {
       "id": 24899,
       "slug": "echo-show-5-geracao-mais-recente-smart-display-com-alexa-graves-2x-mais-potentes-e-som-mais-nitido-cor-preta-com-a-24899",
       "marketplace": {
@@ -20558,23 +20898,6 @@
       "price_collected_at": "2026-12-08T22:48:00.814736+00:00"
     },
     {
-      "id": 24756,
-      "slug": "apple-iphone-17-pro-max-1-tb-laranja-cosmico-24756",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Apple iPhone 17 Pro Max (1 TB) - Laranja cósmico",
-      "short_description": "",
-      "current_price": "11741.95",
-      "original_price": "15499.00",
-      "discount_pct": "24.00",
-      "image_url": "https://m.media-amazon.com/images/I/51k0qRQFcuL._AC_UL320_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B0FQHGM3B1?linkCode=sl2&tag=desconto.bot-20&linkId=dd7c8d06bf9f591a5d3a3b344ed80352&th=1",
-      "detail_url": "/oferta?slug=apple-iphone-17-pro-max-1-tb-laranja-cosmico-24756",
-      "price_collected_at": "2026-12-08T22:47:49.443324+00:00"
-    },
-    {
       "id": 19338,
       "slug": "carregador-super-rapido-25w-para-samsung-galaxy-s24-s23-s22-s21-s20-fe-ultra-motorola-m22-m31-m32-m62-m63-m64-g15-xiaomi-redmi-note-12-13-14-15-lg-super-fast-cabo-blindado-tipo-usb-c-fast-plug-19338",
       "marketplace": {
@@ -22613,23 +22936,6 @@
       "affiliate_link": "https://meli.la/1heiUJv",
       "detail_url": "/oferta?slug=perfume-arabe-rayhaan-azul-edp-100-ml-24150",
       "price_collected_at": "2026-12-08T21:37:40.160172+00:00"
-    },
-    {
-      "id": 1279,
-      "slug": "top-lupo-loba-fitness-confortavel-otima-sustentacao-academia-1279",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Top Lupo Loba Fitness Confortável Ótima Sustentação Academia",
-      "short_description": "",
-      "current_price": "38.00",
-      "original_price": "78.00",
-      "discount_pct": "51.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_690710-MLB118739205774_102026-V-top-lupo-loba-fitness-confortavel-otima-sustentaco-academia.webp",
-      "affiliate_link": "https://meli.la/1bwxTzf",
-      "detail_url": "/oferta?slug=top-lupo-loba-fitness-confortavel-otima-sustentacao-academia-1279",
-      "price_collected_at": "2026-12-08T21:37:04.887274+00:00"
     },
     {
       "id": 24710,
@@ -24825,23 +25131,6 @@
       "price_collected_at": "2026-12-08T19:57:01.484212+00:00"
     },
     {
-      "id": 16360,
-      "slug": "perfume-spectre-ghost-fragrance-world-eau-de-parfum-80ml-masculino-16360",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Perfume Spectre Ghost Fragrance World Eau De Parfum 80ml Masculino",
-      "short_description": "",
-      "current_price": "279.00",
-      "original_price": "499.00",
-      "discount_pct": "44.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_671121-MLA110259877252_052026-O.webp",
-      "affiliate_link": "https://meli.la/1WnBtyr",
-      "detail_url": "/oferta?slug=perfume-spectre-ghost-fragrance-world-eau-de-parfum-80ml-masculino-16360",
-      "price_collected_at": "2026-12-08T19:56:48.795262+00:00"
-    },
-    {
       "id": 13995,
       "slug": "power-bank-10000-mah-turbo-225w-carregador-portatil-display-digital-usb-c-universal-iphone-samsung-xiaomi-motorola-audiophile-13995",
       "marketplace": {
@@ -24927,23 +25216,6 @@
       "price_collected_at": "2026-12-08T19:53:06.001977+00:00"
     },
     {
-      "id": 24624,
-      "slug": "caixa-de-som-bluetooth-jbl-boombox-4-preta-bateria-de-ate-34h-a-prova-dagua-e-resistente-a-poeira-ip68-e-210w-24624",
-      "marketplace": {
-        "code": "shopee",
-        "name": "Shopee"
-      },
-      "title": "Caixa de Som Bluetooth JBL Boombox 4 Preta, Bateria de Até 34H, à Prova d’Água e Resistente a Poeira IP68 e 210W",
-      "short_description": "",
-      "current_price": "2213.47",
-      "original_price": "3689.12",
-      "discount_pct": "40.00",
-      "image_url": "https://cf.shopee.com.br/file/sg-11134201-82596-mr9daxuo07wn1f",
-      "affiliate_link": "https://s.shopee.com.br/40iiQ1rACK",
-      "detail_url": "/oferta?slug=caixa-de-som-bluetooth-jbl-boombox-4-preta-bateria-de-ate-34h-a-prova-dagua-e-resistente-a-poeira-ip68-e-210w-24624",
-      "price_collected_at": "2026-12-08T19:52:58.610715+00:00"
-    },
-    {
       "id": 3448,
       "slug": "bis-branco-kit-com-3-unidades-de-1008g-3448",
       "marketplace": {
@@ -25010,6 +25282,23 @@
       "affiliate_link": "https://meli.la/1Khpc1t",
       "detail_url": "/oferta?slug=bone-tommy-hilfiger-flag-tape-masculino-preto-com-fechamento-ajustavel-24564",
       "price_collected_at": "2026-12-08T19:52:04.759403+00:00"
+    },
+    {
+      "id": 24624,
+      "slug": "caixa-de-som-bluetooth-jbl-boombox-4-preta-bateria-de-ate-34h-a-prova-dagua-e-resistente-a-poeira-ip68-e-210w-24624",
+      "marketplace": {
+        "code": "shopee",
+        "name": "Shopee"
+      },
+      "title": "Caixa de Som Bluetooth JBL Boombox 4 Preta, Bateria de Até 34H, à Prova d’Água e Resistente a Poeira IP68 e 210W",
+      "short_description": "",
+      "current_price": "2213.47",
+      "original_price": "3689.12",
+      "discount_pct": "40.00",
+      "image_url": "https://cf.shopee.com.br/file/sg-11134201-82596-mr9daxuo07wn1f",
+      "affiliate_link": "https://s.shopee.com.br/40iiQ1rACK",
+      "detail_url": "/oferta?slug=caixa-de-som-bluetooth-jbl-boombox-4-preta-bateria-de-ate-34h-a-prova-dagua-e-resistente-a-poeira-ip68-e-210w-24624",
+      "price_collected_at": "2026-12-08T19:48:05.873444+00:00"
     },
     {
       "id": 24625,
@@ -28157,23 +28446,6 @@
       "price_collected_at": "2026-12-08T14:04:16.797389+00:00"
     },
     {
-      "id": 24588,
-      "slug": "amazon-alexa-show-5-3a-geracao-cor-preto-24588",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Amazon Alexa Show 5 3a Geração Cor Preto",
-      "short_description": "",
-      "current_price": "633.00",
-      "original_price": "849.00",
-      "discount_pct": "25.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_876529-MLA111154245448_052026-O.webp",
-      "affiliate_link": "https://meli.la/2Xu62N7",
-      "detail_url": "/oferta?slug=amazon-alexa-show-5-3a-geracao-cor-preto-24588",
-      "price_collected_at": "2026-12-08T14:03:54.775604+00:00"
-    },
-    {
       "id": 24593,
       "slug": "smart-tv-tronos-43-full-hd-tizen-wi-fi-bluetooth-hdmi-usb-24593",
       "marketplace": {
@@ -28752,23 +29024,6 @@
       "price_collected_at": "2026-12-08T12:58:23.648984+00:00"
     },
     {
-      "id": 8283,
-      "slug": "eudora-club-6-voyage-deo-colonia-95ml-para-masculino-8283",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Club 6 Voyage Desodorante Colônia 95ml",
-      "short_description": "",
-      "current_price": "104.00",
-      "original_price": "109.00",
-      "discount_pct": "5.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_888890-MLA109484188480_042026-O.webp",
-      "affiliate_link": "https://meli.la/2ENyhoJ",
-      "detail_url": "/oferta?slug=eudora-club-6-voyage-deo-colonia-95ml-para-masculino-8283",
-      "price_collected_at": "2026-12-08T12:58:18.334700+00:00"
-    },
-    {
       "id": 24527,
       "slug": "kit-sebastian-professional-dark-oil-shampoo-mascara-oil-24527",
       "marketplace": {
@@ -29107,23 +29362,6 @@
       "affiliate_link": "https://meli.la/18yuqXJ",
       "detail_url": "/oferta?slug=wella-invigo-nutri-enrich-sh-e-cond-1l-mascara-150ml-4925",
       "price_collected_at": "2026-12-08T11:06:25.368291+00:00"
-    },
-    {
-      "id": 24367,
-      "slug": "perfume-lattafa-fahad-masculino-arabe-original-80ml-24367",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Perfume Lattafa Fahad Masculino Árabe Original 80ml",
-      "short_description": "",
-      "current_price": "249.00",
-      "original_price": "749.00",
-      "discount_pct": "66.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_643981-MLA118521093641_092026-AB.webp",
-      "affiliate_link": "https://meli.la/2Af9tu1",
-      "detail_url": "/oferta?slug=perfume-lattafa-fahad-masculino-arabe-original-80ml-24367",
-      "price_collected_at": "2026-12-08T11:06:25.353191+00:00"
     },
     {
       "id": 23903,

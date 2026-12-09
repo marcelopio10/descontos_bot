@@ -1,9 +1,230 @@
 {
   "version": "2.0",
-  "generated_at": "2026-12-09T22:12:43.420607+00:00",
+  "generated_at": "2026-12-09T22:28:23.663709+00:00",
   "site_base_url": "https://descontos-bot.vercel.app",
   "disclosure": "Como Associado da Amazon, ganho por compras qualificadas.",
   "offers": [
+    {
+      "id": 9003,
+      "slug": "isdin-protetor-solar-facial-fusion-water-5-stars-sem-cor-fps-60-30ml-9003",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Protetor Solar Facial Isdin Fusion Water Sem Cor Fps 60 30ml",
+      "short_description": "",
+      "current_price": "57.00",
+      "original_price": "109.00",
+      "discount_pct": "47.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_709346-MLA99448475090_112025-O.webp",
+      "affiliate_link": "https://meli.la/2dgPJJy",
+      "detail_url": "/oferta?slug=isdin-protetor-solar-facial-fusion-water-5-stars-sem-cor-fps-60-30ml-9003",
+      "price_collected_at": "2026-12-09T22:27:39.024077+00:00"
+    },
+    {
+      "id": 22908,
+      "slug": "zaad-intense-de-o-boticario-eau-de-parfume-95ml-22908",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Zaad Intense de O Boticário Eau De Parfume 95ml",
+      "short_description": "",
+      "current_price": "319.00",
+      "original_price": "319.00",
+      "discount_pct": "0.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_616981-MLA89979181547_082025-O.webp",
+      "affiliate_link": "https://meli.la/1pP2Tv5",
+      "detail_url": "/oferta?slug=zaad-intense-de-o-boticario-eau-de-parfume-95ml-22908",
+      "price_collected_at": "2026-12-09T22:27:29.830713+00:00"
+    },
+    {
+      "id": 25349,
+      "slug": "dolce-gusto-ndg-frappe-10-caps-135g-25349",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Dolce Gusto Ndg Frappe 10 Caps 135G",
+      "short_description": "",
+      "current_price": "20.59",
+      "original_price": "26.39",
+      "discount_pct": "22.00",
+      "image_url": "https://m.media-amazon.com/images/I/611-4-CIiBL._AC_UL320_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0BMW79CBB?linkCode=sl2&tag=desconto.bot-20&linkId=87443dcd6176d18f081bd077ed08b474&th=1",
+      "detail_url": "/oferta?slug=dolce-gusto-ndg-frappe-10-caps-135g-25349",
+      "price_collected_at": "2026-12-09T22:27:24.108428+00:00"
+    },
+    {
+      "id": 25350,
+      "slug": "whey-concentrado-max-titanium-100-whey-dr-peanut-pote-900g-sabor-avela-25350",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Whey Concentrado Max Titanium 100% Whey Dr Peanut Pote 900g Sabor Avelã",
+      "short_description": "",
+      "current_price": "148.00",
+      "original_price": "299.00",
+      "discount_pct": "50.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_624703-MLA113724395816_072026-O.webp",
+      "affiliate_link": "https://meli.la/26xhJZh",
+      "detail_url": "/oferta?slug=whey-concentrado-max-titanium-100-whey-dr-peanut-pote-900g-sabor-avela-25350",
+      "price_collected_at": "2026-12-09T22:27:17.953860+00:00"
+    },
+    {
+      "id": 25351,
+      "slug": "lyor-bandeja-de-bambu-square-17cm-x-17cm-x-15cm-25351",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "LYOR - Bandeja de Bambu Square 17cm x 17cm x 1,5cm",
+      "short_description": "",
+      "current_price": "15.90",
+      "original_price": "38.28",
+      "discount_pct": "58.00",
+      "image_url": "https://m.media-amazon.com/images/I/51tWvFSKzXL._AC_UL320_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B08X1N68P4?linkCode=sl2&tag=desconto.bot-20&linkId=cdc2ec8bf03beb14e5c0f5dbd986c2ab&th=1",
+      "detail_url": "/oferta?slug=lyor-bandeja-de-bambu-square-17cm-x-17cm-x-15cm-25351",
+      "price_collected_at": "2026-12-09T22:27:14.123354+00:00"
+    },
+    {
+      "id": 25347,
+      "slug": "guarda-roupa-casal-ela-e-ele-8-portas-cinamomo-panorama-cor-cinza-25347",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Guarda-roupa Casal Ela E Ele 8 Portas Cinamomo - Panorama Cor Cinza",
+      "short_description": "",
+      "current_price": "568.00",
+      "original_price": "986.00",
+      "discount_pct": "42.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_796015-MLA96155457793_102025-O.webp",
+      "affiliate_link": "https://meli.la/16UKtVj",
+      "detail_url": "/oferta?slug=guarda-roupa-casal-ela-e-ele-8-portas-cinamomo-panorama-cor-cinza-25347",
+      "price_collected_at": "2026-12-09T22:23:06.590483+00:00"
+    },
+    {
+      "id": 24111,
+      "slug": "hipercalorico-max-titanium-mass-titanium-leite-condensado-14kg-24111",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Hipercalórico Max Titanium Mass Titanium Leite Condensado 1.4kg",
+      "short_description": "",
+      "current_price": "57.00",
+      "original_price": "99.00",
+      "discount_pct": "42.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_860521-MLA114219568213_072026-O.webp",
+      "affiliate_link": "https://meli.la/2H3qT84",
+      "detail_url": "/oferta?slug=hipercalorico-max-titanium-mass-titanium-leite-condensado-14kg-24111",
+      "price_collected_at": "2026-12-09T22:22:20.271055+00:00"
+    },
+    {
+      "id": 25348,
+      "slug": "smart-tv-semp-50-led-full-hd-roku-tv-50s42r-25348",
+      "marketplace": {
+        "code": "shopee",
+        "name": "Shopee"
+      },
+      "title": "Smart TV Semp 50\" LED Full HD Roku TV - 50S42R",
+      "short_description": "",
+      "current_price": "1754.90",
+      "original_price": "2785.56",
+      "discount_pct": "37.00",
+      "image_url": "https://cf.shopee.com.br/file/br-11134207-820lg-mtzwd3xpgge86f",
+      "affiliate_link": "https://s.shopee.com.br/8VB9XmCzjL",
+      "detail_url": "/oferta?slug=smart-tv-semp-50-led-full-hd-roku-tv-50s42r-25348",
+      "price_collected_at": "2026-12-09T22:22:16.129702+00:00"
+    },
+    {
+      "id": 25058,
+      "slug": "super-coffee-380g-sabores-novos-caffeine-army-25058",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Super Coffee 380g Sabores Novos - Caffeine Army",
+      "short_description": "",
+      "current_price": "168.00",
+      "original_price": "249.00",
+      "discount_pct": "32.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_652902-MLB116769225662_092026-V-super-coffee-380g-sabores-novos-caffeine-army.webp",
+      "affiliate_link": "https://meli.la/1oZKKr9",
+      "detail_url": "/oferta?slug=super-coffee-380g-sabores-novos-caffeine-army-25058",
+      "price_collected_at": "2026-12-09T22:18:14.393779+00:00"
+    },
+    {
+      "id": 24689,
+      "slug": "brae-essential-kit-fluido-260ml-oleo-revival-60ml-24689",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Braé Essential Kit Fluido 260ml + Óleo Revival 60ml",
+      "short_description": "",
+      "current_price": "110.00",
+      "original_price": "290.00",
+      "discount_pct": "61.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_859514-MLA99925683349_112025-O.webp",
+      "affiliate_link": "https://meli.la/1jMKiW7",
+      "detail_url": "/oferta?slug=brae-essential-kit-fluido-260ml-oleo-revival-60ml-24689",
+      "price_collected_at": "2026-12-09T22:18:11.582433+00:00"
+    },
+    {
+      "id": 16957,
+      "slug": "top-basic-new-horizon-alpha-16957",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Top Basic New Horizon Alpha",
+      "short_description": "",
+      "current_price": "44.00",
+      "original_price": "79.00",
+      "discount_pct": "43.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_862279-MLB109033193642_032026-V-top-basic-new-horizon-alpha.webp",
+      "affiliate_link": "https://meli.la/2nWSssW",
+      "detail_url": "/oferta?slug=top-basic-new-horizon-alpha-16957",
+      "price_collected_at": "2026-12-09T22:18:07.891624+00:00"
+    },
+    {
+      "id": 24579,
+      "slug": "relogio-masculino-dumont-berlim-analogico-de-aco-dourado-e-preto-24579",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Relógio Masculino Dumont Berlim Analógico de Aço Dourado e Preto",
+      "short_description": "",
+      "current_price": "299.00",
+      "original_price": "299.00",
+      "discount_pct": "0.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_616575-MLA109736128539_032026-O.webp",
+      "affiliate_link": "https://produto.mercadolivre.com.br/MLB-3279122435",
+      "detail_url": "/oferta?slug=relogio-masculino-dumont-berlim-analogico-de-aco-dourado-e-preto-24579",
+      "price_collected_at": "2026-12-09T22:18:06.470092+00:00"
+    },
+    {
+      "id": 23664,
+      "slug": "deo-parfum-natura-homem-verum-100ml-23664",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Masculino Natura Homem Verum 100ml",
+      "short_description": "",
+      "current_price": "138.00",
+      "original_price": "218.00",
+      "discount_pct": "36.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_638067-MLU73208529553_122023-O.webp",
+      "affiliate_link": "https://meli.la/24KyRkF",
+      "detail_url": "/oferta?slug=deo-parfum-natura-homem-verum-100ml-23664",
+      "price_collected_at": "2026-12-09T22:17:15.898515+00:00"
+    },
     {
       "id": 25344,
       "slug": "grill-eletrico-mallory-asteria-compact-127-volts-multifuncao-luzes-indicadoras-alca-com-toque-frio-trava-de-seguranca-25344",
@@ -173,23 +394,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B09GL5MXNV?linkCode=sl2&tag=desconto.bot-20&linkId=88b8ff4946ddd42d7e36dc67f7f64748&th=1",
       "detail_url": "/oferta?slug=philips-colgate-escova-de-dente-eletrica-sonicpro-50-remove-placa-gengivas-saudaveis-recarregavel-3-cabecas-estojo-d-24964",
       "price_collected_at": "2026-12-09T21:57:55.951429+00:00"
-    },
-    {
-      "id": 24111,
-      "slug": "hipercalorico-max-titanium-mass-titanium-leite-condensado-14kg-24111",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Hipercalórico Max Titanium Mass Titanium Leite Condensado 1.4kg",
-      "short_description": "",
-      "current_price": "57.00",
-      "original_price": "99.00",
-      "discount_pct": "42.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_860521-MLA114219568213_072026-O.webp",
-      "affiliate_link": "https://meli.la/2H3qT84",
-      "detail_url": "/oferta?slug=hipercalorico-max-titanium-mass-titanium-leite-condensado-14kg-24111",
-      "price_collected_at": "2026-12-09T21:57:26.229155+00:00"
     },
     {
       "id": 25338,
@@ -19844,23 +20048,6 @@
       "price_collected_at": "2026-12-09T12:52:11.570690+00:00"
     },
     {
-      "id": 25058,
-      "slug": "super-coffee-380g-sabores-novos-caffeine-army-25058",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Super Coffee 380g Sabores Novos - Caffeine Army",
-      "short_description": "",
-      "current_price": "165.00",
-      "original_price": "249.00",
-      "discount_pct": "33.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_652902-MLB116769225662_092026-V-super-coffee-380g-sabores-novos-caffeine-army.webp",
-      "affiliate_link": "https://meli.la/1oZKKr9",
-      "detail_url": "/oferta?slug=super-coffee-380g-sabores-novos-caffeine-army-25058",
-      "price_collected_at": "2026-12-09T12:47:35.965367+00:00"
-    },
-    {
       "id": 25033,
       "slug": "panasonic-lavadora-top-load-f190wa-branca-64-x-72-x-115-cm-19-kg-sistema-ciclone-smartsense-e-jetwash-plus-cesto-em-aco-i-25033",
       "marketplace": {
@@ -30010,23 +30197,6 @@
       "price_collected_at": "2026-12-08T21:02:24.646808+00:00"
     },
     {
-      "id": 24689,
-      "slug": "brae-essential-kit-fluido-260ml-oleo-revival-60ml-24689",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Braé Essential Kit Fluido 260ml + Óleo Revival 60ml",
-      "short_description": "",
-      "current_price": "121.00",
-      "original_price": "290.00",
-      "discount_pct": "58.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_859514-MLA99925683349_112025-O.webp",
-      "affiliate_link": "https://meli.la/1jMKiW7",
-      "detail_url": "/oferta?slug=brae-essential-kit-fluido-260ml-oleo-revival-60ml-24689",
-      "price_collected_at": "2026-12-08T21:00:44.725000+00:00"
-    },
-    {
       "id": 4895,
       "slug": "maquina-de-lavar-15kg-electrolux-premium-care-com-cesto-inox-jetclean-e-time-control-lec15-127v-branco-4895",
       "marketplace": {
@@ -32951,23 +33121,6 @@
       "price_collected_at": "2026-12-08T17:44:03.180307+00:00"
     },
     {
-      "id": 16957,
-      "slug": "top-basic-new-horizon-alpha-16957",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Top Basic New Horizon Alpha",
-      "short_description": "",
-      "current_price": "44.00",
-      "original_price": "79.00",
-      "discount_pct": "43.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_862279-MLB109033193642_032026-V-top-basic-new-horizon-alpha.webp",
-      "affiliate_link": "https://produto.mercadolivre.com.br/MLB-4218586005-top-basic-new-horizon-alpha-_JM",
-      "detail_url": "/oferta?slug=top-basic-new-horizon-alpha-16957",
-      "price_collected_at": "2026-12-08T17:43:58.166007+00:00"
-    },
-    {
       "id": 17150,
       "slug": "camiseta-oversized-lupus-17150",
       "marketplace": {
@@ -33187,23 +33340,6 @@
       "affiliate_link": "https://produto.mercadolivre.com.br/MLB-5439359297",
       "detail_url": "/oferta?slug=paris-elysees-vodka-limited-edt-100ml-24578",
       "price_collected_at": "2026-12-08T17:01:29.877323+00:00"
-    },
-    {
-      "id": 24579,
-      "slug": "relogio-masculino-dumont-berlim-analogico-de-aco-dourado-e-preto-24579",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Relógio Masculino Dumont Berlim Analógico de Aço Dourado e Preto",
-      "short_description": "",
-      "current_price": "119.00",
-      "original_price": "299.00",
-      "discount_pct": "59.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_616575-MLA109736128539_032026-O.webp",
-      "affiliate_link": "https://produto.mercadolivre.com.br/MLB-3279122435",
-      "detail_url": "/oferta?slug=relogio-masculino-dumont-berlim-analogico-de-aco-dourado-e-preto-24579",
-      "price_collected_at": "2026-12-08T17:01:19.479747+00:00"
     },
     {
       "id": 13848,
@@ -36230,40 +36366,6 @@
       "affiliate_link": "https://meli.la/2cL2Vax",
       "detail_url": "/oferta?slug=cadeira-de-praia-alta-mor-aco-preta-dobravel-camping-pesca-preto-24498",
       "price_collected_at": "2026-12-08T10:35:40.309259+00:00"
-    },
-    {
-      "id": 24500,
-      "slug": "camiseta-americana-canelada-ribana-justa-textura-basica-moda-24500",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Camiseta Americana Canelada Ribana Justa Textura Básica Moda",
-      "short_description": "",
-      "current_price": "29.00",
-      "original_price": "49.00",
-      "discount_pct": "40.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_895521-MLB110861457060_052026-V-camiseta-americana-canelada-ribana-justa-textura-basica-moda.webp",
-      "affiliate_link": "https://meli.la/2WT7Vgh",
-      "detail_url": "/oferta?slug=camiseta-americana-canelada-ribana-justa-textura-basica-moda-24500",
-      "price_collected_at": "2026-12-08T10:14:02.900325+00:00"
-    },
-    {
-      "id": 22908,
-      "slug": "zaad-intense-de-o-boticario-eau-de-parfume-95ml-22908",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Zaad Intense de O Boticário Eau De Parfume 95ml",
-      "short_description": "",
-      "current_price": "297.00",
-      "original_price": "354.00",
-      "discount_pct": "16.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_616981-MLA89979181547_082025-O.webp",
-      "affiliate_link": "https://meli.la/1nN5zK3",
-      "detail_url": "/oferta?slug=zaad-intense-de-o-boticario-eau-de-parfume-95ml-22908",
-      "price_collected_at": "2026-12-08T10:13:34.759897+00:00"
     }
   ]
 }

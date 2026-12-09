@@ -1,9 +1,553 @@
 {
   "version": "2.0",
-  "generated_at": "2026-12-09T00:03:37.415432+00:00",
+  "generated_at": "2026-12-09T00:19:22.186640+00:00",
   "site_base_url": "https://descontos-bot.vercel.app",
   "disclosure": "Como Associado da Amazon, ganho por compras qualificadas.",
   "offers": [
+    {
+      "id": 11036,
+      "slug": "jogo-de-panelas-7-ceramic-life-smart-plus-areia-brinox-areia-11036",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Jogo de Panelas Brinox Ceramic Life Smart Plus com Indução, 7 Peças Antiaderente e Cabo Soft-Touch",
+      "short_description": "",
+      "current_price": "465.00",
+      "original_price": "999.00",
+      "discount_pct": "53.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_928703-MLA111907915483_052026-O.webp",
+      "affiliate_link": "https://meli.la/2TwQipx",
+      "detail_url": "/oferta?slug=jogo-de-panelas-7-ceramic-life-smart-plus-areia-brinox-areia-11036",
+      "price_collected_at": "2026-12-09T00:19:10.614019+00:00"
+    },
+    {
+      "id": 24883,
+      "slug": "anuncio-patrocinado-kit-05-tapete-para-banheiro-atoalhado-100-algodao-felpudo-45x65cm-saida-de-box-alta-absorcao-sortido-24883",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Anúncio patrocinado – Kit 05 Tapete Para Banheiro Atoalhado 100% Algodão Felpudo 45x65cm Saída de Box Alta Absorção - Sortido",
+      "short_description": "",
+      "current_price": "36.00",
+      "original_price": "59.90",
+      "discount_pct": "40.00",
+      "image_url": "https://m.media-amazon.com/images/I/71YixN6+w0L._AC_UL320_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0CH925QQQ?linkCode=sl2&tag=desconto.bot-20&linkId=7b0de35bd15a7eada82af8ad6b511bcc&th=1",
+      "detail_url": "/oferta?slug=anuncio-patrocinado-kit-05-tapete-para-banheiro-atoalhado-100-algodao-felpudo-45x65cm-saida-de-box-alta-absorcao-sortido-24883",
+      "price_collected_at": "2026-12-09T00:18:07.605564+00:00"
+    },
+    {
+      "id": 24884,
+      "slug": "whey-protein-dux-smoothie-po-900g-matcha-latte-24884",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Whey Protein Dux Smoothie Pó 900g Matcha Latte",
+      "short_description": "",
+      "current_price": "178.00",
+      "original_price": "357.00",
+      "discount_pct": "49.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_708671-MLA102012156954_122025-O.webp",
+      "affiliate_link": "https://meli.la/23zypQx",
+      "detail_url": "/oferta?slug=whey-protein-dux-smoothie-po-900g-matcha-latte-24884",
+      "price_collected_at": "2026-12-09T00:18:01.608661+00:00"
+    },
+    {
+      "id": 24885,
+      "slug": "euro-home-conjunto-pote-hermetico-5-pecas-pla3604-az-24885",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Euro Home - Conjunto Pote Hermético, 5 Peças - PLA3604-AZ",
+      "short_description": "",
+      "current_price": "62.24",
+      "original_price": "67.47",
+      "discount_pct": "8.00",
+      "image_url": "https://m.media-amazon.com/images/I/71kmHV2T1gL._AC_UL320_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B07FLD2NJ1?linkCode=sl2&tag=desconto.bot-20&linkId=a694308357e5bec661f67924247aadb3&th=1",
+      "detail_url": "/oferta?slug=euro-home-conjunto-pote-hermetico-5-pecas-pla3604-az-24885",
+      "price_collected_at": "2026-12-09T00:17:57.953844+00:00"
+    },
+    {
+      "id": 24886,
+      "slug": "mondial-cafeteira-eletrica-dolce-arome-digital-220v-800w-pretoinox-c-44-32x-sdi-24886",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "MONDIAL Cafeteira Elétrica Dolce Arome Digital, 220V, 800W, Preto/Inox - C-44-32X-SDI",
+      "short_description": "",
+      "current_price": "149.85",
+      "original_price": "257.87",
+      "discount_pct": "42.00",
+      "image_url": "https://m.media-amazon.com/images/I/712oLx9akuL._AC_UL320_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B09N55ZGM5?linkCode=sl2&tag=desconto.bot-20&linkId=7778239d674677be8755f7241d5ab4f6&th=1",
+      "detail_url": "/oferta?slug=mondial-cafeteira-eletrica-dolce-arome-digital-220v-800w-pretoinox-c-44-32x-sdi-24886",
+      "price_collected_at": "2026-12-09T00:17:44.854776+00:00"
+    },
+    {
+      "id": 24887,
+      "slug": "mascara-em-gel-medicube-com-acido-kojico-e-curcuma-4-unidades-iluminadora-24887",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Máscara em Gel medicube, Com Ácido Kójico e Cúrcuma, 4 Unidades | Iluminadora",
+      "short_description": "",
+      "current_price": "89.60",
+      "original_price": "283.89",
+      "discount_pct": "68.00",
+      "image_url": "https://m.media-amazon.com/images/I/61oPB+Ed2ZL._AC_UL320_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0DPJRS9DS?linkCode=sl2&tag=desconto.bot-20&linkId=2da312357a1e76a450120798bd776499&th=1",
+      "detail_url": "/oferta?slug=mascara-em-gel-medicube-com-acido-kojico-e-curcuma-4-unidades-iluminadora-24887",
+      "price_collected_at": "2026-12-09T00:17:35.229213+00:00"
+    },
+    {
+      "id": 24888,
+      "slug": "caixa-de-som-portatil-jbl-go-essential-2-azul-31-w-rms-jbl-original-pro-sound-bluetooth-ip67-ate-5h-de-bateria-de-24888",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Caixa de Som Portátil JBL Go Essential 2, Azul, 3,1 W RMS | JBL Original Pro Sound, Bluetooth, IP67, Até 5h de Bateria, De...",
+      "short_description": "",
+      "current_price": "147.83",
+      "original_price": "219.00",
+      "discount_pct": "32.00",
+      "image_url": "https://m.media-amazon.com/images/I/71QsbFJDVNL._AC_UL320_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0FPNTYB2L?linkCode=sl2&tag=desconto.bot-20&linkId=0bf53e3c563d3c1f381c4beb6d7887b5&th=1",
+      "detail_url": "/oferta?slug=caixa-de-som-portatil-jbl-go-essential-2-azul-31-w-rms-jbl-original-pro-sound-bluetooth-ip67-ate-5h-de-bateria-de-24888",
+      "price_collected_at": "2026-12-09T00:17:22.676261+00:00"
+    },
+    {
+      "id": 24111,
+      "slug": "hipercalorico-max-titanium-mass-titanium-leite-condensado-14kg-24111",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Hipercalórico Max Titanium Mass Titanium Leite Condensado 1.4kg",
+      "short_description": "",
+      "current_price": "57.00",
+      "original_price": "99.00",
+      "discount_pct": "42.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_860521-MLA114219568213_072026-O.webp",
+      "affiliate_link": "https://meli.la/2H3qT84",
+      "detail_url": "/oferta?slug=hipercalorico-max-titanium-mass-titanium-leite-condensado-14kg-24111",
+      "price_collected_at": "2026-12-09T00:17:14.326009+00:00"
+    },
+    {
+      "id": 24889,
+      "slug": "kerastase-shampoo-bain-densifique-densite-tratamento-para-cabelos-com-perda-de-densidade-fortalece-a-fibra-capilar-24889",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Kérastase | Shampoo Bain | Densifique Densité | Tratamento para cabelos com perda de densidade | Fortalece a fibra capilar...",
+      "short_description": "",
+      "current_price": "259.17",
+      "original_price": "359.00",
+      "discount_pct": "28.00",
+      "image_url": "https://m.media-amazon.com/images/I/614ZSK2Gx8L._AC_UL320_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0DCBSC26M?linkCode=sl2&tag=desconto.bot-20&linkId=00680ea88e7f088ddc4468f90e36789d&th=1",
+      "detail_url": "/oferta?slug=kerastase-shampoo-bain-densifique-densite-tratamento-para-cabelos-com-perda-de-densidade-fortalece-a-fibra-capilar-24889",
+      "price_collected_at": "2026-12-09T00:17:08.832621+00:00"
+    },
+    {
+      "id": 36,
+      "slug": "echo-spot-com-alexa-geracao-mais-recente-despertador-inteligente-com-som-vibrante-cor-preta-36",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Echo Spot com Alexa (Geração mais recente) | Despertador inteligente com som vibrante | Cor Preta, com Acesso Antecipado à...",
+      "short_description": "",
+      "current_price": "479.00",
+      "original_price": "899.00",
+      "discount_pct": "47.00",
+      "image_url": "https://m.media-amazon.com/images/I/71Qtzczw2fL._AC_UL320_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0C2RS4ZG6?linkCode=sl2&tag=desconto.bot-20&linkId=3859e8e118850a45c6ef450e4992867f&th=1",
+      "detail_url": "/oferta?slug=echo-spot-com-alexa-geracao-mais-recente-despertador-inteligente-com-som-vibrante-cor-preta-36",
+      "price_collected_at": "2026-12-09T00:13:14.646135+00:00"
+    },
+    {
+      "id": 24877,
+      "slug": "brspices-sal-de-parrilla-classico-br-spices-pote-500g-24877",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "BrSpices - Sal De Parrilla Clássico BR Spices Pote 500G",
+      "short_description": "",
+      "current_price": "11.99",
+      "original_price": "18.98",
+      "discount_pct": "37.00",
+      "image_url": "https://m.media-amazon.com/images/I/61JcKqjrywL._AC_UL320_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0CZM7W5G4?linkCode=sl2&tag=desconto.bot-20&linkId=bbe36790e8136ea6f40239ac5273d50d&th=1",
+      "detail_url": "/oferta?slug=brspices-sal-de-parrilla-classico-br-spices-pote-500g-24877",
+      "price_collected_at": "2026-12-09T00:13:07.981503+00:00"
+    },
+    {
+      "id": 24878,
+      "slug": "pack-racao-umida-whiskas-sache-frango-ao-molho-para-gatos-adultos-leve-20-pague-16-24878",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Pack Ração Úmida Whiskas Sachê Frango ao Molho para Gatos Adultos - Leve 20 Pague 16",
+      "short_description": "",
+      "current_price": "36.88",
+      "original_price": "54.20",
+      "discount_pct": "32.00",
+      "image_url": "https://m.media-amazon.com/images/I/811NwSk-AgL._AC_UL320_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0DPXVPRGC?linkCode=sl2&tag=desconto.bot-20&linkId=8107b010a56e4e63b15e1cbe62a28f51&th=1",
+      "detail_url": "/oferta?slug=pack-racao-umida-whiskas-sache-frango-ao-molho-para-gatos-adultos-leve-20-pague-16-24878",
+      "price_collected_at": "2026-12-09T00:13:02.720845+00:00"
+    },
+    {
+      "id": 24879,
+      "slug": "cetaphil-kit-locao-hidratante-200ml-locao-de-limpeza-59ml-pele-sensivel-normal-e-seca-24879",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Cetaphil Kit Loção Hidratante 200mL + Loção de Limpeza 59ml | Pele Sensível, Normal e Seca",
+      "short_description": "",
+      "current_price": "45.00",
+      "original_price": "69.99",
+      "discount_pct": "36.00",
+      "image_url": "https://m.media-amazon.com/images/I/71KOLXZpEpL._AC_UL320_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0HJDFCLGY?linkCode=sl2&tag=desconto.bot-20&linkId=e9a50235fc5ed1d3a3fd7c9b844fac4f&th=1",
+      "detail_url": "/oferta?slug=cetaphil-kit-locao-hidratante-200ml-locao-de-limpeza-59ml-pele-sensivel-normal-e-seca-24879",
+      "price_collected_at": "2026-12-09T00:12:56.651822+00:00"
+    },
+    {
+      "id": 24757,
+      "slug": "gillette-mach3-carbono-carga-para-aparelho-de-barbear-com-carvao-8-unidades-24757",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Gillette Mach3 Carbono Carga para Aparelho de Barbear com Carvão 8 Unidades",
+      "short_description": "",
+      "current_price": "60.76",
+      "original_price": "99.88",
+      "discount_pct": "39.00",
+      "image_url": "https://m.media-amazon.com/images/I/61hOMCUJU2L._AC_UL320_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0D84WRDBB?linkCode=sl2&tag=desconto.bot-20&linkId=907f85bdc0be5021312a7e6add39ba08&th=1",
+      "detail_url": "/oferta?slug=gillette-mach3-carbono-carga-para-aparelho-de-barbear-com-carvao-8-unidades-24757",
+      "price_collected_at": "2026-12-09T00:12:50.701513+00:00"
+    },
+    {
+      "id": 24880,
+      "slug": "lencos-umedecidos-johnsons-baby-limpeza-e-suavidade-44-unidades-hipoalergenico-24880",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Lenços Umedecidos Johnson's Baby Limpeza e Suavidade, 44 Unidades | Hipoalergênico",
+      "short_description": "",
+      "current_price": "8.81",
+      "original_price": "15.49",
+      "discount_pct": "43.00",
+      "image_url": "https://m.media-amazon.com/images/I/713FkWodCKL._AC_UL320_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B07LBM4STJ?linkCode=sl2&tag=desconto.bot-20&linkId=e9484d36636de271d5a27112335d7b27&th=1",
+      "detail_url": "/oferta?slug=lencos-umedecidos-johnsons-baby-limpeza-e-suavidade-44-unidades-hipoalergenico-24880",
+      "price_collected_at": "2026-12-09T00:12:45.382387+00:00"
+    },
+    {
+      "id": 24688,
+      "slug": "loreal-professionnel-shampoo-silver-neutraliza-tons-amarelos-indesejados-com-pigmentos-roxo-para-cabelos-brancos-e-gri-24688",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "L'Oreal Professionnel Shampoo Silver, Neutraliza Tons Amarelos Indesejados, Com Pigmentos Roxo, Para Cabelos Brancos e Gri...",
+      "short_description": "",
+      "current_price": "74.89",
+      "original_price": "116.90",
+      "discount_pct": "36.00",
+      "image_url": "https://m.media-amazon.com/images/I/41UcCc+6L5L._AC_UL320_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B09GSRYL69?linkCode=sl2&tag=desconto.bot-20&linkId=f5d1d37ce8813a8f77b3df4a27326f34&th=1",
+      "detail_url": "/oferta?slug=loreal-professionnel-shampoo-silver-neutraliza-tons-amarelos-indesejados-com-pigmentos-roxo-para-cabelos-brancos-e-gri-24688",
+      "price_collected_at": "2026-12-09T00:12:32.693047+00:00"
+    },
+    {
+      "id": 24852,
+      "slug": "loreal-professionnel-mascara-de-tratamento-vitamino-color-protege-e-preserva-a-cor-do-cabelo-aumenta-o-brilho-e-a-vibra-24852",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "L'Oréal Professionnel Máscara de Tratamento Vitamino Color, Protege e preserva a cor do cabelo, Aumenta o Brilho e a Vibra...",
+      "short_description": "",
+      "current_price": "128.72",
+      "original_price": "214.90",
+      "discount_pct": "40.00",
+      "image_url": "https://m.media-amazon.com/images/I/51C3CBcAEOL._AC_UL320_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B09GSQQLWM?linkCode=sl2&tag=desconto.bot-20&linkId=df206eb03715496b96bbcdddb77cbba8&th=1",
+      "detail_url": "/oferta?slug=loreal-professionnel-mascara-de-tratamento-vitamino-color-protege-e-preserva-a-cor-do-cabelo-aumenta-o-brilho-e-a-vibra-24852",
+      "price_collected_at": "2026-12-09T00:12:25.492968+00:00"
+    },
+    {
+      "id": 37,
+      "slug": "bicicleta-spinning-com-roda-de-inercia-de-13kg-bicicleta-de-spinning-personalizada-bicicleta-de-ciclismo-indoor-para-fitne-37",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Bicicleta Spinning Com Roda De Inércia De 13kg Bicicleta de Spinning Personalizada, Bicicleta de Ciclismo Indoor para Fitn...",
+      "short_description": "",
+      "current_price": "684.08",
+      "original_price": "999.00",
+      "discount_pct": "32.00",
+      "image_url": "https://m.media-amazon.com/images/I/61nMecidBRL._AC_UL320_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0GNN42NBM?linkCode=sl2&tag=desconto.bot-20&linkId=072f5b5fead6ef562beaa00c5ff7d019&th=1",
+      "detail_url": "/oferta?slug=bicicleta-spinning-com-roda-de-inercia-de-13kg-bicicleta-de-spinning-personalizada-bicicleta-de-ciclismo-indoor-para-fitne-37",
+      "price_collected_at": "2026-12-09T00:12:19.941108+00:00"
+    },
+    {
+      "id": 24881,
+      "slug": "perfume-unissex-sonaty-blue-100-ml-lab-8-niche-24881",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Unissex Sonaty Blue 100 Ml - Lab 8 Niche",
+      "short_description": "",
+      "current_price": "160.00",
+      "original_price": "399.00",
+      "discount_pct": "59.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_798166-MLA118637574465_102026-O.webp",
+      "affiliate_link": "https://meli.la/2cDua77",
+      "detail_url": "/oferta?slug=perfume-unissex-sonaty-blue-100-ml-lab-8-niche-24881",
+      "price_collected_at": "2026-12-09T00:12:11.663884+00:00"
+    },
+    {
+      "id": 24882,
+      "slug": "redken-mascara-de-tratamento-all-soft-heavy-cream-tratamento-anti-frizz-para-cabelos-secos-e-opacos-promove-hidratacao-24882",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Redken Máscara de Tratamento All Soft Heavy Cream |Tratamento Anti-frizz Para Cabelos Secos e Opacos | Promove Hidratação ...",
+      "short_description": "",
+      "current_price": "153.48",
+      "original_price": "262.00",
+      "discount_pct": "41.00",
+      "image_url": "https://m.media-amazon.com/images/I/61a-08qtgbL._AC_UL320_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B086T34CCF?linkCode=sl2&tag=desconto.bot-20&linkId=e4e93ddba159d98d0a5d9a692dd83704&th=1",
+      "detail_url": "/oferta?slug=redken-mascara-de-tratamento-all-soft-heavy-cream-tratamento-anti-frizz-para-cabelos-secos-e-opacos-promove-hidratacao-24882",
+      "price_collected_at": "2026-12-09T00:12:06.811208+00:00"
+    },
+    {
+      "id": 24871,
+      "slug": "calibrador-compressor-bomba-de-ar-portatil-digital-mini-com-lanterna-led-para-encher-pneus-de-carro-moto-bike-biciclet-24871",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Calibrador Compressor Bomba De Ar Portátil Digital Mini Com Lanterna LED para Encher Pneus de Carro, Moto, Bike, Biciclet...",
+      "short_description": "",
+      "current_price": "56.89",
+      "original_price": "75.90",
+      "discount_pct": "25.00",
+      "image_url": "https://m.media-amazon.com/images/I/51RHJAuAPmL._AC_UL320_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0FP9FF295?linkCode=sl2&tag=desconto.bot-20&linkId=4c7dfe37679c1012c08ca368b5951fc9&th=1",
+      "detail_url": "/oferta?slug=calibrador-compressor-bomba-de-ar-portatil-digital-mini-com-lanterna-led-para-encher-pneus-de-carro-moto-bike-biciclet-24871",
+      "price_collected_at": "2026-12-09T00:08:12.447994+00:00"
+    },
+    {
+      "id": 24872,
+      "slug": "decolab-jogo-de-toalha-de-banho-4-pecas-100-algodao-bege-contem-2-toalhas-de-banho-e-2-toalhas-de-rosto-fio-penteado-1-24872",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Decolab Jogo de Toalha de Banho 4 Peças 100% Algodão Bege | Contém 2 toalhas de banho e 2 toalhas de rosto. Fio penteado 1...",
+      "short_description": "",
+      "current_price": "71.12",
+      "original_price": "179.90",
+      "discount_pct": "60.00",
+      "image_url": "https://m.media-amazon.com/images/I/81NH9HgbwqL._AC_UL320_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0D9KXXC1G?linkCode=sl2&tag=desconto.bot-20&linkId=2802ebe00a88255a8c657669fcff7f3e&th=1",
+      "detail_url": "/oferta?slug=decolab-jogo-de-toalha-de-banho-4-pecas-100-algodao-bege-contem-2-toalhas-de-banho-e-2-toalhas-de-rosto-fio-penteado-1-24872",
+      "price_collected_at": "2026-12-09T00:08:07.134947+00:00"
+    },
+    {
+      "id": 24873,
+      "slug": "wap-panela-de-pressao-touch-wppe6-6l-20-receitas-timer-24h-127v-24873",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "WAP Panela de Pressão Touch WPPE6 6L, 20 Receitas, Timer 24h 127V",
+      "short_description": "",
+      "current_price": "539.91",
+      "original_price": "664.05",
+      "discount_pct": "19.00",
+      "image_url": "https://m.media-amazon.com/images/I/51a-haEqOmL._AC_UL320_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0FWKMFW13?linkCode=sl2&tag=desconto.bot-20&linkId=62b9b262c9ff2881321f626de7cf42e7&th=1",
+      "detail_url": "/oferta?slug=wap-panela-de-pressao-touch-wppe6-6l-20-receitas-timer-24h-127v-24873",
+      "price_collected_at": "2026-12-09T00:08:00.833352+00:00"
+    },
+    {
+      "id": 2716,
+      "slug": "don-nicolas-vinho-tinto-argentino-malbec-750ml-2716",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Don Nicolás Vinho Tinto Argentino Malbec 750Ml",
+      "short_description": "",
+      "current_price": "35.91",
+      "original_price": "39.90",
+      "discount_pct": "10.00",
+      "image_url": "https://m.media-amazon.com/images/I/51NMu5-LzjL._AC_UL320_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0CFKCC4L3?linkCode=sl2&tag=desconto.bot-20&linkId=28038c7af42ae917dd07eb23a0b0cd81&th=1",
+      "detail_url": "/oferta?slug=don-nicolas-vinho-tinto-argentino-malbec-750ml-2716",
+      "price_collected_at": "2026-12-09T00:07:54.461924+00:00"
+    },
+    {
+      "id": 2707,
+      "slug": "toneletce-vinho-tinto-frances-750ml-2707",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Tonéletce Vinho Tinto Francês 750Ml",
+      "short_description": "",
+      "current_price": "45.03",
+      "original_price": "59.90",
+      "discount_pct": "25.00",
+      "image_url": "https://m.media-amazon.com/images/I/61jHZmDXnzL._AC_UL320_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0BL1V55VM?linkCode=sl2&tag=desconto.bot-20&linkId=2c96fea704bd15d939be2027d75a518b&th=1",
+      "detail_url": "/oferta?slug=toneletce-vinho-tinto-frances-750ml-2707",
+      "price_collected_at": "2026-12-09T00:07:49.065319+00:00"
+    },
+    {
+      "id": 7997,
+      "slug": "kit-camisa-masculina-segunda-pele-protecao-solar-uv-dry-fit-7997",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Kit Camisa Masculina Segunda Pele Proteção Solar Uv Dry Fit",
+      "short_description": "",
+      "current_price": "58.00",
+      "original_price": "150.00",
+      "discount_pct": "61.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_741071-MLB113032359912_072026-V-kit-camisa-masculina-segunda-pele-proteco-solar-uv-dry-fit.webp",
+      "affiliate_link": "https://meli.la/1UpUyJG",
+      "detail_url": "/oferta?slug=kit-camisa-masculina-segunda-pele-protecao-solar-uv-dry-fit-7997",
+      "price_collected_at": "2026-12-09T00:07:42.300533+00:00"
+    },
+    {
+      "id": 24874,
+      "slug": "doce-de-leite-itambe-pote-350g-24874",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Doce de Leite Itambé, Pote, 350g",
+      "short_description": "",
+      "current_price": "14.99",
+      "original_price": "14.99",
+      "discount_pct": "0.00",
+      "image_url": "https://m.media-amazon.com/images/I/613piisQFrL._AC_UL320_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0FBT7K4TG?linkCode=sl2&tag=desconto.bot-20&linkId=f2bf9ba4d70c81fd6e6538f73d653f5f&th=1",
+      "detail_url": "/oferta?slug=doce-de-leite-itambe-pote-350g-24874",
+      "price_collected_at": "2026-12-09T00:07:36.591942+00:00"
+    },
+    {
+      "id": 20914,
+      "slug": "armani-beauty-perfume-masculino-acqua-di-gio-parfum-100ml-20914",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Armani Beauty, Perfume Masculino, Acqua di Giò Parfum, 100ml",
+      "short_description": "",
+      "current_price": "799.00",
+      "original_price": "998.00",
+      "discount_pct": "20.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_604523-MLA113216217780_072026-O.webp",
+      "affiliate_link": "https://meli.la/222ncFU",
+      "detail_url": "/oferta?slug=armani-beauty-perfume-masculino-acqua-di-gio-parfum-100ml-20914",
+      "price_collected_at": "2026-12-09T00:07:29.616671+00:00"
+    },
+    {
+      "id": 24875,
+      "slug": "maquina-de-lavar-cinza-platinum-brastemp-14kg-com-smart-sensor-e-funcao-reduzir-tempo-bwj14a9-220v-24875",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Máquina de Lavar Cinza Platinum Brastemp 14kg com Smart Sensor e Função Reduzir Tempo - BWJ14A9 220v",
+      "short_description": "",
+      "current_price": "1691.93",
+      "original_price": "2059.99",
+      "discount_pct": "18.00",
+      "image_url": "https://m.media-amazon.com/images/I/41yCEtKOYwL._AC_UL320_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0G4WLCTDW?linkCode=sl2&tag=desconto.bot-20&linkId=ae0134dc29f9ba555c0a323d57ac3f86&th=1",
+      "detail_url": "/oferta?slug=maquina-de-lavar-cinza-platinum-brastemp-14kg-com-smart-sensor-e-funcao-reduzir-tempo-bwj14a9-220v-24875",
+      "price_collected_at": "2026-12-09T00:07:25.839931+00:00"
+    },
+    {
+      "id": 8211,
+      "slug": "kit-bermuda-lobocamiseta-lobo-dry-fitness-academia-alpha-8211",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Kit Bermuda Lobo+camiseta Lobo Dry Fitness Academia Alpha",
+      "short_description": "",
+      "current_price": "67.00",
+      "original_price": "119.00",
+      "discount_pct": "44.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_852153-MLB104911095090_012026-V-kit-bermuda-lobocamiseta-lobo-dry-fitness-academia-alpha.webp",
+      "affiliate_link": "https://meli.la/2KBTL8x",
+      "detail_url": "/oferta?slug=kit-bermuda-lobocamiseta-lobo-dry-fitness-academia-alpha-8211",
+      "price_collected_at": "2026-12-09T00:07:16.969682+00:00"
+    },
+    {
+      "id": 24876,
+      "slug": "panela-de-pressao-ceramic-life-pressure-42l-com-inducao-areia-brinox-24876",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Panela de Pressão Ceramic Life Pressure 4,2L com Indução Areia Brinox",
+      "short_description": "",
+      "current_price": "169.89",
+      "original_price": "338.59",
+      "discount_pct": "50.00",
+      "image_url": "https://m.media-amazon.com/images/I/61UKDsyvpCL._AC_UL320_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0F9ZX2DSL?linkCode=sl2&tag=desconto.bot-20&linkId=d18aff43f1bc3ec06c670babcb99372e&th=1",
+      "detail_url": "/oferta?slug=panela-de-pressao-ceramic-life-pressure-42l-com-inducao-areia-brinox-24876",
+      "price_collected_at": "2026-12-09T00:07:12.890033+00:00"
+    },
+    {
+      "id": 20085,
+      "slug": "camisas-termica-feminina-voker-protecao-uv-dry-fit-academia-20085",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Camisas Térmica Feminina Voker Proteção Uv Dry Fit Academia",
+      "short_description": "",
+      "current_price": "36.00",
+      "original_price": "49.00",
+      "discount_pct": "26.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_625165-MLB120692535685_112026-V-camisas-termica-feminina-voker-proteco-uv-dry-fit-academia.webp",
+      "affiliate_link": "https://meli.la/2oyzTYG",
+      "detail_url": "/oferta?slug=camisas-termica-feminina-voker-protecao-uv-dry-fit-academia-20085",
+      "price_collected_at": "2026-12-09T00:07:04.967332+00:00"
+    },
     {
       "id": 2613,
       "slug": "loreal-paris-elseve-liso-dos-sonhos-serum-leave-in-com-tecnologia-ativada-por-calor-para-efeito-liso-por-1-semana-antif-2613",
@@ -105,40 +649,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B0H37JQQBN?linkCode=sl2&tag=desconto.bot-20&linkId=5e3ed71c42b4ed1f4ecaf8b1a81140f3&th=1",
       "detail_url": "/oferta?slug=kit-3-formas-assadeiras-antiaderente-retangular-aco-carbono-preto-fosco-forno-gas-e-eletrico-para-lasanha-assados-bolos-torta-24868",
       "price_collected_at": "2026-12-09T00:02:41.547134+00:00"
-    },
-    {
-      "id": 24757,
-      "slug": "gillette-mach3-carbono-carga-para-aparelho-de-barbear-com-carvao-8-unidades-24757",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Gillette Mach3 Carbono Carga para Aparelho de Barbear com Carvão 8 Unidades",
-      "short_description": "",
-      "current_price": "60.76",
-      "original_price": "99.88",
-      "discount_pct": "39.00",
-      "image_url": "https://m.media-amazon.com/images/I/61hOMCUJU2L._AC_UL320_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B0D84WRDBB?linkCode=sl2&tag=desconto.bot-20&linkId=907f85bdc0be5021312a7e6add39ba08&th=1",
-      "detail_url": "/oferta?slug=gillette-mach3-carbono-carga-para-aparelho-de-barbear-com-carvao-8-unidades-24757",
-      "price_collected_at": "2026-12-09T00:02:34.747764+00:00"
-    },
-    {
-      "id": 8211,
-      "slug": "kit-bermuda-lobocamiseta-lobo-dry-fitness-academia-alpha-8211",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Kit Bermuda Lobo+camiseta Lobo Dry Fitness Academia Alpha",
-      "short_description": "",
-      "current_price": "67.00",
-      "original_price": "119.00",
-      "discount_pct": "44.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_852153-MLB104911095090_012026-V-kit-bermuda-lobocamiseta-lobo-dry-fitness-academia-alpha.webp",
-      "affiliate_link": "https://meli.la/2KBTL8x",
-      "detail_url": "/oferta?slug=kit-bermuda-lobocamiseta-lobo-dry-fitness-academia-alpha-8211",
-      "price_collected_at": "2026-12-09T00:02:28.813808+00:00"
     },
     {
       "id": 6184,
@@ -513,23 +1023,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B0FGDJTN6V?linkCode=sl2&tag=desconto.bot-20&linkId=41e4457b710aedd721e3e64ebb7041c0&th=1",
       "detail_url": "/oferta?slug=monitor-gamer-curvo-aoc-agon-quad-32-180hz-05ms-hdr10-cq32g4e-24851",
       "price_collected_at": "2026-12-08T23:53:11.283712+00:00"
-    },
-    {
-      "id": 24852,
-      "slug": "loreal-professionnel-mascara-de-tratamento-vitamino-color-protege-e-preserva-a-cor-do-cabelo-aumenta-o-brilho-e-a-vibra-24852",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "L'Oréal Professionnel Máscara de Tratamento Vitamino Color, Protege e preserva a cor do cabelo, Aumenta o Brilho e a Vibra...",
-      "short_description": "",
-      "current_price": "128.72",
-      "original_price": "214.90",
-      "discount_pct": "40.00",
-      "image_url": "https://m.media-amazon.com/images/I/51C3CBcAEOL._AC_UL320_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B09GSQQLWM?linkCode=sl2&tag=desconto.bot-20&linkId=df206eb03715496b96bbcdddb77cbba8&th=1",
-      "detail_url": "/oferta?slug=loreal-professionnel-mascara-de-tratamento-vitamino-color-protege-e-preserva-a-cor-do-cabelo-aumenta-o-brilho-e-a-vibra-24852",
-      "price_collected_at": "2026-12-08T23:53:05.010018+00:00"
     },
     {
       "id": 24853,
@@ -1295,23 +1788,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B0F8P16K2L?linkCode=sl2&tag=desconto.bot-20&linkId=0841a25a4dec23e9d80fda9e56f57bc7&th=1",
       "detail_url": "/oferta?slug=nautica-classic-men-red-edt-100ml-24829",
       "price_collected_at": "2026-12-08T23:32:44.049628+00:00"
-    },
-    {
-      "id": 20085,
-      "slug": "camisas-termica-feminina-voker-protecao-uv-dry-fit-academia-20085",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Camisas Térmica Feminina Voker Proteção Uv Dry Fit Academia",
-      "short_description": "",
-      "current_price": "36.00",
-      "original_price": "49.00",
-      "discount_pct": "26.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_625165-MLB120692535685_112026-V-camisas-termica-feminina-voker-proteco-uv-dry-fit-academia.webp",
-      "affiliate_link": "https://meli.la/2oyzTYG",
-      "detail_url": "/oferta?slug=camisas-termica-feminina-voker-protecao-uv-dry-fit-academia-20085",
-      "price_collected_at": "2026-12-08T23:32:37.160706+00:00"
     },
     {
       "id": 24830,
@@ -12993,23 +13469,6 @@
       "price_collected_at": "2026-12-08T21:02:28.617451+00:00"
     },
     {
-      "id": 24688,
-      "slug": "loreal-professionnel-shampoo-silver-neutraliza-tons-amarelos-indesejados-com-pigmentos-roxo-para-cabelos-brancos-e-gri-24688",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "L'Oreal Professionnel Shampoo Silver, Neutraliza Tons Amarelos Indesejados, Com Pigmentos Roxo, Para Cabelos Brancos e Gri...",
-      "short_description": "",
-      "current_price": "74.89",
-      "original_price": "116.90",
-      "discount_pct": "36.00",
-      "image_url": "https://m.media-amazon.com/images/I/41UcCc+6L5L._AC_UL320_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B09GSRYL69?linkCode=sl2&tag=desconto.bot-20&linkId=f5d1d37ce8813a8f77b3df4a27326f34&th=1",
-      "detail_url": "/oferta?slug=loreal-professionnel-shampoo-silver-neutraliza-tons-amarelos-indesejados-com-pigmentos-roxo-para-cabelos-brancos-e-gri-24688",
-      "price_collected_at": "2026-12-08T21:02:24.646808+00:00"
-    },
-    {
       "id": 8596,
       "slug": "omo-lavagem-perfeita-sabao-liquido-5l-8596",
       "marketplace": {
@@ -13025,23 +13484,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B07DYHDXX8?linkCode=sl2&tag=desconto.bot-20&linkId=ac5d4f7f977bc287fa8ab62fca1f0c21&th=1",
       "detail_url": "/oferta?slug=omo-lavagem-perfeita-sabao-liquido-5l-8596",
       "price_collected_at": "2026-12-08T21:02:13.588124+00:00"
-    },
-    {
-      "id": 11036,
-      "slug": "jogo-de-panelas-7-ceramic-life-smart-plus-areia-brinox-areia-11036",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Jogo de Panelas Brinox Ceramic Life Smart Plus com Indução, 7 Peças Antiaderente e Cabo Soft-Touch",
-      "short_description": "",
-      "current_price": "465.00",
-      "original_price": "999.00",
-      "discount_pct": "53.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_928703-MLA111907915483_052026-O.webp",
-      "affiliate_link": "https://meli.la/2TwQipx",
-      "detail_url": "/oferta?slug=jogo-de-panelas-7-ceramic-life-smart-plus-areia-brinox-areia-11036",
-      "price_collected_at": "2026-12-08T21:01:00.037122+00:00"
     },
     {
       "id": 24689,

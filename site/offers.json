@@ -1,9 +1,43 @@
 {
   "version": "2.0",
-  "generated_at": "2026-12-09T22:28:23.663709+00:00",
+  "generated_at": "2026-12-09T22:33:12.216466+00:00",
   "site_base_url": "https://descontos-bot.vercel.app",
   "disclosure": "Como Associado da Amazon, ganho por compras qualificadas.",
   "offers": [
+    {
+      "id": 4873,
+      "slug": "whisky-chivas-regal-12-anos-blended-escoces-750-ml-4873",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Whisky Chivas Regal 12 anos Blended Escocês - 750 ml",
+      "short_description": "",
+      "current_price": "84.90",
+      "original_price": "149.90",
+      "discount_pct": "43.00",
+      "image_url": "https://m.media-amazon.com/images/I/51vXUyibQAL._AC_UL320_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B001HUBXJO?linkCode=sl2&tag=desconto.bot-20&linkId=6983f2e9bb025971e58638ad4debaa95&th=1",
+      "detail_url": "/oferta?slug=whisky-chivas-regal-12-anos-blended-escoces-750-ml-4873",
+      "price_collected_at": "2026-12-09T22:32:26.391727+00:00"
+    },
+    {
+      "id": 25352,
+      "slug": "fralda-infantil-personal-baby-protect-e-sec-m-mega-9x40pads-leve-40-pague-38-unidades-25352",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Fralda Infantil Personal Baby Protect e Sec M Mega 9x40pads Leve 40 pague 38 Unidades",
+      "short_description": "",
+      "current_price": "26.89",
+      "original_price": "36.96",
+      "discount_pct": "27.00",
+      "image_url": "https://m.media-amazon.com/images/I/51JyxZtHjGL._AC_UL320_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0BDT2JD8T?linkCode=sl2&tag=desconto.bot-20&linkId=a7fc6fb90fe42b7f575669340719a179&th=1",
+      "detail_url": "/oferta?slug=fralda-infantil-personal-baby-protect-e-sec-m-mega-9x40pads-leve-40-pague-38-unidades-25352",
+      "price_collected_at": "2026-12-09T22:32:16.224123+00:00"
+    },
     {
       "id": 9003,
       "slug": "isdin-protetor-solar-facial-fusion-water-5-stars-sem-cor-fps-60-30ml-9003",

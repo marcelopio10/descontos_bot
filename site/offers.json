@@ -1,9 +1,587 @@
 {
   "version": "2.0",
-  "generated_at": "2026-12-10T16:38:17.670443+00:00",
+  "generated_at": "2026-12-10T17:19:41.941513+00:00",
   "site_base_url": "https://descontos-bot.vercel.app",
   "disclosure": "Como Associado da Amazon, ganho por compras qualificadas.",
   "offers": [
+    {
+      "id": 25548,
+      "slug": "kit-morte-subita-shampoo-e-mascara-edicao-comemorativa-lola-from-rio-limpeza-e-maciez-em-dupla-subita-shampoo-25548",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Kit Morte Súbita - Shampoo e Máscara - Edição comemorativa - Lola From Rio | Limpeza e maciez em dupla – Súbita Shampoo",
+      "short_description": "",
+      "current_price": "49.45",
+      "original_price": "89.90",
+      "discount_pct": "45.00",
+      "image_url": "https://m.media-amazon.com/images/I/8148kkYPYUL._AC_UL320_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0GZWH9D3W?linkCode=sl2&tag=desconto.bot-20&linkId=404e95078ce4e4f8f8d543d583aaf497&th=1",
+      "detail_url": "/oferta?slug=kit-morte-subita-shampoo-e-mascara-edicao-comemorativa-lola-from-rio-limpeza-e-maciez-em-dupla-subita-shampoo-25548",
+      "price_collected_at": "2026-12-10T17:18:55.460693+00:00"
+    },
+    {
+      "id": 25567,
+      "slug": "sallve-hidratante-facial-40g-beta-glucan-phytoesqualano-25567",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Sallve Hidratante Facial 40G - Beta-Glucan Phytoesqualano",
+      "short_description": "",
+      "current_price": "47.07",
+      "original_price": "59.90",
+      "discount_pct": "21.00",
+      "image_url": "https://m.media-amazon.com/images/I/41W0EJDOwJL._AC_UL320_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0BLSTVJVD?linkCode=sl2&tag=desconto.bot-20&linkId=1fa19d0d88dfdaa075cf047117592dd9&th=1",
+      "detail_url": "/oferta?slug=sallve-hidratante-facial-40g-beta-glucan-phytoesqualano-25567",
+      "price_collected_at": "2026-12-10T17:18:43.243224+00:00"
+    },
+    {
+      "id": 25665,
+      "slug": "kerastase-creme-leave-in-nutritive-nectar-thermique-50ml-protecao-termica-reducao-de-frizz-suavidade-e-brilho-instant-25665",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Kérastase Creme Leave In Nutritive Nectar Thermique, 50ml | Proteção Térmica, Redução de Frizz, Suavidade e Brilho Instant...",
+      "short_description": "",
+      "current_price": "99.00",
+      "original_price": "129.00",
+      "discount_pct": "23.00",
+      "image_url": "https://m.media-amazon.com/images/I/61HYe-CkRrL._AC_UL320_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0CD9F8FM7?linkCode=sl2&tag=desconto.bot-20&linkId=1eefbe772ce304faa53b6e711a784f06&th=1",
+      "detail_url": "/oferta?slug=kerastase-creme-leave-in-nutritive-nectar-thermique-50ml-protecao-termica-reducao-de-frizz-suavidade-e-brilho-instant-25665",
+      "price_collected_at": "2026-12-10T17:17:12.010216+00:00"
+    },
+    {
+      "id": 16929,
+      "slug": "perfume-mawwal-symphony-saz-original-masculino-edp-100ml-16929",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Mawwal Symphony SAZ Original Masculino EDP 100ml",
+      "short_description": "",
+      "current_price": "211.00",
+      "original_price": "489.00",
+      "discount_pct": "56.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_828786-MLA97520351336_112025-O.webp",
+      "affiliate_link": "https://meli.la/2uiZAky",
+      "detail_url": "/oferta?slug=perfume-mawwal-symphony-saz-original-masculino-edp-100ml-16929",
+      "price_collected_at": "2026-12-10T17:13:27.342250+00:00"
+    },
+    {
+      "id": 11894,
+      "slug": "conjunto-feminino-fitness-compact-top-e-short-arm-11894",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Conjunto Academia Feminino Compact Top E Short - Arm",
+      "short_description": "",
+      "current_price": "66.00",
+      "original_price": "149.00",
+      "discount_pct": "55.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_699252-MLB104697307394_012026-V-conjunto-academia-feminino-compact-top-e-short-arm.webp",
+      "affiliate_link": "https://meli.la/2GbuxZj",
+      "detail_url": "/oferta?slug=conjunto-feminino-fitness-compact-top-e-short-arm-11894",
+      "price_collected_at": "2026-12-10T17:13:05.675503+00:00"
+    },
+    {
+      "id": 25661,
+      "slug": "body-splash-cheiro-de-princesa-spoiler-by-viih-tube-200ml-floral-frutal-25661",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Body Splash Cheiro De Princesa Spoiler by Viih Tube 200ml Floral Frutal",
+      "short_description": "",
+      "current_price": "60.00",
+      "original_price": "98.00",
+      "discount_pct": "38.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_796604-MLA118146074572_102026-O.webp",
+      "affiliate_link": "https://meli.la/1EZg83N",
+      "detail_url": "/oferta?slug=body-splash-cheiro-de-princesa-spoiler-by-viih-tube-200ml-floral-frutal-25661",
+      "price_collected_at": "2026-12-10T17:13:01.494076+00:00"
+    },
+    {
+      "id": 25380,
+      "slug": "camiseta-new-era-new-york-yankees-branco-25380",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Camiseta New Era New York Yankees Branco",
+      "short_description": "",
+      "current_price": "77.00",
+      "original_price": "129.00",
+      "discount_pct": "40.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_866431-MLB118982406237_102026-V-camiseta-new-era-new-york-yankees-branco.webp",
+      "affiliate_link": "https://meli.la/1yTFSM5",
+      "detail_url": "/oferta?slug=camiseta-new-era-new-york-yankees-branco-25380",
+      "price_collected_at": "2026-12-10T17:12:57.245589+00:00"
+    },
+    {
+      "id": 20494,
+      "slug": "anuncio-patrocinado-jbl-fone-de-ouvido-bluetooth-tune-flex-2-sem-fio-com-cancelamento-de-ruido-resistente-a-agua-e-20494",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "JBL Tune Flex 2 Fone de Ouvido TWS Bluetooth sem Fio Preto | Até 48h de Bateria, JBL Pure Bass, ANC Adaptativo, Smart Ambi...",
+      "short_description": "",
+      "current_price": "359.00",
+      "original_price": "599.00",
+      "discount_pct": "40.00",
+      "image_url": "https://m.media-amazon.com/images/I/51wS-euBmGL._AC_UL320_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0DK3TBCRD?linkCode=sl2&tag=desconto.bot-20&linkId=76908075b29cf6529c95f3bb633d6352&th=1",
+      "detail_url": "/oferta?slug=anuncio-patrocinado-jbl-fone-de-ouvido-bluetooth-tune-flex-2-sem-fio-com-cancelamento-de-ruido-resistente-a-agua-e-20494",
+      "price_collected_at": "2026-12-10T17:12:47.957464+00:00"
+    },
+    {
+      "id": 21169,
+      "slug": "maquina-cortar-cabelo-kemei-km-032-lamina-titanio-acabamento-oxae-21169",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Maquina Cortar Cabelo Kemei Km-032 Lâmina Titânio Acabamento Oxae",
+      "short_description": "",
+      "current_price": "39.00",
+      "original_price": "41.00",
+      "discount_pct": "5.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_903895-MLA91824528856_092025-O.webp",
+      "affiliate_link": "https://meli.la/1ezMLBA",
+      "detail_url": "/oferta?slug=maquina-cortar-cabelo-kemei-km-032-lamina-titanio-acabamento-oxae-21169",
+      "price_collected_at": "2026-12-10T17:12:39.832391+00:00"
+    },
+    {
+      "id": 25662,
+      "slug": "anuncio-patrocinado-i2go-caixa-de-som-bluetooth-3-angle-sound-12w-rms-resistente-a-agua-preto-25662",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Anúncio patrocinado – I2GO, Caixa De Som Bluetooth 3 Angle Sound. 12W RMS, Resistente à Água, Preto",
+      "short_description": "",
+      "current_price": "89.90",
+      "original_price": "199.90",
+      "discount_pct": "55.00",
+      "image_url": "https://m.media-amazon.com/images/I/71lvkyEvmxL._AC_UL320_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0CKJZLPT9?linkCode=sl2&tag=desconto.bot-20&linkId=a8f476699a6643bdde25a619c7eca8eb&th=1",
+      "detail_url": "/oferta?slug=anuncio-patrocinado-i2go-caixa-de-som-bluetooth-3-angle-sound-12w-rms-resistente-a-agua-preto-25662",
+      "price_collected_at": "2026-12-10T17:12:35.740867+00:00"
+    },
+    {
+      "id": 242,
+      "slug": "creatina-monohidratada-500g-soldiers-nutrition-100-pura-importada-alta-performance-musculo-treino-sem-sabor-242",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Creatina Monohidratada 500g 100% Pura - Soldiers Nutrition",
+      "short_description": "",
+      "current_price": "44.00",
+      "original_price": "79.00",
+      "discount_pct": "43.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_736679-MLA121751753241_112026-O.webp",
+      "affiliate_link": "https://meli.la/2M5CwVS",
+      "detail_url": "/oferta?slug=creatina-monohidratada-500g-soldiers-nutrition-100-pura-importada-alta-performance-musculo-treino-sem-sabor-242",
+      "price_collected_at": "2026-12-10T17:12:28.600965+00:00"
+    },
+    {
+      "id": 25663,
+      "slug": "lg-ultragear-monitor-gamer-24-ips-144hz-nativo-1ms-mbr-full-hd-1920x1080-hdr10-nvidia-g-sync-amd-freesync-srgb-25663",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "LG UltraGear Monitor Gamer 24\" IPS 144Hz nativo, 1ms (MBR), Full HD (1920x1080), HDR10, NVIDIA G-SYNC, AMD FreeSync sRGB, ...",
+      "short_description": "",
+      "current_price": "599.00",
+      "original_price": "749.00",
+      "discount_pct": "20.00",
+      "image_url": "https://m.media-amazon.com/images/I/61AxhIuY8dL._AC_UL320_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0HB6GK6CK?linkCode=sl2&tag=desconto.bot-20&linkId=f449ae8a7e5d79ef59c321ca975a239c&th=1",
+      "detail_url": "/oferta?slug=lg-ultragear-monitor-gamer-24-ips-144hz-nativo-1ms-mbr-full-hd-1920x1080-hdr10-nvidia-g-sync-amd-freesync-srgb-25663",
+      "price_collected_at": "2026-12-10T17:12:24.742921+00:00"
+    },
+    {
+      "id": 25664,
+      "slug": "limpa-maquina-de-lavar-roupas-em-tabletes-pastilhas-tabclean-kit-c12-unds-de-15g-180g-12-ciclos-de-limpeza-e-higienizac-25664",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Limpa Maquina de Lavar Roupas em Tabletes Pastilhas TabClean kit c/12 unds de 15g (180g) 12 Ciclos de Limpeza e Higienizaç...",
+      "short_description": "",
+      "current_price": "31.63",
+      "original_price": "39.42",
+      "discount_pct": "20.00",
+      "image_url": "https://m.media-amazon.com/images/I/61GZLIn2G2L._AC_UL320_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0CB9GRW7G?linkCode=sl2&tag=desconto.bot-20&linkId=4a5b82528a83c2ddeb3a4a97523fbffe&th=1",
+      "detail_url": "/oferta?slug=limpa-maquina-de-lavar-roupas-em-tabletes-pastilhas-tabclean-kit-c12-unds-de-15g-180g-12-ciclos-de-limpeza-e-higienizac-25664",
+      "price_collected_at": "2026-12-10T17:12:12.782241+00:00"
+    },
+    {
+      "id": 24508,
+      "slug": "perfume-lattafa-fakhar-platin-eau-de-parfum-unissex-100ml-24508",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Lattafa Fakhar Platin Eau de Parfum Unissex 100ML",
+      "short_description": "",
+      "current_price": "162.00",
+      "original_price": "199.00",
+      "discount_pct": "18.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_740989-MLA99016133590_112025-O.webp",
+      "affiliate_link": "https://meli.la/2uP6ok8",
+      "detail_url": "/oferta?slug=perfume-lattafa-fakhar-platin-eau-de-parfum-unissex-100ml-24508",
+      "price_collected_at": "2026-12-10T17:07:31.185891+00:00"
+    },
+    {
+      "id": 57,
+      "slug": "avene-cleanance-gel-intense-400g-pele-oleosa-ou-com-tendencia-a-acne-dianoite-57",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Gel de Limpeza Facial Avène Cleanance Intense Pele Oleosa 400g",
+      "short_description": "",
+      "current_price": "87.00",
+      "original_price": "122.00",
+      "discount_pct": "28.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_757019-MLA118519555269_092026-O.webp",
+      "affiliate_link": "https://meli.la/1u5zSUr",
+      "detail_url": "/oferta?slug=avene-cleanance-gel-intense-400g-pele-oleosa-ou-com-tendencia-a-acne-dianoite-57",
+      "price_collected_at": "2026-12-10T17:07:26.492764+00:00"
+    },
+    {
+      "id": 5587,
+      "slug": "max-titanium-creatina-300-gr-monohidratada-5587",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Max Titanium Creatina Monohidratada Pote 300g | 100% Pura",
+      "short_description": "",
+      "current_price": "35.99",
+      "original_price": "48.99",
+      "discount_pct": "27.00",
+      "image_url": "https://m.media-amazon.com/images/I/51gt4U5kD-L._AC_UL320_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B07DVJC66X?linkCode=sl2&tag=desconto.bot-20&linkId=62eb3d06fb65c5748b366d2aaba6fe67&th=1",
+      "detail_url": "/oferta?slug=max-titanium-creatina-300-gr-monohidratada-5587",
+      "price_collected_at": "2026-12-10T17:07:12.381183+00:00"
+    },
+    {
+      "id": 21510,
+      "slug": "eau-de-parfum-jean-paul-gaultier-divine-feminino-30-ml-21510",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Eau de Parfum Jean Paul Gaultier Divine Feminino 30 mL",
+      "short_description": "",
+      "current_price": "340.00",
+      "original_price": "549.00",
+      "discount_pct": "38.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_698840-MLA99902359374_122025-O.webp",
+      "affiliate_link": "https://meli.la/2HxtQ2o",
+      "detail_url": "/oferta?slug=eau-de-parfum-jean-paul-gaultier-divine-feminino-30-ml-21510",
+      "price_collected_at": "2026-12-10T17:02:23.751344+00:00"
+    },
+    {
+      "id": 25660,
+      "slug": "hello-hello-by-nah-cardoso-ciclo-kit-com-deo-colonia-100ml-hidratante-e-body-splash-25660",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Hello Hello by Nah Cardoso Ciclo Kit com Deo Colônia 100ml, Hidratante e Body Splash",
+      "short_description": "",
+      "current_price": "168.00",
+      "original_price": "237.00",
+      "discount_pct": "29.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_796109-MLA117333600652_102026-O.webp",
+      "affiliate_link": "https://meli.la/2CsS445",
+      "detail_url": "/oferta?slug=hello-hello-by-nah-cardoso-ciclo-kit-com-deo-colonia-100ml-hidratante-e-body-splash-25660",
+      "price_collected_at": "2026-12-10T17:02:18.076475+00:00"
+    },
+    {
+      "id": 8866,
+      "slug": "egeo-spicy-vibe-colonia-90ml-8866",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Egeo spicy vibe colônia 90ml",
+      "short_description": "",
+      "current_price": "132.00",
+      "original_price": "132.00",
+      "discount_pct": "0.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_783722-MLA84850945885_052025-O.webp",
+      "affiliate_link": "https://meli.la/2fXrQU7",
+      "detail_url": "/oferta?slug=egeo-spicy-vibe-colonia-90ml-8866",
+      "price_collected_at": "2026-12-10T16:57:26.080543+00:00"
+    },
+    {
+      "id": 25658,
+      "slug": "creme-bepantol-baby-para-assadura-hipoalergenica-120g-25658",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Creme Bepantol Baby para assadura, Hipoalergênica, 120g",
+      "short_description": "",
+      "current_price": "41.39",
+      "original_price": "64.79",
+      "discount_pct": "36.00",
+      "image_url": "https://m.media-amazon.com/images/I/61hQ05oap1L._AC_UL320_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B07MLKGDDH?linkCode=sl2&tag=desconto.bot-20&linkId=c2ed659f19d718ca0ea87469524f6ac4&th=1",
+      "detail_url": "/oferta?slug=creme-bepantol-baby-para-assadura-hipoalergenica-120g-25658",
+      "price_collected_at": "2026-12-10T16:57:21.065096+00:00"
+    },
+    {
+      "id": 25659,
+      "slug": "kit-de-frascos-de-viagem-17-itens-silicone-e-plastico-com-necessaire-transparente-60ml-e-90ml-multicor-25659",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Kit de Frascos de Viagem, 17 Itens, Silicone e Plástico, com Necessaire Transparente, 60ml e 90ml (Multicor)",
+      "short_description": "",
+      "current_price": "32.49",
+      "original_price": "39.99",
+      "discount_pct": "19.00",
+      "image_url": "https://m.media-amazon.com/images/I/61hxcWlN0-L._AC_UL320_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0F4XNFBCY?linkCode=sl2&tag=desconto.bot-20&linkId=a5929694fddd34fbb03af096dddb8e70&th=1",
+      "detail_url": "/oferta?slug=kit-de-frascos-de-viagem-17-itens-silicone-e-plastico-com-necessaire-transparente-60ml-e-90ml-multicor-25659",
+      "price_collected_at": "2026-12-10T16:57:10.410905+00:00"
+    },
+    {
+      "id": 25655,
+      "slug": "air-fryer-bella-cuccina-12l-2-grelhas-1700w-bcfr05-25655",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Air Fryer Bella Cuccina 12L 2 Grelhas 1700W BCFR05",
+      "short_description": "",
+      "current_price": "289.00",
+      "original_price": "459.00",
+      "discount_pct": "37.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_678708-MLA114453159315_072026-O.webp",
+      "affiliate_link": "https://meli.la/2DrVo1k",
+      "detail_url": "/oferta?slug=air-fryer-bella-cuccina-12l-2-grelhas-1700w-bcfr05-25655",
+      "price_collected_at": "2026-12-10T16:53:07.786057+00:00"
+    },
+    {
+      "id": 16221,
+      "slug": "perfume-jean-paul-gaultier-scandal-intense-eau-de-parfum-intense-30-ml-feminino-16221",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Eau de Parfum Jean Paul Gaultier Scandal Intense 30 mL Feminino",
+      "short_description": "",
+      "current_price": "351.00",
+      "original_price": "549.00",
+      "discount_pct": "36.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_997146-MLA84471390134_052025-O.webp",
+      "affiliate_link": "https://meli.la/2rEcEdX",
+      "detail_url": "/oferta?slug=perfume-jean-paul-gaultier-scandal-intense-eau-de-parfum-intense-30-ml-feminino-16221",
+      "price_collected_at": "2026-12-10T16:53:02.481437+00:00"
+    },
+    {
+      "id": 25656,
+      "slug": "kit-2-nichos-prateleiras-suporte-porta-shampoo-box-banheiro-sem-furar-parede-preto-25656",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Kit 2 Nichos Prateleiras Suporte Porta Shampoo Box Banheiro Sem Furar Parede (Preto)",
+      "short_description": "",
+      "current_price": "27.79",
+      "original_price": "38.95",
+      "discount_pct": "29.00",
+      "image_url": "https://m.media-amazon.com/images/I/61QTleqBDTL._AC_UL320_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0CP2WT5BS?linkCode=sl2&tag=desconto.bot-20&linkId=3fd39be2bc19087b592547ba70851d4a&th=1",
+      "detail_url": "/oferta?slug=kit-2-nichos-prateleiras-suporte-porta-shampoo-box-banheiro-sem-furar-parede-preto-25656",
+      "price_collected_at": "2026-12-10T16:52:58.073311+00:00"
+    },
+    {
+      "id": 25657,
+      "slug": "mini-processador-mallory-new-oggi-150w-350ml-corte-trituracao-e-moagem-pes-antiderrapantes-sistema-de-seguranca-127v-25657",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Mini Processador Mallory New Oggi – 150W, 350ml, Corte, Trituração e Moagem, Pés Antiderrapantes, Sistema de Segurança - 127V",
+      "short_description": "",
+      "current_price": "55.70",
+      "original_price": "71.94",
+      "discount_pct": "23.00",
+      "image_url": "https://m.media-amazon.com/images/I/715eunM6AdL._AC_UL320_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B09SJ196LQ?linkCode=sl2&tag=desconto.bot-20&linkId=a462f1e55a250ec8c46eb87decb8d989&th=1",
+      "detail_url": "/oferta?slug=mini-processador-mallory-new-oggi-150w-350ml-corte-trituracao-e-moagem-pes-antiderrapantes-sistema-de-seguranca-127v-25657",
+      "price_collected_at": "2026-12-10T16:52:42.995920+00:00"
+    },
+    {
+      "id": 2666,
+      "slug": "aperitivo-bitter-campari-748ml-2666",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Aperitivo Bitter Campari 748ml",
+      "short_description": "",
+      "current_price": "48.90",
+      "original_price": "59.90",
+      "discount_pct": "18.00",
+      "image_url": "https://m.media-amazon.com/images/I/71a8-9BtUVL._AC_UL320_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0CPFJMNZB?linkCode=sl2&tag=desconto.bot-20&linkId=a1af103158e772e67fe50491a983a412&th=1",
+      "detail_url": "/oferta?slug=aperitivo-bitter-campari-748ml-2666",
+      "price_collected_at": "2026-12-10T16:52:31.825075+00:00"
+    },
+    {
+      "id": 20415,
+      "slug": "good-girl-bowtastic-edp-80-ml-20415",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Good Girl Bowtastic Edp 80 Ml",
+      "short_description": "",
+      "current_price": "562.00",
+      "original_price": "929.00",
+      "discount_pct": "39.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_653988-MLA97265130504_112025-O.webp",
+      "affiliate_link": "https://meli.la/25aZesW",
+      "detail_url": "/oferta?slug=good-girl-bowtastic-edp-80-ml-20415",
+      "price_collected_at": "2026-12-10T16:52:25.874811+00:00"
+    },
+    {
+      "id": 20405,
+      "slug": "oral-b-pasta-de-dente-3d-white-brilliant-fresh-3-unidades-de-70-g-20405",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Oral-B Pasta de Dente 3D White Brilliant Fresh, 3 Unidades de 70 g | Sorriso branco em trio",
+      "short_description": "",
+      "current_price": "13.87",
+      "original_price": "24.41",
+      "discount_pct": "43.00",
+      "image_url": "https://m.media-amazon.com/images/I/711PTsV+M1L._AC_UL320_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B07GMDZX9M?linkCode=sl2&tag=desconto.bot-20&linkId=fe6bcab067d065fd70224869698299a8&th=1",
+      "detail_url": "/oferta?slug=oral-b-pasta-de-dente-3d-white-brilliant-fresh-3-unidades-de-70-g-20405",
+      "price_collected_at": "2026-12-10T16:52:22.519292+00:00"
+    },
+    {
+      "id": 24629,
+      "slug": "secret-desodorante-antitranspirante-em-gel-lavanda-45-g-24629",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Secret Desodorante Antitranspirante em Gel Lavanda 45 g",
+      "short_description": "",
+      "current_price": "18.03",
+      "original_price": "27.29",
+      "discount_pct": "34.00",
+      "image_url": "https://m.media-amazon.com/images/I/61TzXneKIgL._AC_UL320_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B07CN97914?linkCode=sl2&tag=desconto.bot-20&linkId=44d7c48200b026624c4712d765b94ce8&th=1",
+      "detail_url": "/oferta?slug=secret-desodorante-antitranspirante-em-gel-lavanda-45-g-24629",
+      "price_collected_at": "2026-12-10T16:52:11.052584+00:00"
+    },
+    {
+      "id": 25653,
+      "slug": "carrinho-de-bebe-cosco-kids-toffy-preto-absoluto-25653",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Carrinho de Bebê Cosco Kids, Toffy, Preto Absoluto",
+      "short_description": "",
+      "current_price": "350.00",
+      "original_price": "599.00",
+      "discount_pct": "41.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_963506-MLA99547392476_122025-O.webp",
+      "affiliate_link": "https://meli.la/2rnjQXA",
+      "detail_url": "/oferta?slug=carrinho-de-bebe-cosco-kids-toffy-preto-absoluto-25653",
+      "price_collected_at": "2026-12-10T16:47:24.584099+00:00"
+    },
+    {
+      "id": 25654,
+      "slug": "baba-eletronica-monitor-24-sem-fio-zoom-baby-on-maxi-baby-25654",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Babá Eletrônica Monitor 2.4 Sem Fio Zoom Baby On Maxi Baby",
+      "short_description": "",
+      "current_price": "202.00",
+      "original_price": "447.00",
+      "discount_pct": "54.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_900181-MLA100655071871_122025-O.webp",
+      "affiliate_link": "https://meli.la/2wDT8hS",
+      "detail_url": "/oferta?slug=baba-eletronica-monitor-24-sem-fio-zoom-baby-on-maxi-baby-25654",
+      "price_collected_at": "2026-12-10T16:47:20.849750+00:00"
+    },
+    {
+      "id": 21459,
+      "slug": "perfume-jean-paul-gaultier-scandal-eau-de-parfum-30-ml-feminino-21459",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Jean Paul Gaultier Scandal Eau de Parfum 30 ml Feminino",
+      "short_description": "",
+      "current_price": "313.00",
+      "original_price": "518.00",
+      "discount_pct": "39.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_750894-MLA99264544148_112025-O.webp",
+      "affiliate_link": "https://meli.la/2NhHrih",
+      "detail_url": "/oferta?slug=perfume-jean-paul-gaultier-scandal-eau-de-parfum-30-ml-feminino-21459",
+      "price_collected_at": "2026-12-10T16:47:09.113600+00:00"
+    },
+    {
+      "id": 25649,
+      "slug": "calca-esportiva-fitness-masculina-slim-fit-com-elastano-st-25649",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Calça Esportiva Fitness Masculina Slim Fit Com Elastano St",
+      "short_description": "",
+      "current_price": "33.00",
+      "original_price": "78.00",
+      "discount_pct": "56.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_932078-MLB84393151529_052025-V-calca-esportiva-fitness-masculina-slim-fit-com-elastano-st.webp",
+      "affiliate_link": "https://meli.la/1rQfmEJ",
+      "detail_url": "/oferta?slug=calca-esportiva-fitness-masculina-slim-fit-com-elastano-st-25649",
+      "price_collected_at": "2026-12-10T16:47:04.893542+00:00"
+    },
+    {
+      "id": 25303,
+      "slug": "natura-essencial-exclusivo-masculino-deo-parfum-25303",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Natura Essencial Exclusivo Masculino Deo Parfum",
+      "short_description": "",
+      "current_price": "161.00",
+      "original_price": "224.00",
+      "discount_pct": "28.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_867369-MLA92931158332_092025-O.webp",
+      "affiliate_link": "https://meli.la/1vRBkyh",
+      "detail_url": "/oferta?slug=natura-essencial-exclusivo-masculino-deo-parfum-25303",
+      "price_collected_at": "2026-12-10T16:42:21.390987+00:00"
+    },
     {
       "id": 16624,
       "slug": "kaiak-sonar-deo-colonia-natura-feminino-100-ml-16624",
@@ -22,40 +600,6 @@
       "price_collected_at": "2026-12-10T16:37:26.037283+00:00"
     },
     {
-      "id": 21459,
-      "slug": "perfume-jean-paul-gaultier-scandal-eau-de-parfum-30-ml-feminino-21459",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Perfume Jean Paul Gaultier Scandal Eau de Parfum 30 ml Feminino",
-      "short_description": "",
-      "current_price": "313.00",
-      "original_price": "518.00",
-      "discount_pct": "39.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_750894-MLA99264544148_112025-O.webp",
-      "affiliate_link": "https://meli.la/2NhHrih",
-      "detail_url": "/oferta?slug=perfume-jean-paul-gaultier-scandal-eau-de-parfum-30-ml-feminino-21459",
-      "price_collected_at": "2026-12-10T16:37:21.106241+00:00"
-    },
-    {
-      "id": 25649,
-      "slug": "calca-esportiva-fitness-masculina-slim-fit-com-elastano-st-25649",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Calça Esportiva Fitness Masculina Slim Fit Com Elastano St",
-      "short_description": "",
-      "current_price": "33.00",
-      "original_price": "78.00",
-      "discount_pct": "56.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_932078-MLB84393151529_052025-V-calca-esportiva-fitness-masculina-slim-fit-com-elastano-st.webp",
-      "affiliate_link": "https://meli.la/1rQfmEJ",
-      "detail_url": "/oferta?slug=calca-esportiva-fitness-masculina-slim-fit-com-elastano-st-25649",
-      "price_collected_at": "2026-12-10T16:37:16.624481+00:00"
-    },
-    {
       "id": 25651,
       "slug": "whisky-escoces-blended-grain-royal-salute-21-anos-700ml-25651",
       "marketplace": {
@@ -71,23 +615,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B0CYTCQZQC?linkCode=sl2&tag=desconto.bot-20&linkId=386afc5f7af2ac73dc70407b32fd51f9&th=1",
       "detail_url": "/oferta?slug=whisky-escoces-blended-grain-royal-salute-21-anos-700ml-25651",
       "price_collected_at": "2026-12-10T16:37:12.439082+00:00"
-    },
-    {
-      "id": 20415,
-      "slug": "good-girl-bowtastic-edp-80-ml-20415",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Good Girl Bowtastic Edp 80 Ml",
-      "short_description": "",
-      "current_price": "562.00",
-      "original_price": "929.00",
-      "discount_pct": "39.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_653988-MLA97265130504_112025-O.webp",
-      "affiliate_link": "https://meli.la/25aZesW",
-      "detail_url": "/oferta?slug=good-girl-bowtastic-edp-80-ml-20415",
-      "price_collected_at": "2026-12-10T16:32:27.517381+00:00"
     },
     {
       "id": 25132,
@@ -10188,23 +10715,6 @@
       "price_collected_at": "2026-12-10T15:17:42.342209+00:00"
     },
     {
-      "id": 21169,
-      "slug": "maquina-cortar-cabelo-kemei-km-032-lamina-titanio-acabamento-oxae-21169",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Maquina Cortar Cabelo Kemei Km-032 Lâmina Titânio Acabamento Oxae",
-      "short_description": "",
-      "current_price": "34.00",
-      "original_price": "41.00",
-      "discount_pct": "17.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_903895-MLA91824528856_092025-O.webp",
-      "affiliate_link": "https://meli.la/1ezMLBA",
-      "detail_url": "/oferta?slug=maquina-cortar-cabelo-kemei-km-032-lamina-titanio-acabamento-oxae-21169",
-      "price_collected_at": "2026-12-10T15:17:36.800738+00:00"
-    },
-    {
       "id": 18142,
       "slug": "philips-oneblade-qp142510-com-pente-aparador-5-em-1-18142",
       "marketplace": {
@@ -12058,23 +12568,6 @@
       "price_collected_at": "2026-12-10T13:32:14.682333+00:00"
     },
     {
-      "id": 25567,
-      "slug": "sallve-hidratante-facial-40g-beta-glucan-phytoesqualano-25567",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Sallve Hidratante Facial 40G - Beta-Glucan Phytoesqualano",
-      "short_description": "",
-      "current_price": "47.07",
-      "original_price": "59.90",
-      "discount_pct": "21.00",
-      "image_url": "https://m.media-amazon.com/images/I/41W0EJDOwJL._AC_UL320_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B0BLSTVJVD?linkCode=sl2&tag=desconto.bot-20&linkId=1fa19d0d88dfdaa075cf047117592dd9&th=1",
-      "detail_url": "/oferta?slug=sallve-hidratante-facial-40g-beta-glucan-phytoesqualano-25567",
-      "price_collected_at": "2026-12-10T13:32:10.599229+00:00"
-    },
-    {
       "id": 5479,
       "slug": "camiseta-masculina-basica-slim-algodao-varias-cores-ogochi-5479",
       "marketplace": {
@@ -12974,23 +13467,6 @@
       "affiliate_link": "https://meli.la/1Mo3vJz",
       "detail_url": "/oferta?slug=elixir-de-blush-feminino-carolina-herrera-good-girl-edp-30-ml-20946",
       "price_collected_at": "2026-12-10T13:27:25.621046+00:00"
-    },
-    {
-      "id": 25548,
-      "slug": "kit-morte-subita-shampoo-e-mascara-edicao-comemorativa-lola-from-rio-limpeza-e-maciez-em-dupla-subita-shampoo-25548",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Kit Morte Súbita - Shampoo e Máscara - Edição comemorativa - Lola From Rio | Limpeza e maciez em dupla – Súbita Shampoo",
-      "short_description": "",
-      "current_price": "49.45",
-      "original_price": "89.90",
-      "discount_pct": "45.00",
-      "image_url": "https://m.media-amazon.com/images/I/8148kkYPYUL._AC_UL320_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B0GZWH9D3W?linkCode=sl2&tag=desconto.bot-20&linkId=404e95078ce4e4f8f8d543d583aaf497&th=1",
-      "detail_url": "/oferta?slug=kit-morte-subita-shampoo-e-mascara-edicao-comemorativa-lola-from-rio-limpeza-e-maciez-em-dupla-subita-shampoo-25548",
-      "price_collected_at": "2026-12-10T13:27:21.653435+00:00"
     },
     {
       "id": 25262,
@@ -15439,23 +15915,6 @@
       "affiliate_link": "https://meli.la/14V4S7R",
       "detail_url": "/oferta?slug=alicate-cuticula-mundial-777-profissional-aco-inox-24381",
       "price_collected_at": "2026-12-10T11:07:06.282592+00:00"
-    },
-    {
-      "id": 57,
-      "slug": "avene-cleanance-gel-intense-400g-pele-oleosa-ou-com-tendencia-a-acne-dianoite-57",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Gel de Limpeza Facial Avène Cleanance Intense Pele Oleosa 400g",
-      "short_description": "",
-      "current_price": "70.00",
-      "original_price": "122.00",
-      "discount_pct": "42.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_757019-MLA118519555269_092026-AB.webp",
-      "affiliate_link": "https://meli.la/1u5zSUr",
-      "detail_url": "/oferta?slug=avene-cleanance-gel-intense-400g-pele-oleosa-ou-com-tendencia-a-acne-dianoite-57",
-      "price_collected_at": "2026-12-10T11:07:06.201772+00:00"
     },
     {
       "id": 16811,
@@ -20388,23 +20847,6 @@
       "price_collected_at": "2026-12-09T23:52:16.937894+00:00"
     },
     {
-      "id": 25380,
-      "slug": "camiseta-new-era-new-york-yankees-branco-25380",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Camiseta New Era New York Yankees Branco",
-      "short_description": "",
-      "current_price": "77.00",
-      "original_price": "129.00",
-      "discount_pct": "40.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_866431-MLB118982406237_102026-V-camiseta-new-era-new-york-yankees-branco.webp",
-      "affiliate_link": "https://meli.la/1yTFSM5",
-      "detail_url": "/oferta?slug=camiseta-new-era-new-york-yankees-branco-25380",
-      "price_collected_at": "2026-12-09T23:52:05.159547+00:00"
-    },
-    {
       "id": 25214,
       "slug": "camiseta-polo-colcci-casual-basica-masculino-25214",
       "marketplace": {
@@ -20471,23 +20913,6 @@
       "affiliate_link": "https://meli.la/2kuwDCP",
       "detail_url": "/oferta?slug=perfume-arabe-lattafa-fakhar-gold-extrait-eau-de-parfum-100ml-25377",
       "price_collected_at": "2026-12-09T23:47:06.006412+00:00"
-    },
-    {
-      "id": 24508,
-      "slug": "perfume-lattafa-fakhar-platin-eau-de-parfum-unissex-100ml-24508",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Perfume Lattafa Fakhar Platin Eau de Parfum Unissex 100ML",
-      "short_description": "",
-      "current_price": "162.00",
-      "original_price": "199.00",
-      "discount_pct": "18.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_740989-MLA99016133590_112025-O.webp",
-      "affiliate_link": "https://meli.la/2uP6ok8",
-      "detail_url": "/oferta?slug=perfume-lattafa-fakhar-platin-eau-de-parfum-unissex-100ml-24508",
-      "price_collected_at": "2026-12-09T23:42:21.100593+00:00"
     },
     {
       "id": 4031,
@@ -20998,23 +21423,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B08R93TVRG?linkCode=sl2&tag=desconto.bot-20&linkId=47baadbb4310a4f6a69b0da213b75954&th=1",
       "detail_url": "/oferta?slug=philco-fritadeira-air-fryer-forno-oven-12l-pretoinox-1800w-127v-pfr2200p-17986",
       "price_collected_at": "2026-12-09T22:42:14.633396+00:00"
-    },
-    {
-      "id": 8866,
-      "slug": "egeo-spicy-vibe-colonia-90ml-8866",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Egeo spicy vibe colônia 90ml",
-      "short_description": "",
-      "current_price": "133.00",
-      "original_price": "133.00",
-      "discount_pct": "0.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_783722-MLA84850945885_052025-O.webp",
-      "affiliate_link": "https://meli.la/2KzVJTM",
-      "detail_url": "/oferta?slug=egeo-spicy-vibe-colonia-90ml-8866",
-      "price_collected_at": "2026-12-09T22:37:32.907326+00:00"
     },
     {
       "id": 25355,
@@ -21559,23 +21967,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B0CN7B2LNK?linkCode=sl2&tag=desconto.bot-20&linkId=9aec21e250e429617bd0396c767cdb59&th=1",
       "detail_url": "/oferta?slug=anuncio-patrocinado-geladeira-lg-gn-b392px-2-portas-395-litros-preta-inox-frost-free-top-freezer-inverter-127-volts-11315",
       "price_collected_at": "2026-12-09T21:47:59.769525+00:00"
-    },
-    {
-      "id": 5587,
-      "slug": "max-titanium-creatina-300-gr-monohidratada-5587",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Max Titanium Creatina Monohidratada Pote 300g | 100% Pura",
-      "short_description": "",
-      "current_price": "35.99",
-      "original_price": "48.99",
-      "discount_pct": "27.00",
-      "image_url": "https://m.media-amazon.com/images/I/51gt4U5kD-L._AC_UL320_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B07DVJC66X?linkCode=sl2&tag=desconto.bot-20&linkId=62eb3d06fb65c5748b366d2aaba6fe67&th=1",
-      "detail_url": "/oferta?slug=max-titanium-creatina-300-gr-monohidratada-5587",
-      "price_collected_at": "2026-12-09T21:47:48.211645+00:00"
     },
     {
       "id": 12,
@@ -22666,23 +23057,6 @@
       "price_collected_at": "2026-12-09T21:27:14.428225+00:00"
     },
     {
-      "id": 25303,
-      "slug": "natura-essencial-exclusivo-masculino-deo-parfum-25303",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Natura Essencial Exclusivo Masculino Deo Parfum",
-      "short_description": "",
-      "current_price": "161.00",
-      "original_price": "224.00",
-      "discount_pct": "28.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_867369-MLA92931158332_092025-O.webp",
-      "affiliate_link": "https://meli.la/1vRBkyh",
-      "detail_url": "/oferta?slug=natura-essencial-exclusivo-masculino-deo-parfum-25303",
-      "price_collected_at": "2026-12-09T21:26:37.580231+00:00"
-    },
-    {
       "id": 8724,
       "slug": "kit-2-refletor-super-led-400w-ip67-holofote-bivolt-prova-dagua-branco-frio-6500k-preto-8724",
       "marketplace": {
@@ -23123,23 +23497,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B0964WBFFG?linkCode=sl2&tag=desconto.bot-20&linkId=4c588248e073ae94570cb376b4100145&th=1",
       "detail_url": "/oferta?slug=ninho-leite-po-integral-pacote-750g-25283",
       "price_collected_at": "2026-12-09T20:48:11.704691+00:00"
-    },
-    {
-      "id": 11894,
-      "slug": "conjunto-feminino-fitness-compact-top-e-short-arm-11894",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Conjunto Academia Feminino Compact Top E Short - Arm",
-      "short_description": "",
-      "current_price": "70.00",
-      "original_price": "149.00",
-      "discount_pct": "53.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_699252-MLB104697307394_012026-V-conjunto-academia-feminino-compact-top-e-short-arm.webp",
-      "affiliate_link": "https://meli.la/2GbuxZj",
-      "detail_url": "/oferta?slug=conjunto-feminino-fitness-compact-top-e-short-arm-11894",
-      "price_collected_at": "2026-12-09T20:48:05.994153+00:00"
     },
     {
       "id": 25284,
@@ -26236,23 +26593,6 @@
       "price_collected_at": "2026-12-09T17:17:47.262596+00:00"
     },
     {
-      "id": 20251,
-      "slug": "mondial-lap-04-gy-lavadora-de-alta-pressao-1400w-jato-ajustavel-20251",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Mondial LAP-04 GY Lavadora de Alta Pressão 1400W + Jato Ajustável",
-      "short_description": "",
-      "current_price": "284.00",
-      "original_price": "479.00",
-      "discount_pct": "40.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_868061-MLA118695196900_102026-O.webp",
-      "affiliate_link": "https://meli.la/17BsChw",
-      "detail_url": "/oferta?slug=mondial-lap-04-gy-lavadora-de-alta-pressao-1400w-jato-ajustavel-20251",
-      "price_collected_at": "2026-12-09T17:17:42.092259+00:00"
-    },
-    {
       "id": 25185,
       "slug": "bone-five-panel-esportivo-fresh-anth-co-respiravel-unissex-preto-unico-25185",
       "marketplace": {
@@ -26353,6 +26693,23 @@
       "affiliate_link": "https://meli.la/1UM3ghX",
       "detail_url": "/oferta?slug=parafusadeira-furadeira-de-impacto-a-bateria-21v-38-bivolt-1400-rpm-com-acessorios-e-maleta-tb-21pzw-the-black-tools-amarelo-127220v-60-hz-4319",
       "price_collected_at": "2026-12-09T17:12:37.172072+00:00"
+    },
+    {
+      "id": 20251,
+      "slug": "mondial-lap-04-gy-lavadora-de-alta-pressao-1400w-jato-ajustavel-20251",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Mondial LAP-04 GY Lavadora de Alta Pressão 1400W + Jato Ajustável",
+      "short_description": "",
+      "current_price": "284.00",
+      "original_price": "479.00",
+      "discount_pct": "40.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_868061-MLA118695196900_102026-O.webp",
+      "affiliate_link": "https://meli.la/17BsChw",
+      "detail_url": "/oferta?slug=mondial-lap-04-gy-lavadora-de-alta-pressao-1400w-jato-ajustavel-20251",
+      "price_collected_at": "2026-12-09T17:12:32.681667+00:00"
     },
     {
       "id": 22445,

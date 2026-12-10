@@ -1,9 +1,60 @@
 {
   "version": "2.0",
-  "generated_at": "2026-12-10T22:53:41.879436+00:00",
+  "generated_at": "2026-12-10T22:59:24.143566+00:00",
   "site_base_url": "https://descontos-bot.vercel.app",
   "disclosure": "Como Associado da Amazon, ganho por compras qualificadas.",
   "offers": [
+    {
+      "id": 17424,
+      "slug": "shampoo-kerastase-nutritive-bain-satin-riche-cabelos-secos-250ml-17424",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Shampoo Kérastase Nutritive Bain Satin Riche Cabelos Secos 250ml",
+      "short_description": "",
+      "current_price": "170.00",
+      "original_price": "239.00",
+      "discount_pct": "29.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_884329-MLA99831897485_112025-O.webp",
+      "affiliate_link": "https://meli.la/2cb1pqG",
+      "detail_url": "/oferta?slug=shampoo-kerastase-nutritive-bain-satin-riche-cabelos-secos-250ml-17424",
+      "price_collected_at": "2026-12-10T22:57:26.848863+00:00"
+    },
+    {
+      "id": 25811,
+      "slug": "pipoqueira-eletrica-toy-story-sem-oleo-plastico-branco-220v-mallory-25811",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Pipoqueira Elétrica Toy Story, sem Óleo, Plástico, Branco, 220V - Mallory",
+      "short_description": "",
+      "current_price": "122.68",
+      "original_price": "259.90",
+      "discount_pct": "53.00",
+      "image_url": "https://m.media-amazon.com/images/I/51Ji71nu-rL._AC_UL320_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0G4XD6GQP?linkCode=sl2&tag=desconto.bot-20&linkId=cfc265a13f981df76dd52c443038f2e4&th=1",
+      "detail_url": "/oferta?slug=pipoqueira-eletrica-toy-story-sem-oleo-plastico-branco-220v-mallory-25811",
+      "price_collected_at": "2026-12-10T22:57:22.866676+00:00"
+    },
+    {
+      "id": 25812,
+      "slug": "fila-recovery-tenis-feminino-25812",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "FILA, Recovery, Tênis, Feminino",
+      "short_description": "",
+      "current_price": "299.90",
+      "original_price": "299.90",
+      "discount_pct": "0.00",
+      "image_url": "https://m.media-amazon.com/images/I/51L7S4VXwVL._AC_UL320_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0CFCW2JM5?linkCode=sl2&tag=desconto.bot-20&linkId=30ea200d6eb9485f691a2a58e3e6a14f&th=1",
+      "detail_url": "/oferta?slug=fila-recovery-tenis-feminino-25812",
+      "price_collected_at": "2026-12-10T22:57:11.132285+00:00"
+    },
     {
       "id": 3186,
       "slug": "concha-y-toro-reservado-cabernet-sauvignon-750ml-3186",

@@ -9,6 +9,7 @@ from urllib.parse import unquote, urlsplit, urlunsplit
 
 from apps.marketplaces.models import Marketplace
 from apps.marketplaces.services.search_provenance import build_sanitized_raw_payload
+from apps.offers.services.images import full_size_image_url
 
 
 ASIN_RE = re.compile(r'/(?:dp|gp/product|exec/obidos/ASIN)/([A-Z0-9]{10})')
@@ -117,7 +118,7 @@ def normalize_offer(marketplace: Marketplace, payload: dict[str, Any]) -> Normal
         affiliate_url=_clean_url(payload.get('link_afiliado') or payload.get('affiliate_url') or ''),
         asin=asin,
         price_collected_at=None,
-        image_url=_clean_url(payload.get('imagem') or payload.get('image_url') or ''),
+        image_url=full_size_image_url(_clean_url(payload.get('imagem') or payload.get('image_url') or '')),
         raw_payload=build_sanitized_raw_payload(payload),
         review_rating=_to_optional_rating(
             payload.get('review_rating') or payload.get('rating') or payload.get('nota'),

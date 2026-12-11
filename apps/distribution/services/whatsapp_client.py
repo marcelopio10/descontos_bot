@@ -7,6 +7,8 @@ from urllib.request import Request, urlopen
 from django.conf import settings
 from django.utils.dateparse import parse_datetime
 
+from apps.offers.services.images import full_size_image_url
+
 
 DEFAULT_TIMEOUT_SECONDS = 15
 DEFAULT_WA_SERVICE_URL = 'http://127.0.0.1:8787'
@@ -57,7 +59,7 @@ class WhatsAppClient:
             'message': message,
         }
         if image_url:
-            data['image_url'] = image_url
+            data['image_url'] = full_size_image_url(image_url)
 
         payload = self._request(
             'POST',

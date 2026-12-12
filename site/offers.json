@@ -1,9 +1,128 @@
 {
   "version": "2.0",
-  "generated_at": "2026-12-12T19:13:33.577419+00:00",
+  "generated_at": "2026-12-12T19:18:20.661135+00:00",
   "site_base_url": "https://descontos-bot.vercel.app",
   "disclosure": "Como Associado da Amazon, ganho por compras qualificadas.",
   "offers": [
+    {
+      "id": 17619,
+      "slug": "lava-roupas-em-po-omo-puro-cuidado-2kg-caixa-17619",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Lava-Roupas em Pó Omo Puro Cuidado, 2kg | Caixa",
+      "short_description": "",
+      "current_price": "23.65",
+      "original_price": "35.53",
+      "discount_pct": "33.00",
+      "image_url": "https://m.media-amazon.com/images/I/6180p4CqYiL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0HD2DR2YP?linkCode=sl2&tag=desconto.bot-20&linkId=ba4f213af6228957e4cf6bc784faaf05&th=1",
+      "detail_url": "/oferta?slug=lava-roupas-em-po-omo-puro-cuidado-2kg-caixa-17619",
+      "price_collected_at": "2026-12-12T19:17:52.174719+00:00"
+    },
+    {
+      "id": 2679,
+      "slug": "smirnoff-vodka-998ml-2679",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Smirnoff Vodka Nº 21 998ml | Vodka premium triplamente destilada, com sabor suave e versátil.",
+      "short_description": "",
+      "current_price": "29.90",
+      "original_price": "43.90",
+      "discount_pct": "32.00",
+      "image_url": "https://m.media-amazon.com/images/I/510NtwaPsBL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B07R1GV92N?linkCode=sl2&tag=desconto.bot-20&linkId=a86ff7873eea4ccca560769116d8c579&th=1",
+      "detail_url": "/oferta?slug=smirnoff-vodka-998ml-2679",
+      "price_collected_at": "2026-12-12T19:17:40.554773+00:00"
+    },
+    {
+      "id": 14442,
+      "slug": "kit-2-casaco-masculino-jaqueta-corta-vento-com-ziper-treino-14442",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Kit 2 Casaco Masculino Jaqueta Corta Vento Com Ziper Treino",
+      "short_description": "",
+      "current_price": "54.00",
+      "original_price": "130.00",
+      "discount_pct": "57.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_683603-MLB114765486655_072026-V-kit-2-casaco-masculino-jaqueta-corta-vento-com-ziper-treino.webp",
+      "affiliate_link": "https://meli.la/1kRjnhb",
+      "detail_url": "/oferta?slug=kit-2-casaco-masculino-jaqueta-corta-vento-com-ziper-treino-14442",
+      "price_collected_at": "2026-12-12T19:17:34.172073+00:00"
+    },
+    {
+      "id": 25367,
+      "slug": "raid-repelente-eletrico-liquido-45-noites-aparelho-e-refil-de-329ml-25367",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Raid Repelente Elétrico Líquido 45 Noites, Aparelho e Refil de 32,9ml",
+      "short_description": "",
+      "current_price": "12.83",
+      "original_price": "18.31",
+      "discount_pct": "30.00",
+      "image_url": "https://m.media-amazon.com/images/I/61OTEX8iG+L._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B07DPWXP63?linkCode=sl2&tag=desconto.bot-20&linkId=d33bc07205af38b6e3a50c1c345d561a&th=1",
+      "detail_url": "/oferta?slug=raid-repelente-eletrico-liquido-45-noites-aparelho-e-refil-de-329ml-25367",
+      "price_collected_at": "2026-12-12T19:17:29.131725+00:00"
+    },
+    {
+      "id": 13885,
+      "slug": "tenis-de-corrida-new-balance-fuelcell-rebel-v5-masculino-13885",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Tênis De Corrida New Balance Fuelcell Rebel V5 Masculino",
+      "short_description": "",
+      "current_price": "594.00",
+      "original_price": "1099.00",
+      "discount_pct": "45.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_812475-MLB115351479530_082026-V-tnis-de-corrida-new-balance-fuelcell-rebel-v5-masculino.webp",
+      "affiliate_link": "https://meli.la/1paGNkY",
+      "detail_url": "/oferta?slug=tenis-de-corrida-new-balance-fuelcell-rebel-v5-masculino-13885",
+      "price_collected_at": "2026-12-12T19:17:21.129812+00:00"
+    },
+    {
+      "id": 9767,
+      "slug": "xapadinha-mascara-disciplinante-100g-lola-cosmetics-9767",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Anúncio patrocinado – Xapadinha Máscara Capilar Disciplinante 100g, Lola Cosmetics | Tratamento intensivo, versão discipli...",
+      "short_description": "",
+      "current_price": "14.56",
+      "original_price": "34.90",
+      "discount_pct": "58.00",
+      "image_url": "https://m.media-amazon.com/images/I/61JBE-YR-9L._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0CGBZDNHQ?linkCode=sl2&tag=desconto.bot-20&linkId=7b1336c106b4f9780367fa8da36012d8&th=1",
+      "detail_url": "/oferta?slug=xapadinha-mascara-disciplinante-100g-lola-cosmetics-9767",
+      "price_collected_at": "2026-12-12T19:17:16.975311+00:00"
+    },
+    {
+      "id": 25691,
+      "slug": "stanley-copo-de-cerveja-isolado-copo-empilhavel-stay-chill-de-473-ml-para-bebidas-quentes-ou-frias-25691",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Stanley - Copo de cerveja isolado, copo empilhável Stay Chill de 473 ml, para bebidas quentes ou frias",
+      "short_description": "",
+      "current_price": "80.47",
+      "original_price": "165.00",
+      "discount_pct": "51.00",
+      "image_url": "https://m.media-amazon.com/images/I/418Jl3VqBPL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B079Y8XFNN?linkCode=sl2&tag=desconto.bot-20&linkId=306d495ac697c66bf8704e0c828efca0&th=1",
+      "detail_url": "/oferta?slug=stanley-copo-de-cerveja-isolado-copo-empilhavel-stay-chill-de-473-ml-para-bebidas-quentes-ou-frias-25691",
+      "price_collected_at": "2026-12-12T19:17:08.481208+00:00"
+    },
     {
       "id": 26420,
       "slug": "cafe-torrado-e-moido-cafe-tradicional-cafe-italle-1kg-kit-com-2-cafe-tradicional-26420",
@@ -547,23 +666,6 @@
       "affiliate_link": "https://meli.la/1eUgLAZ",
       "detail_url": "/oferta?slug=whey-protein-concentrado-1kg-cookies-cream-dark-lab-7958",
       "price_collected_at": "2026-12-12T18:42:32.876592+00:00"
-    },
-    {
-      "id": 25691,
-      "slug": "stanley-copo-de-cerveja-isolado-copo-empilhavel-stay-chill-de-473-ml-para-bebidas-quentes-ou-frias-25691",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Stanley - Copo de cerveja isolado, copo empilhável Stay Chill de 473 ml, para bebidas quentes ou frias",
-      "short_description": "",
-      "current_price": "80.47",
-      "original_price": "165.00",
-      "discount_pct": "51.00",
-      "image_url": "https://m.media-amazon.com/images/I/418Jl3VqBPL._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B079Y8XFNN?linkCode=sl2&tag=desconto.bot-20&linkId=306d495ac697c66bf8704e0c828efca0&th=1",
-      "detail_url": "/oferta?slug=stanley-copo-de-cerveja-isolado-copo-empilhavel-stay-chill-de-473-ml-para-bebidas-quentes-ou-frias-25691",
-      "price_collected_at": "2026-12-12T18:42:27.438707+00:00"
     },
     {
       "id": 8871,
@@ -1125,23 +1227,6 @@
       "affiliate_link": "https://meli.la/2vhJT9W",
       "detail_url": "/oferta?slug=tenis-casual-kappa-zenit-masculino-unissex-conforto-154",
       "price_collected_at": "2026-12-12T18:02:18.742379+00:00"
-    },
-    {
-      "id": 13885,
-      "slug": "tenis-de-corrida-new-balance-fuelcell-rebel-v5-masculino-13885",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Tênis De Corrida New Balance Fuelcell Rebel V5 Masculino",
-      "short_description": "",
-      "current_price": "594.00",
-      "original_price": "1099.00",
-      "discount_pct": "45.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_812475-MLB115351479530_082026-V-tnis-de-corrida-new-balance-fuelcell-rebel-v5-masculino.webp",
-      "affiliate_link": "https://meli.la/1paGNkY",
-      "detail_url": "/oferta?slug=tenis-de-corrida-new-balance-fuelcell-rebel-v5-masculino-13885",
-      "price_collected_at": "2026-12-12T17:58:25.091436+00:00"
     },
     {
       "id": 26405,
@@ -4015,23 +4100,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B07LFC56QY?linkCode=sl2&tag=desconto.bot-20&linkId=88290042d91b3a24e7fc44b185baf781&th=1",
       "detail_url": "/oferta?slug=oleo-de-coco-extra-vigem-sache-softhair-15ml-soft-hair-nutricao-da-pele-15-ml-26038",
       "price_collected_at": "2026-12-12T17:16:28.587036+00:00"
-    },
-    {
-      "id": 9767,
-      "slug": "xapadinha-mascara-disciplinante-100g-lola-cosmetics-9767",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Xapadinha Máscara Capilar Disciplinante 100g, Lola Cosmetics | Tratamento intensivo, versão disciplinante",
-      "short_description": "",
-      "current_price": "14.56",
-      "original_price": "34.90",
-      "discount_pct": "58.00",
-      "image_url": "https://m.media-amazon.com/images/I/61JBE-YR-9L._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B0CGBZDNHQ?linkCode=sl2&tag=desconto.bot-20&linkId=7b1336c106b4f9780367fa8da36012d8&th=1",
-      "detail_url": "/oferta?slug=xapadinha-mascara-disciplinante-100g-lola-cosmetics-9767",
-      "price_collected_at": "2026-12-12T17:16:28.582883+00:00"
     },
     {
       "id": 2601,
@@ -24927,23 +24995,6 @@
       "price_collected_at": "2026-12-11T20:57:20.793084+00:00"
     },
     {
-      "id": 2679,
-      "slug": "smirnoff-vodka-998ml-2679",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Smirnoff Vodka Nº 21 998ml | Vodka premium triplamente destilada, com sabor suave e versátil.",
-      "short_description": "",
-      "current_price": "29.90",
-      "original_price": "43.90",
-      "discount_pct": "32.00",
-      "image_url": "https://m.media-amazon.com/images/I/510NtwaPsBL._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B07R1GV92N?linkCode=sl2&tag=desconto.bot-20&linkId=a86ff7873eea4ccca560769116d8c579&th=1",
-      "detail_url": "/oferta?slug=smirnoff-vodka-998ml-2679",
-      "price_collected_at": "2026-12-11T20:57:14.782967+00:00"
-    },
-    {
       "id": 22446,
       "slug": "principia-kit-praia-trio-lh-02-protetor-solar-22446",
       "marketplace": {
@@ -26064,23 +26115,6 @@
       "affiliate_link": "https://meli.la/1crzgJ2",
       "detail_url": "/oferta?slug=notebook-asus-vivobook-go-e1504ga-intel-core-i3-n305-4gb-ram-256gb-ssd-linux-keepos-tela-156-fhd-silver-nj447-26053",
       "price_collected_at": "2026-12-11T19:57:44.024719+00:00"
-    },
-    {
-      "id": 14442,
-      "slug": "kit-2-casaco-masculino-jaqueta-corta-vento-com-ziper-treino-14442",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Kit 2 Casaco Masculino Jaqueta Corta Vento Com Ziper Treino",
-      "short_description": "",
-      "current_price": "54.00",
-      "original_price": "130.00",
-      "discount_pct": "57.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_684481-MLB113498466750_072026-V-kit-2-casaco-masculino-jaqueta-corta-vento-com-ziper-treino.webp",
-      "affiliate_link": "https://meli.la/1kRjnhb",
-      "detail_url": "/oferta?slug=kit-2-casaco-masculino-jaqueta-corta-vento-com-ziper-treino-14442",
-      "price_collected_at": "2026-12-11T19:57:40.175835+00:00"
     },
     {
       "id": 1148,

@@ -1,9 +1,43 @@
 {
   "version": "2.0",
-  "generated_at": "2026-12-12T21:23:11.793154+00:00",
+  "generated_at": "2026-12-12T21:28:05.207028+00:00",
   "site_base_url": "https://descontos-bot.vercel.app",
   "disclosure": "Como Associado da Amazon, ganho por compras qualificadas.",
   "offers": [
+    {
+      "id": 1700,
+      "slug": "supercoffee-lingua-de-gato-economic-size-380g-caffeine-army-chocolate-ao-leite-1700",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "SuperCoffee Língua de Gato - Economic Size (380g) - Caffeine Army",
+      "short_description": "",
+      "current_price": "184.00",
+      "original_price": "226.00",
+      "discount_pct": "18.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_748138-MLA121670658217_112026-O.webp",
+      "affiliate_link": "https://meli.la/1NdcYw6",
+      "detail_url": "/oferta?slug=supercoffee-lingua-de-gato-economic-size-380g-caffeine-army-chocolate-ao-leite-1700",
+      "price_collected_at": "2026-12-12T21:27:23.586913+00:00"
+    },
+    {
+      "id": 26475,
+      "slug": "lava-loucas-8-servicos-brastemp-branca-blf08bb-110v-26475",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Lava Louças 8 Serviços Brastemp Branca - BLF08BB 110V",
+      "short_description": "",
+      "current_price": "1348.04",
+      "original_price": "2154.90",
+      "discount_pct": "37.00",
+      "image_url": "https://m.media-amazon.com/images/I/31Jz3sKWx3L._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0BVRZL3ZJ?linkCode=sl2&tag=desconto.bot-20&linkId=f66de1a36b87c9e94960a4f9eec0a837&th=1",
+      "detail_url": "/oferta?slug=lava-loucas-8-servicos-brastemp-branca-blf08bb-110v-26475",
+      "price_collected_at": "2026-12-12T21:27:10.953570+00:00"
+    },
     {
       "id": 24591,
       "slug": "versace-dylan-blue-pour-homme-edt-perfume-masculino-100ml-24591",

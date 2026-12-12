@@ -1,9 +1,400 @@
 {
   "version": "2.0",
-  "generated_at": "2026-12-12T20:59:04.659358+00:00",
+  "generated_at": "2026-12-12T21:23:11.793154+00:00",
   "site_base_url": "https://descontos-bot.vercel.app",
   "disclosure": "Como Associado da Amazon, ganho por compras qualificadas.",
   "offers": [
+    {
+      "id": 24591,
+      "slug": "versace-dylan-blue-pour-homme-edt-perfume-masculino-100ml-24591",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Versace Dylan Blue Pour Homme Edt - Perfume Masculino 100ml",
+      "short_description": "",
+      "current_price": "437.00",
+      "original_price": "699.00",
+      "discount_pct": "37.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_871623-MLM31239470742_062019-O.webp",
+      "affiliate_link": "https://meli.la/2N5kvR7",
+      "detail_url": "/oferta?slug=versace-dylan-blue-pour-homme-edt-perfume-masculino-100ml-24591",
+      "price_collected_at": "2026-12-12T21:22:31.681057+00:00"
+    },
+    {
+      "id": 26473,
+      "slug": "creme-preventivo-de-assaduras-para-bebes-hipoglos-40g-fragrancia-suave-26473",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Creme Preventivo de Assaduras para Bebês Hipoglós, 40g | Fragrância Suave",
+      "short_description": "",
+      "current_price": "17.98",
+      "original_price": "32.79",
+      "discount_pct": "45.00",
+      "image_url": "https://m.media-amazon.com/images/I/51QMN1Euz1L._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0CHZ9XXPX?linkCode=sl2&tag=desconto.bot-20&linkId=7bdaad2f6ab57cac4aba0ceef8ea006f&th=1",
+      "detail_url": "/oferta?slug=creme-preventivo-de-assaduras-para-bebes-hipoglos-40g-fragrancia-suave-26473",
+      "price_collected_at": "2026-12-12T21:22:23.841049+00:00"
+    },
+    {
+      "id": 10478,
+      "slug": "anuncio-patrocinado-eucerin-3d-serum-facial-anti-idade-firmador-30ml-elasticity-pele-madura-hyaluron-filler-acido-hi-10478",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "EUCERIN 3D Sérum Facial Anti-idade Firmador 30ml, Elasticity, Pele Madura, Hyaluron-Filler, Ácido Hialurônico, Antirrugas",
+      "short_description": "",
+      "current_price": "160.46",
+      "original_price": "289.90",
+      "discount_pct": "45.00",
+      "image_url": "https://m.media-amazon.com/images/I/61dOyPB9PJL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B08HDNW8D6?linkCode=sl2&tag=desconto.bot-20&linkId=bd28b51667242582d5c1f99b3d07d984&th=1",
+      "detail_url": "/oferta?slug=anuncio-patrocinado-eucerin-3d-serum-facial-anti-idade-firmador-30ml-elasticity-pele-madura-hyaluron-filler-acido-hi-10478",
+      "price_collected_at": "2026-12-12T21:22:10.502843+00:00"
+    },
+    {
+      "id": 25537,
+      "slug": "ar-condicionado-split-24000-btus-eos-frio-easm24000fi-25537",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Ar-condicionado Split 24000 Btus Eos Frio Easm24000fi",
+      "short_description": "",
+      "current_price": "2848.00",
+      "original_price": "3881.00",
+      "discount_pct": "26.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_962142-MLA99874078267_112025-O.webp",
+      "affiliate_link": "https://meli.la/2ycfDYJ",
+      "detail_url": "/oferta?slug=ar-condicionado-split-24000-btus-eos-frio-easm24000fi-25537",
+      "price_collected_at": "2026-12-12T21:22:04.267601+00:00"
+    },
+    {
+      "id": 5080,
+      "slug": "perfume-masculino-natura-essencial-unico-deo-parfum-90ml-5080",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Masculino Natura Essencial Único Deo Parfum 90ml",
+      "short_description": "",
+      "current_price": "199.00",
+      "original_price": "199.00",
+      "discount_pct": "0.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_997812-MLA92288090836_092025-O.webp",
+      "affiliate_link": "https://meli.la/1L3xKHx",
+      "detail_url": "/oferta?slug=perfume-masculino-natura-essencial-unico-deo-parfum-90ml-5080",
+      "price_collected_at": "2026-12-12T21:17:43.415807+00:00"
+    },
+    {
+      "id": 25389,
+      "slug": "notebook-asus-vivobook-go-15-br1376ws-celeron-dual-core-8gb-ram-128gb-e-mmc-windows-11-home-156-led-hd-25389",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Notebook ASUS Vivobook Go 15 BR1376WS Celeron Dual Core 8GB RAM 128GB e-MMC Windows 11 Home 15,6\" LED HD",
+      "short_description": "",
+      "current_price": "1949.00",
+      "original_price": "2699.00",
+      "discount_pct": "27.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_875883-MLA117367696290_102026-O.webp",
+      "affiliate_link": "https://meli.la/1KvxNbr",
+      "detail_url": "/oferta?slug=notebook-asus-vivobook-go-15-br1376ws-celeron-dual-core-8gb-ram-128gb-e-mmc-windows-11-home-156-led-hd-25389",
+      "price_collected_at": "2026-12-12T21:17:38.966381+00:00"
+    },
+    {
+      "id": 26471,
+      "slug": "smart-tv-tcl-65-polegadas-qled-4k-p7l-wifi-bluetooth-google-tv-hdr10-120-hz-vrr-aipq-65p7l-26471",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Smart Tv Tcl 65 Polegadas Qled 4k P7l Wifi Bluetooth Google Tv Hdr10+ 120 Hz Vrr Aipq 65p7l",
+      "short_description": "",
+      "current_price": "3143.00",
+      "original_price": "3493.00",
+      "discount_pct": "10.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_987326-MLA114586175410_082026-O.webp",
+      "affiliate_link": "https://meli.la/2C2gkjj",
+      "detail_url": "/oferta?slug=smart-tv-tcl-65-polegadas-qled-4k-p7l-wifi-bluetooth-google-tv-hdr10-120-hz-vrr-aipq-65p7l-26471",
+      "price_collected_at": "2026-12-12T21:17:34.556233+00:00"
+    },
+    {
+      "id": 9882,
+      "slug": "kit-wella-cronograma-capilar-fios-perfeitos-3-produtos-9882",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Kit Wella Cronograma Capilar Fios Perfeitos 3 Produtos",
+      "short_description": "",
+      "current_price": "299.00",
+      "original_price": "399.00",
+      "discount_pct": "25.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_973339-MLA99930206889_112025-O.webp",
+      "affiliate_link": "https://meli.la/321sX9B",
+      "detail_url": "/oferta?slug=kit-wella-cronograma-capilar-fios-perfeitos-3-produtos-9882",
+      "price_collected_at": "2026-12-12T21:17:29.192652+00:00"
+    },
+    {
+      "id": 26472,
+      "slug": "hugo-boss-edt-hugo-man-revamp-200ml-26472",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Hugo Boss Edt Hugo Man Revamp 200Ml",
+      "short_description": "",
+      "current_price": "380.00",
+      "original_price": "400.00",
+      "discount_pct": "5.00",
+      "image_url": "https://m.media-amazon.com/images/I/71MYCrJI3iL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B08J91CNNF?linkCode=sl2&tag=desconto.bot-20&linkId=a2996f133cf063ed285f2415fa9591aa&th=1",
+      "detail_url": "/oferta?slug=hugo-boss-edt-hugo-man-revamp-200ml-26472",
+      "price_collected_at": "2026-12-12T21:17:23.901025+00:00"
+    },
+    {
+      "id": 14169,
+      "slug": "bermuda-shorts-legging-compressao-anti-assadura-esporte-14169",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Bermuda Shorts Legging Compressão Anti Assadura Esporte",
+      "short_description": "",
+      "current_price": "81.00",
+      "original_price": "124.00",
+      "discount_pct": "34.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_667639-MLB84465953550_052025-V-bermuda-shorts-legging-compresso-anti-assadura-esporte.webp",
+      "affiliate_link": "https://meli.la/1vwwpXk",
+      "detail_url": "/oferta?slug=bermuda-shorts-legging-compressao-anti-assadura-esporte-14169",
+      "price_collected_at": "2026-12-12T21:17:15.655850+00:00"
+    },
+    {
+      "id": 25623,
+      "slug": "atlhetica-nutrition-go-energy-gel-10-saches-sabor-morango-25623",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Atlhetica Nutrition Go Energy Gel (10 Sachês) - Sabor Morango",
+      "short_description": "",
+      "current_price": "19.89",
+      "original_price": "25.00",
+      "discount_pct": "20.00",
+      "image_url": "https://m.media-amazon.com/images/I/81UycbtHrfL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B07G7JVFQF?linkCode=sl2&tag=desconto.bot-20&linkId=14ba26ddd6b9f56088941cfbff1a477c&th=1",
+      "detail_url": "/oferta?slug=atlhetica-nutrition-go-energy-gel-10-saches-sabor-morango-25623",
+      "price_collected_at": "2026-12-12T21:17:11.547957+00:00"
+    },
+    {
+      "id": 22617,
+      "slug": "camiseta-calvin-klein-flame-front-logo-azul-marinho-22617",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Camiseta Calvin Klein Flame Front Logo Azul Marinho",
+      "short_description": "",
+      "current_price": "126.00",
+      "original_price": "240.00",
+      "discount_pct": "47.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_950122-MLB84518690602_052025-V-camiseta-calvin-klein-flame-front-logo-azul-marinho.webp",
+      "affiliate_link": "https://meli.la/2pk4mQ8",
+      "detail_url": "/oferta?slug=camiseta-calvin-klein-flame-front-logo-azul-marinho-22617",
+      "price_collected_at": "2026-12-12T21:17:04.233561+00:00"
+    },
+    {
+      "id": 23802,
+      "slug": "perfume-kuf-rose-diamond-edition-feminino-100ml-importado-23802",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Kuf Rose Diamond Edition Feminino 100ml Importado",
+      "short_description": "",
+      "current_price": "126.00",
+      "original_price": "349.00",
+      "discount_pct": "63.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_749849-MLA116718866519_082026-O.webp",
+      "affiliate_link": "https://meli.la/15qCke9",
+      "detail_url": "/oferta?slug=perfume-kuf-rose-diamond-edition-feminino-100ml-importado-23802",
+      "price_collected_at": "2026-12-12T21:12:42.009248+00:00"
+    },
+    {
+      "id": 23348,
+      "slug": "camiseta-prohibido-linha-fitness-3vs-nutrition-23348",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Camiseta Prohibido Linha Fitness - 3vs Nutrition",
+      "short_description": "",
+      "current_price": "29.00",
+      "original_price": "41.00",
+      "discount_pct": "28.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_652525-MLB97233670161_112025-V-camiseta-prohibido-linha-fitness-3vs-nutrition.webp",
+      "affiliate_link": "https://meli.la/1s9Qydi",
+      "detail_url": "/oferta?slug=camiseta-prohibido-linha-fitness-3vs-nutrition-23348",
+      "price_collected_at": "2026-12-12T21:12:31.856549+00:00"
+    },
+    {
+      "id": 17225,
+      "slug": "fibra-nutrify-prebiotico-prebiotic-em-po-sem-sabor-x-210g-17225",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Prebiotic Nutrify Neutro 210g",
+      "short_description": "",
+      "current_price": "53.00",
+      "original_price": "95.00",
+      "discount_pct": "43.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_788542-MLA115386516097_072026-O.webp",
+      "affiliate_link": "https://meli.la/1t7wfV3",
+      "detail_url": "/oferta?slug=fibra-nutrify-prebiotico-prebiotic-em-po-sem-sabor-x-210g-17225",
+      "price_collected_at": "2026-12-12T21:12:17.283339+00:00"
+    },
+    {
+      "id": 26443,
+      "slug": "212-vip-rose-cab-carolina-herrera-edp-feminino-80ml-26443",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "212 Vip Rose Cab Carolina Herrera Edp Feminino 80ml",
+      "short_description": "",
+      "current_price": "604.00",
+      "original_price": "846.00",
+      "discount_pct": "28.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_913515-MLA110089327109_042026-O.webp",
+      "affiliate_link": "https://meli.la/1wQpztQ",
+      "detail_url": "/oferta?slug=212-vip-rose-cab-carolina-herrera-edp-feminino-80ml-26443",
+      "price_collected_at": "2026-12-12T21:07:42.053447+00:00"
+    },
+    {
+      "id": 26439,
+      "slug": "perfume-hawas-black-100ml-edp-arabe-erian-26439",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Hawas Black 100ml EDP Arabe Erian",
+      "short_description": "",
+      "current_price": "249.00",
+      "original_price": "249.00",
+      "discount_pct": "0.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_811142-MLA121688459832_122026-O.webp",
+      "affiliate_link": "https://meli.la/2t3PS2y",
+      "detail_url": "/oferta?slug=perfume-hawas-black-100ml-edp-arabe-erian-26439",
+      "price_collected_at": "2026-12-12T21:07:37.422924+00:00"
+    },
+    {
+      "id": 25293,
+      "slug": "perfume-arabe-masculino-amber-empire-french-avenue-exclusivo-25293",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Arabe Masculino Amber Empire French Avenue Exclusivo",
+      "short_description": "",
+      "current_price": "280.00",
+      "original_price": "280.00",
+      "discount_pct": "0.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_889744-MLA115746915396_092026-O.webp",
+      "affiliate_link": "https://meli.la/1J2rftU",
+      "detail_url": "/oferta?slug=perfume-arabe-masculino-amber-empire-french-avenue-exclusivo-25293",
+      "price_collected_at": "2026-12-12T21:07:31.785025+00:00"
+    },
+    {
+      "id": 6252,
+      "slug": "aparador-de-pelos-intimo-philips-oneblade-intimate-qp192410-a-prova-dagua-bivolt-6252",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Philips OneBlade Intimate Aparador de Pelos Íntimos para Mulheres | Depilação íntima segura | Tecnologia Skin Protect | Pr...",
+      "short_description": "",
+      "current_price": "120.90",
+      "original_price": "209.90",
+      "discount_pct": "42.00",
+      "image_url": "https://m.media-amazon.com/images/I/61En6Zv7-CL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0FDBJZ8DF?linkCode=sl2&tag=desconto.bot-20&linkId=896c0c3c5320991bef47f7cba9350c7d&th=1",
+      "detail_url": "/oferta?slug=aparador-de-pelos-intimo-philips-oneblade-intimate-qp192410-a-prova-dagua-bivolt-6252",
+      "price_collected_at": "2026-12-12T21:02:30.692404+00:00"
+    },
+    {
+      "id": 1632,
+      "slug": "kit-2-top-academia-puma-treino-fitness-esportivo-algodao-1632",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Kit 2 Top Academia Puma Treino Fitness Esportivo Algodão",
+      "short_description": "",
+      "current_price": "77.00",
+      "original_price": "163.00",
+      "discount_pct": "52.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_908189-MLB81180363836_122024-V-kit-2-top-academia-puma-treino-fitness-esportivo-algodo.webp",
+      "affiliate_link": "https://meli.la/2jTBxWG",
+      "detail_url": "/oferta?slug=kit-2-top-academia-puma-treino-fitness-esportivo-algodao-1632",
+      "price_collected_at": "2026-12-12T21:02:24.021083+00:00"
+    },
+    {
+      "id": 19038,
+      "slug": "nivea-hidratante-labial-torta-de-amora-ed-limitada-bridgerton-48g-19038",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "NIVEA Hidratante Labial Torta de Amora Ed. Limitada Bridgerton 4,8g",
+      "short_description": "",
+      "current_price": "13.99",
+      "original_price": "26.30",
+      "discount_pct": "47.00",
+      "image_url": "https://m.media-amazon.com/images/I/81JHqGFqfbL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0GCNRVGG8?linkCode=sl2&tag=desconto.bot-20&linkId=72064a35e4e416c55e9ff4f745c8ddf5&th=1",
+      "detail_url": "/oferta?slug=nivea-hidratante-labial-torta-de-amora-ed-limitada-bridgerton-48g-19038",
+      "price_collected_at": "2026-12-12T21:02:18.556756+00:00"
+    },
+    {
+      "id": 16387,
+      "slug": "short-masculino-bermuda-2-bolsos-ziper-secagem-rapida-fina-16387",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Short Masculino Bermuda 2 Bolsos Zíper Secagem Rápida Fina",
+      "short_description": "",
+      "current_price": "29.00",
+      "original_price": "49.00",
+      "discount_pct": "40.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_617250-MLB82961886889_032025-V-short-masculino-bermuda-2-bolsos-ziper-secagem-rapida-fina.webp",
+      "affiliate_link": "https://meli.la/1zmTzH3",
+      "detail_url": "/oferta?slug=short-masculino-bermuda-2-bolsos-ziper-secagem-rapida-fina-16387",
+      "price_collected_at": "2026-12-12T21:01:50.827807+00:00"
+    },
+    {
+      "id": 435,
+      "slug": "kit-3-bermudas-lisas-amarracao-shorts-academia-treino-praia-435",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Kit 3 Bermudas Lisas Amarração Shorts Academia Treino Praia",
+      "short_description": "",
+      "current_price": "77.00",
+      "original_price": "117.00",
+      "discount_pct": "33.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_668467-MLB96965784135_112025-V-kit-3-bermudas-lisas-amarraco-shorts-academia-treino-praia.webp",
+      "affiliate_link": "https://meli.la/2CaG9b4",
+      "detail_url": "/oferta?slug=kit-3-bermudas-lisas-amarracao-shorts-academia-treino-praia-435",
+      "price_collected_at": "2026-12-12T21:01:43.353334+00:00"
+    },
     {
       "id": 26258,
       "slug": "kit-de-2-pneus-pirelli-cinturato-p1-p-17570r14-84-t-26258",
@@ -37,23 +428,6 @@
       "affiliate_link": "https://meli.la/2RYvj3M",
       "detail_url": "/oferta?slug=luvinco-imperial-arvore-de-natal-luxo-pinheiro-neve-210m-1062-galhos-cor-nevada-26464",
       "price_collected_at": "2026-12-12T20:57:33.506715+00:00"
-    },
-    {
-      "id": 22617,
-      "slug": "camiseta-calvin-klein-flame-front-logo-azul-marinho-22617",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Camiseta Calvin Klein Flame Front Logo Azul Marinho",
-      "short_description": "",
-      "current_price": "126.00",
-      "original_price": "240.00",
-      "discount_pct": "47.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_950122-MLB84518690602_052025-V-camiseta-calvin-klein-flame-front-logo-azul-marinho.webp",
-      "affiliate_link": "https://meli.la/2pk4mQ8",
-      "detail_url": "/oferta?slug=camiseta-calvin-klein-flame-front-logo-azul-marinho-22617",
-      "price_collected_at": "2026-12-12T20:57:29.738982+00:00"
     },
     {
       "id": 26469,
@@ -190,23 +564,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B07PNK7TZK?linkCode=sl2&tag=desconto.bot-20&linkId=72e9332786852c429406f666679fbbee&th=1",
       "detail_url": "/oferta?slug=anuncio-patrocinado-tira-manchas-em-po-vanish-oxi-action-crystal-white-refil-1kg-para-roupas-brancas-sem-cloro-com-26466",
       "price_collected_at": "2026-12-12T20:47:35.360913+00:00"
-    },
-    {
-      "id": 435,
-      "slug": "kit-3-bermudas-lisas-amarracao-shorts-academia-treino-praia-435",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Kit 3 Bermudas Lisas Amarração Shorts Academia Treino Praia",
-      "short_description": "",
-      "current_price": "77.00",
-      "original_price": "117.00",
-      "discount_pct": "33.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_668467-MLB96965784135_112025-V-kit-3-bermudas-lisas-amarraco-shorts-academia-treino-praia.webp",
-      "affiliate_link": "https://meli.la/2CaG9b4",
-      "detail_url": "/oferta?slug=kit-3-bermudas-lisas-amarracao-shorts-academia-treino-praia-435",
-      "price_collected_at": "2026-12-12T20:47:29.324413+00:00"
     },
     {
       "id": 26467,
@@ -2674,23 +3031,6 @@
       "price_collected_at": "2026-12-12T20:22:32.573113+00:00"
     },
     {
-      "id": 17225,
-      "slug": "fibra-nutrify-prebiotico-prebiotic-em-po-sem-sabor-x-210g-17225",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Prebiotic Nutrify Neutro 210g",
-      "short_description": "",
-      "current_price": "53.00",
-      "original_price": "95.00",
-      "discount_pct": "43.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_788542-MLA115386516097_072026-O.webp",
-      "affiliate_link": "https://meli.la/1t7wfV3",
-      "detail_url": "/oferta?slug=fibra-nutrify-prebiotico-prebiotic-em-po-sem-sabor-x-210g-17225",
-      "price_collected_at": "2026-12-12T20:22:27.388778+00:00"
-    },
-    {
       "id": 2618,
       "slug": "heinz-maionese-tradicional-400g-2618",
       "marketplace": {
@@ -3012,23 +3352,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B07SBXMSGB?linkCode=sl2&tag=desconto.bot-20&linkId=1422e3b51196c51a90238f2695860b0b&th=1",
       "detail_url": "/oferta?slug=argan-oleo-reparador-50ml-lola-cosmetics-2544",
       "price_collected_at": "2026-12-12T20:21:16.272322+00:00"
-    },
-    {
-      "id": 19038,
-      "slug": "nivea-hidratante-labial-torta-de-amora-ed-limitada-bridgerton-48g-19038",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "NIVEA Hidratante Labial Torta de Amora Ed. Limitada Bridgerton 4,8g",
-      "short_description": "",
-      "current_price": "13.99",
-      "original_price": "26.30",
-      "discount_pct": "47.00",
-      "image_url": "https://m.media-amazon.com/images/I/81JHqGFqfbL._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B0GCNRVGG8?linkCode=sl2&tag=desconto.bot-20&linkId=72064a35e4e416c55e9ff4f745c8ddf5&th=1",
-      "detail_url": "/oferta?slug=nivea-hidratante-labial-torta-de-amora-ed-limitada-bridgerton-48g-19038",
-      "price_collected_at": "2026-12-12T20:21:16.268563+00:00"
     },
     {
       "id": 2556,
@@ -9372,23 +9695,6 @@
       "price_collected_at": "2026-12-12T20:14:11.063517+00:00"
     },
     {
-      "id": 26443,
-      "slug": "212-vip-rose-cab-carolina-herrera-edp-feminino-80ml-26443",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "212 Vip Rose Cab Carolina Herrera Edp Feminino 80ml",
-      "short_description": "",
-      "current_price": "604.00",
-      "original_price": "846.00",
-      "discount_pct": "28.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_913515-MLA110089327109_042026-O.webp",
-      "affiliate_link": "https://meli.la/1wQpztQ",
-      "detail_url": "/oferta?slug=212-vip-rose-cab-carolina-herrera-edp-feminino-80ml-26443",
-      "price_collected_at": "2026-12-12T20:13:00.590681+00:00"
-    },
-    {
       "id": 17063,
       "slug": "kit-3-camisetas-gola-v-polo-wear-17063",
       "marketplace": {
@@ -9542,23 +9848,6 @@
       "price_collected_at": "2026-12-12T20:02:12.176920+00:00"
     },
     {
-      "id": 14169,
-      "slug": "bermuda-shorts-legging-compressao-anti-assadura-esporte-14169",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Bermuda Shorts Legging Compressão Anti Assadura Esporte",
-      "short_description": "",
-      "current_price": "81.00",
-      "original_price": "124.00",
-      "discount_pct": "34.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_667639-MLB84465953550_052025-V-bermuda-shorts-legging-compresso-anti-assadura-esporte.webp",
-      "affiliate_link": "https://meli.la/1vwwpXk",
-      "detail_url": "/oferta?slug=bermuda-shorts-legging-compressao-anti-assadura-esporte-14169",
-      "price_collected_at": "2026-12-12T19:57:46.186442+00:00"
-    },
-    {
       "id": 20914,
       "slug": "armani-beauty-perfume-masculino-acqua-di-gio-parfum-100ml-20914",
       "marketplace": {
@@ -9574,23 +9863,6 @@
       "affiliate_link": "https://meli.la/1e22PxZ",
       "detail_url": "/oferta?slug=armani-beauty-perfume-masculino-acqua-di-gio-parfum-100ml-20914",
       "price_collected_at": "2026-12-12T19:57:40.355893+00:00"
-    },
-    {
-      "id": 26439,
-      "slug": "perfume-hawas-black-100ml-edp-arabe-erian-26439",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Perfume Hawas Black 100ml EDP Arabe Erian",
-      "short_description": "",
-      "current_price": "249.00",
-      "original_price": "249.00",
-      "discount_pct": "0.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_811142-MLA121688459832_122026-O.webp",
-      "affiliate_link": "https://meli.la/2t3PS2y",
-      "detail_url": "/oferta?slug=perfume-hawas-black-100ml-edp-arabe-erian-26439",
-      "price_collected_at": "2026-12-12T19:57:36.813235+00:00"
     },
     {
       "id": 3284,
@@ -10647,23 +10919,6 @@
       "price_collected_at": "2026-12-12T18:32:34.366010+00:00"
     },
     {
-      "id": 25537,
-      "slug": "ar-condicionado-split-24000-btus-eos-frio-easm24000fi-25537",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Ar-condicionado Split 24000 Btus Eos Frio Easm24000fi",
-      "short_description": "",
-      "current_price": "2848.00",
-      "original_price": "3881.00",
-      "discount_pct": "26.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_962142-MLA99874078267_112025-O.webp",
-      "affiliate_link": "https://meli.la/2ycfDYJ",
-      "detail_url": "/oferta?slug=ar-condicionado-split-24000-btus-eos-frio-easm24000fi-25537",
-      "price_collected_at": "2026-12-12T18:32:04.246908+00:00"
-    },
-    {
       "id": 26387,
       "slug": "celular-samsung-galaxy-s26-5g-256gb-12gb-ram-galaxy-ai-camera-tripla-de-501210-tela-de-63-azul-26387",
       "marketplace": {
@@ -11580,23 +11835,6 @@
       "affiliate_link": "https://meli.la/2pHTns8",
       "detail_url": "/oferta?slug=tenis-new-balance-480-low-classico-cano-baixo-nb-26395",
       "price_collected_at": "2026-12-12T17:32:04.233918+00:00"
-    },
-    {
-      "id": 24591,
-      "slug": "versace-dylan-blue-pour-homme-edt-perfume-masculino-100ml-24591",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Versace Dylan Blue Pour Homme Edt - Perfume Masculino 100ml",
-      "short_description": "",
-      "current_price": "437.00",
-      "original_price": "699.00",
-      "discount_pct": "37.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_871623-MLM31239470742_062019-O.webp",
-      "affiliate_link": "https://meli.la/2N5kvR7",
-      "detail_url": "/oferta?slug=versace-dylan-blue-pour-homme-edt-perfume-masculino-100ml-24591",
-      "price_collected_at": "2026-12-12T17:28:03.340153+00:00"
     },
     {
       "id": 26390,
@@ -17955,23 +18193,6 @@
       "affiliate_link": "https://meli.la/1KVRHT6",
       "detail_url": "/oferta?slug=principia-kit-antiqueda-trio-shampoo-condicionar-sc-01-17089",
       "price_collected_at": "2026-12-12T13:37:11.672606+00:00"
-    },
-    {
-      "id": 23802,
-      "slug": "perfume-kuf-rose-diamond-edition-feminino-100ml-importado-23802",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Perfume Kuf Rose Diamond Edition Feminino 100ml Importado",
-      "short_description": "",
-      "current_price": "126.00",
-      "original_price": "349.00",
-      "discount_pct": "63.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_749849-MLA116718866519_082026-AB.webp",
-      "affiliate_link": "https://meli.la/15qCke9",
-      "detail_url": "/oferta?slug=perfume-kuf-rose-diamond-edition-feminino-100ml-importado-23802",
-      "price_collected_at": "2026-12-12T13:37:11.662346+00:00"
     },
     {
       "id": 26292,
@@ -30894,23 +31115,6 @@
       "price_collected_at": "2026-12-11T16:22:43.203674+00:00"
     },
     {
-      "id": 6252,
-      "slug": "aparador-de-pelos-intimo-philips-oneblade-intimate-qp192410-a-prova-dagua-bivolt-6252",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Philips OneBlade Intimate Aparador de Pelos Íntimos para Mulheres | Depilação íntima segura | Tecnologia Skin Protect | Pr...",
-      "short_description": "",
-      "current_price": "120.90",
-      "original_price": "209.90",
-      "discount_pct": "42.00",
-      "image_url": "https://m.media-amazon.com/images/I/61En6Zv7-CL._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B0FDBJZ8DF?linkCode=sl2&tag=desconto.bot-20&linkId=896c0c3c5320991bef47f7cba9350c7d&th=1",
-      "detail_url": "/oferta?slug=aparador-de-pelos-intimo-philips-oneblade-intimate-qp192410-a-prova-dagua-bivolt-6252",
-      "price_collected_at": "2026-12-11T16:22:26.249660+00:00"
-    },
-    {
       "id": 25269,
       "slug": "calvin-klein-eternity-m-edp-200ml-calvin-klein-25269",
       "marketplace": {
@@ -33204,23 +33408,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B0DSWL1FH8?linkCode=sl2&tag=desconto.bot-20&linkId=b18dd61e7c66bd7ac095fe2872151dda&th=1",
       "detail_url": "/oferta?slug=headset-sem-fio-playstation-pulse-elitetm-midnight-black-19382",
       "price_collected_at": "2026-12-11T13:57:54.954966+00:00"
-    },
-    {
-      "id": 25293,
-      "slug": "perfume-arabe-masculino-amber-empire-french-avenue-exclusivo-25293",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Perfume Arabe Masculino Amber Empire French Avenue Exclusivo",
-      "short_description": "",
-      "current_price": "279.00",
-      "original_price": "279.00",
-      "discount_pct": "0.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_889744-MLA115746915396_092026-O.webp",
-      "affiliate_link": "https://meli.la/1J2rftU",
-      "detail_url": "/oferta?slug=perfume-arabe-masculino-amber-empire-french-avenue-exclusivo-25293",
-      "price_collected_at": "2026-12-11T13:57:48.432559+00:00"
     },
     {
       "id": 25939,

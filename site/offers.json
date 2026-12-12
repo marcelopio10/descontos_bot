@@ -1,9 +1,366 @@
 {
   "version": "2.0",
-  "generated_at": "2026-12-12T14:28:30.244496+00:00",
+  "generated_at": "2026-12-12T14:33:47.636496+00:00",
   "site_base_url": "https://descontos-bot.vercel.app",
   "disclosure": "Como Associado da Amazon, ganho por compras qualificadas.",
   "offers": [
+    {
+      "id": 26294,
+      "slug": "bicicleta-eletrica-yoo-mobility-y-200-350w-farol-led-scooter-cor-vermelho-26294",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Bicicleta Elétrica Yoo Mobility Y-200 350w Farol Led Scooter Cor Vermelho",
+      "short_description": "",
+      "current_price": "2990.00",
+      "original_price": "5999.00",
+      "discount_pct": "50.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_772396-MLA121540630433_112026-O.webp",
+      "affiliate_link": "https://meli.la/2sjViXU",
+      "detail_url": "/oferta?slug=bicicleta-eletrica-yoo-mobility-y-200-350w-farol-led-scooter-cor-vermelho-26294",
+      "price_collected_at": "2026-12-12T14:33:11.481828+00:00"
+    },
+    {
+      "id": 4531,
+      "slug": "anuncio-patrocinado-whisky-johnnie-walker-double-black-1l-4531",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Whisky Johnnie Walker Double Black, 1L",
+      "short_description": "",
+      "current_price": "161.91",
+      "original_price": "266.90",
+      "discount_pct": "39.00",
+      "image_url": "https://m.media-amazon.com/images/I/61Y8UTkmD3L._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B008X6TB08?linkCode=sl2&tag=desconto.bot-20&linkId=fd40ccf131a942bf30fb9bf5abdb60ff&th=1",
+      "detail_url": "/oferta?slug=anuncio-patrocinado-whisky-johnnie-walker-double-black-1l-4531",
+      "price_collected_at": "2026-12-12T14:33:07.360809+00:00"
+    },
+    {
+      "id": 2704,
+      "slug": "whisky-ballantines-finest-blended-escoces-750-ml-2704",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Whisky Ballantine's Finest Blended Escocês - 750 ml",
+      "short_description": "",
+      "current_price": "54.99",
+      "original_price": "84.90",
+      "discount_pct": "35.00",
+      "image_url": "https://m.media-amazon.com/images/I/51eQv8xcN-L._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B07YNYMP5B?linkCode=sl2&tag=desconto.bot-20&linkId=a5e016e237223beab017dca2b11fb563&th=1",
+      "detail_url": "/oferta?slug=whisky-ballantines-finest-blended-escoces-750-ml-2704",
+      "price_collected_at": "2026-12-12T14:32:55.040847+00:00"
+    },
+    {
+      "id": 26201,
+      "slug": "geladeira-electrolux-frost-free-432l-efficient-autosense-duplex-branca-tf70-26201",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Geladeira Electrolux Frost Free 432L Efficient AutoSense Duplex Branca (TF70)",
+      "short_description": "",
+      "current_price": "2754.00",
+      "original_price": "2899.00",
+      "discount_pct": "5.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_940040-MLA84548535566_052025-O.webp",
+      "affiliate_link": "https://meli.la/22d9G5d",
+      "detail_url": "/oferta?slug=geladeira-electrolux-frost-free-432l-efficient-autosense-duplex-branca-tf70-26201",
+      "price_collected_at": "2026-12-12T14:32:48.509365+00:00"
+    },
+    {
+      "id": 3289,
+      "slug": "beefeater-gin-pink-700-ml-3289",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Beefeater Gin Pink 700 Ml",
+      "short_description": "",
+      "current_price": "79.99",
+      "original_price": "123.90",
+      "discount_pct": "35.00",
+      "image_url": "https://m.media-amazon.com/images/I/71TYkNSEBfL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0763W2SN6?linkCode=sl2&tag=desconto.bot-20&linkId=f2ebda04cd2f24258bafb02ee520e9c9&th=1",
+      "detail_url": "/oferta?slug=beefeater-gin-pink-700-ml-3289",
+      "price_collected_at": "2026-12-12T14:32:42.637902+00:00"
+    },
+    {
+      "id": 26320,
+      "slug": "omo-sabao-liquido-puro-cuidado-5l-tampa-pode-variar-26320",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Omo Sabão Líquido Puro Cuidado 5L - Tampa pode Variar",
+      "short_description": "",
+      "current_price": "57.73",
+      "original_price": "61.39",
+      "discount_pct": "6.00",
+      "image_url": "https://m.media-amazon.com/images/I/71Pnch+M4UL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B08XMB1XFJ?linkCode=sl2&tag=desconto.bot-20&linkId=9efff1ee3345e9e9b88cc04edf70caf6&th=1",
+      "detail_url": "/oferta?slug=omo-sabao-liquido-puro-cuidado-5l-tampa-pode-variar-26320",
+      "price_collected_at": "2026-12-12T14:32:36.657769+00:00"
+    },
+    {
+      "id": 2506,
+      "slug": "mochila-tatica-impermeavel-militar-reforcada-grande-50litros-2506",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Mochila Tática Impermeável Militar Reforçada Grande 50litros",
+      "short_description": "",
+      "current_price": "93.00",
+      "original_price": "179.00",
+      "discount_pct": "47.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_640703-MLB78251451200_082024-V-mochila-tatica-impermeavel-militar-reforcada-grande-50litros.webp",
+      "affiliate_link": "https://meli.la/1vkmSZ6",
+      "detail_url": "/oferta?slug=mochila-tatica-impermeavel-militar-reforcada-grande-50litros-2506",
+      "price_collected_at": "2026-12-12T14:32:28.349723+00:00"
+    },
+    {
+      "id": 1168,
+      "slug": "samsung-smart-tv-32-hd-h5000f-2025-1168",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Samsung Smart TV 32\" HD H5000F 2025",
+      "short_description": "",
+      "current_price": "889.90",
+      "original_price": "1499.00",
+      "discount_pct": "41.00",
+      "image_url": "https://m.media-amazon.com/images/I/71et9WnhYkL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0F38JYBZB?linkCode=sl2&tag=desconto.bot-20&linkId=09224eddd83112cc56db3da95c333d4c&th=1",
+      "detail_url": "/oferta?slug=samsung-smart-tv-32-hd-h5000f-2025-1168",
+      "price_collected_at": "2026-12-12T14:32:23.947220+00:00"
+    },
+    {
+      "id": 26318,
+      "slug": "piscina-infantil-quadrada-estrutural-pvc-400-litros-mor-26318",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Piscina Infantil Quadrada Estrutural Pvc 400 Litros - Mor",
+      "short_description": "",
+      "current_price": "63.00",
+      "original_price": "169.00",
+      "discount_pct": "62.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_827280-MLA95700991574_102025-O.webp",
+      "affiliate_link": "https://meli.la/2qvEGJq",
+      "detail_url": "/oferta?slug=piscina-infantil-quadrada-estrutural-pvc-400-litros-mor-26318",
+      "price_collected_at": "2026-12-12T14:32:18.052413+00:00"
+    },
+    {
+      "id": 26224,
+      "slug": "smart-tv-lg-50-4k-uhd-nano-ai-50un85cbpsabwz-26224",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Smart TV LG 50\" 4K UHD NANO AI 50UN85CBPSA.BWZ",
+      "short_description": "",
+      "current_price": "1996.65",
+      "original_price": "2349.00",
+      "discount_pct": "15.00",
+      "image_url": "https://m.media-amazon.com/images/I/71JvlwEntGL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0HCRMFQ3B?linkCode=sl2&tag=desconto.bot-20&linkId=8daa182397c9d149e3a1364df274ada5&th=1",
+      "detail_url": "/oferta?slug=smart-tv-lg-50-4k-uhd-nano-ai-50un85cbpsabwz-26224",
+      "price_collected_at": "2026-12-12T14:32:13.599220+00:00"
+    },
+    {
+      "id": 10184,
+      "slug": "mala-de-bordo-viagem-pequena-preto-mickey-luxcel-10184",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Mala De Bordo Viagem Pequena Preto Mickey Luxcel",
+      "short_description": "",
+      "current_price": "314.00",
+      "original_price": "451.00",
+      "discount_pct": "30.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_733598-MLA95666205296_102025-O.webp",
+      "affiliate_link": "https://meli.la/24JpEMY",
+      "detail_url": "/oferta?slug=mala-de-bordo-viagem-pequena-preto-mickey-luxcel-10184",
+      "price_collected_at": "2026-12-12T14:30:15.207350+00:00"
+    },
+    {
+      "id": 25194,
+      "slug": "shiyaaka-snow-khadlaj-100ml-25194",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Shiyaaka Snow Khadlaj 100ml",
+      "short_description": "",
+      "current_price": "318.00",
+      "original_price": "318.00",
+      "discount_pct": "0.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_939225-MLA99760539480_122025-V-shiyaaka-snow-khadlaj-100ml.webp",
+      "affiliate_link": "https://produto.mercadolivre.com.br/MLB-6667305168-shiyaaka-snow-khadlaj-100ml-_JM",
+      "detail_url": "/oferta?slug=shiyaaka-snow-khadlaj-100ml-25194",
+      "price_collected_at": "2026-12-12T14:30:11.160675+00:00"
+    },
+    {
+      "id": 26089,
+      "slug": "smart-tv-pro-lg-65-4k-ultra-hd-ai-65un85c-26089",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Smart TV PRO LG 65'' 4K Ultra HD AI 65UN85C",
+      "short_description": "",
+      "current_price": "3649.00",
+      "original_price": "6299.00",
+      "discount_pct": "42.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_695281-MLA115403895560_082026-O.webp",
+      "affiliate_link": "https://meli.la/1Wt9RAv",
+      "detail_url": "/oferta?slug=smart-tv-pro-lg-65-4k-ultra-hd-ai-65un85c-26089",
+      "price_collected_at": "2026-12-12T14:30:05.459828+00:00"
+    },
+    {
+      "id": 12400,
+      "slug": "kit-3-bermudas-dry-fit-de-alto-padrao-para-academia-12400",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Kit 3 Bermudas Dry Fit De Alto Padrão Para Academia",
+      "short_description": "",
+      "current_price": "86.00",
+      "original_price": "134.00",
+      "discount_pct": "36.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_653478-MLB108194594139_032026-V-kit-3-bermudas-dry-fit-de-alto-padro-para-academia.webp",
+      "affiliate_link": "https://meli.la/246u2NS",
+      "detail_url": "/oferta?slug=kit-3-bermudas-dry-fit-de-alto-padrao-para-academia-12400",
+      "price_collected_at": "2026-12-12T14:30:00.477439+00:00"
+    },
+    {
+      "id": 1367,
+      "slug": "top-lupo-loba-fitness-confortavel-otima-sustentacao-academia-1367",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Top Lupo Loba Fitness Confortável Ótima Sustentação Academia",
+      "short_description": "",
+      "current_price": "37.00",
+      "original_price": "149.00",
+      "discount_pct": "74.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_943209-MLB95115260847_102025-V-top-lupo-loba-fitness-confortavel-otima-sustentaco-academia.webp",
+      "affiliate_link": "https://meli.la/2P1wcTE",
+      "detail_url": "/oferta?slug=top-lupo-loba-fitness-confortavel-otima-sustentacao-academia-1367",
+      "price_collected_at": "2026-12-12T14:29:51.079289+00:00"
+    },
+    {
+      "id": 13142,
+      "slug": "kit-3-shorts-2-em-1-masculino-de-compressao-corrida-academia-13142",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Kit 3 Shorts 2 Em 1 Masculino De Compressão Corrida Academia",
+      "short_description": "",
+      "current_price": "71.00",
+      "original_price": "99.00",
+      "discount_pct": "27.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_949957-MLB115601154336_092026-V-kit-3-shorts-2-em-1-masculino-de-compresso-corrida-academia.webp",
+      "affiliate_link": "https://meli.la/17AmjHw",
+      "detail_url": "/oferta?slug=kit-3-shorts-2-em-1-masculino-de-compressao-corrida-academia-13142",
+      "price_collected_at": "2026-12-12T14:29:45.953845+00:00"
+    },
+    {
+      "id": 62,
+      "slug": "smart-tv-32-philco-p32vik-roku-led-dolby-audio-hdr-wi-fi-110220v-62",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Smart Tv 32 Philco P32vik Roku Led Dolby Audio Hdr Wi-fi 110/220v",
+      "short_description": "",
+      "current_price": "999.00",
+      "original_price": "1499.00",
+      "discount_pct": "33.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_904550-MLA100972962937_122025-O.webp",
+      "affiliate_link": "https://meli.la/1n2HYo8",
+      "detail_url": "/oferta?slug=smart-tv-32-philco-p32vik-roku-led-dolby-audio-hdr-wi-fi-110220v-62",
+      "price_collected_at": "2026-12-12T14:29:41.840253+00:00"
+    },
+    {
+      "id": 11894,
+      "slug": "conjunto-feminino-fitness-compact-top-e-short-arm-11894",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Conjunto Academia Feminino Compact Top E Short - Arm",
+      "short_description": "",
+      "current_price": "70.00",
+      "original_price": "149.00",
+      "discount_pct": "53.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_699252-MLB104697307394_012026-V-conjunto-academia-feminino-compact-top-e-short-arm.webp",
+      "affiliate_link": "https://meli.la/2GbuxZj",
+      "detail_url": "/oferta?slug=conjunto-feminino-fitness-compact-top-e-short-arm-11894",
+      "price_collected_at": "2026-12-12T14:29:38.267591+00:00"
+    },
+    {
+      "id": 22448,
+      "slug": "perfume-arabe-afnan-turathi-blue-edp-90ml-22448",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "PERFUME ARABE AFNAN TURATHI BLUE EDP 90ML",
+      "short_description": "",
+      "current_price": "318.00",
+      "original_price": "349.00",
+      "discount_pct": "8.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_747112-MLA118591165179_102026-O.webp",
+      "affiliate_link": "https://meli.la/32SqX8D",
+      "detail_url": "/oferta?slug=perfume-arabe-afnan-turathi-blue-edp-90ml-22448",
+      "price_collected_at": "2026-12-12T14:29:28.275401+00:00"
+    },
+    {
+      "id": 4927,
+      "slug": "tenis-barreda-adidas-4927",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Tênis Barreda adidas",
+      "short_description": "",
+      "current_price": "269.00",
+      "original_price": "399.00",
+      "discount_pct": "32.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_885406-MLB120217726041_102026-V-tnis-barreda-adidas.webp",
+      "affiliate_link": "https://meli.la/2S2kqdW",
+      "detail_url": "/oferta?slug=tenis-barreda-adidas-4927",
+      "price_collected_at": "2026-12-12T14:29:14.655282+00:00"
+    },
+    {
+      "id": 5857,
+      "slug": "jaqueta-puffer-bobojaco-de-frio-blusa-impermeavel-inverno-5857",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Jaqueta Puffer Bobojaco De Frio Blusa Impermeável Inverno",
+      "short_description": "",
+      "current_price": "61.00",
+      "original_price": "129.00",
+      "discount_pct": "52.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_988027-MLB112888122117_062026-V-jaqueta-puffer-bobojaco-de-frio-blusa-impermeavel-inverno.webp",
+      "affiliate_link": "https://meli.la/2okmDao",
+      "detail_url": "/oferta?slug=jaqueta-puffer-bobojaco-de-frio-blusa-impermeavel-inverno-5857",
+      "price_collected_at": "2026-12-12T14:29:05.252122+00:00"
+    },
     {
       "id": 26314,
       "slug": "geladeira-electrolux-frost-free-320l-duplex-branca-tf38-26314",
@@ -139,23 +496,6 @@
       "affiliate_link": "https://meli.la/2ffRHDG",
       "detail_url": "/oferta?slug=carregador-super-rapido-25w-para-samsung-galaxy-s24-s23-s22-s21-s20-fe-ultra-motorola-m22-m31-m32-m62-m63-m64-g15-xiaomi-redmi-note-12-13-14-15-lg-super-fast-cabo-blindado-tipo-usb-c-fast-plug-19338",
       "price_collected_at": "2026-12-12T14:27:24.172507+00:00"
-    },
-    {
-      "id": 26318,
-      "slug": "piscina-infantil-quadrada-estrutural-pvc-400-litros-mor-26318",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Piscina Infantil Quadrada Estrutural Pvc 400 Litros - Mor",
-      "short_description": "",
-      "current_price": "63.00",
-      "original_price": "169.00",
-      "discount_pct": "62.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_827280-MLA95700991574_102025-O.webp",
-      "affiliate_link": "https://meli.la/2qvEGJq",
-      "detail_url": "/oferta?slug=piscina-infantil-quadrada-estrutural-pvc-400-litros-mor-26318",
-      "price_collected_at": "2026-12-12T14:27:19.255992+00:00"
     },
     {
       "id": 26319,
@@ -1739,23 +2079,6 @@
       "price_collected_at": "2026-12-12T13:37:11.811463+00:00"
     },
     {
-      "id": 26294,
-      "slug": "bicicleta-eletrica-yoo-mobility-y-200-350w-farol-led-scooter-cor-vermelho-26294",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Bicicleta Elétrica Yoo Mobility Y-200 350w Farol Led Scooter Cor Vermelho",
-      "short_description": "",
-      "current_price": "2990.00",
-      "original_price": "5999.00",
-      "discount_pct": "50.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_772396-MLA121540630433_112026-AB.webp",
-      "affiliate_link": "https://meli.la/2sjViXU",
-      "detail_url": "/oferta?slug=bicicleta-eletrica-yoo-mobility-y-200-350w-farol-led-scooter-cor-vermelho-26294",
-      "price_collected_at": "2026-12-12T13:37:11.759033+00:00"
-    },
-    {
       "id": 4041,
       "slug": "bicicleta-aro-29-gts-alumunio-lavy-cambio-shimano-21-marchas-bege-retro-com-preto-17-4041",
       "marketplace": {
@@ -2963,23 +3286,6 @@
       "price_collected_at": "2026-12-12T13:37:11.153597+00:00"
     },
     {
-      "id": 1367,
-      "slug": "top-lupo-loba-fitness-confortavel-otima-sustentacao-academia-1367",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Top Lupo Loba Fitness Confortável Ótima Sustentação Academia",
-      "short_description": "",
-      "current_price": "37.00",
-      "original_price": "149.00",
-      "discount_pct": "74.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_943209-MLB95115260847_102025-AB-top-lupo-loba-fitness-confortavel-otima-sustentaco-academia.webp",
-      "affiliate_link": "https://meli.la/2P1wcTE",
-      "detail_url": "/oferta?slug=top-lupo-loba-fitness-confortavel-otima-sustentacao-academia-1367",
-      "price_collected_at": "2026-12-12T13:37:11.146229+00:00"
-    },
-    {
       "id": 23263,
       "slug": "sapato-scarpin-slingback-bebece-bico-fino-salto-taca-t3814-23263",
       "marketplace": {
@@ -3182,23 +3488,6 @@
       "affiliate_link": "https://meli.la/1ehXrEa",
       "detail_url": "/oferta?slug=mochila-vault-the-north-face-24998",
       "price_collected_at": "2026-12-12T13:37:11.001214+00:00"
-    },
-    {
-      "id": 2506,
-      "slug": "mochila-tatica-impermeavel-militar-reforcada-grande-50litros-2506",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Mochila Tática Impermeável Militar Reforçada Grande 50litros",
-      "short_description": "",
-      "current_price": "93.00",
-      "original_price": "179.00",
-      "discount_pct": "47.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_640703-MLB78251451200_082024-AB-mochila-tatica-impermeavel-militar-reforcada-grande-50litros.webp",
-      "affiliate_link": "https://meli.la/1vkmSZ6",
-      "detail_url": "/oferta?slug=mochila-tatica-impermeavel-militar-reforcada-grande-50litros-2506",
-      "price_collected_at": "2026-12-12T13:37:10.992283+00:00"
     },
     {
       "id": 5779,
@@ -10766,23 +11055,6 @@
       "price_collected_at": "2026-12-12T13:18:12.081926+00:00"
     },
     {
-      "id": 13142,
-      "slug": "kit-3-shorts-2-em-1-masculino-de-compressao-corrida-academia-13142",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Kit 3 Shorts 2 Em 1 Masculino De Compressão Corrida Academia",
-      "short_description": "",
-      "current_price": "71.00",
-      "original_price": "99.00",
-      "discount_pct": "27.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_949957-MLB115601154336_092026-V-kit-3-shorts-2-em-1-masculino-de-compresso-corrida-academia.webp",
-      "affiliate_link": "https://meli.la/17AmjHw",
-      "detail_url": "/oferta?slug=kit-3-shorts-2-em-1-masculino-de-compressao-corrida-academia-13142",
-      "price_collected_at": "2026-12-12T13:18:05.661361+00:00"
-    },
-    {
       "id": 23194,
       "slug": "cascata-natal-com-8-funcoes-400-leds-10-metros-110v-branco-quente-extensivel-macho-femea-a-prova-dagua-area-interna-e-externo-para-casa-e-apartamento-pisca-pisca-laruno-23194",
       "marketplace": {
@@ -12449,23 +12721,6 @@
       "price_collected_at": "2026-12-12T11:37:41.023062+00:00"
     },
     {
-      "id": 26201,
-      "slug": "geladeira-electrolux-frost-free-432l-efficient-autosense-duplex-branca-tf70-26201",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Geladeira Electrolux Frost Free 432L Efficient AutoSense Duplex Branca (TF70)",
-      "short_description": "",
-      "current_price": "2516.00",
-      "original_price": "2899.00",
-      "discount_pct": "13.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_940040-MLA84548535566_052025-O.webp",
-      "affiliate_link": "https://meli.la/22d9G5d",
-      "detail_url": "/oferta?slug=geladeira-electrolux-frost-free-432l-efficient-autosense-duplex-branca-tf70-26201",
-      "price_collected_at": "2026-12-12T11:37:34.921942+00:00"
-    },
-    {
       "id": 26245,
       "slug": "kit-3-oleo-wd40-multiusos-desengripante-lubrifica-300ml-26245",
       "marketplace": {
@@ -13246,23 +13501,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B07WCVW56S?linkCode=sl2&tag=desconto.bot-20&linkId=70bee789dd8c96121bae3b345877ca68&th=1",
       "detail_url": "/oferta?slug=anuncio-patrocinado-lancome-idole-edp-perfume-feminino-25-ml-5277",
       "price_collected_at": "2026-12-12T11:08:54.298940+00:00"
-    },
-    {
-      "id": 26224,
-      "slug": "smart-tv-lg-50-4k-uhd-nano-ai-50un85cbpsabwz-26224",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Smart TV LG 50\" 4K UHD NANO AI 50UN85CBPSA.BWZ",
-      "short_description": "",
-      "current_price": "1996.65",
-      "original_price": "2349.00",
-      "discount_pct": "15.00",
-      "image_url": "https://m.media-amazon.com/images/I/71JvlwEntGL._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B0HCRMFQ3B?linkCode=sl2&tag=desconto.bot-20&linkId=8daa182397c9d149e3a1364df274ada5&th=1",
-      "detail_url": "/oferta?slug=smart-tv-lg-50-4k-uhd-nano-ai-50un85cbpsabwz-26224",
-      "price_collected_at": "2026-12-12T11:07:53.103907+00:00"
     },
     {
       "id": 17974,
@@ -18382,23 +18620,6 @@
       "price_collected_at": "2026-12-12T00:12:06.894711+00:00"
     },
     {
-      "id": 11894,
-      "slug": "conjunto-feminino-fitness-compact-top-e-short-arm-11894",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Conjunto Academia Feminino Compact Top E Short - Arm",
-      "short_description": "",
-      "current_price": "66.00",
-      "original_price": "149.00",
-      "discount_pct": "55.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_699252-MLB104697307394_012026-V-conjunto-academia-feminino-compact-top-e-short-arm.webp",
-      "affiliate_link": "https://meli.la/2GbuxZj",
-      "detail_url": "/oferta?slug=conjunto-feminino-fitness-compact-top-e-short-arm-11894",
-      "price_collected_at": "2026-12-12T00:07:16.902677+00:00"
-    },
-    {
       "id": 26179,
       "slug": "i2go-headphone-bass-300-bluetooth-microfone-integrado-controle-multimidia-ate-10h-de-bateria-tecnologia-dual-connec-26179",
       "marketplace": {
@@ -18601,23 +18822,6 @@
       "affiliate_link": "https://meli.la/1kaFbnW",
       "detail_url": "/oferta?slug=perfume-natura-aura-alba-eau-de-parfum-feminino-75ml-16657",
       "price_collected_at": "2026-12-11T23:37:06.109999+00:00"
-    },
-    {
-      "id": 26089,
-      "slug": "smart-tv-pro-lg-65-4k-ultra-hd-ai-65un85c-26089",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Smart TV PRO LG 65'' 4K Ultra HD AI 65UN85C",
-      "short_description": "",
-      "current_price": "3649.00",
-      "original_price": "6299.00",
-      "discount_pct": "42.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_695281-MLA115403895560_082026-O.webp",
-      "affiliate_link": "https://meli.la/1Wt9RAv",
-      "detail_url": "/oferta?slug=smart-tv-pro-lg-65-4k-ultra-hd-ai-65un85c-26089",
-      "price_collected_at": "2026-12-11T23:19:34.850143+00:00"
     },
     {
       "id": 26177,
@@ -25080,23 +25284,6 @@
       "price_collected_at": "2026-12-11T16:07:27.611709+00:00"
     },
     {
-      "id": 2704,
-      "slug": "whisky-ballantines-finest-blended-escoces-750-ml-2704",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Whisky Ballantine's Finest Blended Escocês - 750 ml",
-      "short_description": "",
-      "current_price": "54.99",
-      "original_price": "84.90",
-      "discount_pct": "35.00",
-      "image_url": "https://m.media-amazon.com/images/I/51eQv8xcN-L._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B07YNYMP5B?linkCode=sl2&tag=desconto.bot-20&linkId=a5e016e237223beab017dca2b11fb563&th=1",
-      "detail_url": "/oferta?slug=whisky-ballantines-finest-blended-escoces-750-ml-2704",
-      "price_collected_at": "2026-12-11T16:07:22.589560+00:00"
-    },
-    {
       "id": 20452,
       "slug": "apple-iphone-15-128-gb-preto30-offoferta-black-fridayr-419900r419900der-599900r-599900-20452",
       "marketplace": {
@@ -25520,23 +25707,6 @@
       "affiliate_link": "https://meli.la/22MePxQ",
       "detail_url": "/oferta?slug=club-de-nuit-intenso-fuego-100ml-edp-armaf-23042",
       "price_collected_at": "2026-12-11T15:37:47.171106+00:00"
-    },
-    {
-      "id": 62,
-      "slug": "smart-tv-32-philco-p32vik-roku-led-dolby-audio-hdr-wi-fi-110220v-62",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Smart Tv 32 Philco P32vik Roku Led Dolby Audio Hdr Wi-fi 110/220v",
-      "short_description": "",
-      "current_price": "999.00",
-      "original_price": "1499.00",
-      "discount_pct": "33.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_904550-MLA100972962937_122025-O.webp",
-      "affiliate_link": "https://meli.la/1BZaCCM",
-      "detail_url": "/oferta?slug=smart-tv-32-philco-p32vik-roku-led-dolby-audio-hdr-wi-fi-110220v-62",
-      "price_collected_at": "2026-12-11T15:37:36.939222+00:00"
     },
     {
       "id": 22442,
@@ -28123,23 +28293,6 @@
       "price_collected_at": "2026-12-11T13:12:08.344168+00:00"
     },
     {
-      "id": 22448,
-      "slug": "perfume-arabe-afnan-turathi-blue-edp-90ml-22448",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "PERFUME ARABE AFNAN TURATHI BLUE EDP 90ML",
-      "short_description": "",
-      "current_price": "318.00",
-      "original_price": "349.00",
-      "discount_pct": "8.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_747112-MLA118591165179_102026-O.webp",
-      "affiliate_link": "https://meli.la/32SqX8D",
-      "detail_url": "/oferta?slug=perfume-arabe-afnan-turathi-blue-edp-90ml-22448",
-      "price_collected_at": "2026-12-11T13:09:50.186840+00:00"
-    },
-    {
       "id": 25874,
       "slug": "rabanne-1-million-lucky-edt-100ml-para-masculino-25874",
       "marketplace": {
@@ -28631,23 +28784,6 @@
       "affiliate_link": "https://meli.la/15aPnmT",
       "detail_url": "/oferta?slug=tenis-nike-metro-tek-masculino-5809",
       "price_collected_at": "2026-12-11T12:27:42.040175+00:00"
-    },
-    {
-      "id": 25194,
-      "slug": "shiyaaka-snow-khadlaj-100ml-25194",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Shiyaaka Snow Khadlaj 100ml",
-      "short_description": "",
-      "current_price": "318.00",
-      "original_price": "318.00",
-      "discount_pct": "0.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_939225-MLA99760539480_122025-V-shiyaaka-snow-khadlaj-100ml.webp",
-      "affiliate_link": "https://produto.mercadolivre.com.br/MLB-6667305168-shiyaaka-snow-khadlaj-100ml-_JM",
-      "detail_url": "/oferta?slug=shiyaaka-snow-khadlaj-100ml-25194",
-      "price_collected_at": "2026-12-11T12:27:17.956161+00:00"
     },
     {
       "id": 25906,

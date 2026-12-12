@@ -1,25 +1,246 @@
 {
   "version": "2.0",
-  "generated_at": "2026-12-12T11:38:27.692065+00:00",
+  "generated_at": "2026-12-12T12:03:29.711764+00:00",
   "site_base_url": "https://descontos-bot.vercel.app",
   "disclosure": "Como Associado da Amazon, ganho por compras qualificadas.",
   "offers": [
     {
-      "id": 26244,
-      "slug": "kit-jogo-de-ferramentas-completo-122-pecas-com-soquetes-chaves-martelo-trena-alicate-bits-maleta-tbnt13-the-black-tools-26244",
+      "id": 25032,
+      "slug": "stanley-copo-quencher-frost-887ml-25032",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Stanley Copo Quencher Frost 887ml",
+      "short_description": "",
+      "current_price": "139.00",
+      "original_price": "319.00",
+      "discount_pct": "56.00",
+      "image_url": "https://m.media-amazon.com/images/I/41KFc9GvMsL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0DY2NSYX6?linkCode=sl2&tag=desconto.bot-20&linkId=37b26d66181d2be3bb3ada5d4696fa7d&th=1",
+      "detail_url": "/oferta?slug=stanley-copo-quencher-frost-887ml-25032",
+      "price_collected_at": "2026-12-12T12:03:00.207612+00:00"
+    },
+    {
+      "id": 24629,
+      "slug": "secret-desodorante-antitranspirante-em-gel-lavanda-45-g-24629",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Secret Desodorante Antitranspirante em Gel Lavanda 45 g",
+      "short_description": "",
+      "current_price": "18.03",
+      "original_price": "27.29",
+      "discount_pct": "34.00",
+      "image_url": "https://m.media-amazon.com/images/I/61TzXneKIgL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B07CN97914?linkCode=sl2&tag=desconto.bot-20&linkId=44d7c48200b026624c4712d765b94ce8&th=1",
+      "detail_url": "/oferta?slug=secret-desodorante-antitranspirante-em-gel-lavanda-45-g-24629",
+      "price_collected_at": "2026-12-12T12:02:49.065759+00:00"
+    },
+    {
+      "id": 16789,
+      "slug": "creatine-turbo-500g-refil-black-skull-usa-sem-sabor-16789",
       "marketplace": {
         "code": "mercadolivre",
         "name": "Mercado Livre"
       },
-      "title": "Kit Jogo De Ferramentas Completo 122 Peças Com Soquetes Chaves Martelo Trena Alicate Bits Maleta TBNT13 The Black Tools",
+      "title": "Creatine Turbo 500g Refil Black Skull USA Sem Sabor",
       "short_description": "",
-      "current_price": "74.00",
-      "original_price": "169.00",
-      "discount_pct": "56.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_666540-MLA114108111681_072026-O.webp",
-      "affiliate_link": "https://meli.la/1xFDt6B",
-      "detail_url": "/oferta?slug=kit-jogo-de-ferramentas-completo-122-pecas-com-soquetes-chaves-martelo-trena-alicate-bits-maleta-tbnt13-the-black-tools-26244",
-      "price_collected_at": "2026-12-12T11:37:57.660486+00:00"
+      "current_price": "27.00",
+      "original_price": "78.00",
+      "discount_pct": "64.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_866119-MLA115435335798_082026-O.webp",
+      "affiliate_link": "https://meli.la/1tXXXB5",
+      "detail_url": "/oferta?slug=creatine-turbo-500g-refil-black-skull-usa-sem-sabor-16789",
+      "price_collected_at": "2026-12-12T12:02:43.246829+00:00"
+    },
+    {
+      "id": 26250,
+      "slug": "silk-bebida-vegetal-amendoa-sem-acucar-1l-26250",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Silk - Bebida Vegetal Amêndoa, Sem Açúcar, 1L",
+      "short_description": "",
+      "current_price": "12.90",
+      "original_price": "21.89",
+      "discount_pct": "41.00",
+      "image_url": "https://m.media-amazon.com/images/I/51YNt1T1vDS._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B07YYH4Z5M?linkCode=sl2&tag=desconto.bot-20&linkId=3fdec3f65147cfa56298ec8f0668e8d6&th=1",
+      "detail_url": "/oferta?slug=silk-bebida-vegetal-amendoa-sem-acucar-1l-26250",
+      "price_collected_at": "2026-12-12T12:02:39.773048+00:00"
+    },
+    {
+      "id": 154,
+      "slug": "tenis-casual-kappa-zenit-masculino-unissex-conforto-154",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Tênis Casual Kappa Zenit Masculino Unissex Conforto",
+      "short_description": "",
+      "current_price": "76.00",
+      "original_price": "229.00",
+      "discount_pct": "66.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_692628-MLB119722648743_102026-V-tnis-casual-kappa-zenit-masculino-unissex-conforto.webp",
+      "affiliate_link": "https://meli.la/2vhJT9W",
+      "detail_url": "/oferta?slug=tenis-casual-kappa-zenit-masculino-unissex-conforto-154",
+      "price_collected_at": "2026-12-12T12:02:32.187017+00:00"
+    },
+    {
+      "id": 24757,
+      "slug": "gillette-mach3-carbono-carga-para-aparelho-de-barbear-com-carvao-8-unidades-24757",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Gillette Mach3 Carbono Carga para Aparelho de Barbear com Carvão 8 Unidades",
+      "short_description": "",
+      "current_price": "39.99",
+      "original_price": "99.88",
+      "discount_pct": "60.00",
+      "image_url": "https://m.media-amazon.com/images/I/61hOMCUJU2L._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0D84WRDBB?linkCode=sl2&tag=desconto.bot-20&linkId=907f85bdc0be5021312a7e6add39ba08&th=1",
+      "detail_url": "/oferta?slug=gillette-mach3-carbono-carga-para-aparelho-de-barbear-com-carvao-8-unidades-24757",
+      "price_collected_at": "2026-12-12T12:02:22.487311+00:00"
+    },
+    {
+      "id": 75,
+      "slug": "creatina-monohidratada-250g-growth-supplements-sem-sabor-em-po-75",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Creatina Growth Supplements Monohidratada em pó Sem sabor x 250g",
+      "short_description": "",
+      "current_price": "27.00",
+      "original_price": "64.00",
+      "discount_pct": "57.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_662415-MLA97812910758_112025-O.webp",
+      "affiliate_link": "https://meli.la/2JQm16E",
+      "detail_url": "/oferta?slug=creatina-monohidratada-250g-growth-supplements-sem-sabor-em-po-75",
+      "price_collected_at": "2026-12-12T12:02:15.931233+00:00"
+    },
+    {
+      "id": 25969,
+      "slug": "kit-nivea-desodorante-aerosol-men-blackwhite-invisible-2-unidades-25969",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Kit NIVEA Desodorante Aerosol Men Black&White Invisible - 2 unidades",
+      "short_description": "",
+      "current_price": "18.88",
+      "original_price": "34.90",
+      "discount_pct": "46.00",
+      "image_url": "https://m.media-amazon.com/images/I/61OtbWSiiyL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B08NX5DKM1?linkCode=sl2&tag=desconto.bot-20&linkId=86ce3e08c0a88902a29c50ff90884f4f&th=1",
+      "detail_url": "/oferta?slug=kit-nivea-desodorante-aerosol-men-blackwhite-invisible-2-unidades-25969",
+      "price_collected_at": "2026-12-12T12:02:09.013070+00:00"
+    },
+    {
+      "id": 24619,
+      "slug": "samsung-galaxy-fit3-smartwatch-tela-amoled-16-bluetooth-monitor-cardiaco-bateria-longa-duracao-resistente-a-agua-cor-prata-branco-prateado-24619",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Samsung Galaxy Fit3 Smartwatch Tela Amoled 1.6 Bluetooth Monitor Cardíaco Bateria Longa Duração Resistente À Água Cor Prata Branco Prateado",
+      "short_description": "",
+      "current_price": "179.00",
+      "original_price": "499.00",
+      "discount_pct": "64.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_997127-MLA122479724985_112026-O.webp",
+      "affiliate_link": "https://meli.la/32YN3Dq",
+      "detail_url": "/oferta?slug=samsung-galaxy-fit3-smartwatch-tela-amoled-16-bluetooth-monitor-cardiaco-bateria-longa-duracao-resistente-a-agua-cor-prata-branco-prateado-24619",
+      "price_collected_at": "2026-12-12T12:02:03.176791+00:00"
+    },
+    {
+      "id": 26249,
+      "slug": "aspirador-de-po-compacto-britania-3-acessorios-1250w-bas1430-26249",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Aspirador de Pó Compacto Britânia 3 Acessórios 1250W BAS1430",
+      "short_description": "",
+      "current_price": "119.00",
+      "original_price": "289.00",
+      "discount_pct": "58.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_817040-MLA100071963533_122025-O.webp",
+      "affiliate_link": "https://meli.la/2qn69GM",
+      "detail_url": "/oferta?slug=aspirador-de-po-compacto-britania-3-acessorios-1250w-bas1430-26249",
+      "price_collected_at": "2026-12-12T11:57:35.807922+00:00"
+    },
+    {
+      "id": 21022,
+      "slug": "kit-jogo-de-ferramentas-aco-carbono-titanium-11-pecas-21022",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Kit Jogo De Ferramentas Aço Carbono Titanium 11 Peças",
+      "short_description": "",
+      "current_price": "21.00",
+      "original_price": "29.00",
+      "discount_pct": "26.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_945969-MLA117038173985_092026-O.webp",
+      "affiliate_link": "https://meli.la/1H55JLu",
+      "detail_url": "/oferta?slug=kit-jogo-de-ferramentas-aco-carbono-titanium-11-pecas-21022",
+      "price_collected_at": "2026-12-12T11:57:26.911733+00:00"
+    },
+    {
+      "id": 999,
+      "slug": "kit-2-calcas-jogger-tactel-com-elastano-impulse-999",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Kit 2 Calças Jogger Tactel Com Elastano Impulse",
+      "short_description": "",
+      "current_price": "62.00",
+      "original_price": "112.00",
+      "discount_pct": "44.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_664658-MLB96932532195_112025-V-kit-2-calcas-jogger-tactel-com-elastano-impulse.webp",
+      "affiliate_link": "https://meli.la/2pJJ1HJ",
+      "detail_url": "/oferta?slug=kit-2-calcas-jogger-tactel-com-elastano-impulse-999",
+      "price_collected_at": "2026-12-12T11:52:55.017308+00:00"
+    },
+    {
+      "id": 26247,
+      "slug": "hidratante-facial-em-gel-nivea-7-em-1-100g-ultraleve-hidratacao-intensa-48h-prepara-para-maquiagem-26247",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Hidratante Facial em Gel NIVEA, 7 em 1, 100g | Ultraleve, Hidratação Intensa 48h, Prepara para Maquiagem",
+      "short_description": "",
+      "current_price": "27.99",
+      "original_price": "32.91",
+      "discount_pct": "15.00",
+      "image_url": "https://m.media-amazon.com/images/I/71fdc-P4M+L._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B08N2GHTN6?linkCode=sl2&tag=desconto.bot-20&linkId=8840923747ff826bd6a3975cfbbd9595&th=1",
+      "detail_url": "/oferta?slug=hidratante-facial-em-gel-nivea-7-em-1-100g-ultraleve-hidratacao-intensa-48h-prepara-para-maquiagem-26247",
+      "price_collected_at": "2026-12-12T11:52:45.514723+00:00"
+    },
+    {
+      "id": 24841,
+      "slug": "gel-de-limpeza-facial-principia-com-2-de-acido-salicilico-200g-13-tensoativos-5-glicerina-gl-01-24841",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Gel de Limpeza Facial Principia, Com 2% de Ácido Salicílico, 200g | 13% Tensoativos, 5% Glicerina, GL-01",
+      "short_description": "",
+      "current_price": "39.99",
+      "original_price": "44.00",
+      "discount_pct": "9.00",
+      "image_url": "https://m.media-amazon.com/images/I/51IRwXX7C3L._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0FJ9FTKRQ?linkCode=sl2&tag=desconto.bot-20&linkId=019fb506ee8a4ee4695e61d193d183b3&th=1",
+      "detail_url": "/oferta?slug=gel-de-limpeza-facial-principia-com-2-de-acido-salicilico-200g-13-tensoativos-5-glicerina-gl-01-24841",
+      "price_collected_at": "2026-12-12T11:52:33.612500+00:00"
     },
     {
       "id": 20879,
@@ -36,7 +257,126 @@
       "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_744777-MLA118142201652_102026-O.webp",
       "affiliate_link": "https://meli.la/31SpVzu",
       "detail_url": "/oferta?slug=garrafa-termica-quick-flip-stanley-preto-710ml-20879",
-      "price_collected_at": "2026-12-12T11:37:54.288777+00:00"
+      "price_collected_at": "2026-12-12T11:52:26.366293+00:00"
+    },
+    {
+      "id": 25433,
+      "slug": "anuncio-patrocinado-jbl-caixa-de-som-boombox-4-bluetooth-som-pro-ai-sound-boost-graves-personalizaveis-bateria-de-25433",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Anúncio patrocinado – JBL, Caixa de Som, Boombox 4, Bluetooth, Som Pro, AI Sound Boost, Graves Personalizáveis, Bateria de...",
+      "short_description": "",
+      "current_price": "1957.11",
+      "original_price": "3199.00",
+      "discount_pct": "39.00",
+      "image_url": "https://m.media-amazon.com/images/I/71FPDlwePVL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0H127L18H?linkCode=sl2&tag=desconto.bot-20&linkId=2c2eab636a6413a7bcea77b6bb0eefd0&th=1",
+      "detail_url": "/oferta?slug=anuncio-patrocinado-jbl-caixa-de-som-boombox-4-bluetooth-som-pro-ai-sound-boost-graves-personalizaveis-bateria-de-25433",
+      "price_collected_at": "2026-12-12T11:52:22.842345+00:00"
+    },
+    {
+      "id": 14741,
+      "slug": "creme-multirreparador-pele-sensivel-cicaplast-baume-b5-la-roche-posay-20ml-14741",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Creme Multirreparador Pele Sensível Cicaplast Baume B5+ La Roche-Posay 20ml",
+      "short_description": "",
+      "current_price": "40.00",
+      "original_price": "59.00",
+      "discount_pct": "32.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_906529-MLA115584916886_092026-O.webp",
+      "affiliate_link": "https://meli.la/1XgYsDK",
+      "detail_url": "/oferta?slug=creme-multirreparador-pele-sensivel-cicaplast-baume-b5-la-roche-posay-20ml-14741",
+      "price_collected_at": "2026-12-12T11:52:16.030835+00:00"
+    },
+    {
+      "id": 12058,
+      "slug": "perfume-jean-paul-gaultier-le-male-elixir-parfum-75-ml-masculino-12058",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Jean Paul Gaultier Le Male Elixir Parfum 75 ml Masculino",
+      "short_description": "",
+      "current_price": "442.00",
+      "original_price": "738.00",
+      "discount_pct": "40.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_794567-MLA84558392742_052025-O.webp",
+      "affiliate_link": "https://meli.la/2xJtT8b",
+      "detail_url": "/oferta?slug=perfume-jean-paul-gaultier-le-male-elixir-parfum-75-ml-masculino-12058",
+      "price_collected_at": "2026-12-12T11:49:05.200782+00:00"
+    },
+    {
+      "id": 18142,
+      "slug": "philips-oneblade-qp142510-com-pente-aparador-5-em-1-18142",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Philips OneBlade Aparador e Barbeador Elétrico com Pente Ajustável 5 em 1 | Raspa, Apara e Contorna | Uso Seco e Molhado | 100% À Prova d'Água | Sem Fio | Bivolt | QP1425/10",
+      "short_description": "",
+      "current_price": "129.00",
+      "original_price": "212.00",
+      "discount_pct": "38.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_750670-MLA118429558724_102026-O.webp",
+      "affiliate_link": "https://meli.la/1SCteBJ",
+      "detail_url": "/oferta?slug=philips-oneblade-qp142510-com-pente-aparador-5-em-1-18142",
+      "price_collected_at": "2026-12-12T11:49:01.591524+00:00"
+    },
+    {
+      "id": 3101,
+      "slug": "notebook-samsung-galaxy-book4-intel-u300-120-ghz-ate-44ghz-8-mb-l3-cache-windows-11-home-8gb-256gb-ssd-uhd-graphics-156-full-hd-led-155kg-grafite-3101",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Notebook Samsung Galaxy Book4 Intel® U300 (1.20 Ghz, até 4.4GHz, 8 MB L3 Cache), Windows 11 Home, 8GB, 256GB SSD, UHD Graphics, 15.6'' Full HD LED, 1.55kg",
+      "short_description": "",
+      "current_price": "3034.00",
+      "original_price": "3299.00",
+      "discount_pct": "8.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_821317-MLA113071923402_072026-O.webp",
+      "affiliate_link": "https://meli.la/333dENi",
+      "detail_url": "/oferta?slug=notebook-samsung-galaxy-book4-intel-u300-120-ghz-ate-44ghz-8-mb-l3-cache-windows-11-home-8gb-256gb-ssd-uhd-graphics-156-full-hd-led-155kg-grafite-3101",
+      "price_collected_at": "2026-12-12T11:47:53.781212+00:00"
+    },
+    {
+      "id": 554,
+      "slug": "monitor-lg-ultragear-32gn600-32-2k-qhd-165hz-1ms-mbr-hdr10-free-sync-preto-127220v-554",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "LG UltraGear Monitor Gamer 32\"- VA 165Hz 1ms (MBR) QHD 2K (2560x1440) HDR10 AMD FreeSync, Preto - 32GN600",
+      "short_description": "",
+      "current_price": "1049.00",
+      "original_price": "2180.00",
+      "discount_pct": "51.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_638172-MLA119028250988_112026-O.webp",
+      "affiliate_link": "https://meli.la/2ui6PzN",
+      "detail_url": "/oferta?slug=monitor-lg-ultragear-32gn600-32-2k-qhd-165hz-1ms-mbr-hdr10-free-sync-preto-127220v-554",
+      "price_collected_at": "2026-12-12T11:47:48.056274+00:00"
+    },
+    {
+      "id": 3441,
+      "slug": "serra-makita-4100nh3zx-marmore-com-2-discos-diametro-110mm-1300w-127v-3441",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Serra Makita 4100nh3zx Mármore com 2 Discos Diámetro 110mm 1300W",
+      "short_description": "",
+      "current_price": "303.00",
+      "original_price": "499.00",
+      "discount_pct": "39.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_707426-MLU72340464209_102023-O.webp",
+      "affiliate_link": "https://meli.la/1jmKp1a",
+      "detail_url": "/oferta?slug=serra-makita-4100nh3zx-marmore-com-2-discos-diametro-110mm-1300w-127v-3441",
+      "price_collected_at": "2026-12-12T11:47:43.298392+00:00"
     },
     {
       "id": 5330,
@@ -53,7 +393,92 @@
       "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_939850-MLB85938483009_062025-V-tnis-flyer-runner-mesh-feminino-puma.webp",
       "affiliate_link": "https://meli.la/1y3WJAg",
       "detail_url": "/oferta?slug=tenis-flyer-runner-mesh-feminino-puma-5330",
-      "price_collected_at": "2026-12-12T11:37:50.273355+00:00"
+      "price_collected_at": "2026-12-12T11:47:37.752258+00:00"
+    },
+    {
+      "id": 23372,
+      "slug": "havaianas-top-branca-original-em-promocao-23372",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Havaianas Top Branca Original Em Promoção",
+      "short_description": "",
+      "current_price": "33.00",
+      "original_price": "64.00",
+      "discount_pct": "47.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_988567-MLB72406048595_102023-V-havaianas-top-branca-original-em-promoco.webp",
+      "affiliate_link": "https://meli.la/1pXL5ak",
+      "detail_url": "/oferta?slug=havaianas-top-branca-original-em-promocao-23372",
+      "price_collected_at": "2026-12-12T11:47:31.635613+00:00"
+    },
+    {
+      "id": 26246,
+      "slug": "ar-condicionado-split-hi-wall-samsung-windfree-ai-inverter-12000-btus-frio-220v-r-32-26246",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Ar Condicionado Split Hi Wall Samsung WindFree AI Inverter 12.000 Btus Frio 220v R-32",
+      "short_description": "",
+      "current_price": "2134.65",
+      "original_price": "2371.03",
+      "discount_pct": "10.00",
+      "image_url": "https://m.media-amazon.com/images/I/61SqDV4ba2L._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0DSLQP69S?linkCode=sl2&tag=desconto.bot-20&linkId=fd26963adf1317a0799ed73c703aa70a&th=1",
+      "detail_url": "/oferta?slug=ar-condicionado-split-hi-wall-samsung-windfree-ai-inverter-12000-btus-frio-220v-r-32-26246",
+      "price_collected_at": "2026-12-12T11:47:20.910009+00:00"
+    },
+    {
+      "id": 2545,
+      "slug": "nivea-hidratante-labial-amora-shine-48g-hidratacao-intensa-24h-cor-suave-brilho-delicado-cuidado-diario-manteiga-de-2545",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Anúncio patrocinado – NIVEA Hidratante Labial Amora Shine 4,8g, Hidratação Intensa 24h, Cor Suave, Brilho Delicado, Cuidad...",
+      "short_description": "",
+      "current_price": "15.90",
+      "original_price": "24.10",
+      "discount_pct": "34.00",
+      "image_url": "https://m.media-amazon.com/images/I/71g4snU4xkL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B07LFLRQXP?linkCode=sl2&tag=desconto.bot-20&linkId=b2c43667db38f398e83bdb2b6e1eb67b&th=1",
+      "detail_url": "/oferta?slug=nivea-hidratante-labial-amora-shine-48g-hidratacao-intensa-24h-cor-suave-brilho-delicado-cuidado-diario-manteiga-de-2545",
+      "price_collected_at": "2026-12-12T11:42:21.216943+00:00"
+    },
+    {
+      "id": 2611,
+      "slug": "nivea-kit-locao-hidratante-milk-pele-seca-a-extrasseca-400ml-2-unidades-2611",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "NIVEA Kit Loção Hidratante Milk Pele Seca a Extrasseca 400ml (2 unidades)",
+      "short_description": "",
+      "current_price": "34.99",
+      "original_price": "43.90",
+      "discount_pct": "20.00",
+      "image_url": "https://m.media-amazon.com/images/I/71Exl60wVRL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0DK4975DJ?linkCode=sl2&tag=desconto.bot-20&linkId=4e24d59002b5ae7e2fd58f4154e1d563&th=1",
+      "detail_url": "/oferta?slug=nivea-kit-locao-hidratante-milk-pele-seca-a-extrasseca-400ml-2-unidades-2611",
+      "price_collected_at": "2026-12-12T11:42:09.987699+00:00"
+    },
+    {
+      "id": 26244,
+      "slug": "kit-jogo-de-ferramentas-completo-122-pecas-com-soquetes-chaves-martelo-trena-alicate-bits-maleta-tbnt13-the-black-tools-26244",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Kit Jogo De Ferramentas Completo 122 Peças Com Soquetes Chaves Martelo Trena Alicate Bits Maleta TBNT13 The Black Tools",
+      "short_description": "",
+      "current_price": "74.00",
+      "original_price": "169.00",
+      "discount_pct": "56.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_666540-MLA114108111681_072026-O.webp",
+      "affiliate_link": "https://meli.la/1xFDt6B",
+      "detail_url": "/oferta?slug=kit-jogo-de-ferramentas-completo-122-pecas-com-soquetes-chaves-martelo-trena-alicate-bits-maleta-tbnt13-the-black-tools-26244",
+      "price_collected_at": "2026-12-12T11:37:57.660486+00:00"
     },
     {
       "id": 2674,
@@ -938,23 +1363,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B0DTVZYQQC?linkCode=sl2&tag=desconto.bot-20&linkId=f7fb0d6ed24c846123704fecf24b0e99&th=1",
       "detail_url": "/oferta?slug=anuncio-patrocinado-fritadeira-eletrica-air-fryer-pratica-fry-elgin-37-litros-110v-17974",
       "price_collected_at": "2026-12-12T11:07:43.730272+00:00"
-    },
-    {
-      "id": 24629,
-      "slug": "secret-desodorante-antitranspirante-em-gel-lavanda-45-g-24629",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Secret Desodorante Antitranspirante em Gel Lavanda 45 g",
-      "short_description": "",
-      "current_price": "18.03",
-      "original_price": "27.29",
-      "discount_pct": "34.00",
-      "image_url": "https://m.media-amazon.com/images/I/61TzXneKIgL._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B07CN97914?linkCode=sl2&tag=desconto.bot-20&linkId=44d7c48200b026624c4712d765b94ce8&th=1",
-      "detail_url": "/oferta?slug=secret-desodorante-antitranspirante-em-gel-lavanda-45-g-24629",
-      "price_collected_at": "2026-12-12T11:07:15.968071+00:00"
     },
     {
       "id": 635,
@@ -3250,23 +3658,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B07JR55K68?linkCode=sl2&tag=desconto.bot-20&linkId=e9650c78e15e087cfb652a09ad74c3cc&th=1",
       "detail_url": "/oferta?slug=vasenol-geleia-de-vaselina-138",
       "price_collected_at": "2026-12-12T11:03:28.650757+00:00"
-    },
-    {
-      "id": 2545,
-      "slug": "nivea-hidratante-labial-amora-shine-48g-hidratacao-intensa-24h-cor-suave-brilho-delicado-cuidado-diario-manteiga-de-2545",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "NIVEA Hidratante Labial Amora Shine 4,8g, Hidratação Intensa 24h, Cor Suave, Brilho Delicado, Cuidado Diário, Manteiga de ...",
-      "short_description": "",
-      "current_price": "15.90",
-      "original_price": "24.10",
-      "discount_pct": "34.00",
-      "image_url": "https://m.media-amazon.com/images/I/71g4snU4xkL._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B07LFLRQXP?linkCode=sl2&tag=desconto.bot-20&linkId=b2c43667db38f398e83bdb2b6e1eb67b&th=1",
-      "detail_url": "/oferta?slug=nivea-hidratante-labial-amora-shine-48g-hidratacao-intensa-24h-cor-suave-brilho-delicado-cuidado-diario-manteiga-de-2545",
-      "price_collected_at": "2026-12-12T11:03:28.645512+00:00"
     },
     {
       "id": 2610,
@@ -9814,23 +10205,6 @@
       "price_collected_at": "2026-12-12T04:18:42.466839+00:00"
     },
     {
-      "id": 12058,
-      "slug": "perfume-jean-paul-gaultier-le-male-elixir-parfum-75-ml-masculino-12058",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Perfume Jean Paul Gaultier Le Male Elixir Parfum 75 ml Masculino",
-      "short_description": "",
-      "current_price": "409.00",
-      "original_price": "738.00",
-      "discount_pct": "44.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_794567-MLA84558392742_052025-O.webp",
-      "affiliate_link": "https://meli.la/2xJtT8b",
-      "detail_url": "/oferta?slug=perfume-jean-paul-gaultier-le-male-elixir-parfum-75-ml-masculino-12058",
-      "price_collected_at": "2026-12-12T04:18:37.725328+00:00"
-    },
-    {
       "id": 20360,
       "slug": "perfume-jean-paul-gaultier-ultra-male-eau-de-toilette-intense-125-ml-masculino-20360",
       "marketplace": {
@@ -9863,23 +10237,6 @@
       "affiliate_link": "https://meli.la/2NcWK3q",
       "detail_url": "/oferta?slug=perfume-rabanne-1-million-eau-de-toilette-200-ml-masculino-12812",
       "price_collected_at": "2026-12-12T04:18:05.566831+00:00"
-    },
-    {
-      "id": 18142,
-      "slug": "philips-oneblade-qp142510-com-pente-aparador-5-em-1-18142",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Philips OneBlade Aparador e Barbeador Elétrico com Pente Ajustável 5 em 1 | Raspa, Apara e Contorna | Uso Seco e Molhado | 100% À Prova d'Água | Sem Fio | Bivolt | QP1425/10",
-      "short_description": "",
-      "current_price": "119.00",
-      "original_price": "212.00",
-      "discount_pct": "43.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_750670-MLA118429558724_102026-O.webp",
-      "affiliate_link": "https://meli.la/1SCteBJ",
-      "detail_url": "/oferta?slug=philips-oneblade-qp142510-com-pente-aparador-5-em-1-18142",
-      "price_collected_at": "2026-12-12T04:18:01.456297+00:00"
     },
     {
       "id": 26202,
@@ -13724,23 +14081,6 @@
       "price_collected_at": "2026-12-11T23:47:16.958087+00:00"
     },
     {
-      "id": 25969,
-      "slug": "kit-nivea-desodorante-aerosol-men-blackwhite-invisible-2-unidades-25969",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Kit NIVEA Desodorante Aerosol Men Black&White Invisible - 2 unidades",
-      "short_description": "",
-      "current_price": "18.88",
-      "original_price": "34.90",
-      "discount_pct": "46.00",
-      "image_url": "https://m.media-amazon.com/images/I/61OtbWSiiyL._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B08NX5DKM1?linkCode=sl2&tag=desconto.bot-20&linkId=86ce3e08c0a88902a29c50ff90884f4f&th=1",
-      "detail_url": "/oferta?slug=kit-nivea-desodorante-aerosol-men-blackwhite-invisible-2-unidades-25969",
-      "price_collected_at": "2026-12-11T23:47:07.030629+00:00"
-    },
-    {
       "id": 25937,
       "slug": "cafeteira-nespresso-vertuo-pop-cor-vermelho-25937",
       "marketplace": {
@@ -15762,23 +16102,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B0CS6WYN66?linkCode=sl2&tag=desconto.bot-20&linkId=e2cf11bc3a4af92ffca7c4d187e5599e&th=1",
       "detail_url": "/oferta?slug=panela-de-pressao-rochedo-inox-trendy-6-litros-fechamento-externo-com-cesta-de-vapor-26140",
       "price_collected_at": "2026-12-11T21:27:13.433505+00:00"
-    },
-    {
-      "id": 24619,
-      "slug": "samsung-galaxy-fit3-smartwatch-tela-amoled-16-bluetooth-monitor-cardiaco-bateria-longa-duracao-resistente-a-agua-cor-prata-branco-prateado-24619",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Samsung Galaxy Fit3 Smartwatch Tela Amoled 1.6 Bluetooth Monitor Cardíaco Bateria Longa Duração Resistente À Água Cor Prata Branco Prateado",
-      "short_description": "",
-      "current_price": "179.00",
-      "original_price": "499.00",
-      "discount_pct": "64.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_997127-MLA122479724985_112026-O.webp",
-      "affiliate_link": "https://meli.la/32YN3Dq",
-      "detail_url": "/oferta?slug=samsung-galaxy-fit3-smartwatch-tela-amoled-16-bluetooth-monitor-cardiaco-bateria-longa-duracao-resistente-a-agua-cor-prata-branco-prateado-24619",
-      "price_collected_at": "2026-12-11T21:27:05.679702+00:00"
     },
     {
       "id": 18192,
@@ -21952,23 +22275,6 @@
       "price_collected_at": "2026-12-11T15:22:10.843504+00:00"
     },
     {
-      "id": 75,
-      "slug": "creatina-monohidratada-250g-growth-supplements-sem-sabor-em-po-75",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Creatina Growth Supplements Monohidratada em pó Sem sabor x 250g",
-      "short_description": "",
-      "current_price": "34.00",
-      "original_price": "64.00",
-      "discount_pct": "46.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_662415-MLA97812910758_112025-O.webp",
-      "affiliate_link": "https://meli.la/2JQm16E",
-      "detail_url": "/oferta?slug=creatina-monohidratada-250g-growth-supplements-sem-sabor-em-po-75",
-      "price_collected_at": "2026-12-11T15:22:04.219060+00:00"
-    },
-    {
       "id": 6984,
       "slug": "perfume-arabe-al-noble-safeer-lattafa-eau-de-parfum-100ml-masculino-6984",
       "marketplace": {
@@ -22836,23 +23142,6 @@
       "price_collected_at": "2026-12-11T14:27:23.464363+00:00"
     },
     {
-      "id": 23372,
-      "slug": "havaianas-top-branca-original-em-promocao-23372",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Havaianas Top Branca Original Em Promoção",
-      "short_description": "",
-      "current_price": "33.00",
-      "original_price": "64.00",
-      "discount_pct": "47.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_988567-MLB72406048595_102023-V-havaianas-top-branca-original-em-promoco.webp",
-      "affiliate_link": "https://produto.mercadolivre.com.br/MLB-1971552076-havaianas-top-branca-original-em-promoco-_JM",
-      "detail_url": "/oferta?slug=havaianas-top-branca-original-em-promocao-23372",
-      "price_collected_at": "2026-12-11T14:27:15.142570+00:00"
-    },
-    {
       "id": 25961,
       "slug": "anuncio-patrocinado-micro-ondas-philco-pmo23b-branco-220-volts-20l-25961",
       "marketplace": {
@@ -22936,23 +23225,6 @@
       "affiliate_link": "https://meli.la/2meCBnp",
       "detail_url": "/oferta?slug=the-secret-edt-200ml-para-masculino-distribuidor-autorizado-6285",
       "price_collected_at": "2026-12-11T14:22:46.822081+00:00"
-    },
-    {
-      "id": 14741,
-      "slug": "creme-multirreparador-pele-sensivel-cicaplast-baume-b5-la-roche-posay-20ml-14741",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Creme Multirreparador Pele Sensível Cicaplast Baume B5+ La Roche-Posay 20ml",
-      "short_description": "",
-      "current_price": "40.00",
-      "original_price": "59.00",
-      "discount_pct": "32.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_906529-MLA115584916886_092026-O.webp",
-      "affiliate_link": "https://meli.la/2Pa9oW5",
-      "detail_url": "/oferta?slug=creme-multirreparador-pele-sensivel-cicaplast-baume-b5-la-roche-posay-20ml-14741",
-      "price_collected_at": "2026-12-11T14:22:34.589244+00:00"
     },
     {
       "id": 5479,
@@ -23191,23 +23463,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B0F889P8Z9?linkCode=sl2&tag=desconto.bot-20&linkId=21829b44d4ab471ca0631efa54b2c0f5&th=1",
       "detail_url": "/oferta?slug=bemmy-kit-101-enfeites-de-bolas-de-natal-decoracao-de-arvore-de-natal-enfeites-para-festa-e-casa-101-ouro-25957",
       "price_collected_at": "2026-12-11T14:12:32.361630+00:00"
-    },
-    {
-      "id": 154,
-      "slug": "tenis-casual-kappa-zenit-masculino-unissex-conforto-154",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Tênis Casual Kappa Zenit Masculino Unissex Conforto",
-      "short_description": "",
-      "current_price": "89.00",
-      "original_price": "229.00",
-      "discount_pct": "60.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_692628-MLB119722648743_102026-V-tnis-casual-kappa-zenit-masculino-unissex-conforto.webp",
-      "affiliate_link": "https://meli.la/2vhJT9W",
-      "detail_url": "/oferta?slug=tenis-casual-kappa-zenit-masculino-unissex-conforto-154",
-      "price_collected_at": "2026-12-11T14:12:32.293333+00:00"
     },
     {
       "id": 25958,
@@ -24908,23 +25163,6 @@
       "affiliate_link": "https://meli.la/2shci18",
       "detail_url": "/oferta?slug=perfume-lattafa-khamrah-eau-de-parfum-100-ml-3913",
       "price_collected_at": "2026-12-11T13:02:43.443446+00:00"
-    },
-    {
-      "id": 24841,
-      "slug": "gel-de-limpeza-facial-principia-com-2-de-acido-salicilico-200g-13-tensoativos-5-glicerina-gl-01-24841",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Gel de Limpeza Facial Principia, Com 2% de Ácido Salicílico, 200g | 13% Tensoativos, 5% Glicerina, GL-01",
-      "short_description": "",
-      "current_price": "39.99",
-      "original_price": "44.00",
-      "discount_pct": "9.00",
-      "image_url": "https://m.media-amazon.com/images/I/51IRwXX7C3L._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B0FJ9FTKRQ?linkCode=sl2&tag=desconto.bot-20&linkId=019fb506ee8a4ee4695e61d193d183b3&th=1",
-      "detail_url": "/oferta?slug=gel-de-limpeza-facial-principia-com-2-de-acido-salicilico-200g-13-tensoativos-5-glicerina-gl-01-24841",
-      "price_collected_at": "2026-12-11T13:02:25.170548+00:00"
     },
     {
       "id": 23036,
@@ -29566,108 +29804,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B0F1Y4LS8X?linkCode=sl2&tag=desconto.bot-20&linkId=bc349ecc7d6467920502932f12a39487&th=1",
       "detail_url": "/oferta?slug=anuncio-patrocinado-lucky-step-tenis-chunky-feminino-plataforma-couro-branco-casual-confortavel-tenis-de-caminhada-espor-22406",
       "price_collected_at": "2026-12-11T00:04:57.248562+00:00"
-    },
-    {
-      "id": 16240,
-      "slug": "armani-beauty-perfume-masculino-stronger-with-you-parfum-100ml-16240",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Armani Beauty Perfume Masculino Stronger With You Parfum 100ml",
-      "short_description": "",
-      "current_price": "543.00",
-      "original_price": "929.00",
-      "discount_pct": "41.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_630405-MLA90655514750_082025-O.webp",
-      "affiliate_link": "https://meli.la/1gVLncy",
-      "detail_url": "/oferta?slug=armani-beauty-perfume-masculino-stronger-with-you-parfum-100ml-16240",
-      "price_collected_at": "2026-12-11T00:02:26.276408+00:00"
-    },
-    {
-      "id": 25821,
-      "slug": "bicicleta-spinning-premium-ergometrica-semi-profissional-bike-sport-impacto-comercio-25821",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Bicicleta Spinning Premium Ergométrica Semi Profissional Bike Sport Impacto Comercio",
-      "short_description": "",
-      "current_price": "377.00",
-      "original_price": "1284.00",
-      "discount_pct": "70.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_739131-MLA104766695713_012026-O.webp",
-      "affiliate_link": "https://meli.la/16Xn8j4",
-      "detail_url": "/oferta?slug=bicicleta-spinning-premium-ergometrica-semi-profissional-bike-sport-impacto-comercio-25821",
-      "price_collected_at": "2026-12-10T23:52:30.086003+00:00"
-    },
-    {
-      "id": 692,
-      "slug": "blusa-regata-feminino-decote-quadrado-alca-grossa-casual-692",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Blusa Regata Feminino Decote Quadrado Alça Grossa Casual",
-      "short_description": "",
-      "current_price": "28.00",
-      "original_price": "49.00",
-      "discount_pct": "42.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_872646-MLB85358320852_062025-V-blusa-regata-feminino-decote-quadrado-alca-grossa-casual.webp",
-      "affiliate_link": "https://meli.la/2Dmf4FK",
-      "detail_url": "/oferta?slug=blusa-regata-feminino-decote-quadrado-alca-grossa-casual-692",
-      "price_collected_at": "2026-12-10T23:42:23.397137+00:00"
-    },
-    {
-      "id": 5868,
-      "slug": "kit-body-splash-masculino-infalivel-enigma-banker-adventus-200ml-primacial-perfume-amadeirado-5868",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "KIT BODY SPLASH MASCULINO INFALIVEL + ENIGMA + BANKER + ADVENTUS 200ML - PRIMACIAL PERFUME AMADEIRADO",
-      "short_description": "",
-      "current_price": "134.00",
-      "original_price": "279.00",
-      "discount_pct": "51.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_624299-MLA99306640551_112025-O.webp",
-      "affiliate_link": "https://meli.la/24b4cNg",
-      "detail_url": "/oferta?slug=kit-body-splash-masculino-infalivel-enigma-banker-adventus-200ml-primacial-perfume-amadeirado-5868",
-      "price_collected_at": "2026-12-10T23:42:19.917191+00:00"
-    },
-    {
-      "id": 25820,
-      "slug": "rastreador-gps-veicular-4g-com-app-em-tempo-real-ideal-para-frotas-carro-moto-caminhao-e-veiculos-eletricos-25820",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Rastreador GPS Veicular 4G com App em Tempo Real | Ideal para Frotas, Carro, Moto, Caminhão e Veículos Elétricos",
-      "short_description": "",
-      "current_price": "62.00",
-      "original_price": "188.00",
-      "discount_pct": "66.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_957300-MLA104155632809_012026-O.webp",
-      "affiliate_link": "https://meli.la/2BevKY9",
-      "detail_url": "/oferta?slug=rastreador-gps-veicular-4g-com-app-em-tempo-real-ideal-para-frotas-carro-moto-caminhao-e-veiculos-eletricos-25820",
-      "price_collected_at": "2026-12-10T23:42:13.980458+00:00"
-    },
-    {
-      "id": 3500,
-      "slug": "kit-6-pares-meias-soquete-invisivel-lupo-algodao-unissex-3500",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Kit 6 Pares Meias Soquete Invisível Lupo Algodão Unissex",
-      "short_description": "",
-      "current_price": "44.00",
-      "original_price": "82.00",
-      "discount_pct": "46.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_633001-MLB79675473627_092024-V-kit-6-pares-meias-soquete-invisivel-lupo-algodo-unissex.webp",
-      "affiliate_link": "https://meli.la/2EHUR1V",
-      "detail_url": "/oferta?slug=kit-6-pares-meias-soquete-invisivel-lupo-algodao-unissex-3500",
-      "price_collected_at": "2026-12-10T23:42:07.623817+00:00"
     }
   ]
 }

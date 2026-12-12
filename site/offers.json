@@ -1,9 +1,536 @@
 {
   "version": "2.0",
-  "generated_at": "2026-12-12T21:28:05.207028+00:00",
+  "generated_at": "2026-12-12T22:03:18.793562+00:00",
   "site_base_url": "https://descontos-bot.vercel.app",
   "disclosure": "Como Associado da Amazon, ganho por compras qualificadas.",
   "offers": [
+    {
+      "id": 22126,
+      "slug": "natura-deo-parfum-homem-sagaz-100ml-22126",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Natura Deo Parfum Homem Sagaz 100ml",
+      "short_description": "",
+      "current_price": "154.00",
+      "original_price": "192.00",
+      "discount_pct": "19.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_887563-MLA101057817979_122025-O.webp",
+      "affiliate_link": "https://meli.la/2to7AER",
+      "detail_url": "/oferta?slug=natura-deo-parfum-homem-sagaz-100ml-22126",
+      "price_collected_at": "2026-12-12T22:02:41.998656+00:00"
+    },
+    {
+      "id": 26483,
+      "slug": "hidratante-corporal-neutrogena-body-care-hidratarepara-400ml-aroma-aloe-vera-26483",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Hidratante Corporal Neutrogena Body Care Hidrata&Repara, 400ml | Aroma Aloe Vera",
+      "short_description": "",
+      "current_price": "27.30",
+      "original_price": "47.99",
+      "discount_pct": "43.00",
+      "image_url": "https://m.media-amazon.com/images/I/610R32koMDL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B08YZGMQ3S?linkCode=sl2&tag=desconto.bot-20&linkId=e8f1f717d4e5ccb8a93884456f6ff2d7&th=1",
+      "detail_url": "/oferta?slug=hidratante-corporal-neutrogena-body-care-hidratarepara-400ml-aroma-aloe-vera-26483",
+      "price_collected_at": "2026-12-12T22:02:37.206231+00:00"
+    },
+    {
+      "id": 3715,
+      "slug": "anuncio-patrocinado-cetaphil-creme-hidratante-3715",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Cetaphil Creme Hidratante",
+      "short_description": "",
+      "current_price": "61.72",
+      "original_price": "104.90",
+      "discount_pct": "41.00",
+      "image_url": "https://m.media-amazon.com/images/I/71l4OrWPpLL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B079VXJK79?linkCode=sl2&tag=desconto.bot-20&linkId=f51fdda1567db97f44048fff1441aea1&th=1",
+      "detail_url": "/oferta?slug=anuncio-patrocinado-cetaphil-creme-hidratante-3715",
+      "price_collected_at": "2026-12-12T22:02:29.008329+00:00"
+    },
+    {
+      "id": 12539,
+      "slug": "perfume-arabe-9pm-afnan-masculino-100ml-12539",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Árabe 9pm Afnan Masculino 100ML",
+      "short_description": "",
+      "current_price": "197.00",
+      "original_price": "324.00",
+      "discount_pct": "39.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_883855-MLA113719306613_062026-O.webp",
+      "affiliate_link": "https://meli.la/1kLA1AT",
+      "detail_url": "/oferta?slug=perfume-arabe-9pm-afnan-masculino-100ml-12539",
+      "price_collected_at": "2026-12-12T22:02:22.454709+00:00"
+    },
+    {
+      "id": 524,
+      "slug": "smartwatch-samsung-galaxy-fit3-display-16-prata-524",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Smartwatch Samsung Galaxy Fit3 Display 1.6\" Prata",
+      "short_description": "",
+      "current_price": "178.20",
+      "original_price": "549.00",
+      "discount_pct": "68.00",
+      "image_url": "https://m.media-amazon.com/images/I/51It6ch5f7L._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0CVCG6S9C?linkCode=sl2&tag=desconto.bot-20&linkId=d4f492970ba43664334d3961ae7745de&th=1",
+      "detail_url": "/oferta?slug=smartwatch-samsung-galaxy-fit3-display-16-prata-524",
+      "price_collected_at": "2026-12-12T22:02:18.949020+00:00"
+    },
+    {
+      "id": 20450,
+      "slug": "smartwatch-samsung-galaxy-fit3-display-16-grafite64-offofertar-19500r19500der-54900r-54900-20450",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Smartwatch Samsung Galaxy Fit3 Display 1.6\" Grafite",
+      "short_description": "",
+      "current_price": "180.90",
+      "original_price": "549.00",
+      "discount_pct": "67.00",
+      "image_url": "https://m.media-amazon.com/images/I/61o3-pf41tL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0CVCLGV1W?linkCode=sl2&tag=desconto.bot-20&linkId=21e476ca6b142f6a7632ecaf08f0d8bd&th=1",
+      "detail_url": "/oferta?slug=smartwatch-samsung-galaxy-fit3-display-16-grafite64-offofertar-19500r19500der-54900r-54900-20450",
+      "price_collected_at": "2026-12-12T22:02:07.326551+00:00"
+    },
+    {
+      "id": 22310,
+      "slug": "perfume-masculino-french-avenue-liquid-brun-100-ml-eau-de-parfum-22310",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Masculino French Avenue Liquid Brun 100 mL Eau de Parfum",
+      "short_description": "",
+      "current_price": "299.00",
+      "original_price": "654.00",
+      "discount_pct": "54.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_812292-MLA116240716855_082026-O.webp",
+      "affiliate_link": "https://meli.la/25di4J1",
+      "detail_url": "/oferta?slug=perfume-masculino-french-avenue-liquid-brun-100-ml-eau-de-parfum-22310",
+      "price_collected_at": "2026-12-12T21:57:27.194317+00:00"
+    },
+    {
+      "id": 26482,
+      "slug": "smart-tv-semp-32-polegadas-led-full-hd-s42r-roku-tv-wi-fi-dolby-audio-brilho-ate-220-nits-32s42r-26482",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Smart TV Semp 32 Polegadas LED Full HD S42R Roku TV Wi-Fi Dolby Audio Brilho até 220 Nits 32S42R",
+      "short_description": "",
+      "current_price": "892.90",
+      "original_price": "939.90",
+      "discount_pct": "5.00",
+      "image_url": "https://m.media-amazon.com/images/I/51kef+krBEL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0HC8LP3JZ?linkCode=sl2&tag=desconto.bot-20&linkId=51432a7bcfe65b862c1f1b1d4989bb19&th=1",
+      "detail_url": "/oferta?slug=smart-tv-semp-32-polegadas-led-full-hd-s42r-roku-tv-wi-fi-dolby-audio-brilho-ate-220-nits-32s42r-26482",
+      "price_collected_at": "2026-12-12T21:57:21.936893+00:00"
+    },
+    {
+      "id": 3246,
+      "slug": "smartphone-samsung-galaxy-a36-5g-128gb-6gb-ram-camera-tripla-de-ate-50mp-selfie-de-12mp-ip67-super-amoled-67-nfc-recursos-ai-android-e-seguranca-snapdragon-branco-3246",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Smartphone Samsung Galaxy A36 5G 128GB 6GB RAM Câmera Tripla de até 50MP Selfie de 12MP IP67 Super AMOLED 6.7'' NFC Recursos AI Android e Segurança Snapdragon - Branco",
+      "short_description": "",
+      "current_price": "1367.00",
+      "original_price": "2212.00",
+      "discount_pct": "38.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_968548-MLA99944961199_112025-O.webp",
+      "affiliate_link": "https://meli.la/1UmVs8v",
+      "detail_url": "/oferta?slug=smartphone-samsung-galaxy-a36-5g-128gb-6gb-ram-camera-tripla-de-ate-50mp-selfie-de-12mp-ip67-super-amoled-67-nfc-recursos-ai-android-e-seguranca-snapdragon-branco-3246",
+      "price_collected_at": "2026-12-12T21:57:16.792195+00:00"
+    },
+    {
+      "id": 25537,
+      "slug": "ar-condicionado-split-24000-btus-eos-frio-easm24000fi-25537",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Ar-condicionado Split 24000 Btus Eos Frio Easm24000fi",
+      "short_description": "",
+      "current_price": "2848.00",
+      "original_price": "3881.00",
+      "discount_pct": "26.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_962142-MLA99874078267_112025-O.webp",
+      "affiliate_link": "https://meli.la/2ycfDYJ",
+      "detail_url": "/oferta?slug=ar-condicionado-split-24000-btus-eos-frio-easm24000fi-25537",
+      "price_collected_at": "2026-12-12T21:57:04.261164+00:00"
+    },
+    {
+      "id": 15705,
+      "slug": "perfume-badee-al-oud-oud-for-glory-original-100ml-15705",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Bade'e Al Oud Oud For Glory Original 100Ml",
+      "short_description": "",
+      "current_price": "179.00",
+      "original_price": "308.00",
+      "discount_pct": "41.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_724800-MLU72753843962_112023-O.webp",
+      "affiliate_link": "https://meli.la/34jmkfD",
+      "detail_url": "/oferta?slug=perfume-badee-al-oud-oud-for-glory-original-100ml-15705",
+      "price_collected_at": "2026-12-12T21:52:20.231099+00:00"
+    },
+    {
+      "id": 14169,
+      "slug": "bermuda-shorts-legging-compressao-anti-assadura-esporte-14169",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Bermuda Shorts Legging Compressão Anti Assadura Esporte",
+      "short_description": "",
+      "current_price": "81.00",
+      "original_price": "124.00",
+      "discount_pct": "34.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_667639-MLB84465953550_052025-V-bermuda-shorts-legging-compresso-anti-assadura-esporte.webp",
+      "affiliate_link": "https://meli.la/1vwwpXk",
+      "detail_url": "/oferta?slug=bermuda-shorts-legging-compressao-anti-assadura-esporte-14169",
+      "price_collected_at": "2026-12-12T21:52:14.435302+00:00"
+    },
+    {
+      "id": 26481,
+      "slug": "bolsa-camera-bag-calvin-klein-chaveiro-preto-lisa-niquel-26481",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Bolsa Camera Bag Calvin Klein Chaveiro Preto Lisa Níquel",
+      "short_description": "",
+      "current_price": "379.00",
+      "original_price": "1190.00",
+      "discount_pct": "68.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_687366-MLA110986076860_052026-O.webp",
+      "affiliate_link": "https://meli.la/2e2Nkf6",
+      "detail_url": "/oferta?slug=bolsa-camera-bag-calvin-klein-chaveiro-preto-lisa-niquel-26481",
+      "price_collected_at": "2026-12-12T21:52:10.709498+00:00"
+    },
+    {
+      "id": 24510,
+      "slug": "tenis-de-corrida-mizuno-neo-pryzma-24510",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Tênis De Corrida Mizuno Neo Pryzma",
+      "short_description": "",
+      "current_price": "299.00",
+      "original_price": "299.00",
+      "discount_pct": "0.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_797012-MLB100681311490_122025-V-tnis-de-corrida-mizuno-neo-pryzma.webp",
+      "affiliate_link": "https://meli.la/273ZUHJ",
+      "detail_url": "/oferta?slug=tenis-de-corrida-mizuno-neo-pryzma-24510",
+      "price_collected_at": "2026-12-12T21:47:28.732872+00:00"
+    },
+    {
+      "id": 10297,
+      "slug": "malek-mawwal-perfume-arabe-100ml-eau-de-parfum-unissex-10297",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Arabe Mawwal Malek 100ml Eau De Parfum Unissex",
+      "short_description": "",
+      "current_price": "194.00",
+      "original_price": "454.00",
+      "discount_pct": "57.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_640300-MLA108034565348_032026-O.webp",
+      "affiliate_link": "https://meli.la/1qBpUrx",
+      "detail_url": "/oferta?slug=malek-mawwal-perfume-arabe-100ml-eau-de-parfum-unissex-10297",
+      "price_collected_at": "2026-12-12T21:47:24.887099+00:00"
+    },
+    {
+      "id": 16734,
+      "slug": "shampoo-wella-fusion-250ml-reparacao-extrema-95-mais-forte-16734",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Shampoo Wella Fusion 250ml: Reparação Extrema 95% Mais Forte",
+      "short_description": "",
+      "current_price": "89.00",
+      "original_price": "118.00",
+      "discount_pct": "25.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_931373-MLA99512666639_112025-O.webp",
+      "affiliate_link": "https://meli.la/1pUjbrb",
+      "detail_url": "/oferta?slug=shampoo-wella-fusion-250ml-reparacao-extrema-95-mais-forte-16734",
+      "price_collected_at": "2026-12-12T21:47:20.421889+00:00"
+    },
+    {
+      "id": 16217,
+      "slug": "palmilha-de-altissimo-conforto-4d-tenis-sapatos-ortopedica-16217",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Palmilha De Altissimo Conforto 4d Tênis Sapatos Ortopédica",
+      "short_description": "",
+      "current_price": "24.00",
+      "original_price": "58.00",
+      "discount_pct": "59.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_812570-MLB120373308447_102026-V-palmilha-de-altissimo-conforto-4d-tnis-sapatos-ortopedica.webp",
+      "affiliate_link": "https://meli.la/229m7Gw",
+      "detail_url": "/oferta?slug=palmilha-de-altissimo-conforto-4d-tenis-sapatos-ortopedica-16217",
+      "price_collected_at": "2026-12-12T21:47:16.039044+00:00"
+    },
+    {
+      "id": 26479,
+      "slug": "perfume-masculino-versace-pour-homme-edt-100ml-26479",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume masculino Versace Pour Homme Edt 100ml",
+      "short_description": "",
+      "current_price": "449.00",
+      "original_price": "449.00",
+      "discount_pct": "0.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_612036-MLA105502111456_012026-O.webp",
+      "affiliate_link": "https://meli.la/1Ra6Gvk",
+      "detail_url": "/oferta?slug=perfume-masculino-versace-pour-homme-edt-100ml-26479",
+      "price_collected_at": "2026-12-12T21:42:32.244005+00:00"
+    },
+    {
+      "id": 18251,
+      "slug": "body-splash-natura-luna-fascinante-200-ml-18251",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Body Splash Natura Luna Fascinante 200 Ml",
+      "short_description": "",
+      "current_price": "53.00",
+      "original_price": "83.00",
+      "discount_pct": "36.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_831793-MLA83526122899_042025-O.webp",
+      "affiliate_link": "https://meli.la/1bWeuSf",
+      "detail_url": "/oferta?slug=body-splash-natura-luna-fascinante-200-ml-18251",
+      "price_collected_at": "2026-12-12T21:42:23.483708+00:00"
+    },
+    {
+      "id": 16946,
+      "slug": "pijama-feminino-americano-botoes-para-amamentacao-baby-doll-16946",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Pijama Feminino Americano Botões Para Amamentação Baby Doll",
+      "short_description": "",
+      "current_price": "37.00",
+      "original_price": "69.00",
+      "discount_pct": "45.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_780356-MLB109559506798_042026-V-pijama-feminino-americano-botoes-para-amamentaco-baby-doll.webp",
+      "affiliate_link": "https://meli.la/1Zn6sjb",
+      "detail_url": "/oferta?slug=pijama-feminino-americano-botoes-para-amamentacao-baby-doll-16946",
+      "price_collected_at": "2026-12-12T21:42:19.893913+00:00"
+    },
+    {
+      "id": 26480,
+      "slug": "harpic-fresh-power-6-desodorizador-sanitario-lavanda-desodoriza-vaso-com-lavanda-26480",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Harpic Fresh Power 6 Desodorizador Sanitário Lavanda | Desodoriza vaso com lavanda",
+      "short_description": "",
+      "current_price": "18.79",
+      "original_price": "22.69",
+      "discount_pct": "17.00",
+      "image_url": "https://m.media-amazon.com/images/I/71sXh8p4SxL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B07DZ9C5WV?linkCode=sl2&tag=desconto.bot-20&linkId=2f9dad2a4b9293fb3f847d834bd70ef6&th=1",
+      "detail_url": "/oferta?slug=harpic-fresh-power-6-desodorizador-sanitario-lavanda-desodoriza-vaso-com-lavanda-26480",
+      "price_collected_at": "2026-12-12T21:42:11.479698+00:00"
+    },
+    {
+      "id": 26307,
+      "slug": "relogio-masculino-de-pulso-social-classico-casual-original-26307",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Relógio Masculino De Pulso Social Clássico Casual Original",
+      "short_description": "",
+      "current_price": "68.00",
+      "original_price": "99.00",
+      "discount_pct": "31.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_608153-MLB97012029091_112025-V-relogio-masculino-de-pulso-social-classico-casual-original.webp",
+      "affiliate_link": "https://meli.la/1zWptYH",
+      "detail_url": "/oferta?slug=relogio-masculino-de-pulso-social-classico-casual-original-26307",
+      "price_collected_at": "2026-12-12T21:37:56.975170+00:00"
+    },
+    {
+      "id": 26277,
+      "slug": "ar-condicionado-samsung-inverter-windfree-ai-pro-12000-btus-frio-ar60h12d1awnaz-26277",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Ar-condicionado Samsung Inverter Windfree Ai Pro 12.000 Btus Frio Ar60h12d1awnaz",
+      "short_description": "",
+      "current_price": "2699.00",
+      "original_price": "2699.00",
+      "discount_pct": "0.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_793295-MLA119589322329_102026-O.webp",
+      "affiliate_link": "https://meli.la/2Mf35LN",
+      "detail_url": "/oferta?slug=ar-condicionado-samsung-inverter-windfree-ai-pro-12000-btus-frio-ar60h12d1awnaz-26277",
+      "price_collected_at": "2026-12-12T21:37:54.144641+00:00"
+    },
+    {
+      "id": 26478,
+      "slug": "kit-wella-professionals-invigo-nutri-enrich-shampoo-1000ml-condicionador-1000ml-mascara-500ml-26478",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Kit Wella Professionals Invigo Nutri-Enrich - Shampoo 1000ml + Condicionador 1000ml + Máscara 500ml",
+      "short_description": "",
+      "current_price": "379.90",
+      "original_price": "425.90",
+      "discount_pct": "11.00",
+      "image_url": "https://m.media-amazon.com/images/I/71wLcthlJhL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B08KSH848L?linkCode=sl2&tag=desconto.bot-20&linkId=4b38c1d68175e0b3de4c47f94c911c48&th=1",
+      "detail_url": "/oferta?slug=kit-wella-professionals-invigo-nutri-enrich-shampoo-1000ml-condicionador-1000ml-mascara-500ml-26478",
+      "price_collected_at": "2026-12-12T21:37:18.014627+00:00"
+    },
+    {
+      "id": 25084,
+      "slug": "perfume-valentino-born-in-roma-uomo-edt-100ml-para-hombre-25084",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Valentino Born In Roma Uomo EDT 100ml para hombre",
+      "short_description": "",
+      "current_price": "640.00",
+      "original_price": "640.00",
+      "discount_pct": "0.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_805135-MLU74333946999_012024-O.webp",
+      "affiliate_link": "https://meli.la/2bm2L2p",
+      "detail_url": "/oferta?slug=perfume-valentino-born-in-roma-uomo-edt-100ml-para-hombre-25084",
+      "price_collected_at": "2026-12-12T21:37:10.842737+00:00"
+    },
+    {
+      "id": 6252,
+      "slug": "aparador-de-pelos-intimo-philips-oneblade-intimate-qp192410-a-prova-dagua-bivolt-6252",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Philips OneBlade Intimate Aparador de Pelos Íntimos para Mulheres | Depilação íntima segura | Tecnologia Skin Protect | Pr...",
+      "short_description": "",
+      "current_price": "120.90",
+      "original_price": "209.90",
+      "discount_pct": "42.00",
+      "image_url": "https://m.media-amazon.com/images/I/61En6Zv7-CL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0FDBJZ8DF?linkCode=sl2&tag=desconto.bot-20&linkId=896c0c3c5320991bef47f7cba9350c7d&th=1",
+      "detail_url": "/oferta?slug=aparador-de-pelos-intimo-philips-oneblade-intimate-qp192410-a-prova-dagua-bivolt-6252",
+      "price_collected_at": "2026-12-12T21:37:06.306022+00:00"
+    },
+    {
+      "id": 24362,
+      "slug": "perfume-al-haramain-azure-mythique-edp-100ml-24362",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Al Haramain Azure Mythique Edp 100ml",
+      "short_description": "",
+      "current_price": "259.00",
+      "original_price": "259.00",
+      "discount_pct": "0.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_779847-MLA110864875352_052026-O.webp",
+      "affiliate_link": "https://meli.la/171FsAy",
+      "detail_url": "/oferta?slug=perfume-al-haramain-azure-mythique-edp-100ml-24362",
+      "price_collected_at": "2026-12-12T21:32:45.576403+00:00"
+    },
+    {
+      "id": 790,
+      "slug": "whey-pro-baunilha-max-titanium-protein-pro-com-bcaa-e-aminoacidos-1kg-sabor-baunilha-790",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Proteína Max Titanium Whey Pro Concentrado Em Pó Sabor Baunilha X 1kg",
+      "short_description": "",
+      "current_price": "78.00",
+      "original_price": "179.00",
+      "discount_pct": "56.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_960337-MLA111724818522_062026-O.webp",
+      "affiliate_link": "https://meli.la/2tY5TYp",
+      "detail_url": "/oferta?slug=whey-pro-baunilha-max-titanium-protein-pro-com-bcaa-e-aminoacidos-1kg-sabor-baunilha-790",
+      "price_collected_at": "2026-12-12T21:32:39.664101+00:00"
+    },
+    {
+      "id": 26476,
+      "slug": "burberry-hero-eau-de-toilette-perfume-masculino-100ml-26476",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Burberry Hero Eau de Toilette Perfume Masculino 100ml",
+      "short_description": "",
+      "current_price": "548.00",
+      "original_price": "798.00",
+      "discount_pct": "31.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_875351-MLA84848802603_052025-O.webp",
+      "affiliate_link": "https://meli.la/19QTcf9",
+      "detail_url": "/oferta?slug=burberry-hero-eau-de-toilette-perfume-masculino-100ml-26476",
+      "price_collected_at": "2026-12-12T21:32:25.395603+00:00"
+    },
+    {
+      "id": 20448,
+      "slug": "roku-streaming-stick-hd-2025-dispositivo-de-streaming-para-tv-hdfhd-com-controle-remoto-por-comando-de-voz-compativel-com-alexa-siri-e-google40-offofertar-23990r23990der-39990r-39990-20448",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Roku Streaming Stick HD 2025 | Dispositivo de streaming para TV HD/FHD com controle remoto por comando de voz compatível c...",
+      "short_description": "",
+      "current_price": "189.90",
+      "original_price": "399.90",
+      "discount_pct": "53.00",
+      "image_url": "https://m.media-amazon.com/images/I/71NIAAVDxML._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0FH7LY3R4?linkCode=sl2&tag=desconto.bot-20&linkId=c9ec8c9d21890c3fa4267b7da0f44b37&th=1",
+      "detail_url": "/oferta?slug=roku-streaming-stick-hd-2025-dispositivo-de-streaming-para-tv-hdfhd-com-controle-remoto-por-comando-de-voz-compativel-com-alexa-siri-e-google40-offofertar-23990r23990der-39990r-39990-20448",
+      "price_collected_at": "2026-12-12T21:32:17.678719+00:00"
+    },
+    {
+      "id": 26477,
+      "slug": "karcher-aspirador-de-po-vertical-vcl-stick-1000w-2-em-1-filtro-hepa-127v-26477",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Kärcher Aspirador de Pó Vertical VCL Stick 1000w 2 em 1 Filtro HEPA 127v",
+      "short_description": "",
+      "current_price": "139.90",
+      "original_price": "169.90",
+      "discount_pct": "18.00",
+      "image_url": "https://m.media-amazon.com/images/I/41usyCNxyVL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0F4GXJRMX?linkCode=sl2&tag=desconto.bot-20&linkId=85c9b730f4c2057c8afe85f1a0ffdb1d&th=1",
+      "detail_url": "/oferta?slug=karcher-aspirador-de-po-vertical-vcl-stick-1000w-2-em-1-filtro-hepa-127v-26477",
+      "price_collected_at": "2026-12-12T21:32:08.468388+00:00"
+    },
     {
       "id": 1700,
       "slug": "supercoffee-lingua-de-gato-economic-size-380g-caffeine-army-chocolate-ao-leite-1700",
@@ -90,23 +617,6 @@
       "price_collected_at": "2026-12-12T21:22:10.502843+00:00"
     },
     {
-      "id": 25537,
-      "slug": "ar-condicionado-split-24000-btus-eos-frio-easm24000fi-25537",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Ar-condicionado Split 24000 Btus Eos Frio Easm24000fi",
-      "short_description": "",
-      "current_price": "2848.00",
-      "original_price": "3881.00",
-      "discount_pct": "26.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_962142-MLA99874078267_112025-O.webp",
-      "affiliate_link": "https://meli.la/2ycfDYJ",
-      "detail_url": "/oferta?slug=ar-condicionado-split-24000-btus-eos-frio-easm24000fi-25537",
-      "price_collected_at": "2026-12-12T21:22:04.267601+00:00"
-    },
-    {
       "id": 5080,
       "slug": "perfume-masculino-natura-essencial-unico-deo-parfum-90ml-5080",
       "marketplace": {
@@ -190,23 +700,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B08J91CNNF?linkCode=sl2&tag=desconto.bot-20&linkId=a2996f133cf063ed285f2415fa9591aa&th=1",
       "detail_url": "/oferta?slug=hugo-boss-edt-hugo-man-revamp-200ml-26472",
       "price_collected_at": "2026-12-12T21:17:23.901025+00:00"
-    },
-    {
-      "id": 14169,
-      "slug": "bermuda-shorts-legging-compressao-anti-assadura-esporte-14169",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Bermuda Shorts Legging Compressão Anti Assadura Esporte",
-      "short_description": "",
-      "current_price": "81.00",
-      "original_price": "124.00",
-      "discount_pct": "34.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_667639-MLB84465953550_052025-V-bermuda-shorts-legging-compresso-anti-assadura-esporte.webp",
-      "affiliate_link": "https://meli.la/1vwwpXk",
-      "detail_url": "/oferta?slug=bermuda-shorts-legging-compressao-anti-assadura-esporte-14169",
-      "price_collected_at": "2026-12-12T21:17:15.655850+00:00"
     },
     {
       "id": 25623,
@@ -343,23 +836,6 @@
       "affiliate_link": "https://meli.la/1J2rftU",
       "detail_url": "/oferta?slug=perfume-arabe-masculino-amber-empire-french-avenue-exclusivo-25293",
       "price_collected_at": "2026-12-12T21:07:31.785025+00:00"
-    },
-    {
-      "id": 6252,
-      "slug": "aparador-de-pelos-intimo-philips-oneblade-intimate-qp192410-a-prova-dagua-bivolt-6252",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Philips OneBlade Intimate Aparador de Pelos Íntimos para Mulheres | Depilação íntima segura | Tecnologia Skin Protect | Pr...",
-      "short_description": "",
-      "current_price": "120.90",
-      "original_price": "209.90",
-      "discount_pct": "42.00",
-      "image_url": "https://m.media-amazon.com/images/I/61En6Zv7-CL._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B0FDBJZ8DF?linkCode=sl2&tag=desconto.bot-20&linkId=896c0c3c5320991bef47f7cba9350c7d&th=1",
-      "detail_url": "/oferta?slug=aparador-de-pelos-intimo-philips-oneblade-intimate-qp192410-a-prova-dagua-bivolt-6252",
-      "price_collected_at": "2026-12-12T21:02:30.692404+00:00"
     },
     {
       "id": 1632,
@@ -1159,23 +1635,6 @@
       "affiliate_link": "https://meli.la/1eUgLAZ",
       "detail_url": "/oferta?slug=whey-protein-concentrado-1kg-cookies-cream-dark-lab-7958",
       "price_collected_at": "2026-12-12T20:23:51.493959+00:00"
-    },
-    {
-      "id": 790,
-      "slug": "whey-pro-baunilha-max-titanium-protein-pro-com-bcaa-e-aminoacidos-1kg-sabor-baunilha-790",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Proteína Max Titanium Whey Pro Concentrado Em Pó Sabor Baunilha X 1kg",
-      "short_description": "",
-      "current_price": "78.00",
-      "original_price": "179.00",
-      "discount_pct": "56.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_960337-MLA111724818522_062026-AB.webp",
-      "affiliate_link": "https://meli.la/2tY5TYp",
-      "detail_url": "/oferta?slug=whey-pro-baunilha-max-titanium-protein-pro-com-bcaa-e-aminoacidos-1kg-sabor-baunilha-790",
-      "price_collected_at": "2026-12-12T20:23:51.467101+00:00"
     },
     {
       "id": 11504,
@@ -14064,23 +14523,6 @@
       "price_collected_at": "2026-12-12T17:12:12.259616+00:00"
     },
     {
-      "id": 25084,
-      "slug": "perfume-valentino-born-in-roma-uomo-edt-100ml-para-hombre-25084",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Perfume Valentino Born In Roma Uomo EDT 100ml para hombre",
-      "short_description": "",
-      "current_price": "640.00",
-      "original_price": "640.00",
-      "discount_pct": "0.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_805135-MLU74333946999_012024-O.webp",
-      "affiliate_link": "https://meli.la/2bm2L2p",
-      "detail_url": "/oferta?slug=perfume-valentino-born-in-roma-uomo-edt-100ml-para-hombre-25084",
-      "price_collected_at": "2026-12-12T17:07:56.648874+00:00"
-    },
-    {
       "id": 24574,
       "slug": "smart-tv-philips-50-qled-4k-50pqg781178-sem-bordas-hdr10-dolby-atmos-e-comando-de-voz-24574",
       "marketplace": {
@@ -14895,23 +15337,6 @@
       "affiliate_link": "https://meli.la/1YAKhdE",
       "detail_url": "/oferta?slug=clash-extreme-desodorante-colonia-100ml-25513",
       "price_collected_at": "2026-12-12T15:47:38.009975+00:00"
-    },
-    {
-      "id": 22126,
-      "slug": "natura-deo-parfum-homem-sagaz-100ml-22126",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Natura Deo Parfum Homem Sagaz 100ml",
-      "short_description": "",
-      "current_price": "154.00",
-      "original_price": "192.00",
-      "discount_pct": "19.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_887563-MLA101057817979_122025-O.webp",
-      "affiliate_link": "https://meli.la/2to7AER",
-      "detail_url": "/oferta?slug=natura-deo-parfum-homem-sagaz-100ml-22126",
-      "price_collected_at": "2026-12-12T15:47:33.570677+00:00"
     },
     {
       "id": 847,
@@ -17277,23 +17702,6 @@
       "price_collected_at": "2026-12-12T14:22:29.834679+00:00"
     },
     {
-      "id": 26307,
-      "slug": "relogio-masculino-de-pulso-social-classico-casual-original-26307",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Relógio Masculino De Pulso Social Clássico Casual Original",
-      "short_description": "",
-      "current_price": "68.00",
-      "original_price": "99.00",
-      "discount_pct": "31.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_608153-MLB97012029091_112025-V-relogio-masculino-de-pulso-social-classico-casual-original.webp",
-      "affiliate_link": "https://meli.la/1zWptYH",
-      "detail_url": "/oferta?slug=relogio-masculino-de-pulso-social-classico-casual-original-26307",
-      "price_collected_at": "2026-12-12T14:22:09.836097+00:00"
-    },
-    {
       "id": 26311,
       "slug": "carolina-herrera-good-girl-edp-50ml-feminino-26311",
       "marketplace": {
@@ -17496,23 +17904,6 @@
       "affiliate_link": "https://meli.la/2xtdgwK",
       "detail_url": "/oferta?slug=power-bank-20000mah-carregador-portatil-turbo-rapido-225w-display-digital-preto-17368",
       "price_collected_at": "2026-12-12T14:08:44.128756+00:00"
-    },
-    {
-      "id": 26277,
-      "slug": "ar-condicionado-samsung-inverter-windfree-ai-pro-12000-btus-frio-ar60h12d1awnaz-26277",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Ar-condicionado Samsung Inverter Windfree Ai Pro 12.000 Btus Frio Ar60h12d1awnaz",
-      "short_description": "",
-      "current_price": "2482.00",
-      "original_price": "2699.00",
-      "discount_pct": "8.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_793295-MLA119589322329_102026-O.webp",
-      "affiliate_link": "https://meli.la/2Mf35LN",
-      "detail_url": "/oferta?slug=ar-condicionado-samsung-inverter-windfree-ai-pro-12000-btus-frio-ar60h12d1awnaz-26277",
-      "price_collected_at": "2026-12-12T14:08:40.678677+00:00"
     },
     {
       "id": 25925,
@@ -23278,23 +23669,6 @@
       "price_collected_at": "2026-12-12T01:28:31.492132+00:00"
     },
     {
-      "id": 20929,
-      "slug": "creatina-100-pura-60-capsulas-integralmedica-20929",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Creatina 100% Pura 60 Cápsulas Integralmédica",
-      "short_description": "",
-      "current_price": "17.00",
-      "original_price": "32.00",
-      "discount_pct": "46.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_782298-MLA100076194863_122025-O.webp",
-      "affiliate_link": "https://meli.la/25mGgW8",
-      "detail_url": "/oferta?slug=creatina-100-pura-60-capsulas-integralmedica-20929",
-      "price_collected_at": "2026-12-12T01:28:28.787518+00:00"
-    },
-    {
       "id": 26017,
       "slug": "monitor-lg-oled-ultragear-27gx704a-b-27-240hz-quadhd-2k-003ms-gtg-nvidia-g-sync-amd-freesync-premium-pro-vesa-adaptivesync-hdr-true-black-400-26017",
       "marketplace": {
@@ -26882,6 +27256,23 @@
       "price_collected_at": "2026-12-11T22:15:45.847863+00:00"
     },
     {
+      "id": 20929,
+      "slug": "creatina-100-pura-60-capsulas-integralmedica-20929",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Creatina 100% Pura 60 Cápsulas Integralmédica",
+      "short_description": "",
+      "current_price": "17.00",
+      "original_price": "32.00",
+      "discount_pct": "46.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_782298-MLA100076194863_122025-O.webp",
+      "affiliate_link": "https://meli.la/25mGgW8",
+      "detail_url": "/oferta?slug=creatina-100-pura-60-capsulas-integralmedica-20929",
+      "price_collected_at": "2026-12-11T22:12:33.414426+00:00"
+    },
+    {
       "id": 25896,
       "slug": "chinelo-nuvem-original-retro-100-eva-confortavel-lanc-25896",
       "marketplace": {
@@ -28920,23 +29311,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B0HT174QRF?linkCode=sl2&tag=desconto.bot-20&linkId=086b57f0797c3fa24d703cc566e2eb2d&th=1",
       "detail_url": "/oferta?slug=notebook-lenovo-ideapad-slim-3-15iwc11-intel-core-3-304-8gb-256gb-ssd-linux-83was02200-26077",
       "price_collected_at": "2026-12-11T19:27:27.635166+00:00"
-    },
-    {
-      "id": 20448,
-      "slug": "roku-streaming-stick-hd-2025-dispositivo-de-streaming-para-tv-hdfhd-com-controle-remoto-por-comando-de-voz-compativel-com-alexa-siri-e-google40-offofertar-23990r23990der-39990r-39990-20448",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Roku Streaming Stick HD 2025 | Dispositivo de streaming para TV HD/FHD com controle remoto por comando de voz compatível c...",
-      "short_description": "",
-      "current_price": "189.90",
-      "original_price": "399.90",
-      "discount_pct": "53.00",
-      "image_url": "https://m.media-amazon.com/images/I/71NIAAVDxML._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B0FH7LY3R4?linkCode=sl2&tag=desconto.bot-20&linkId=c9ec8c9d21890c3fa4267b7da0f44b37&th=1",
-      "detail_url": "/oferta?slug=roku-streaming-stick-hd-2025-dispositivo-de-streaming-para-tv-hdfhd-com-controle-remoto-por-comando-de-voz-compativel-com-alexa-siri-e-google40-offofertar-23990r23990der-39990r-39990-20448",
-      "price_collected_at": "2026-12-11T19:27:13.490644+00:00"
     },
     {
       "id": 1634,
@@ -31164,23 +31538,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B07YZK85KZ?linkCode=sl2&tag=desconto.bot-20&linkId=46652ab94cb460375631fdfb039b8202&th=1",
       "detail_url": "/oferta?slug=calvin-klein-eternity-m-edp-200ml-calvin-klein-25269",
       "price_collected_at": "2026-12-11T16:22:09.857883+00:00"
-    },
-    {
-      "id": 10297,
-      "slug": "malek-mawwal-perfume-arabe-100ml-eau-de-parfum-unissex-10297",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Perfume Arabe Mawwal Malek 100ml Eau De Parfum Unissex",
-      "short_description": "",
-      "current_price": "454.00",
-      "original_price": "454.00",
-      "discount_pct": "0.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_640300-MLA108034565348_032026-O.webp",
-      "affiliate_link": "https://meli.la/1qBpUrx",
-      "detail_url": "/oferta?slug=malek-mawwal-perfume-arabe-100ml-eau-de-parfum-unissex-10297",
-      "price_collected_at": "2026-12-11T16:17:07.820906+00:00"
     },
     {
       "id": 2471,
@@ -33699,23 +34056,6 @@
       "price_collected_at": "2026-12-11T13:32:39.545308+00:00"
     },
     {
-      "id": 12539,
-      "slug": "perfume-arabe-9pm-afnan-masculino-100ml-12539",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Perfume Árabe 9pm Afnan Masculino 100ML",
-      "short_description": "",
-      "current_price": "197.00",
-      "original_price": "324.00",
-      "discount_pct": "39.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_883855-MLA113719306613_062026-O.webp",
-      "affiliate_link": "https://meli.la/1kLA1AT",
-      "detail_url": "/oferta?slug=perfume-arabe-9pm-afnan-masculino-100ml-12539",
-      "price_collected_at": "2026-12-11T13:32:29.424151+00:00"
-    },
-    {
       "id": 25928,
       "slug": "dr-peanut-pasta-de-amendoim-cookies-cream-250g-25928",
       "marketplace": {
@@ -34564,23 +34904,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B0GY8FFCHP?linkCode=sl2&tag=desconto.bot-20&linkId=379b898cffb3c220fa744a8eaa0c7da1&th=1",
       "detail_url": "/oferta?slug=arvore-de-natal-artificial-flocada-de-neve-12m-25903",
       "price_collected_at": "2026-12-11T12:07:20.724016+00:00"
-    },
-    {
-      "id": 3715,
-      "slug": "anuncio-patrocinado-cetaphil-creme-hidratante-3715",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Cetaphil Creme Hidratante",
-      "short_description": "",
-      "current_price": "74.49",
-      "original_price": "104.90",
-      "discount_pct": "29.00",
-      "image_url": "https://m.media-amazon.com/images/I/71l4OrWPpLL._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B079VXJK79?linkCode=sl2&tag=desconto.bot-20&linkId=f51fdda1567db97f44048fff1441aea1&th=1",
-      "detail_url": "/oferta?slug=anuncio-patrocinado-cetaphil-creme-hidratante-3715",
-      "price_collected_at": "2026-12-11T12:07:10.547587+00:00"
     },
     {
       "id": 25898,

@@ -1,9 +1,43 @@
 {
   "version": "2.0",
-  "generated_at": "2026-12-12T20:48:26.538781+00:00",
+  "generated_at": "2026-12-12T20:52:49.918367+00:00",
   "site_base_url": "https://descontos-bot.vercel.app",
   "disclosure": "Como Associado da Amazon, ganho por compras qualificadas.",
   "offers": [
+    {
+      "id": 26468,
+      "slug": "davidoff-cool-water-eau-de-toilette-26468",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Davidoff, Cool Water Eau de Toilette",
+      "short_description": "",
+      "current_price": "268.85",
+      "original_price": "283.00",
+      "discount_pct": "5.00",
+      "image_url": "https://m.media-amazon.com/images/I/51tS6yTJ7gL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B002JA0IJM?linkCode=sl2&tag=desconto.bot-20&linkId=3e2c1483ea7bc2ee5036bf1b953879c1&th=1",
+      "detail_url": "/oferta?slug=davidoff-cool-water-eau-de-toilette-26468",
+      "price_collected_at": "2026-12-12T20:52:20.879487+00:00"
+    },
+    {
+      "id": 5498,
+      "slug": "anuncio-patrocinado-gin-japones-roku-700ml-5498",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Gin Japonês ROKU, 700ml",
+      "short_description": "",
+      "current_price": "110.62",
+      "original_price": "171.60",
+      "discount_pct": "36.00",
+      "image_url": "https://m.media-amazon.com/images/I/71iKGlNbSaL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B074Z72STD?linkCode=sl2&tag=desconto.bot-20&linkId=9226af9a49ccd9db070d1b87acfad878&th=1",
+      "detail_url": "/oferta?slug=anuncio-patrocinado-gin-japones-roku-700ml-5498",
+      "price_collected_at": "2026-12-12T20:52:12.826453+00:00"
+    },
     {
       "id": 25905,
       "slug": "caixa-de-som-jbl-amplificada-partybox-club-130-200w-branca-25905",

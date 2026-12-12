@@ -1,9 +1,60 @@
 {
   "version": "2.0",
-  "generated_at": "2026-12-12T19:23:16.132411+00:00",
+  "generated_at": "2026-12-12T19:33:34.196340+00:00",
   "site_base_url": "https://descontos-bot.vercel.app",
   "disclosure": "Como Associado da Amazon, ganho por compras qualificadas.",
   "offers": [
+    {
+      "id": 13427,
+      "slug": "perfume-calvin-klein-ck-one-200ml-13427",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Calvin Klein CK One 200ml",
+      "short_description": "",
+      "current_price": "287.00",
+      "original_price": "699.00",
+      "discount_pct": "58.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_664018-MLA84852950065_052025-O.webp",
+      "affiliate_link": "https://meli.la/1LKUCzH",
+      "detail_url": "/oferta?slug=perfume-calvin-klein-ck-one-200ml-13427",
+      "price_collected_at": "2026-12-12T19:32:55.954813+00:00"
+    },
+    {
+      "id": 24730,
+      "slug": "faber-castell-lapis-de-cor-supersoft-com-24-cores-ecolapis-super-macio-com-cores-mais-vivas-excelente-cobertura-24730",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Faber-Castell Lápis De Cor Supersoft com 24 Cores - Ecolápis super mácio com cores mais vivas, excelente cobertura",
+      "short_description": "",
+      "current_price": "46.07",
+      "original_price": "75.17",
+      "discount_pct": "39.00",
+      "image_url": "https://m.media-amazon.com/images/I/61ZzxtsCXmL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0FMFXH7RT?linkCode=sl2&tag=desconto.bot-20&linkId=a8e94e3f08a6a559136271d4a5d8005d&th=1",
+      "detail_url": "/oferta?slug=faber-castell-lapis-de-cor-supersoft-com-24-cores-ecolapis-super-macio-com-cores-mais-vivas-excelente-cobertura-24730",
+      "price_collected_at": "2026-12-12T19:32:47.110646+00:00"
+    },
+    {
+      "id": 25363,
+      "slug": "controle-sem-fio-playstation-dualshock-4tm-preto-25363",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Controle sem fio PlayStation Dualshock 4™ - Preto",
+      "short_description": "",
+      "current_price": "199.99",
+      "original_price": "349.90",
+      "discount_pct": "43.00",
+      "image_url": "https://m.media-amazon.com/images/I/61kwdPH8+xL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B07FN1MZBH?linkCode=sl2&tag=desconto.bot-20&linkId=4244a5e90edbd98e1225d8550607b628&th=1",
+      "detail_url": "/oferta?slug=controle-sem-fio-playstation-dualshock-4tm-preto-25363",
+      "price_collected_at": "2026-12-12T19:32:33.707735+00:00"
+    },
     {
       "id": 26424,
       "slug": "iphone-air-1-tb-branco-nuvem-somente-esim-distribuidor-autorizado-26424",
@@ -19,7 +70,58 @@
       "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_903048-MLA95391801074_102025-O.webp",
       "affiliate_link": "https://meli.la/2qfcHLp",
       "detail_url": "/oferta?slug=iphone-air-1-tb-branco-nuvem-somente-esim-distribuidor-autorizado-26424",
-      "price_collected_at": "2026-12-12T19:22:46.291726+00:00"
+      "price_collected_at": "2026-12-12T19:32:26.628031+00:00"
+    },
+    {
+      "id": 26428,
+      "slug": "body-pacote-com-6-bodies-de-manga-curta-simple-joys-by-cartersunisex-bebe-26428",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Body Pacote com 6 bodies de manga curta Simple Joys by Carter'sUnisex Bebê",
+      "short_description": "",
+      "current_price": "100.60",
+      "original_price": "129.92",
+      "discount_pct": "23.00",
+      "image_url": "https://m.media-amazon.com/images/I/91X0GGyk4vL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B08G8V5F6Z?linkCode=sl2&tag=desconto.bot-20&linkId=442cdc64301bd885c840c465b68593f2&th=1",
+      "detail_url": "/oferta?slug=body-pacote-com-6-bodies-de-manga-curta-simple-joys-by-cartersunisex-bebe-26428",
+      "price_collected_at": "2026-12-12T19:32:21.989729+00:00"
+    },
+    {
+      "id": 25026,
+      "slug": "geladeira-duplex-philco-458l-frost-free-eco-inverter-prf45a-cor-inox-127v-economica-a-smart-sensor-e-ice-twist-25026",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Geladeira Duplex Philco 458L Frost Free Eco Inverter PRF45A Cor Inox 127V | Econômica A+++, Smart Sensor e Ice Twist",
+      "short_description": "",
+      "current_price": "2878.40",
+      "original_price": "4450.90",
+      "discount_pct": "35.00",
+      "image_url": "https://m.media-amazon.com/images/I/41JrlTpYrjL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0GX6YJ16J?linkCode=sl2&tag=desconto.bot-20&linkId=b666fd47c08392c906bccec501706ad6&th=1",
+      "detail_url": "/oferta?slug=geladeira-duplex-philco-458l-frost-free-eco-inverter-prf45a-cor-inox-127v-economica-a-smart-sensor-e-ice-twist-25026",
+      "price_collected_at": "2026-12-12T19:32:10.888657+00:00"
+    },
+    {
+      "id": 23320,
+      "slug": "relogio-tommy-hilfiger-pippa-le-feminino-em-borracha-azul-1782732-23320",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Relógio Tommy Hilfiger Pippa Le Feminino em Borracha Azul 1782732",
+      "short_description": "",
+      "current_price": "396.00",
+      "original_price": "990.00",
+      "discount_pct": "60.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_848217-MLU77323045211_062024-O.webp",
+      "affiliate_link": "https://meli.la/2LEJenw",
+      "detail_url": "/oferta?slug=relogio-tommy-hilfiger-pippa-le-feminino-em-borracha-azul-1782732-23320",
+      "price_collected_at": "2026-12-12T19:27:04.518109+00:00"
     },
     {
       "id": 22451,
@@ -88,23 +190,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B079VQTK2M?linkCode=sl2&tag=desconto.bot-20&linkId=74c5611a604cc82ee78abd53a94fed9a&th=1",
       "detail_url": "/oferta?slug=nivea-locao-deo-hidratante-corporal-milk-400ml-72h-de-hidratacao-cuidado-intensivo-26426",
       "price_collected_at": "2026-12-12T19:22:12.794601+00:00"
-    },
-    {
-      "id": 23320,
-      "slug": "relogio-tommy-hilfiger-pippa-le-feminino-em-borracha-azul-1782732-23320",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Relógio Tommy Hilfiger Pippa Le Feminino em Borracha Azul 1782732",
-      "short_description": "",
-      "current_price": "396.00",
-      "original_price": "990.00",
-      "discount_pct": "60.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_848217-MLU77323045211_062024-O.webp",
-      "affiliate_link": "https://meli.la/2LEJenw",
-      "detail_url": "/oferta?slug=relogio-tommy-hilfiger-pippa-le-feminino-em-borracha-azul-1782732-23320",
-      "price_collected_at": "2026-12-12T19:22:04.041023+00:00"
     },
     {
       "id": 17619,
@@ -31674,23 +31759,6 @@
       "affiliate_link": "https://produto.mercadolivre.com.br/MLB-3905062233",
       "detail_url": "/oferta?slug=creatina-hardcore-100-pura-120-capsulas-energia-e-forca-integralmedica-sem-sabor-4726",
       "price_collected_at": "2026-12-11T13:47:04.240083+00:00"
-    },
-    {
-      "id": 13427,
-      "slug": "perfume-calvin-klein-ck-one-200ml-13427",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Perfume Calvin Klein CK One 200ml",
-      "short_description": "",
-      "current_price": "290.00",
-      "original_price": "499.00",
-      "discount_pct": "41.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_664018-MLA84852950065_052025-O.webp",
-      "affiliate_link": "https://produto.mercadolivre.com.br/MLB-8046863884",
-      "detail_url": "/oferta?slug=perfume-calvin-klein-ck-one-200ml-13427",
-      "price_collected_at": "2026-12-11T13:43:28.708412+00:00"
     },
     {
       "id": 25077,

@@ -1,9 +1,655 @@
 {
   "version": "2.0",
-  "generated_at": "2026-12-12T18:08:26.374300+00:00",
+  "generated_at": "2026-12-12T18:49:06.395816+00:00",
   "site_base_url": "https://descontos-bot.vercel.app",
   "disclosure": "Como Associado da Amazon, ganho por compras qualificadas.",
   "offers": [
+    {
+      "id": 192,
+      "slug": "extratora-de-sujeira-portatil-wap-spot-cleaner-w3-borrifa-esfrega-e-extrai-1450w-de-potencia-e-bico-de-autolimpeza-cinzaroxo-127v-192",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Extratora de Sujeira Portátil WAP Spot Cleaner W3 Borrifa Esfrega e Extrai 1450W de Potência e Bico de Autolimpeza",
+      "short_description": "",
+      "current_price": "499.00",
+      "original_price": "948.00",
+      "discount_pct": "47.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_945436-MLA100025553119_122025-O.webp",
+      "affiliate_link": "https://meli.la/2LmuuBt",
+      "detail_url": "/oferta?slug=extratora-de-sujeira-portatil-wap-spot-cleaner-w3-borrifa-esfrega-e-extrai-1450w-de-potencia-e-bico-de-autolimpeza-cinzaroxo-127v-192",
+      "price_collected_at": "2026-12-12T18:48:54.622829+00:00"
+    },
+    {
+      "id": 26251,
+      "slug": "geladeira-brastemp-frost-free-385-litros-duplex-branca-brm46mb-110v-classe-a-de-eficiencia-26251",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Geladeira Brastemp Frost Free 385 Litros Duplex Branca - BRM46MB 110V | Classe A de Eficiência",
+      "short_description": "",
+      "current_price": "2110.05",
+      "original_price": "3199.00",
+      "discount_pct": "34.00",
+      "image_url": "https://m.media-amazon.com/images/I/41BOx6MYbqL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0GFB1RG8B?linkCode=sl2&tag=desconto.bot-20&linkId=26df9a36df584c6929e8cdacf32c4103&th=1",
+      "detail_url": "/oferta?slug=geladeira-brastemp-frost-free-385-litros-duplex-branca-brm46mb-110v-classe-a-de-eficiencia-26251",
+      "price_collected_at": "2026-12-12T18:48:23.645368+00:00"
+    },
+    {
+      "id": 4928,
+      "slug": "whey-protein-concentrado-1kg-morango-dark-lab-4928",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Whey Protein Concentrado 1kg Morango Dark Lab",
+      "short_description": "",
+      "current_price": "136.00",
+      "original_price": "349.00",
+      "discount_pct": "60.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_927988-MLA99469885866_112025-O.webp",
+      "affiliate_link": "https://meli.la/2e1pKLT",
+      "detail_url": "/oferta?slug=whey-protein-concentrado-1kg-morango-dark-lab-4928",
+      "price_collected_at": "2026-12-12T18:47:27.022805+00:00"
+    },
+    {
+      "id": 6057,
+      "slug": "clash-100ml-o-boticario-6057",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "O Boticário Clash Desodorante Colônia 100ml",
+      "short_description": "",
+      "current_price": "129.00",
+      "original_price": "179.00",
+      "discount_pct": "27.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_862837-MLA82613313665_022025-O.webp",
+      "affiliate_link": "https://meli.la/18DQmSH",
+      "detail_url": "/oferta?slug=clash-100ml-o-boticario-6057",
+      "price_collected_at": "2026-12-12T18:47:17.768249+00:00"
+    },
+    {
+      "id": 26413,
+      "slug": "montblanc-explorer-extreme-parfum-100-ml-26413",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Montblanc Explorer Extreme Parfum 100 ML",
+      "short_description": "",
+      "current_price": "522.50",
+      "original_price": "993.28",
+      "discount_pct": "47.00",
+      "image_url": "https://m.media-amazon.com/images/I/71jgOFgLh1L._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0F1GF53YH?linkCode=sl2&tag=desconto.bot-20&linkId=43997d4196340b2d8437694e50a67648&th=1",
+      "detail_url": "/oferta?slug=montblanc-explorer-extreme-parfum-100-ml-26413",
+      "price_collected_at": "2026-12-12T18:47:13.461124+00:00"
+    },
+    {
+      "id": 187,
+      "slug": "camiseta-termica-feminina-uv50-puma-manga-curta-original-187",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Camiseta Térmica Feminina Uv50+ Puma Manga Curta Original",
+      "short_description": "",
+      "current_price": "66.00",
+      "original_price": "225.00",
+      "discount_pct": "70.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_755485-MLB116714524527_082026-V-camiseta-termica-feminina-uv50-puma-manga-curta-original.webp",
+      "affiliate_link": "https://meli.la/24exGvQ",
+      "detail_url": "/oferta?slug=camiseta-termica-feminina-uv50-puma-manga-curta-original-187",
+      "price_collected_at": "2026-12-12T18:47:04.604669+00:00"
+    },
+    {
+      "id": 1460,
+      "slug": "tenis-masculino-fresh-foam-arishi-v4-esportivo-new-balance-1460",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Tênis Masculino Fresh Foam Arishi V4 Esportivo New Balance",
+      "short_description": "",
+      "current_price": "299.00",
+      "original_price": "714.00",
+      "discount_pct": "58.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_999660-MLB118852474775_102026-V-tnis-masculino-fresh-foam-arishi-v4-esportivo-new-balance.webp",
+      "affiliate_link": "https://meli.la/199fEnA",
+      "detail_url": "/oferta?slug=tenis-masculino-fresh-foam-arishi-v4-esportivo-new-balance-1460",
+      "price_collected_at": "2026-12-12T18:43:25.724784+00:00"
+    },
+    {
+      "id": 26412,
+      "slug": "perfume-i-want-choo-jimmy-choo-le-parfum-feminino-100ml-26412",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Perfume I Want Choo Jimmy Choo Le Parfum Feminino 100ml",
+      "short_description": "",
+      "current_price": "677.35",
+      "original_price": "999.00",
+      "discount_pct": "32.00",
+      "image_url": "https://m.media-amazon.com/images/I/614J9CyOATL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0D4R2WRNY?linkCode=sl2&tag=desconto.bot-20&linkId=7e2c68edbfd5ffa8eef747a9bddeb5ea&th=1",
+      "detail_url": "/oferta?slug=perfume-i-want-choo-jimmy-choo-le-parfum-feminino-100ml-26412",
+      "price_collected_at": "2026-12-12T18:43:03.552932+00:00"
+    },
+    {
+      "id": 3150,
+      "slug": "jogo-de-panelas-ceramica-antiaderente-inducao-zenith-5-pecas-cinza-3150",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Jogo de Panelas Antiaderente Cerâmica para Indução Zenith 5 Peças Cinza",
+      "short_description": "",
+      "current_price": "299.00",
+      "original_price": "596.00",
+      "discount_pct": "49.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_702625-MLB121301989395_112026-O.webp",
+      "affiliate_link": "https://meli.la/21eBnpu",
+      "detail_url": "/oferta?slug=jogo-de-panelas-ceramica-antiaderente-inducao-zenith-5-pecas-cinza-3150",
+      "price_collected_at": "2026-12-12T18:42:55.318197+00:00"
+    },
+    {
+      "id": 24854,
+      "slug": "rose-passion-jimmy-choo-perfume-feminino-eau-de-parfum-60ml-24854",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Rose Passion Jimmy Choo - Perfume Feminino - Eau De Parfum 60ml",
+      "short_description": "",
+      "current_price": "340.10",
+      "original_price": "629.00",
+      "discount_pct": "46.00",
+      "image_url": "https://m.media-amazon.com/images/I/71qsHDx2VcL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0BWG8JLYP?linkCode=sl2&tag=desconto.bot-20&linkId=ed616ef29c7585e54d9d9c495a91fb49&th=1",
+      "detail_url": "/oferta?slug=rose-passion-jimmy-choo-perfume-feminino-eau-de-parfum-60ml-24854",
+      "price_collected_at": "2026-12-12T18:42:51.009336+00:00"
+    },
+    {
+      "id": 1881,
+      "slug": "polo-masculina-lacoste-slim-fit-original-1881",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Polo Masculina Lacoste - Original",
+      "short_description": "",
+      "current_price": "229.00",
+      "original_price": "487.00",
+      "discount_pct": "52.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_765079-MLB87929969346_072025-V-polo-masculina-lacoste-original.webp",
+      "affiliate_link": "https://meli.la/1EzCc8j",
+      "detail_url": "/oferta?slug=polo-masculina-lacoste-slim-fit-original-1881",
+      "price_collected_at": "2026-12-12T18:42:45.967491+00:00"
+    },
+    {
+      "id": 25505,
+      "slug": "delina-exclusif-por-parfums-de-margoso-perfumes-pulverizador-25-oncas-para-mulheres-25505",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Delina Exclusif por Parfums de margoso Perfumes pulverizador 2,5 onças para Mulheres",
+      "short_description": "",
+      "current_price": "3378.28",
+      "original_price": "3626.90",
+      "discount_pct": "7.00",
+      "image_url": "https://m.media-amazon.com/images/I/61l2TqmZP2L._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B07DRD4R2T?linkCode=sl2&tag=desconto.bot-20&linkId=351ce34b1ff6d9ca64826ec74c925a34&th=1",
+      "detail_url": "/oferta?slug=delina-exclusif-por-parfums-de-margoso-perfumes-pulverizador-25-oncas-para-mulheres-25505",
+      "price_collected_at": "2026-12-12T18:42:41.612812+00:00"
+    },
+    {
+      "id": 7958,
+      "slug": "whey-protein-concentrado-1kg-cookies-cream-dark-lab-7958",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Whey Protein Concentrado 1kg Cookies & Cream Dark Lab",
+      "short_description": "",
+      "current_price": "136.00",
+      "original_price": "349.00",
+      "discount_pct": "61.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_787532-MLA99872063625_112025-O.webp",
+      "affiliate_link": "https://meli.la/1eUgLAZ",
+      "detail_url": "/oferta?slug=whey-protein-concentrado-1kg-cookies-cream-dark-lab-7958",
+      "price_collected_at": "2026-12-12T18:42:32.876592+00:00"
+    },
+    {
+      "id": 25691,
+      "slug": "stanley-copo-de-cerveja-isolado-copo-empilhavel-stay-chill-de-473-ml-para-bebidas-quentes-ou-frias-25691",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Stanley - Copo de cerveja isolado, copo empilhável Stay Chill de 473 ml, para bebidas quentes ou frias",
+      "short_description": "",
+      "current_price": "80.47",
+      "original_price": "165.00",
+      "discount_pct": "51.00",
+      "image_url": "https://m.media-amazon.com/images/I/418Jl3VqBPL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B079Y8XFNN?linkCode=sl2&tag=desconto.bot-20&linkId=306d495ac697c66bf8704e0c828efca0&th=1",
+      "detail_url": "/oferta?slug=stanley-copo-de-cerveja-isolado-copo-empilhavel-stay-chill-de-473-ml-para-bebidas-quentes-ou-frias-25691",
+      "price_collected_at": "2026-12-12T18:42:27.438707+00:00"
+    },
+    {
+      "id": 8871,
+      "slug": "carregador-portatil-5000mah-sem-fio-para-iphone-inducao-bateria-carga-8871",
+      "marketplace": {
+        "code": "shopee",
+        "name": "Shopee"
+      },
+      "title": "Carregador Sem Fio 5000/10000mAh iPhone",
+      "short_description": "",
+      "current_price": "28.69",
+      "original_price": "57.38",
+      "discount_pct": "50.00",
+      "image_url": "https://cf.shopee.com.br/file/br-11134207-7r98o-mavkx3k4v9n308",
+      "affiliate_link": "https://s.shopee.com.br/9KkL4s1zQU",
+      "detail_url": "/oferta?slug=carregador-portatil-5000mah-sem-fio-para-iphone-inducao-bateria-carga-8871",
+      "price_collected_at": "2026-12-12T18:42:15.369529+00:00"
+    },
+    {
+      "id": 25969,
+      "slug": "kit-nivea-desodorante-aerosol-men-blackwhite-invisible-2-unidades-25969",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Kit NIVEA Desodorante Aerosol Men Black&White Invisible - 2 unidades",
+      "short_description": "",
+      "current_price": "18.88",
+      "original_price": "34.90",
+      "discount_pct": "46.00",
+      "image_url": "https://m.media-amazon.com/images/I/61OtbWSiiyL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B08NX5DKM1?linkCode=sl2&tag=desconto.bot-20&linkId=86ce3e08c0a88902a29c50ff90884f4f&th=1",
+      "detail_url": "/oferta?slug=kit-nivea-desodorante-aerosol-men-blackwhite-invisible-2-unidades-25969",
+      "price_collected_at": "2026-12-12T18:42:11.837593+00:00"
+    },
+    {
+      "id": 26396,
+      "slug": "lava-e-seca-11-kg-midea-mf201d110wbgk-cor-titanio-127v-26396",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Lava E Seca 11 Kg Midea Mf201d110wb/gk Cor Titânio 127v",
+      "short_description": "",
+      "current_price": "3099.00",
+      "original_price": "4503.00",
+      "discount_pct": "31.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_852798-MLA97446974693_112025-O.webp",
+      "affiliate_link": "https://meli.la/1ye9uMs",
+      "detail_url": "/oferta?slug=lava-e-seca-11-kg-midea-mf201d110wbgk-cor-titanio-127v-26396",
+      "price_collected_at": "2026-12-12T18:37:26.212310+00:00"
+    },
+    {
+      "id": 1014,
+      "slug": "jbl-fone-de-ouvido-bluetooth-tune-530-bt-sem-fio-on-ear-branco-1014",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "JBL Tune 530BT Fone Bluetooth Over-Ear Sem Fio Branco | Até 76h de Bateria, Drivers de 33 mm, JBL Pure Bass, Carga Rápida,...",
+      "short_description": "",
+      "current_price": "169.00",
+      "original_price": "199.00",
+      "discount_pct": "15.00",
+      "image_url": "https://m.media-amazon.com/images/I/51VYGGAyXmL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0GM1GYWR1?linkCode=sl2&tag=desconto.bot-20&linkId=f932a897fd9df6eace8ac35c52bc7cca&th=1",
+      "detail_url": "/oferta?slug=jbl-fone-de-ouvido-bluetooth-tune-530-bt-sem-fio-on-ear-branco-1014",
+      "price_collected_at": "2026-12-12T18:37:11.977380+00:00"
+    },
+    {
+      "id": 25888,
+      "slug": "lava-loucas-14-servicos-midea-cor-branca-cor-branco-25888",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Lava Louças 14 Serviços Midea Cor Branca Cor Branco",
+      "short_description": "",
+      "current_price": "2799.00",
+      "original_price": "4212.00",
+      "discount_pct": "33.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_922977-MLA99924594261_112025-O.webp",
+      "affiliate_link": "https://meli.la/2yFPVZN",
+      "detail_url": "/oferta?slug=lava-loucas-14-servicos-midea-cor-branca-cor-branco-25888",
+      "price_collected_at": "2026-12-12T18:32:39.006234+00:00"
+    },
+    {
+      "id": 24695,
+      "slug": "perfume-arabe-afnan-turathi-electric-90ml-unissex-24695",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Árabe Afnan Turathi Electric (90ml) Unissex",
+      "short_description": "",
+      "current_price": "253.00",
+      "original_price": "253.00",
+      "discount_pct": "0.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_671525-MLA116161726192_092026-O.webp",
+      "affiliate_link": "https://meli.la/1Rpc5jb",
+      "detail_url": "/oferta?slug=perfume-arabe-afnan-turathi-electric-90ml-unissex-24695",
+      "price_collected_at": "2026-12-12T18:32:34.366010+00:00"
+    },
+    {
+      "id": 25537,
+      "slug": "ar-condicionado-split-24000-btus-eos-frio-easm24000fi-25537",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Ar-condicionado Split 24000 Btus Eos Frio Easm24000fi",
+      "short_description": "",
+      "current_price": "2848.00",
+      "original_price": "3881.00",
+      "discount_pct": "26.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_962142-MLA99874078267_112025-O.webp",
+      "affiliate_link": "https://meli.la/2ycfDYJ",
+      "detail_url": "/oferta?slug=ar-condicionado-split-24000-btus-eos-frio-easm24000fi-25537",
+      "price_collected_at": "2026-12-12T18:32:04.246908+00:00"
+    },
+    {
+      "id": 26387,
+      "slug": "celular-samsung-galaxy-s26-5g-256gb-12gb-ram-galaxy-ai-camera-tripla-de-501210-tela-de-63-azul-26387",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Celular Samsung Galaxy S26 5G, 256GB, 12GB RAM, Galaxy AI, Câmera Tripla de 50+12+10, Tela de 6.3\" Azul",
+      "short_description": "",
+      "current_price": "4199.00",
+      "original_price": "7799.00",
+      "discount_pct": "46.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_670149-MLA109885172865_032026-O.webp",
+      "affiliate_link": "https://meli.la/2ffyAxz",
+      "detail_url": "/oferta?slug=celular-samsung-galaxy-s26-5g-256gb-12gb-ram-galaxy-ai-camera-tripla-de-501210-tela-de-63-azul-26387",
+      "price_collected_at": "2026-12-12T18:27:32.876356+00:00"
+    },
+    {
+      "id": 18652,
+      "slug": "camiseta-basica-masculina-algodao-lisa-malha-peruana-premium-18652",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Camiseta Básica Masculina Algodão Lisa Malha Peruana Premium",
+      "short_description": "",
+      "current_price": "40.00",
+      "original_price": "69.00",
+      "discount_pct": "41.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_896929-MLB114435489234_082026-V-camiseta-basica-masculina-algodo-lisa-malha-peruana-premium.webp",
+      "affiliate_link": "https://meli.la/2naqrjq",
+      "detail_url": "/oferta?slug=camiseta-basica-masculina-algodao-lisa-malha-peruana-premium-18652",
+      "price_collected_at": "2026-12-12T18:22:35.287232+00:00"
+    },
+    {
+      "id": 1335,
+      "slug": "kit-brae-essential-oleo-e-serum-para-cabelos-danificados-com-acido-hialuronico-1335",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Kit Braé Essential Sérum e Óleo para Cabelos Danificados com Ácido Hialurônico",
+      "short_description": "",
+      "current_price": "104.00",
+      "original_price": "290.00",
+      "discount_pct": "63.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_933743-MLA99934923741_112025-O.webp",
+      "affiliate_link": "https://meli.la/1XXLDrR",
+      "detail_url": "/oferta?slug=kit-brae-essential-oleo-e-serum-para-cabelos-danificados-com-acido-hialuronico-1335",
+      "price_collected_at": "2026-12-12T18:22:30.720647+00:00"
+    },
+    {
+      "id": 26411,
+      "slug": "bola-epp-club-adidas-26411",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Bola Epp Club Adidas",
+      "short_description": "",
+      "current_price": "62.00",
+      "original_price": "149.00",
+      "discount_pct": "58.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_751980-MLA103251298281_122025-O.webp",
+      "affiliate_link": "https://meli.la/116krvA",
+      "detail_url": "/oferta?slug=bola-epp-club-adidas-26411",
+      "price_collected_at": "2026-12-12T18:22:26.021854+00:00"
+    },
+    {
+      "id": 4305,
+      "slug": "anuncio-patrocinado-nivea-men-desodorante-antitranspirante-aerossol-invisible-black-white-fresh-150ml-protecao-prolo-4305",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "NIVEA MEN Desodorante Antitranspirante Aerossol Invisible Black & White Fresh 150ml - Proteção prolongada de 48h, cuidado ...",
+      "short_description": "",
+      "current_price": "11.99",
+      "original_price": "17.24",
+      "discount_pct": "30.00",
+      "image_url": "https://m.media-amazon.com/images/I/61GrllpbuwL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B07DFX2TJS?linkCode=sl2&tag=desconto.bot-20&linkId=32cd767d32d59faae5071f516a0e79de&th=1",
+      "detail_url": "/oferta?slug=anuncio-patrocinado-nivea-men-desodorante-antitranspirante-aerossol-invisible-black-white-fresh-150ml-protecao-prolo-4305",
+      "price_collected_at": "2026-12-12T18:22:22.001049+00:00"
+    },
+    {
+      "id": 25886,
+      "slug": "kit-5-pacotes-cafe-especial-em-graos-coffee-variedades-chapada-de-minas-sul-de-minas-cerrado-mineiro-arara-e-classic-25886",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Kit 5 Pacotes Café Especial em Grãos Coffee++ Variedades: Chapada de Minas, Sul de Minas, Cerrado Mineiro, Arara e Clássic...",
+      "short_description": "",
+      "current_price": "102.76",
+      "original_price": "129.90",
+      "discount_pct": "21.00",
+      "image_url": "https://m.media-amazon.com/images/I/71CKxKj-yTL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0CHSHN67G?linkCode=sl2&tag=desconto.bot-20&linkId=d70a9f344bfc589a5c7a2d17225ba0bc&th=1",
+      "detail_url": "/oferta?slug=kit-5-pacotes-cafe-especial-em-graos-coffee-variedades-chapada-de-minas-sul-de-minas-cerrado-mineiro-arara-e-classic-25886",
+      "price_collected_at": "2026-12-12T18:22:10.513321+00:00"
+    },
+    {
+      "id": 25578,
+      "slug": "geladeira-tcl-416-litros-inox-inverter-frost-free-tecnologia-aat-ar-multidirecional-220v-p416bf-25578",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Geladeira TCL 416 Litros Inox Inverter Frost Free Tecnologia AAT Ar Multidirecional 220V P416BF",
+      "short_description": "",
+      "current_price": "3463.00",
+      "original_price": "3645.00",
+      "discount_pct": "5.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_910724-MLA115692845470_092026-O.webp",
+      "affiliate_link": "https://meli.la/1iqT8aA",
+      "detail_url": "/oferta?slug=geladeira-tcl-416-litros-inox-inverter-frost-free-tecnologia-aat-ar-multidirecional-220v-p416bf-25578",
+      "price_collected_at": "2026-12-12T18:17:56.818873+00:00"
+    },
+    {
+      "id": 6202,
+      "slug": "pack-x2-unidades-unique-one-revlon-professional-tudo-em-um-6202",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Pack X2 Unidades Unique One Revlon Professional Tudo Em Um",
+      "short_description": "",
+      "current_price": "110.00",
+      "original_price": "139.00",
+      "discount_pct": "21.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_790916-MLA99935269511_112025-O.webp",
+      "affiliate_link": "https://meli.la/2s9JxeX",
+      "detail_url": "/oferta?slug=pack-x2-unidades-unique-one-revlon-professional-tudo-em-um-6202",
+      "price_collected_at": "2026-12-12T18:17:45.506202+00:00"
+    },
+    {
+      "id": 18283,
+      "slug": "perfume-yves-saint-laurent-myslf-edp-masculino-100ml-18283",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Yves Saint Laurent Myslf Edp Masculino 100ml",
+      "short_description": "",
+      "current_price": "759.00",
+      "original_price": "759.00",
+      "discount_pct": "0.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_982500-MLA116261402552_092026-O.webp",
+      "affiliate_link": "https://meli.la/1EVHzNV",
+      "detail_url": "/oferta?slug=perfume-yves-saint-laurent-myslf-edp-masculino-100ml-18283",
+      "price_collected_at": "2026-12-12T18:17:32.763688+00:00"
+    },
+    {
+      "id": 13455,
+      "slug": "echo-dot-geracao-mais-recente-smart-speaker-com-alexa-som-vibrante-e-potente-wi-fi-e-bluetooth-cor-preta-com-aces-13455",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Echo Dot Smart speaker com Alexa, som vibrante e potente, Wi-Fi e Bluetooth | Cor Preta, com Acesso Antecipado à Alexa+",
+      "short_description": "",
+      "current_price": "389.00",
+      "original_price": "649.00",
+      "discount_pct": "40.00",
+      "image_url": "https://m.media-amazon.com/images/I/71xoR4A6q-L._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B09B8VGCR8?linkCode=sl2&tag=desconto.bot-20&linkId=e936f6693bf4cd83dd7cca2fbc3fdc84&th=1",
+      "detail_url": "/oferta?slug=echo-dot-geracao-mais-recente-smart-speaker-com-alexa-som-vibrante-e-potente-wi-fi-e-bluetooth-cor-preta-com-aces-13455",
+      "price_collected_at": "2026-12-12T18:17:17.237071+00:00"
+    },
+    {
+      "id": 25048,
+      "slug": "smartphone-samsung-galaxy-a36-5g-128gb-6gb-ram-camera-tripla-de-ate-50mp-selfie-de-12mp-ip67-super-amoled-67-nfc-recursos-ai-android-e-seguranca-snapdragon-preto-25048",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Smartphone Samsung Galaxy A36 5g 128gb 6gb Ram Câmera Tripla De Até 50mp Selfie De 12mp Ip67 Super Amoled 6.7'' Nfc Recursos Ai Android E Segurança Snapdragon - Preto",
+      "short_description": "",
+      "current_price": "1367.00",
+      "original_price": "2538.00",
+      "discount_pct": "46.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_944288-MLA116511342948_092026-O.webp",
+      "affiliate_link": "https://meli.la/2U71hN9",
+      "detail_url": "/oferta?slug=smartphone-samsung-galaxy-a36-5g-128gb-6gb-ram-camera-tripla-de-ate-50mp-selfie-de-12mp-ip67-super-amoled-67-nfc-recursos-ai-android-e-seguranca-snapdragon-preto-25048",
+      "price_collected_at": "2026-12-12T18:12:53.985557+00:00"
+    },
+    {
+      "id": 26407,
+      "slug": "iphone-air-de-1-tb-dourado-claro-somente-esim-distribuidor-autorizado-26407",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "iPhone Air de 1 TB - Dourado-claro - somente eSIM - Distribuidor Autorizado",
+      "short_description": "",
+      "current_price": "5849.00",
+      "original_price": "13499.00",
+      "discount_pct": "56.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_703481-MLA95832098981_102025-O.webp",
+      "affiliate_link": "https://meli.la/2pSu9Jy",
+      "detail_url": "/oferta?slug=iphone-air-de-1-tb-dourado-claro-somente-esim-distribuidor-autorizado-26407",
+      "price_collected_at": "2026-12-12T18:12:49.197688+00:00"
+    },
+    {
+      "id": 26408,
+      "slug": "geladeira-side-by-side-inverter-442l-cor-prateado-mdrs598fga041-midea-26408",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Geladeira Side by Side Inverter 442L Cor Prateado MDRS598FGA041 Midea",
+      "short_description": "",
+      "current_price": "4085.00",
+      "original_price": "4300.00",
+      "discount_pct": "5.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_658005-MLA99970597925_112025-O.webp",
+      "affiliate_link": "https://meli.la/2LbdNpa",
+      "detail_url": "/oferta?slug=geladeira-side-by-side-inverter-442l-cor-prateado-mdrs598fga041-midea-26408",
+      "price_collected_at": "2026-12-12T18:12:44.392315+00:00"
+    },
+    {
+      "id": 26409,
+      "slug": "panela-de-pressao-polida-45l-fechamento-interno-26409",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Panela de Pressão Polida 4,5L Fechamento Interno",
+      "short_description": "",
+      "current_price": "77.00",
+      "original_price": "130.00",
+      "discount_pct": "40.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_639886-MLA120811848598_112026-O.webp",
+      "affiliate_link": "https://meli.la/15D41Pz",
+      "detail_url": "/oferta?slug=panela-de-pressao-polida-45l-fechamento-interno-26409",
+      "price_collected_at": "2026-12-12T18:12:40.676097+00:00"
+    },
+    {
+      "id": 26403,
+      "slug": "smartphone-xiaomi-redmi-17-4g-4gb-ram-128gb-tela-69-120hz-bateria-7500mah-50mp-azul-26403",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Smartphone Xiaomi Redmi 17 4G 4GB RAM 128GB Tela 6,9 120Hz Bateria 7500mAh 50MP Azul",
+      "short_description": "",
+      "current_price": "1200.00",
+      "original_price": "1319.00",
+      "discount_pct": "9.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_636721-MLA115583028550_092026-O.webp",
+      "affiliate_link": "https://meli.la/1edgdg7",
+      "detail_url": "/oferta?slug=smartphone-xiaomi-redmi-17-4g-4gb-ram-128gb-tela-69-120hz-bateria-7500mah-50mp-azul-26403",
+      "price_collected_at": "2026-12-12T18:12:36.137426+00:00"
+    },
+    {
+      "id": 26410,
+      "slug": "perfume-ysl-yves-saint-laurent-libre-flowers-flames-90ml-eau-de-parfum-26410",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume YSL Yves Saint Laurent Libre Flowers & Flames 90ml Eau de Parfum",
+      "short_description": "",
+      "current_price": "829.00",
+      "original_price": "829.00",
+      "discount_pct": "0.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_717350-MLA81525936160_012025-O.webp",
+      "affiliate_link": "https://meli.la/1SWodyX",
+      "detail_url": "/oferta?slug=perfume-ysl-yves-saint-laurent-libre-flowers-flames-90ml-eau-de-parfum-26410",
+      "price_collected_at": "2026-12-12T18:12:30.950231+00:00"
+    },
+    {
+      "id": 26402,
+      "slug": "perfume-arabe-sama-niche-avenue-100ml-26402",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Árabe Sama Niche Avenue 100ml",
+      "short_description": "",
+      "current_price": "244.00",
+      "original_price": "389.00",
+      "discount_pct": "37.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_615739-MLA108948080467_032026-O.webp",
+      "affiliate_link": "https://meli.la/1MMjdWX",
+      "detail_url": "/oferta?slug=perfume-arabe-sama-niche-avenue-100ml-26402",
+      "price_collected_at": "2026-12-12T18:12:15.955744+00:00"
+    },
     {
       "id": 2810,
       "slug": "oikos-jogo-com-8-panelas-antiaderentes-de-revestimento-ceramica-com-tampa-de-vidro-terrara-bege-com-5-camadas-para-fogao-2810",
@@ -107,23 +753,6 @@
       "price_collected_at": "2026-12-12T18:02:45.955813+00:00"
     },
     {
-      "id": 25048,
-      "slug": "smartphone-samsung-galaxy-a36-5g-128gb-6gb-ram-camera-tripla-de-ate-50mp-selfie-de-12mp-ip67-super-amoled-67-nfc-recursos-ai-android-e-seguranca-snapdragon-preto-25048",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Smartphone Samsung Galaxy A36 5g 128gb 6gb Ram Câmera Tripla De Até 50mp Selfie De 12mp Ip67 Super Amoled 6.7'' Nfc Recursos Ai Android E Segurança Snapdragon - Preto",
-      "short_description": "",
-      "current_price": "1367.00",
-      "original_price": "2538.00",
-      "discount_pct": "46.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_944288-MLA116511342948_092026-O.webp",
-      "affiliate_link": "https://meli.la/2U71hN9",
-      "detail_url": "/oferta?slug=smartphone-samsung-galaxy-a36-5g-128gb-6gb-ram-camera-tripla-de-ate-50mp-selfie-de-12mp-ip67-super-amoled-67-nfc-recursos-ai-android-e-seguranca-snapdragon-preto-25048",
-      "price_collected_at": "2026-12-12T18:02:33.963977+00:00"
-    },
-    {
       "id": 12112,
       "slug": "kit-10-cuecas-mash-masculino-slip-algodao-cotton-original-12112",
       "marketplace": {
@@ -173,23 +802,6 @@
       "affiliate_link": "https://meli.la/2vhJT9W",
       "detail_url": "/oferta?slug=tenis-casual-kappa-zenit-masculino-unissex-conforto-154",
       "price_collected_at": "2026-12-12T18:02:18.742379+00:00"
-    },
-    {
-      "id": 18283,
-      "slug": "perfume-yves-saint-laurent-myslf-edp-masculino-100ml-18283",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Perfume Yves Saint Laurent Myslf Edp Masculino 100ml",
-      "short_description": "",
-      "current_price": "759.00",
-      "original_price": "759.00",
-      "discount_pct": "0.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_982500-MLA116261402552_092026-O.webp",
-      "affiliate_link": "https://meli.la/1EVHzNV",
-      "detail_url": "/oferta?slug=perfume-yves-saint-laurent-myslf-edp-masculino-100ml-18283",
-      "price_collected_at": "2026-12-12T17:58:31.024329+00:00"
     },
     {
       "id": 13885,
@@ -413,40 +1025,6 @@
       "price_collected_at": "2026-12-12T17:52:36.097636+00:00"
     },
     {
-      "id": 26402,
-      "slug": "perfume-arabe-sama-niche-avenue-100ml-26402",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Perfume Árabe Sama Niche Avenue 100ml",
-      "short_description": "",
-      "current_price": "244.00",
-      "original_price": "389.00",
-      "discount_pct": "37.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_615739-MLA108948080467_032026-O.webp",
-      "affiliate_link": "https://meli.la/1MMjdWX",
-      "detail_url": "/oferta?slug=perfume-arabe-sama-niche-avenue-100ml-26402",
-      "price_collected_at": "2026-12-12T17:52:22.996532+00:00"
-    },
-    {
-      "id": 26403,
-      "slug": "smartphone-xiaomi-redmi-17-4g-4gb-ram-128gb-tela-69-120hz-bateria-7500mah-50mp-azul-26403",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Smartphone Xiaomi Redmi 17 4G 4GB RAM 128GB Tela 6,9 120Hz Bateria 7500mAh 50MP Azul",
-      "short_description": "",
-      "current_price": "1200.00",
-      "original_price": "1319.00",
-      "discount_pct": "9.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_636721-MLA115583028550_092026-O.webp",
-      "affiliate_link": "https://meli.la/1edgdg7",
-      "detail_url": "/oferta?slug=smartphone-xiaomi-redmi-17-4g-4gb-ram-128gb-tela-69-120hz-bateria-7500mah-50mp-azul-26403",
-      "price_collected_at": "2026-12-12T17:52:08.366567+00:00"
-    },
-    {
       "id": 26354,
       "slug": "garrafa-termica-stanley-quick-flip-rose-quartz-710ml-26354",
       "marketplace": {
@@ -498,23 +1076,6 @@
       "price_collected_at": "2026-12-12T17:47:31.661504+00:00"
     },
     {
-      "id": 26387,
-      "slug": "celular-samsung-galaxy-s26-5g-256gb-12gb-ram-galaxy-ai-camera-tripla-de-501210-tela-de-63-azul-26387",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Celular Samsung Galaxy S26 5G, 256GB, 12GB RAM, Galaxy AI, Câmera Tripla de 50+12+10, Tela de 6.3\" Azul",
-      "short_description": "",
-      "current_price": "4199.00",
-      "original_price": "7799.00",
-      "discount_pct": "46.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_670149-MLA109885172865_032026-O.webp",
-      "affiliate_link": "https://meli.la/2ffyAxz",
-      "detail_url": "/oferta?slug=celular-samsung-galaxy-s26-5g-256gb-12gb-ram-galaxy-ai-camera-tripla-de-501210-tela-de-63-azul-26387",
-      "price_collected_at": "2026-12-12T17:47:24.701859+00:00"
-    },
-    {
       "id": 25382,
       "slug": "loreal-paris-elseve-glycolic-gloss-mascara-capilar-antiporosidade-com-acido-glicolico-sela-a-cuticula-garante-3x-mais-25382",
       "marketplace": {
@@ -530,23 +1091,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B0CQKFJX8S?linkCode=sl2&tag=desconto.bot-20&linkId=731dcc3bc9f6a07721d76ec41b40cc83&th=1",
       "detail_url": "/oferta?slug=loreal-paris-elseve-glycolic-gloss-mascara-capilar-antiporosidade-com-acido-glicolico-sela-a-cuticula-garante-3x-mais-25382",
       "price_collected_at": "2026-12-12T17:47:20.577045+00:00"
-    },
-    {
-      "id": 25537,
-      "slug": "ar-condicionado-split-24000-btus-eos-frio-easm24000fi-25537",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Ar-condicionado Split 24000 Btus Eos Frio Easm24000fi",
-      "short_description": "",
-      "current_price": "2848.00",
-      "original_price": "3881.00",
-      "discount_pct": "26.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_962142-MLA99874078267_112025-O.webp",
-      "affiliate_link": "https://meli.la/2ycfDYJ",
-      "detail_url": "/oferta?slug=ar-condicionado-split-24000-btus-eos-frio-easm24000fi-25537",
-      "price_collected_at": "2026-12-12T17:47:13.456530+00:00"
     },
     {
       "id": 25300,
@@ -666,23 +1210,6 @@
       "affiliate_link": "https://meli.la/2c5PBF6",
       "detail_url": "/oferta?slug=wap-af01-airfryer-45l-visor-com-luz-interna-antiaderente-127v-13162",
       "price_collected_at": "2026-12-12T17:37:28.639497+00:00"
-    },
-    {
-      "id": 26396,
-      "slug": "lava-e-seca-11-kg-midea-mf201d110wbgk-cor-titanio-127v-26396",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Lava E Seca 11 Kg Midea Mf201d110wb/gk Cor Titânio 127v",
-      "short_description": "",
-      "current_price": "3099.00",
-      "original_price": "4503.00",
-      "discount_pct": "31.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_852798-MLA97446974693_112025-O.webp",
-      "affiliate_link": "https://meli.la/1ye9uMs",
-      "detail_url": "/oferta?slug=lava-e-seca-11-kg-midea-mf201d110wbgk-cor-titanio-127v-26396",
-      "price_collected_at": "2026-12-12T17:37:24.556380+00:00"
     },
     {
       "id": 26371,
@@ -972,23 +1499,6 @@
       "affiliate_link": "https://produto.mercadolivre.com.br/MLB-4814271561-camiseta-tommy-jeans-masculino-abdm0dm20740-ancient-white-liso-m-silk-logo-tommy-_JM",
       "detail_url": "/oferta?slug=camiseta-tommy-jeans-masculino-abdm0dm20740-ancient-white-liso-m-silk-logo-tommy-26305",
       "price_collected_at": "2026-12-12T17:18:57.019919+00:00"
-    },
-    {
-      "id": 4928,
-      "slug": "whey-protein-concentrado-1kg-morango-dark-lab-4928",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Whey Protein Concentrado 1kg Morango Dark Lab",
-      "short_description": "",
-      "current_price": "136.00",
-      "original_price": "349.00",
-      "discount_pct": "60.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_927988-MLA99469885866_112025-AB.webp",
-      "affiliate_link": "https://meli.la/2e1pKLT",
-      "detail_url": "/oferta?slug=whey-protein-concentrado-1kg-morango-dark-lab-4928",
-      "price_collected_at": "2026-12-12T17:18:57.014606+00:00"
     },
     {
       "id": 23672,
@@ -12245,23 +12755,6 @@
       "price_collected_at": "2026-12-12T15:12:50.322341+00:00"
     },
     {
-      "id": 1014,
-      "slug": "jbl-fone-de-ouvido-bluetooth-tune-530-bt-sem-fio-on-ear-branco-1014",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "JBL Tune 530BT Fone Bluetooth Over-Ear Sem Fio Branco | Até 76h de Bateria, Drivers de 33 mm, JBL Pure Bass, Carga Rápida,...",
-      "short_description": "",
-      "current_price": "169.00",
-      "original_price": "199.00",
-      "discount_pct": "15.00",
-      "image_url": "https://m.media-amazon.com/images/I/51VYGGAyXmL._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B0GM1GYWR1?linkCode=sl2&tag=desconto.bot-20&linkId=f932a897fd9df6eace8ac35c52bc7cca&th=1",
-      "detail_url": "/oferta?slug=jbl-fone-de-ouvido-bluetooth-tune-530-bt-sem-fio-on-ear-branco-1014",
-      "price_collected_at": "2026-12-12T15:12:40.316975+00:00"
-    },
-    {
       "id": 7907,
       "slug": "tenis-sneaker-sandrini-spryte-masculino-urbano-casual-7907",
       "marketplace": {
@@ -12532,23 +13025,6 @@
       "affiliate_link": "https://meli.la/1UpUyJG",
       "detail_url": "/oferta?slug=kit-camisa-masculina-segunda-pele-protecao-solar-uv-dry-fit-7997",
       "price_collected_at": "2026-12-12T14:57:23.897080+00:00"
-    },
-    {
-      "id": 187,
-      "slug": "camiseta-termica-feminina-uv50-puma-manga-curta-original-187",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Camiseta Térmica Feminina Uv50+ Puma Manga Curta Original",
-      "short_description": "",
-      "current_price": "66.00",
-      "original_price": "225.00",
-      "discount_pct": "70.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_755485-MLB116714524527_082026-V-camiseta-termica-feminina-uv50-puma-manga-curta-original.webp",
-      "affiliate_link": "https://meli.la/24exGvQ",
-      "detail_url": "/oferta?slug=camiseta-termica-feminina-uv50-puma-manga-curta-original-187",
-      "price_collected_at": "2026-12-12T14:57:03.743988+00:00"
     },
     {
       "id": 24762,
@@ -13809,23 +14285,6 @@
       "price_collected_at": "2026-12-12T14:02:05.469621+00:00"
     },
     {
-      "id": 25578,
-      "slug": "geladeira-tcl-416-litros-inox-inverter-frost-free-tecnologia-aat-ar-multidirecional-220v-p416bf-25578",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Geladeira TCL 416 Litros Inox Inverter Frost Free Tecnologia AAT Ar Multidirecional 220V P416BF",
-      "short_description": "",
-      "current_price": "3463.00",
-      "original_price": "3645.00",
-      "discount_pct": "5.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_910724-MLA115692845470_092026-O.webp",
-      "affiliate_link": "https://meli.la/1iqT8aA",
-      "detail_url": "/oferta?slug=geladeira-tcl-416-litros-inox-inverter-frost-free-tecnologia-aat-ar-multidirecional-220v-p416bf-25578",
-      "price_collected_at": "2026-12-12T13:57:59.488024+00:00"
-    },
-    {
       "id": 16556,
       "slug": "tenis-fila-clip-masculino-confortavel-leve-esportivo-casual-16556",
       "marketplace": {
@@ -13977,23 +14436,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B0FCHBV7YV?linkCode=sl2&tag=desconto.bot-20&linkId=fbc5e40fba1edb8cd00d63277b2518a3&th=1",
       "detail_url": "/oferta?slug=nivea-sabonete-liquido-derma-control-defende-250ml-limpeza-corporal-previne-ressecamento-acido-hialuronico-pele-suave-26302",
       "price_collected_at": "2026-12-12T13:47:36.606371+00:00"
-    },
-    {
-      "id": 192,
-      "slug": "extratora-de-sujeira-portatil-wap-spot-cleaner-w3-borrifa-esfrega-e-extrai-1450w-de-potencia-e-bico-de-autolimpeza-cinzaroxo-127v-192",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Extratora de Sujeira Portátil WAP Spot Cleaner W3 Borrifa Esfrega e Extrai 1450W de Potência e Bico de Autolimpeza",
-      "short_description": "",
-      "current_price": "529.00",
-      "original_price": "1011.00",
-      "discount_pct": "47.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_945436-MLA100025553119_122025-O.webp",
-      "affiliate_link": "https://meli.la/2LmuuBt",
-      "detail_url": "/oferta?slug=extratora-de-sujeira-portatil-wap-spot-cleaner-w3-borrifa-esfrega-e-extrai-1450w-de-potencia-e-bico-de-autolimpeza-cinzaroxo-127v-192",
-      "price_collected_at": "2026-12-12T13:46:57.618417+00:00"
     },
     {
       "id": 26303,
@@ -16342,23 +16784,6 @@
       "price_collected_at": "2026-12-12T12:42:56.342539+00:00"
     },
     {
-      "id": 1881,
-      "slug": "polo-masculina-lacoste-slim-fit-original-1881",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Polo Masculina Lacoste - Original",
-      "short_description": "",
-      "current_price": "229.00",
-      "original_price": "487.00",
-      "discount_pct": "52.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_765079-MLB87929969346_072025-V-polo-masculina-lacoste-original.webp",
-      "affiliate_link": "https://meli.la/1EzCc8j",
-      "detail_url": "/oferta?slug=polo-masculina-lacoste-slim-fit-original-1881",
-      "price_collected_at": "2026-12-12T12:42:29.054241+00:00"
-    },
-    {
       "id": 6966,
       "slug": "tenis-fila-comet-2-masculino-corrida-caminhada-6966",
       "marketplace": {
@@ -16937,23 +17362,6 @@
       "price_collected_at": "2026-12-12T12:08:08.212516+00:00"
     },
     {
-      "id": 26251,
-      "slug": "geladeira-brastemp-frost-free-385-litros-duplex-branca-brm46mb-110v-classe-a-de-eficiencia-26251",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Geladeira Brastemp Frost Free 385 Litros Duplex Branca - BRM46MB 110V | Classe A de Eficiência",
-      "short_description": "",
-      "current_price": "2110.05",
-      "original_price": "3199.00",
-      "discount_pct": "34.00",
-      "image_url": "https://m.media-amazon.com/images/I/41BOx6MYbqL._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B0GFB1RG8B?linkCode=sl2&tag=desconto.bot-20&linkId=26df9a36df584c6929e8cdacf32c4103&th=1",
-      "detail_url": "/oferta?slug=geladeira-brastemp-frost-free-385-litros-duplex-branca-brm46mb-110v-classe-a-de-eficiencia-26251",
-      "price_collected_at": "2026-12-12T12:07:56.318987+00:00"
-    },
-    {
       "id": 3805,
       "slug": "gin-bombay-sapphire-750ml-3805",
       "marketplace": {
@@ -17020,23 +17428,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B07YYH4Z5M?linkCode=sl2&tag=desconto.bot-20&linkId=3fdec3f65147cfa56298ec8f0668e8d6&th=1",
       "detail_url": "/oferta?slug=silk-bebida-vegetal-amendoa-sem-acucar-1l-26250",
       "price_collected_at": "2026-12-12T12:02:39.773048+00:00"
-    },
-    {
-      "id": 25969,
-      "slug": "kit-nivea-desodorante-aerosol-men-blackwhite-invisible-2-unidades-25969",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Kit NIVEA Desodorante Aerosol Men Black&White Invisible - 2 unidades",
-      "short_description": "",
-      "current_price": "18.88",
-      "original_price": "34.90",
-      "discount_pct": "46.00",
-      "image_url": "https://m.media-amazon.com/images/I/61OtbWSiiyL._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B08NX5DKM1?linkCode=sl2&tag=desconto.bot-20&linkId=86ce3e08c0a88902a29c50ff90884f4f&th=1",
-      "detail_url": "/oferta?slug=kit-nivea-desodorante-aerosol-men-blackwhite-invisible-2-unidades-25969",
-      "price_collected_at": "2026-12-12T12:02:09.013070+00:00"
     },
     {
       "id": 21022,
@@ -18448,23 +18839,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B0779BRVVS?linkCode=sl2&tag=desconto.bot-20&linkId=6653bbdcf32885212437e658e74508a9&th=1",
       "detail_url": "/oferta?slug=scotch-3m-fixa-forte-fita-dupla-face-fixacao-extrema-24mm-x-2m-626",
       "price_collected_at": "2026-12-12T11:03:28.522083+00:00"
-    },
-    {
-      "id": 13455,
-      "slug": "echo-dot-geracao-mais-recente-smart-speaker-com-alexa-som-vibrante-e-potente-wi-fi-e-bluetooth-cor-preta-com-aces-13455",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Echo Dot Smart speaker com Alexa, som vibrante e potente, Wi-Fi e Bluetooth | Cor Preta, com Acesso Antecipado à Alexa+",
-      "short_description": "",
-      "current_price": "389.00",
-      "original_price": "649.00",
-      "discount_pct": "40.00",
-      "image_url": "https://m.media-amazon.com/images/I/71xoR4A6q-L._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B09B8VGCR8?linkCode=sl2&tag=desconto.bot-20&linkId=e936f6693bf4cd83dd7cca2fbc3fdc84&th=1",
-      "detail_url": "/oferta?slug=echo-dot-geracao-mais-recente-smart-speaker-com-alexa-som-vibrante-e-potente-wi-fi-e-bluetooth-cor-preta-com-aces-13455",
-      "price_collected_at": "2026-12-12T11:03:28.516998+00:00"
     },
     {
       "id": 23897,
@@ -20235,23 +20609,6 @@
       "price_collected_at": "2026-12-12T00:54:10.452148+00:00"
     },
     {
-      "id": 1335,
-      "slug": "kit-brae-essential-oleo-e-serum-para-cabelos-danificados-com-acido-hialuronico-1335",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Kit Braé Essential Sérum e Óleo para Cabelos Danificados com Ácido Hialurônico",
-      "short_description": "",
-      "current_price": "104.00",
-      "original_price": "290.00",
-      "discount_pct": "63.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_933743-MLA99934923741_112025-AB.webp",
-      "affiliate_link": "https://meli.la/1XXLDrR",
-      "detail_url": "/oferta?slug=kit-brae-essential-oleo-e-serum-para-cabelos-danificados-com-acido-hialuronico-1335",
-      "price_collected_at": "2026-12-12T00:54:10.438172+00:00"
-    },
-    {
       "id": 26122,
       "slug": "soundcore-da-anker-select-4-go-caixa-de-som-bluetooth-portatil-20-h-de-reproducao-ip67-a-prova-dagua-e-poeira-flutuante-som-potente-ideal-para-ambientes-internos-e-externos-passeios-preto-26122",
       "marketplace": {
@@ -20794,23 +21151,6 @@
       "affiliate_link": "https://meli.la/1t4Grto",
       "detail_url": "/oferta?slug=garrafa-termica-lumina-inox-18l-termolar-cinza-prateado-2179",
       "price_collected_at": "2026-12-12T00:54:09.621263+00:00"
-    },
-    {
-      "id": 3150,
-      "slug": "jogo-de-panelas-ceramica-antiaderente-inducao-zenith-5-pecas-cinza-3150",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Jogo de Panelas Antiaderente Cerâmica para Indução Zenith 5 Peças Cinza",
-      "short_description": "",
-      "current_price": "299.00",
-      "original_price": "596.00",
-      "discount_pct": "49.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_702625-MLB121301989395_112026-AB.webp",
-      "affiliate_link": "https://meli.la/1nWsthQ",
-      "detail_url": "/oferta?slug=jogo-de-panelas-ceramica-antiaderente-inducao-zenith-5-pecas-cinza-3150",
-      "price_collected_at": "2026-12-12T00:54:09.612814+00:00"
     },
     {
       "id": 995,
@@ -25947,23 +26287,6 @@
       "price_collected_at": "2026-12-11T19:22:04.098103+00:00"
     },
     {
-      "id": 24695,
-      "slug": "perfume-arabe-afnan-turathi-electric-90ml-unissex-24695",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Perfume Árabe Afnan Turathi Electric (90ml) Unissex",
-      "short_description": "",
-      "current_price": "265.00",
-      "original_price": "265.00",
-      "discount_pct": "0.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_671525-MLA116161726192_092026-O.webp",
-      "affiliate_link": "https://meli.la/2yWo1ok",
-      "detail_url": "/oferta?slug=perfume-arabe-afnan-turathi-electric-90ml-unissex-24695",
-      "price_collected_at": "2026-12-11T19:17:39.191356+00:00"
-    },
-    {
       "id": 26075,
       "slug": "mantecorp-creme-hidratante-epidrat-corpo-intensivo-hidrata-e-acalma-a-pele-mantem-hidratacao-intensa-por-48h-absorca-26075",
       "marketplace": {
@@ -26166,23 +26489,6 @@
       "affiliate_link": "https://meli.la/1U1y8jE",
       "detail_url": "/oferta?slug=fone-de-ouvido-sem-fio-tws-philips-tat1109wt00-na-cor-branca-com-bluetooth-microfone-tecnologia-ipx4-21476",
       "price_collected_at": "2026-12-11T18:57:43.923710+00:00"
-    },
-    {
-      "id": 25888,
-      "slug": "lava-loucas-14-servicos-midea-cor-branca-cor-branco-25888",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Lava Louças 14 Serviços Midea Cor Branca Cor Branco",
-      "short_description": "",
-      "current_price": "2799.00",
-      "original_price": "4212.00",
-      "discount_pct": "33.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_922977-MLA99924594261_112025-O.webp",
-      "affiliate_link": "https://meli.la/2yFPVZN",
-      "detail_url": "/oferta?slug=lava-loucas-14-servicos-midea-cor-branca-cor-branco-25888",
-      "price_collected_at": "2026-12-11T18:57:31.672070+00:00"
     },
     {
       "id": 1260,
@@ -28444,23 +28750,6 @@
       "affiliate_link": "https://produto.mercadolivre.com.br/MLB-5348424173",
       "detail_url": "/oferta?slug=smart-tv-4k-85-lg-qned-mini-led-ai-qned70-2026-processador-7-ger9-hdr10-xbox-bluetooth-wi-fi-ai-search-google-gemini-webos-26-85qned70bsa-25998",
       "price_collected_at": "2026-12-11T16:22:43.203674+00:00"
-    },
-    {
-      "id": 4305,
-      "slug": "anuncio-patrocinado-nivea-men-desodorante-antitranspirante-aerossol-invisible-black-white-fresh-150ml-protecao-prolo-4305",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "NIVEA MEN Desodorante Antitranspirante Aerossol Invisible Black & White Fresh 150ml - Proteção prolongada de 48h, cuidado ...",
-      "short_description": "",
-      "current_price": "11.99",
-      "original_price": "17.24",
-      "discount_pct": "30.00",
-      "image_url": "https://m.media-amazon.com/images/I/61GrllpbuwL._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B07DFX2TJS?linkCode=sl2&tag=desconto.bot-20&linkId=32cd767d32d59faae5071f516a0e79de&th=1",
-      "detail_url": "/oferta?slug=anuncio-patrocinado-nivea-men-desodorante-antitranspirante-aerossol-invisible-black-white-fresh-150ml-protecao-prolo-4305",
-      "price_collected_at": "2026-12-11T16:22:38.199282+00:00"
     },
     {
       "id": 6252,
@@ -32305,23 +32594,6 @@
       "price_collected_at": "2026-12-11T11:32:14.243333+00:00"
     },
     {
-      "id": 25691,
-      "slug": "stanley-copo-de-cerveja-isolado-copo-empilhavel-stay-chill-de-473-ml-para-bebidas-quentes-ou-frias-25691",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Stanley - Copo de cerveja isolado, copo empilhável Stay Chill de 473 ml, para bebidas quentes ou frias",
-      "short_description": "",
-      "current_price": "80.47",
-      "original_price": "165.00",
-      "discount_pct": "51.00",
-      "image_url": "https://m.media-amazon.com/images/I/418Jl3VqBPL._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B079Y8XFNN?linkCode=sl2&tag=desconto.bot-20&linkId=306d495ac697c66bf8704e0c828efca0&th=1",
-      "detail_url": "/oferta?slug=stanley-copo-de-cerveja-isolado-copo-empilhavel-stay-chill-de-473-ml-para-bebidas-quentes-ou-frias-25691",
-      "price_collected_at": "2026-12-11T11:32:07.890097+00:00"
-    },
-    {
       "id": 25498,
       "slug": "maquina-de-lavar-midea-13kg-wave-agitator-com-timer-digital-branca-ma512w130a-25498",
       "marketplace": {
@@ -32405,23 +32677,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B0FY6YRGRS?linkCode=sl2&tag=desconto.bot-20&linkId=82b5d80e8f78d0b4ff46c5c83f9e4b28&th=1",
       "detail_url": "/oferta?slug=controle-sem-fio-playstation-dualsensetm-gray-camouflage-25885",
       "price_collected_at": "2026-12-11T11:17:45.216068+00:00"
-    },
-    {
-      "id": 25886,
-      "slug": "kit-5-pacotes-cafe-especial-em-graos-coffee-variedades-chapada-de-minas-sul-de-minas-cerrado-mineiro-arara-e-classic-25886",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Kit 5 Pacotes Café Especial em Grãos Coffee++ Variedades: Chapada de Minas, Sul de Minas, Cerrado Mineiro, Arara e Clássic...",
-      "short_description": "",
-      "current_price": "102.76",
-      "original_price": "129.90",
-      "discount_pct": "21.00",
-      "image_url": "https://m.media-amazon.com/images/I/71CKxKj-yTL._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B0CHSHN67G?linkCode=sl2&tag=desconto.bot-20&linkId=d70a9f344bfc589a5c7a2d17225ba0bc&th=1",
-      "detail_url": "/oferta?slug=kit-5-pacotes-cafe-especial-em-graos-coffee-variedades-chapada-de-minas-sul-de-minas-cerrado-mineiro-arara-e-classic-25886",
-      "price_collected_at": "2026-12-11T11:17:39.477475+00:00"
     },
     {
       "id": 25244,
@@ -33323,23 +33578,6 @@
       "affiliate_link": "https://meli.la/2EPMp46",
       "detail_url": "/oferta?slug=calca-legging-lupo-max-feminino-academia-cintura-alta-treino-25642",
       "price_collected_at": "2026-12-11T11:05:52.691890+00:00"
-    },
-    {
-      "id": 18652,
-      "slug": "camiseta-basica-masculina-algodao-lisa-malha-peruana-premium-18652",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Camiseta Básica Masculina Algodão Lisa Malha Peruana Premium",
-      "short_description": "",
-      "current_price": "40.00",
-      "original_price": "69.00",
-      "discount_pct": "41.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_896929-MLB114435489234_082026-AB-camiseta-basica-masculina-algodo-lisa-malha-peruana-premium.webp",
-      "affiliate_link": "https://meli.la/2naqrjq",
-      "detail_url": "/oferta?slug=camiseta-basica-masculina-algodao-lisa-malha-peruana-premium-18652",
-      "price_collected_at": "2026-12-11T11:05:52.680612+00:00"
     },
     {
       "id": 24489,

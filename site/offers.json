@@ -1,9 +1,281 @@
 {
   "version": "2.0",
-  "generated_at": "2026-12-12T20:08:09.262343+00:00",
+  "generated_at": "2026-12-12T20:18:03.963164+00:00",
   "site_base_url": "https://descontos-bot.vercel.app",
   "disclosure": "Como Associado da Amazon, ganho por compras qualificadas.",
   "offers": [
+    {
+      "id": 457,
+      "slug": "kit-3-calcas-jeans-masculina-com-elastano-super-confortavel-457",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Kit 3 Calças Jeans Masculina Com Elastano Super Confortável",
+      "short_description": "",
+      "current_price": "119.00",
+      "original_price": "189.00",
+      "discount_pct": "36.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_723695-MLB91226456692_092025-V-kit-3-calcas-jeans-masculina-com-elastano-super-confortavel.webp",
+      "affiliate_link": "https://meli.la/2KTZvZH",
+      "detail_url": "/oferta?slug=kit-3-calcas-jeans-masculina-com-elastano-super-confortavel-457",
+      "price_collected_at": "2026-12-12T20:17:35.883837+00:00"
+    },
+    {
+      "id": 14367,
+      "slug": "perfume-rabanne-invictus-victory-eau-de-parfum-200-ml-masculino-14367",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Rabanne Invictus Victory Eau De Parfum 200 Ml Masculino",
+      "short_description": "",
+      "current_price": "669.00",
+      "original_price": "1169.00",
+      "discount_pct": "42.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_755565-MLA100452879404_122025-O.webp",
+      "affiliate_link": "https://meli.la/2MphcWv",
+      "detail_url": "/oferta?slug=perfume-rabanne-invictus-victory-eau-de-parfum-200-ml-masculino-14367",
+      "price_collected_at": "2026-12-12T20:17:21.361292+00:00"
+    },
+    {
+      "id": 26445,
+      "slug": "clear-sports-men-shampoo-anticaspa-limpeza-profunda-400ml-limpeza-profunda-para-esportistas-26445",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Clear Sports Men - Shampoo Anticaspa Limpeza Profunda 400Ml | Limpeza profunda para esportistas",
+      "short_description": "",
+      "current_price": "50.49",
+      "original_price": "50.49",
+      "discount_pct": "0.00",
+      "image_url": "https://m.media-amazon.com/images/I/61GVBA4eoxL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B07LFDHL8H?linkCode=sl2&tag=desconto.bot-20&linkId=5b5b99bddf16b74cc024ed3240cf7810&th=1",
+      "detail_url": "/oferta?slug=clear-sports-men-shampoo-anticaspa-limpeza-profunda-400ml-limpeza-profunda-para-esportistas-26445",
+      "price_collected_at": "2026-12-12T20:17:16.831553+00:00"
+    },
+    {
+      "id": 26446,
+      "slug": "purificador-de-agua-gelada-a-compressor-everest-slim-prata-26446",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Purificador De Água Gelada A Compressor Everest Slim Prata",
+      "short_description": "",
+      "current_price": "1170.00",
+      "original_price": "1449.00",
+      "discount_pct": "19.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_731795-MLA111792193582_062026-O.webp",
+      "affiliate_link": "https://meli.la/2LQisic",
+      "detail_url": "/oferta?slug=purificador-de-agua-gelada-a-compressor-everest-slim-prata-26446",
+      "price_collected_at": "2026-12-12T20:17:10.443657+00:00"
+    },
+    {
+      "id": 21150,
+      "slug": "nivea-luminous-630-serum-avancado-antimarcas-escurecidas-30ml-reduz-marcas-uniformiza-o-tom-acido-hialuronico-radianci-21150",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "NIVEA Luminous 630 Sérum Avançado Antimarcas Escurecidas 30ml, Reduz Marcas, Uniformiza o Tom, Ácido Hialurônico, Radiânci...",
+      "short_description": "",
+      "current_price": "64.87",
+      "original_price": "94.99",
+      "discount_pct": "32.00",
+      "image_url": "https://m.media-amazon.com/images/I/61Vx56uUT6L._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B08YLQNL4W?linkCode=sl2&tag=desconto.bot-20&linkId=6ca4e43a79b37f2aa1229be7cdbfa453&th=1",
+      "detail_url": "/oferta?slug=nivea-luminous-630-serum-avancado-antimarcas-escurecidas-30ml-reduz-marcas-uniformiza-o-tom-acido-hialuronico-radianci-21150",
+      "price_collected_at": "2026-12-12T20:17:06.239955+00:00"
+    },
+    {
+      "id": 26447,
+      "slug": "monitor-gamer-27-acer-nitro-kg3-com-tela-full-hd-120hz-ips-resposta-de-1ms-vrb-tecnologia-adaptive-sync-game-mode-protecao-visual-acervisioncare-design-zeroframe-entradas-hdmi-e-vga-kg273-g0bi-26447",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Monitor Gamer 27\" Acer Nitro KG3 com Tela Full HD 120Hz IPS Resposta de 1ms VRB Tecnologia Adaptive Sync Game Mode Proteção Visual AcerVisionCare Design ZeroFrame Entradas HDMI e VGA KG273 G0bi",
+      "short_description": "",
+      "current_price": "615.00",
+      "original_price": "1159.00",
+      "discount_pct": "46.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_774819-MLA118112177575_092026-O.webp",
+      "affiliate_link": "https://meli.la/2kdqN7F",
+      "detail_url": "/oferta?slug=monitor-gamer-27-acer-nitro-kg3-com-tela-full-hd-120hz-ips-resposta-de-1ms-vrb-tecnologia-adaptive-sync-game-mode-protecao-visual-acervisioncare-design-zeroframe-entradas-hdmi-e-vga-kg273-g0bi-26447",
+      "price_collected_at": "2026-12-12T20:16:58.066460+00:00"
+    },
+    {
+      "id": 7606,
+      "slug": "aparelho-de-jantar-30-pecas-july-biona-donna-24-estampado-floral-7606",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Aparelho De Jantar 30 Peças July Biona Donna 24",
+      "short_description": "",
+      "current_price": "200.00",
+      "original_price": "463.00",
+      "discount_pct": "56.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_757500-MLA95837334773_102025-O.webp",
+      "affiliate_link": "https://meli.la/19ZFT6P",
+      "detail_url": "/oferta?slug=aparelho-de-jantar-30-pecas-july-biona-donna-24-estampado-floral-7606",
+      "price_collected_at": "2026-12-12T20:16:52.826915+00:00"
+    },
+    {
+      "id": 8526,
+      "slug": "kit-principia-para-rotina-de-skincare-pele-sensivel-com-protetor-solar-fps-60-8526",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Kit Principia para Rotina de Skincare Pele Sensível com Protetor Solar FPS 60",
+      "short_description": "",
+      "current_price": "95.00",
+      "original_price": "137.00",
+      "discount_pct": "30.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_761257-MLA108807654621_032026-O.webp",
+      "affiliate_link": "https://meli.la/283dCPC",
+      "detail_url": "/oferta?slug=kit-principia-para-rotina-de-skincare-pele-sensivel-com-protetor-solar-fps-60-8526",
+      "price_collected_at": "2026-12-12T20:16:48.237857+00:00"
+    },
+    {
+      "id": 2652,
+      "slug": "tenis-kappa-run-200-original-caminhada-academia-2652",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Tênis Kappa Run 200 Original Caminhada Academia",
+      "short_description": "",
+      "current_price": "99.00",
+      "original_price": "169.00",
+      "discount_pct": "41.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_723918-MLB85408173696_062025-V-tnis-kappa-run-200-original-caminhada-academia.webp",
+      "affiliate_link": "https://meli.la/31RJWgq",
+      "detail_url": "/oferta?slug=tenis-kappa-run-200-original-caminhada-academia-2652",
+      "price_collected_at": "2026-12-12T20:16:43.969254+00:00"
+    },
+    {
+      "id": 6033,
+      "slug": "tenis-sapatenis-masculino-sandrini-evoke-lite-branco-couro-6033",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Tênis Sapatenis Masculino Sandrini Evoke Lite Couro",
+      "short_description": "",
+      "current_price": "90.00",
+      "original_price": "187.00",
+      "discount_pct": "51.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_603094-MLB108189046365_032026-V-tnis-sapatenis-masculino-sandrini-evoke-lite-couro.webp",
+      "affiliate_link": "https://meli.la/1QgmjzR",
+      "detail_url": "/oferta?slug=tenis-sapatenis-masculino-sandrini-evoke-lite-branco-couro-6033",
+      "price_collected_at": "2026-12-12T20:16:33.908134+00:00"
+    },
+    {
+      "id": 7167,
+      "slug": "calca-balao-jeans-masculina-marmorizada-streetwear-larga-bag-7167",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Calça Balão Jeans Masculina Marmorizada Streetwear Larga Bag",
+      "short_description": "",
+      "current_price": "63.00",
+      "original_price": "109.00",
+      "discount_pct": "41.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_601986-MLB123164216499_122026-V-calca-balo-jeans-masculina-marmorizada-streetwear-larga-bag.webp",
+      "affiliate_link": "https://meli.la/1PconbA",
+      "detail_url": "/oferta?slug=calca-balao-jeans-masculina-marmorizada-streetwear-larga-bag-7167",
+      "price_collected_at": "2026-12-12T20:14:17.824749+00:00"
+    },
+    {
+      "id": 1809,
+      "slug": "smart-tv-philips-50-4k-50pug7300-comando-de-voz-bluetooth-1809",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Smart Tv Philips 50 4k 50pug7300 Comando De Voz Bluetooth",
+      "short_description": "",
+      "current_price": "2299.00",
+      "original_price": "3099.00",
+      "discount_pct": "25.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_603690-MLA93305557455_092025-O.webp",
+      "affiliate_link": "https://meli.la/12wiZWT",
+      "detail_url": "/oferta?slug=smart-tv-philips-50-4k-50pug7300-comando-de-voz-bluetooth-1809",
+      "price_collected_at": "2026-12-12T20:14:11.063517+00:00"
+    },
+    {
+      "id": 26443,
+      "slug": "212-vip-rose-cab-carolina-herrera-edp-feminino-80ml-26443",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "212 Vip Rose Cab Carolina Herrera Edp Feminino 80ml",
+      "short_description": "",
+      "current_price": "604.00",
+      "original_price": "846.00",
+      "discount_pct": "28.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_913515-MLA110089327109_042026-O.webp",
+      "affiliate_link": "https://meli.la/1wQpztQ",
+      "detail_url": "/oferta?slug=212-vip-rose-cab-carolina-herrera-edp-feminino-80ml-26443",
+      "price_collected_at": "2026-12-12T20:13:00.590681+00:00"
+    },
+    {
+      "id": 15823,
+      "slug": "principia-kit-c-2-gel-de-limpeza-facial-gl-02-15823",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Principia Gel Kit De Limpeza Gl-02 Limpeza Profunda Principia Kit 2 Gel De Limpeza Gl-02 Dia/noite",
+      "short_description": "",
+      "current_price": "75.00",
+      "original_price": "98.00",
+      "discount_pct": "23.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_903047-MLA91754812966_092025-O.webp",
+      "affiliate_link": "https://meli.la/1KNY4nb",
+      "detail_url": "/oferta?slug=principia-kit-c-2-gel-de-limpeza-facial-gl-02-15823",
+      "price_collected_at": "2026-12-12T20:12:52.219396+00:00"
+    },
+    {
+      "id": 17063,
+      "slug": "kit-3-camisetas-gola-v-polo-wear-17063",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Kit 3 Camisetas Gola V Polo Wear",
+      "short_description": "",
+      "current_price": "86.00",
+      "original_price": "179.00",
+      "discount_pct": "51.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_894088-MLB115737792666_092026-V-kit-3-camisetas-gola-v-polo-wear.webp",
+      "affiliate_link": "https://meli.la/1GML6tg",
+      "detail_url": "/oferta?slug=kit-3-camisetas-gola-v-polo-wear-17063",
+      "price_collected_at": "2026-12-12T20:12:43.285259+00:00"
+    },
+    {
+      "id": 26444,
+      "slug": "caixa-de-som-bluetooth-jbl-boombox-4-com-auracast-ip68-azul-28913918-26444",
+      "marketplace": {
+        "code": "shopee",
+        "name": "Shopee"
+      },
+      "title": "Caixa de Som Bluetooth JBL Boombox 4, com Auracast, IP68 Azul - 28913918",
+      "short_description": "",
+      "current_price": "2284.99",
+      "original_price": "3872.86",
+      "discount_pct": "41.00",
+      "image_url": "https://cf.shopee.com.br/file/sg-11134201-821d7-mh7w8c1tekg93a",
+      "affiliate_link": "https://s.shopee.com.br/W8weouYBb",
+      "detail_url": "/oferta?slug=caixa-de-som-bluetooth-jbl-boombox-4-com-auracast-ip68-azul-28913918-26444",
+      "price_collected_at": "2026-12-12T20:12:17.219562+00:00"
+    },
     {
       "id": 24671,
       "slug": "perfume-khadlaj-shiyaaka-shadow-eau-de-parfum-100ml-24671",
@@ -139,23 +411,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B079VRBQ23?linkCode=sl2&tag=desconto.bot-20&linkId=919b15753b108f752978ec302a217853&th=1",
       "detail_url": "/oferta?slug=nivea-hidratante-labial-morango-shine-48g-cuidado-intensivo-para-seus-labios-hidratacao-prolongada-delicioso-aroma-de-2615",
       "price_collected_at": "2026-12-12T20:02:12.176920+00:00"
-    },
-    {
-      "id": 17063,
-      "slug": "kit-3-camisetas-gola-v-polo-wear-17063",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Kit 3 Camisetas Gola V Polo Wear",
-      "short_description": "",
-      "current_price": "86.00",
-      "original_price": "179.00",
-      "discount_pct": "51.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_894088-MLB115737792666_092026-V-kit-3-camisetas-gola-v-polo-wear.webp",
-      "affiliate_link": "https://meli.la/1GML6tg",
-      "detail_url": "/oferta?slug=kit-3-camisetas-gola-v-polo-wear-17063",
-      "price_collected_at": "2026-12-12T20:02:04.229081+00:00"
     },
     {
       "id": 14169,
@@ -14081,23 +14336,6 @@
       "price_collected_at": "2026-12-12T14:47:39.697779+00:00"
     },
     {
-      "id": 7167,
-      "slug": "calca-balao-jeans-masculina-marmorizada-streetwear-larga-bag-7167",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Calça Balão Jeans Masculina Marmorizada Streetwear Larga Bag",
-      "short_description": "",
-      "current_price": "63.00",
-      "original_price": "109.00",
-      "discount_pct": "41.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_601986-MLB123164216499_122026-V-calca-balo-jeans-masculina-marmorizada-streetwear-larga-bag.webp",
-      "affiliate_link": "https://meli.la/1PconbA",
-      "detail_url": "/oferta?slug=calca-balao-jeans-masculina-marmorizada-streetwear-larga-bag-7167",
-      "price_collected_at": "2026-12-12T14:47:28.782778+00:00"
-    },
-    {
       "id": 26323,
       "slug": "livro-sonoro-infantil-conhecendo-os-sons-da-fazenda-vaquinha-sons-de-animais-volume-5-26323",
       "marketplace": {
@@ -20711,23 +20949,6 @@
       "price_collected_at": "2026-12-12T03:54:25.427194+00:00"
     },
     {
-      "id": 1809,
-      "slug": "smart-tv-philips-50-4k-50pug7300-comando-de-voz-bluetooth-1809",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Smart Tv Philips 50 4k 50pug7300 Comando De Voz Bluetooth",
-      "short_description": "",
-      "current_price": "2299.00",
-      "original_price": "3099.00",
-      "discount_pct": "25.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_603690-MLA93305557455_092025-O.webp",
-      "affiliate_link": "https://meli.la/12wiZWT",
-      "detail_url": "/oferta?slug=smart-tv-philips-50-4k-50pug7300-comando-de-voz-bluetooth-1809",
-      "price_collected_at": "2026-12-12T03:54:11.901387+00:00"
-    },
-    {
       "id": 26203,
       "slug": "kit-2-pneu-20560r16-scorpion-pirelli-92h-aro-16-26203",
       "marketplace": {
@@ -26778,23 +26999,6 @@
       "affiliate_link": "https://meli.la/239L5qF",
       "detail_url": "/oferta?slug=geladeira-smart-lg-frost-free-inverter-451l-inverse-inox-220v-25682",
       "price_collected_at": "2026-12-11T19:52:31.608844+00:00"
-    },
-    {
-      "id": 8526,
-      "slug": "kit-principia-para-rotina-de-skincare-pele-sensivel-com-protetor-solar-fps-60-8526",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Kit Principia para Rotina de Skincare Pele Sensível com Protetor Solar FPS 60",
-      "short_description": "",
-      "current_price": "95.00",
-      "original_price": "137.00",
-      "discount_pct": "30.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_761257-MLA108807654621_032026-O.webp",
-      "affiliate_link": "https://meli.la/283dCPC",
-      "detail_url": "/oferta?slug=kit-principia-para-rotina-de-skincare-pele-sensivel-com-protetor-solar-fps-60-8526",
-      "price_collected_at": "2026-12-11T19:52:19.089299+00:00"
     },
     {
       "id": 16462,

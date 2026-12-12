@@ -1,9 +1,94 @@
 {
   "version": "2.0",
-  "generated_at": "2026-12-12T22:27:50.410627+00:00",
+  "generated_at": "2026-12-12T22:32:39.841128+00:00",
   "site_base_url": "https://descontos-bot.vercel.app",
   "disclosure": "Como Associado da Amazon, ganho por compras qualificadas.",
   "offers": [
+    {
+      "id": 26494,
+      "slug": "aparelho-de-jantar-12-pcs-peonia-alleanza-26494",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Aparelho de Jantar 12 pçs Peonia Alleanza",
+      "short_description": "",
+      "current_price": "214.15",
+      "original_price": "349.90",
+      "discount_pct": "39.00",
+      "image_url": "https://m.media-amazon.com/images/I/51tsNQkd9rL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B086216PZF?linkCode=sl2&tag=desconto.bot-20&linkId=50174505302de80970cde1eed040e437&th=1",
+      "detail_url": "/oferta?slug=aparelho-de-jantar-12-pcs-peonia-alleanza-26494",
+      "price_collected_at": "2026-12-12T22:32:12.215889+00:00"
+    },
+    {
+      "id": 26495,
+      "slug": "protetor-solar-facial-neutrogena-sun-fresh-pele-clara-fps-70-40g-derm-care-pele-oleosa-sem-perfume-resistente-a-agua-26495",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Protetor Solar Facial Neutrogena Sun Fresh, Pele Clara, FPS 70, 40g | Derm Care, Pele Oleosa, Sem Perfume, Resistente à Água",
+      "short_description": "",
+      "current_price": "41.78",
+      "original_price": "83.99",
+      "discount_pct": "50.00",
+      "image_url": "https://m.media-amazon.com/images/I/61dfcDLJpiL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B08NVNRH6H?linkCode=sl2&tag=desconto.bot-20&linkId=a6ce67500f3ceecbc47bd7a89c4e4630&th=1",
+      "detail_url": "/oferta?slug=protetor-solar-facial-neutrogena-sun-fresh-pele-clara-fps-70-40g-derm-care-pele-oleosa-sem-perfume-resistente-a-agua-26495",
+      "price_collected_at": "2026-12-12T22:32:05.690098+00:00"
+    },
+    {
+      "id": 16217,
+      "slug": "palmilha-de-altissimo-conforto-4d-tenis-sapatos-ortopedica-16217",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Palmilha De Altissimo Conforto 4d Tênis Sapatos Ortopédica",
+      "short_description": "",
+      "current_price": "24.00",
+      "original_price": "58.00",
+      "discount_pct": "59.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_812570-MLB120373308447_102026-V-palmilha-de-altissimo-conforto-4d-tnis-sapatos-ortopedica.webp",
+      "affiliate_link": "https://meli.la/229m7Gw",
+      "detail_url": "/oferta?slug=palmilha-de-altissimo-conforto-4d-tenis-sapatos-ortopedica-16217",
+      "price_collected_at": "2026-12-12T22:31:25.468317+00:00"
+    },
+    {
+      "id": 14702,
+      "slug": "supremacy-collectors-edition-afnan-perfume-arabe-eau-de-parfum-100ml-masculino-14702",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Supremacy Collector's Edition Afnan Perfume Árabe Eau De Parfum 100ml Masculino",
+      "short_description": "",
+      "current_price": "413.00",
+      "original_price": "413.00",
+      "discount_pct": "0.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_910008-MLA83455062587_042025-O.webp",
+      "affiliate_link": "https://meli.la/2h9z4Rs",
+      "detail_url": "/oferta?slug=supremacy-collectors-edition-afnan-perfume-arabe-eau-de-parfum-100ml-masculino-14702",
+      "price_collected_at": "2026-12-12T22:31:18.656131+00:00"
+    },
+    {
+      "id": 26150,
+      "slug": "escada-multifuncional-de-aluminio-4x3-13-em-1-dobravel-e-com-12-degraus-antiderrapantes-seguranca-e-praticidade-botafogo-26150",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Escada Multifuncional de Alumínio 4x3 - 13 em 1 – Dobrável e com 12 Degraus Antiderrapantes – Segurança e Praticidade - Botafogo",
+      "short_description": "",
+      "current_price": "539.00",
+      "original_price": "704.00",
+      "discount_pct": "23.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_605810-MLA99505481848_112025-O.webp",
+      "affiliate_link": "https://meli.la/2bd2MMS",
+      "detail_url": "/oferta?slug=escada-multifuncional-de-aluminio-4x3-13-em-1-dobravel-e-com-12-degraus-antiderrapantes-seguranca-e-praticidade-botafogo-26150",
+      "price_collected_at": "2026-12-12T22:31:11.730081+00:00"
+    },
     {
       "id": 20364,
       "slug": "perfume-carolina-herrera-212-vip-black-elixir-eau-de-parfum-masculino-100-ml-20364",
@@ -564,23 +649,6 @@
       "affiliate_link": "https://meli.la/1pUjbrb",
       "detail_url": "/oferta?slug=shampoo-wella-fusion-250ml-reparacao-extrema-95-mais-forte-16734",
       "price_collected_at": "2026-12-12T21:47:20.421889+00:00"
-    },
-    {
-      "id": 16217,
-      "slug": "palmilha-de-altissimo-conforto-4d-tenis-sapatos-ortopedica-16217",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Palmilha De Altissimo Conforto 4d Tênis Sapatos Ortopédica",
-      "short_description": "",
-      "current_price": "24.00",
-      "original_price": "58.00",
-      "discount_pct": "59.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_812570-MLB120373308447_102026-V-palmilha-de-altissimo-conforto-4d-tnis-sapatos-ortopedica.webp",
-      "affiliate_link": "https://meli.la/229m7Gw",
-      "detail_url": "/oferta?slug=palmilha-de-altissimo-conforto-4d-tenis-sapatos-ortopedica-16217",
-      "price_collected_at": "2026-12-12T21:47:16.039044+00:00"
     },
     {
       "id": 26479,
@@ -17413,23 +17481,6 @@
       "price_collected_at": "2026-12-12T14:42:44.480598+00:00"
     },
     {
-      "id": 26150,
-      "slug": "escada-multifuncional-de-aluminio-4x3-13-em-1-dobravel-e-com-12-degraus-antiderrapantes-seguranca-e-praticidade-botafogo-26150",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Escada Multifuncional de Alumínio 4x3 - 13 em 1 – Dobrável e com 12 Degraus Antiderrapantes – Segurança e Praticidade - Botafogo",
-      "short_description": "",
-      "current_price": "539.00",
-      "original_price": "704.00",
-      "discount_pct": "23.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_605810-MLA99505481848_112025-O.webp",
-      "affiliate_link": "https://meli.la/2bd2MMS",
-      "detail_url": "/oferta?slug=escada-multifuncional-de-aluminio-4x3-13-em-1-dobravel-e-com-12-degraus-antiderrapantes-seguranca-e-praticidade-botafogo-26150",
-      "price_collected_at": "2026-12-12T14:42:35.613672+00:00"
-    },
-    {
       "id": 25590,
       "slug": "eietrico-vlx-maozinha-deep-3d-recarregavel-ombros-com-calor-25590",
       "marketplace": {
@@ -24245,23 +24296,6 @@
       "affiliate_link": "https://meli.la/1X5SXBX",
       "detail_url": "/oferta?slug=perfume-arabe-qaed-al-fursan-edp-masculino-90ml-original-com-nf-19599",
       "price_collected_at": "2026-12-12T00:54:10.514824+00:00"
-    },
-    {
-      "id": 14702,
-      "slug": "supremacy-collectors-edition-afnan-perfume-arabe-eau-de-parfum-100ml-masculino-14702",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Supremacy Collector's Edition Afnan Perfume Árabe Eau De Parfum 100ml Masculino",
-      "short_description": "",
-      "current_price": "440.00",
-      "original_price": "629.00",
-      "discount_pct": "30.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_910008-MLA83455062587_042025-AB.webp",
-      "affiliate_link": "https://meli.la/33HKXkb",
-      "detail_url": "/oferta?slug=supremacy-collectors-edition-afnan-perfume-arabe-eau-de-parfum-100ml-masculino-14702",
-      "price_collected_at": "2026-12-12T00:54:10.502326+00:00"
     },
     {
       "id": 25469,

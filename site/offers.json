@@ -1,9 +1,26 @@
 {
   "version": "2.0",
-  "generated_at": "2026-12-14T23:17:53.090466+00:00",
+  "generated_at": "2026-12-14T23:22:41.244325+00:00",
   "site_base_url": "https://descontos-bot.vercel.app",
   "disclosure": "Como Associado da Amazon, ganho por compras qualificadas.",
   "offers": [
+    {
+      "id": 27132,
+      "slug": "mondial-micro-ondas-espelhado-1400w-220v-mo-02-34-e-27132",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "MONDIAL Micro-Ondas, Espelhado, 1400W, 220V - MO-02-34-E",
+      "short_description": "",
+      "current_price": "488.99",
+      "original_price": "809.83",
+      "discount_pct": "40.00",
+      "image_url": "https://m.media-amazon.com/images/I/61hwnGbImPL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B09NHW7XN3?linkCode=sl2&tag=desconto.bot-20&linkId=8f9d11fa670c5a55731c6e6a5b2ff326&th=1",
+      "detail_url": "/oferta?slug=mondial-micro-ondas-espelhado-1400w-220v-mo-02-34-e-27132",
+      "price_collected_at": "2026-12-14T23:22:06.011424+00:00"
+    },
     {
       "id": 24362,
       "slug": "perfume-al-haramain-azure-mythique-edp-100ml-24362",
@@ -34819,23 +34836,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B000TVHK26?linkCode=sl2&tag=desconto.bot-20&linkId=abfd8bcebf337c8eb289289933e7bddb&th=1",
       "detail_url": "/oferta?slug=whisky-jack-daniels-old-no-7-tennessee-whiskey-700ml-25072",
       "price_collected_at": "2026-12-13T11:27:12.869427+00:00"
-    },
-    {
-      "id": 22786,
-      "slug": "caixa-de-som-portatil-inova-caixinha-com-rgb-tws-recarregavel-subwoofer-potente-caixas-bluetooth-ideal-festas-ao-ar-livre-e-uso-diario-cor-roxa-22786",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Caixa De Som Portatil Inova Caixinha Com Rgb Tws Recarregável Subwoofer, Potente Caixas Bluetooth Ideal Festas Ao Ar Livre E Uso Diário Cor Roxa",
-      "short_description": "",
-      "current_price": "76.00",
-      "original_price": "143.00",
-      "discount_pct": "46.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_939527-MLA111432898886_052026-O.webp",
-      "affiliate_link": "https://meli.la/2Gzbn5g",
-      "detail_url": "/oferta?slug=caixa-de-som-portatil-inova-caixinha-com-rgb-tws-recarregavel-subwoofer-potente-caixas-bluetooth-ideal-festas-ao-ar-livre-e-uso-diario-cor-roxa-22786",
-      "price_collected_at": "2026-12-13T11:22:10.217034+00:00"
     }
   ]
 }

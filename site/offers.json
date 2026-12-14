@@ -1,9 +1,94 @@
 {
   "version": "2.0",
-  "generated_at": "2026-12-14T18:18:51.002581+00:00",
+  "generated_at": "2026-12-14T18:23:14.013954+00:00",
   "site_base_url": "https://descontos-bot.vercel.app",
   "disclosure": "Como Associado da Amazon, ganho por compras qualificadas.",
   "offers": [
+    {
+      "id": 5351,
+      "slug": "anuncio-patrocinado-cerveja-heineken-long-neck-pack-6-unidades-330ml-5351",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Cerveja Heineken Long Neck, Pack 6 unidades, 330Ml",
+      "short_description": "",
+      "current_price": "36.77",
+      "original_price": "39.54",
+      "discount_pct": "7.00",
+      "image_url": "https://m.media-amazon.com/images/I/61jPFCFcIyL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B07XS7Q4PQ?linkCode=sl2&tag=desconto.bot-20&linkId=e0c79ccdfcd57d28d7ba7aee2e9282e9&th=1",
+      "detail_url": "/oferta?slug=anuncio-patrocinado-cerveja-heineken-long-neck-pack-6-unidades-330ml-5351",
+      "price_collected_at": "2026-12-14T18:22:32.133599+00:00"
+    },
+    {
+      "id": 3470,
+      "slug": "tenis-kappa-pulse-rx-unissex-corrida-conforto-3470",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Tênis Kappa Pulse Rx Unissex Corrida Conforto",
+      "short_description": "",
+      "current_price": "119.00",
+      "original_price": "289.00",
+      "discount_pct": "58.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_698189-MLB117166353073_092026-V-tnis-kappa-pulse-rx-unissex-corrida-conforto.webp",
+      "affiliate_link": "https://meli.la/2WE83NY",
+      "detail_url": "/oferta?slug=tenis-kappa-pulse-rx-unissex-corrida-conforto-3470",
+      "price_collected_at": "2026-12-14T18:22:26.319538+00:00"
+    },
+    {
+      "id": 922,
+      "slug": "faber-castell-lapis-de-cor-supersoft-com-100-cores-ecolapis-super-macio-com-cores-mais-vivas-excelente-cobertura-922",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Faber-Castell Lápis De Cor Supersoft com 100 Cores - Ecolápis super mácio com cores mais vivas, excelente cobertura",
+      "short_description": "",
+      "current_price": "180.00",
+      "original_price": "313.20",
+      "discount_pct": "43.00",
+      "image_url": "https://m.media-amazon.com/images/I/61ARQT0CGHL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0FMFVYFXC?linkCode=sl2&tag=desconto.bot-20&linkId=72ea7030fdcd60771b8ab7ce8f1dc9af&th=1",
+      "detail_url": "/oferta?slug=faber-castell-lapis-de-cor-supersoft-com-100-cores-ecolapis-super-macio-com-cores-mais-vivas-excelente-cobertura-922",
+      "price_collected_at": "2026-12-14T18:22:22.077012+00:00"
+    },
+    {
+      "id": 25582,
+      "slug": "grill-e-sanduicheira-britania-fama-fgr01-127v-classico-metal-25582",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Grill e Sanduicheira Britânia Fama FGR01, 127V, Clássico Metal",
+      "short_description": "",
+      "current_price": "47.40",
+      "original_price": "106.42",
+      "discount_pct": "55.00",
+      "image_url": "https://m.media-amazon.com/images/I/41v6yBr42nL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B07BZ69GD5?linkCode=sl2&tag=desconto.bot-20&linkId=9801990bd6b3517799ac91c5f33821e1&th=1",
+      "detail_url": "/oferta?slug=grill-e-sanduicheira-britania-fama-fgr01-127v-classico-metal-25582",
+      "price_collected_at": "2026-12-14T18:22:11.412837+00:00"
+    },
+    {
+      "id": 26970,
+      "slug": "caixa-de-som-britania-bluetooth-350w-rms-bcx4601-26970",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Caixa De Som Britânia Bluetooth 350w Rms Bcx4601",
+      "short_description": "",
+      "current_price": "329.00",
+      "original_price": "599.00",
+      "discount_pct": "45.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_646726-MLA96882538671_102025-O.webp",
+      "affiliate_link": "https://produto.mercadolivre.com.br/MLB-4676555529",
+      "detail_url": "/oferta?slug=caixa-de-som-britania-bluetooth-350w-rms-bcx4601-26970",
+      "price_collected_at": "2026-12-14T18:22:03.540285+00:00"
+    },
     {
       "id": 26982,
       "slug": "dux-human-health-energy-kick-laranja-1000g-pretreino-em-po-com-cafeina-e-taurina-26982",
@@ -258,23 +343,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B07SMWNCVT?linkCode=sl2&tag=desconto.bot-20&linkId=8718d10c160d254eaa17eb1632a94153&th=1",
       "detail_url": "/oferta?slug=osborne-kit-brandy-de-jerez-sabor-700-ml-26980",
       "price_collected_at": "2026-12-14T18:12:39.515034+00:00"
-    },
-    {
-      "id": 26970,
-      "slug": "caixa-de-som-britania-bluetooth-350w-rms-bcx4601-26970",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Caixa De Som Britânia Bluetooth 350w Rms Bcx4601",
-      "short_description": "",
-      "current_price": "329.00",
-      "original_price": "599.00",
-      "discount_pct": "45.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_646726-MLA96882538671_102025-O.webp",
-      "affiliate_link": "https://produto.mercadolivre.com.br/MLB-4676555529",
-      "detail_url": "/oferta?slug=caixa-de-som-britania-bluetooth-350w-rms-bcx4601-26970",
-      "price_collected_at": "2026-12-14T18:12:33.033425+00:00"
     },
     {
       "id": 26981,
@@ -21119,23 +21187,6 @@
       "price_collected_at": "2026-12-13T22:57:23.569282+00:00"
     },
     {
-      "id": 3470,
-      "slug": "tenis-kappa-pulse-rx-unissex-corrida-conforto-3470",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Tênis Kappa Pulse Rx Unissex Corrida Conforto",
-      "short_description": "",
-      "current_price": "119.00",
-      "original_price": "289.00",
-      "discount_pct": "58.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_747746-MLB114087021168_072026-V-tnis-kappa-pulse-rx-unissex-corrida-conforto.webp",
-      "affiliate_link": "https://meli.la/2WE83NY",
-      "detail_url": "/oferta?slug=tenis-kappa-pulse-rx-unissex-corrida-conforto-3470",
-      "price_collected_at": "2026-12-13T22:57:18.044270+00:00"
-    },
-    {
       "id": 26549,
       "slug": "caixa-de-som-lg-xboom-go-xg2t-bk-bluetooth-10w-som-compacto-e-potente-a-prova-dagua-ip67-bateria-de-longa-duracao-ideal-para-uso-ao-ar-livre-26549",
       "marketplace": {
@@ -24703,7 +24754,7 @@
       "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_785609-MLA119512353406_112026-O.webp",
       "affiliate_link": "https://meli.la/1fgt5Mu",
       "detail_url": "/oferta?slug=jogo-de-toalhas-banho-velvet-4-pecas-barra-aveludada-toque-macio-alta-absorcao-antipiling-altenburg-26722",
-      "price_collected_at": "2026-12-13T18:27:09.538546+00:00"
+      "price_collected_at": "2026-12-13T18:27:04.225469+00:00"
     },
     {
       "id": 25173,

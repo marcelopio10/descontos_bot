@@ -1,9 +1,264 @@
 {
   "version": "2.0",
-  "generated_at": "2026-12-14T18:23:14.013954+00:00",
+  "generated_at": "2026-12-14T18:38:26.478910+00:00",
   "site_base_url": "https://descontos-bot.vercel.app",
   "disclosure": "Como Associado da Amazon, ganho por compras qualificadas.",
   "offers": [
+    {
+      "id": 26983,
+      "slug": "head-shoulders-shampoo-anticaspa-anticoceira-650-ml-26983",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Head & Shoulders Shampoo Anticaspa Anticoceira 650 ml",
+      "short_description": "",
+      "current_price": "26.99",
+      "original_price": "37.01",
+      "discount_pct": "27.00",
+      "image_url": "https://m.media-amazon.com/images/I/51Pk9qLCc0L._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0CFGD4BJJ?linkCode=sl2&tag=desconto.bot-20&linkId=9111617469fb6d041f7ec9443b982692&th=1",
+      "detail_url": "/oferta?slug=head-shoulders-shampoo-anticaspa-anticoceira-650-ml-26983",
+      "price_collected_at": "2026-12-14T18:37:55.402890+00:00"
+    },
+    {
+      "id": 24569,
+      "slug": "coffret-armani-beauty-my-way-edp-feminino-90-ml-eau-de-parfum-24569",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Coffret Armani Beauty My Way Edp Feminino 90 Ml Eau De Parfum",
+      "short_description": "",
+      "current_price": "649.00",
+      "original_price": "1129.00",
+      "discount_pct": "42.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_810255-MLA111637760423_052026-O.webp",
+      "affiliate_link": "https://meli.la/2y4zGMp",
+      "detail_url": "/oferta?slug=coffret-armani-beauty-my-way-edp-feminino-90-ml-eau-de-parfum-24569",
+      "price_collected_at": "2026-12-14T18:37:49.128271+00:00"
+    },
+    {
+      "id": 18855,
+      "slug": "brilhante-lava-roupas-em-po-perfume-e-cuidado-extraordinario-22kg-18855",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Brilhante Lava-Roupas em Pó Perfume e Cuidado Extraordinário 2,2kg",
+      "short_description": "",
+      "current_price": "18.99",
+      "original_price": "25.70",
+      "discount_pct": "26.00",
+      "image_url": "https://m.media-amazon.com/images/I/61Cs19N9QKL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0FNQQCV92?linkCode=sl2&tag=desconto.bot-20&linkId=287f7eec7f17dcd1ccb7aaec60072f3c&th=1",
+      "detail_url": "/oferta?slug=brilhante-lava-roupas-em-po-perfume-e-cuidado-extraordinario-22kg-18855",
+      "price_collected_at": "2026-12-14T18:37:46.156831+00:00"
+    },
+    {
+      "id": 19376,
+      "slug": "maionese-tradicional-hellmanns-500g-19376",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Maionese Tradicional Hellmann's, 500g",
+      "short_description": "",
+      "current_price": "8.99",
+      "original_price": "14.21",
+      "discount_pct": "37.00",
+      "image_url": "https://m.media-amazon.com/images/I/71mldFKheYL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B00LTZK7QW?linkCode=sl2&tag=desconto.bot-20&linkId=6f42d8e6f4643b53b751bbb802616d54&th=1",
+      "detail_url": "/oferta?slug=maionese-tradicional-hellmanns-500g-19376",
+      "price_collected_at": "2026-12-14T18:37:34.852080+00:00"
+    },
+    {
+      "id": 1848,
+      "slug": "natura-tododia-kit-4-sabonetes-banho-de-prosperidade-90gr-1848",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Natura Tododia kit 4 sabonetes Banho de Prosperidade 90gr",
+      "short_description": "",
+      "current_price": "29.00",
+      "original_price": "29.00",
+      "discount_pct": "0.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_852433-MLA99928144757_112025-O.webp",
+      "affiliate_link": "https://meli.la/2RkQZUX",
+      "detail_url": "/oferta?slug=natura-tododia-kit-4-sabonetes-banho-de-prosperidade-90gr-1848",
+      "price_collected_at": "2026-12-14T18:37:29.219817+00:00"
+    },
+    {
+      "id": 26984,
+      "slug": "fralda-pampers-confort-sec-tamanho-xxg-112-unidades-26984",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Fralda Pampers Confort Sec Tamanho XXG 112 Unidades",
+      "short_description": "",
+      "current_price": "174.90",
+      "original_price": "174.90",
+      "discount_pct": "0.00",
+      "image_url": "https://m.media-amazon.com/images/I/61h-OqxUBNL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B09TF36S57?linkCode=sl2&tag=desconto.bot-20&linkId=e84c48f426ca155a8c7887919b7129dd&th=1",
+      "detail_url": "/oferta?slug=fralda-pampers-confort-sec-tamanho-xxg-112-unidades-26984",
+      "price_collected_at": "2026-12-14T18:37:24.689639+00:00"
+    },
+    {
+      "id": 26985,
+      "slug": "liz-kit-presente-natal-o-boticario-26985",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Liz Kit Presente Natal O Boticário",
+      "short_description": "",
+      "current_price": "219.00",
+      "original_price": "274.00",
+      "discount_pct": "19.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_988317-MLB118800919665_102026-O.webp",
+      "affiliate_link": "https://produto.mercadolivre.com.br/MLB-5337972081",
+      "detail_url": "/oferta?slug=liz-kit-presente-natal-o-boticario-26985",
+      "price_collected_at": "2026-12-14T18:37:19.049280+00:00"
+    },
+    {
+      "id": 26986,
+      "slug": "leave-in-de-tratamento-com-reparacao-imediata-protecao-termica-10-em-1-loreal-paris-elseve-cicatri-renov-50ml-26986",
+      "marketplace": {
+        "code": "shopee",
+        "name": "Shopee"
+      },
+      "title": "Leave-in de Tratamento com Reparação Imediata, Proteção Térmica, 10 em 1, L'Oréal Paris Elseve Cicatri Renov 50ml",
+      "short_description": "",
+      "current_price": "19.99",
+      "original_price": "28.97",
+      "discount_pct": "31.00",
+      "image_url": "https://cf.shopee.com.br/file/br-11134207-820lf-mqby276xzshv98",
+      "affiliate_link": "https://s.shopee.com.br/3qPRiCRxSF",
+      "detail_url": "/oferta?slug=leave-in-de-tratamento-com-reparacao-imediata-protecao-termica-10-em-1-loreal-paris-elseve-cicatri-renov-50ml-26986",
+      "price_collected_at": "2026-12-14T18:37:13.928789+00:00"
+    },
+    {
+      "id": 18919,
+      "slug": "anuncio-patrocinado-leave-in-pantene-pro-v-diamond-glow-60ml-brilho-diamante-hidratacao-18919",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Leave-in Pantene Pro-V Diamond Glow, 60ml | Brilho Diamante, Hidratação",
+      "short_description": "",
+      "current_price": "22.94",
+      "original_price": "49.90",
+      "discount_pct": "54.00",
+      "image_url": "https://m.media-amazon.com/images/I/51eYCXWKZRL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0HFNYWB9H?linkCode=sl2&tag=desconto.bot-20&linkId=d79ba4327224c7175be54b2232412583&th=1",
+      "detail_url": "/oferta?slug=anuncio-patrocinado-leave-in-pantene-pro-v-diamond-glow-60ml-brilho-diamante-hidratacao-18919",
+      "price_collected_at": "2026-12-14T18:37:10.413608+00:00"
+    },
+    {
+      "id": 13986,
+      "slug": "kit-10-cuecas-boxer-algodao-polo-wear-sortido-13986",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Kit 10 Cuecas Boxer Algodão Polo Wear Sortido",
+      "short_description": "",
+      "current_price": "149.00",
+      "original_price": "259.00",
+      "discount_pct": "42.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_680138-MLB116382829103_082026-V-kit-10-cuecas-boxer-algodo-polo-wear-sortido.webp",
+      "affiliate_link": "https://meli.la/1e2CnBK",
+      "detail_url": "/oferta?slug=kit-10-cuecas-boxer-algodao-polo-wear-sortido-13986",
+      "price_collected_at": "2026-12-14T18:37:03.594165+00:00"
+    },
+    {
+      "id": 1881,
+      "slug": "polo-masculina-lacoste-slim-fit-original-1881",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Polo Masculina Lacoste - Original",
+      "short_description": "",
+      "current_price": "229.00",
+      "original_price": "487.00",
+      "discount_pct": "52.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_765079-MLB87929969346_072025-V-polo-masculina-lacoste-original.webp",
+      "affiliate_link": "https://produto.mercadolivre.com.br/MLB-3676440389-polo-masculina-lacoste-original-_JM",
+      "detail_url": "/oferta?slug=polo-masculina-lacoste-slim-fit-original-1881",
+      "price_collected_at": "2026-12-14T18:32:44.577151+00:00"
+    },
+    {
+      "id": 12150,
+      "slug": "balanca-digital-corporal-bioimpedancia-aplicativo-bluetooth-relaxmedic-12150",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Balança Digital Corporal Bioimpedância Aplicativo Bluetooth Relaxmedic",
+      "short_description": "",
+      "current_price": "100.00",
+      "original_price": "279.00",
+      "discount_pct": "64.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_669691-MLA106901751604_022026-O.webp",
+      "affiliate_link": "https://meli.la/1bxJ65f",
+      "detail_url": "/oferta?slug=balanca-digital-corporal-bioimpedancia-aplicativo-bluetooth-relaxmedic-12150",
+      "price_collected_at": "2026-12-14T18:32:36.895660+00:00"
+    },
+    {
+      "id": 4835,
+      "slug": "tenis-flyer-runner-mesh-bdp-puma-4835",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Tênis Flyer Runner Mesh Bdp Puma",
+      "short_description": "",
+      "current_price": "199.00",
+      "original_price": "349.00",
+      "discount_pct": "42.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_931746-MLB121990592509_112026-V-tnis-flyer-runner-mesh-bdp-puma.webp",
+      "affiliate_link": "https://meli.la/1PymMau",
+      "detail_url": "/oferta?slug=tenis-flyer-runner-mesh-bdp-puma-4835",
+      "price_collected_at": "2026-12-14T18:32:32.557866+00:00"
+    },
+    {
+      "id": 154,
+      "slug": "tenis-casual-kappa-zenit-masculino-unissex-conforto-154",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Tênis Casual Kappa Zenit Masculino Unissex Conforto",
+      "short_description": "",
+      "current_price": "89.00",
+      "original_price": "229.00",
+      "discount_pct": "60.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_632789-MLB116693864997_082026-V-tnis-casual-kappa-zenit-masculino-unissex-conforto.webp",
+      "affiliate_link": "https://meli.la/2vhJT9W",
+      "detail_url": "/oferta?slug=tenis-casual-kappa-zenit-masculino-unissex-conforto-154",
+      "price_collected_at": "2026-12-14T18:32:28.242655+00:00"
+    },
+    {
+      "id": 25425,
+      "slug": "relogio-masculino-on-the-road-mopc21jar8v-com-5-atm-mormaii-preto-25425",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Relógio Masculino On The Road Mopc21jar/8v Com 5 Atm Mormaii Preto",
+      "short_description": "",
+      "current_price": "161.00",
+      "original_price": "215.00",
+      "discount_pct": "25.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_663531-MLA99586300978_122025-O.webp",
+      "affiliate_link": "https://meli.la/114HZbn",
+      "detail_url": "/oferta?slug=relogio-masculino-on-the-road-mopc21jar8v-com-5-atm-mormaii-preto-25425",
+      "price_collected_at": "2026-12-14T18:32:23.476552+00:00"
+    },
     {
       "id": 5351,
       "slug": "anuncio-patrocinado-cerveja-heineken-long-neck-pack-6-unidades-330ml-5351",
@@ -1992,23 +2247,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B074LSYFTJ?linkCode=sl2&tag=desconto.bot-20&linkId=9a58aaee4e0410580ac72c978b9e64aa&th=1",
       "detail_url": "/oferta?slug=lola-cosmetics-rapunzel-milk-spray-leave-in-250ml-2559",
       "price_collected_at": "2026-12-14T17:08:40.156164+00:00"
-    },
-    {
-      "id": 18919,
-      "slug": "anuncio-patrocinado-leave-in-pantene-pro-v-diamond-glow-60ml-brilho-diamante-hidratacao-18919",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Leave-in Pantene Pro-V Diamond Glow, 60ml | Brilho Diamante, Hidratação",
-      "short_description": "",
-      "current_price": "22.94",
-      "original_price": "49.90",
-      "discount_pct": "54.00",
-      "image_url": "https://m.media-amazon.com/images/I/51eYCXWKZRL._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B0HFNYWB9H?linkCode=sl2&tag=desconto.bot-20&linkId=d79ba4327224c7175be54b2232412583&th=1",
-      "detail_url": "/oferta?slug=anuncio-patrocinado-leave-in-pantene-pro-v-diamond-glow-60ml-brilho-diamante-hidratacao-18919",
-      "price_collected_at": "2026-12-14T17:08:40.152172+00:00"
     },
     {
       "id": 2615,
@@ -8624,23 +8862,6 @@
       "price_collected_at": "2026-12-14T16:52:30.133891+00:00"
     },
     {
-      "id": 1881,
-      "slug": "polo-masculina-lacoste-slim-fit-original-1881",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Polo Masculina Lacoste - Original",
-      "short_description": "",
-      "current_price": "229.00",
-      "original_price": "487.00",
-      "discount_pct": "52.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_765079-MLB87929969346_072025-V-polo-masculina-lacoste-original.webp",
-      "affiliate_link": "https://produto.mercadolivre.com.br/MLB-3676440389-polo-masculina-lacoste-original-_JM",
-      "detail_url": "/oferta?slug=polo-masculina-lacoste-slim-fit-original-1881",
-      "price_collected_at": "2026-12-14T16:52:03.270479+00:00"
-    },
-    {
       "id": 26945,
       "slug": "bolsa-transversal-feminina-branca-de-couro-pu-com-fecho-magnetico-e-antirroubo-26945",
       "marketplace": {
@@ -11801,23 +12022,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B0DVMZVMYQ?linkCode=sl2&tag=desconto.bot-20&linkId=b23d7a6d3b9bda66b25e7f5fb15908a0&th=1",
       "detail_url": "/oferta?slug=philips-fone-de-ouvido-sem-fio-tws-tat1109wt00-bluetooth-com-microfone-ate-24-horas-de-bateria-branco-11663",
       "price_collected_at": "2026-12-14T12:58:07.198129+00:00"
-    },
-    {
-      "id": 154,
-      "slug": "tenis-casual-kappa-zenit-masculino-unissex-conforto-154",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Tênis Casual Kappa Zenit Masculino Unissex Conforto",
-      "short_description": "",
-      "current_price": "89.00",
-      "original_price": "229.00",
-      "discount_pct": "60.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_692628-MLB119722648743_102026-V-tnis-casual-kappa-zenit-masculino-unissex-conforto.webp",
-      "affiliate_link": "https://meli.la/2vhJT9W",
-      "detail_url": "/oferta?slug=tenis-casual-kappa-zenit-masculino-unissex-conforto-154",
-      "price_collected_at": "2026-12-14T12:58:00.490918+00:00"
     },
     {
       "id": 26872,
@@ -26321,23 +26525,6 @@
       "price_collected_at": "2026-12-13T15:42:37.234182+00:00"
     },
     {
-      "id": 4835,
-      "slug": "tenis-flyer-runner-mesh-bdp-puma-4835",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Tênis Flyer Runner Mesh Bdp Puma",
-      "short_description": "",
-      "current_price": "199.00",
-      "original_price": "349.00",
-      "discount_pct": "42.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_931746-MLB121990592509_112026-V-tnis-flyer-runner-mesh-bdp-puma.webp",
-      "affiliate_link": "https://meli.la/1PymMau",
-      "detail_url": "/oferta?slug=tenis-flyer-runner-mesh-bdp-puma-4835",
-      "price_collected_at": "2026-12-13T15:37:23.521963+00:00"
-    },
-    {
       "id": 17321,
       "slug": "perfume-rayhaan-corium-for-him-eau-de-parfum-amadeirado-100ml-17321",
       "marketplace": {
@@ -28087,23 +28274,6 @@
       "affiliate_link": "https://meli.la/2svULiB",
       "detail_url": "/oferta?slug=air-fryer-britania-65l-1700w-8-funcoes-painel-digital-redstone-baf65a-16510",
       "price_collected_at": "2026-12-13T13:12:15.484644+00:00"
-    },
-    {
-      "id": 13986,
-      "slug": "kit-10-cuecas-boxer-algodao-polo-wear-sortido-13986",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Kit 10 Cuecas Boxer Algodão Polo Wear Sortido",
-      "short_description": "",
-      "current_price": "119.00",
-      "original_price": "259.00",
-      "discount_pct": "53.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_680138-MLB116382829103_082026-V-kit-10-cuecas-boxer-algodo-polo-wear-sortido.webp",
-      "affiliate_link": "https://meli.la/1e2CnBK",
-      "detail_url": "/oferta?slug=kit-10-cuecas-boxer-algodao-polo-wear-sortido-13986",
-      "price_collected_at": "2026-12-13T13:12:04.136722+00:00"
     },
     {
       "id": 18142,

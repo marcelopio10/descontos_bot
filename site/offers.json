@@ -1,9 +1,94 @@
 {
   "version": "2.0",
-  "generated_at": "2026-12-15T20:59:27.456300+00:00",
+  "generated_at": "2026-12-15T21:08:59.839124+00:00",
   "site_base_url": "https://descontos-bot.vercel.app",
   "disclosure": "Como Associado da Amazon, ganho por compras qualificadas.",
   "offers": [
+    {
+      "id": 27417,
+      "slug": "cafeina-cimed-em-capsula-sem-sabor-x-230l-de-100-un-27417",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Cafeína Cimed em cápsula Sem sabor x 230L de 100 un",
+      "short_description": "",
+      "current_price": "19.00",
+      "original_price": "19.00",
+      "discount_pct": "0.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_875518-MLA97913845290_112025-O.webp",
+      "affiliate_link": "https://meli.la/1wXPXZd",
+      "detail_url": "/oferta?slug=cafeina-cimed-em-capsula-sem-sabor-x-230l-de-100-un-27417",
+      "price_collected_at": "2026-12-15T21:07:36.198578+00:00"
+    },
+    {
+      "id": 18393,
+      "slug": "perfume-arabe-vulcan-feu-edp-100ml-unisex-com-nf-18393",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Arabe Vulcan Feu French Avenue EDP 100ML Masculino Feminino com NF",
+      "short_description": "",
+      "current_price": "292.00",
+      "original_price": "599.00",
+      "discount_pct": "51.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_796104-MLA121340927804_122026-O.webp",
+      "affiliate_link": "https://meli.la/1nw23Ku",
+      "detail_url": "/oferta?slug=perfume-arabe-vulcan-feu-edp-100ml-unisex-com-nf-18393",
+      "price_collected_at": "2026-12-15T21:07:25.313330+00:00"
+    },
+    {
+      "id": 27415,
+      "slug": "anuncio-patrocinado-maquina-de-lavar-electrolux-15kg-branca-essential-care-com-cesto-inox-e-jetclean-led15-127v-27415",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Anúncio patrocinado – Máquina de Lavar Electrolux 15kg Branca Essential Care com Cesto Inox e Jet&Clean (LED15) - 127V",
+      "short_description": "",
+      "current_price": "1899.00",
+      "original_price": "3159.00",
+      "discount_pct": "40.00",
+      "image_url": "https://m.media-amazon.com/images/I/41pS08Q7EoL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B09B8W3KQP?linkCode=sl2&tag=desconto.bot-20&linkId=628a39c5aff9bb9d2e713a8ff74e7d80&th=1",
+      "detail_url": "/oferta?slug=anuncio-patrocinado-maquina-de-lavar-electrolux-15kg-branca-essential-care-com-cesto-inox-e-jetclean-led15-127v-27415",
+      "price_collected_at": "2026-12-15T21:02:42.293631+00:00"
+    },
+    {
+      "id": 27416,
+      "slug": "1-million-paco-rabanne-perfume-masculino-eau-de-toilette-100ml-27416",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "1 Million Paco Rabanne - Perfume Masculino - Eau de Toilette - 100ml",
+      "short_description": "",
+      "current_price": "358.15",
+      "original_price": "479.00",
+      "discount_pct": "25.00",
+      "image_url": "https://m.media-amazon.com/images/I/61YdQ2CluHL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B002XQ1X4G?linkCode=sl2&tag=desconto.bot-20&linkId=d4b3d886280ab2c9cb4a9759fdb48d45&th=1",
+      "detail_url": "/oferta?slug=1-million-paco-rabanne-perfume-masculino-eau-de-toilette-100ml-27416",
+      "price_collected_at": "2026-12-15T21:02:30.256240+00:00"
+    },
+    {
+      "id": 869,
+      "slug": "tenis-adidas-duramo-rc2-masculino-caminhada-treino-academia-869",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Tênis adidas Duramo Rc2 Caminhada Treino Academia",
+      "short_description": "",
+      "current_price": "219.00",
+      "original_price": "709.00",
+      "discount_pct": "69.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_956668-MLB117086823009_092026-V-tnis-adidas-duramo-rc2-caminhada-treino-academia.webp",
+      "affiliate_link": "https://meli.la/1GFkXBH",
+      "detail_url": "/oferta?slug=tenis-adidas-duramo-rc2-masculino-caminhada-treino-academia-869",
+      "price_collected_at": "2026-12-15T21:02:19.985740+00:00"
+    },
     {
       "id": 24767,
       "slug": "whisky-ballantines-american-barrel-blended-escoces-750-ml-24767",
@@ -31555,23 +31640,6 @@
       "affiliate_link": "https://produto.mercadolivre.com.br/MLB-2045289457",
       "detail_url": "/oferta?slug=rabanne-pure-xs-edt-100ml-para-masculino-26938",
       "price_collected_at": "2026-12-14T16:22:21.263576+00:00"
-    },
-    {
-      "id": 18393,
-      "slug": "perfume-arabe-vulcan-feu-edp-100ml-unisex-com-nf-18393",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Perfume Arabe Vulcan Feu French Avenue EDP 100ML Masculino Feminino com NF",
-      "short_description": "",
-      "current_price": "289.00",
-      "original_price": "599.00",
-      "discount_pct": "51.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_796104-MLA121340927804_122026-O.webp",
-      "affiliate_link": "https://meli.la/1nw23Ku",
-      "detail_url": "/oferta?slug=perfume-arabe-vulcan-feu-edp-100ml-unisex-com-nf-18393",
-      "price_collected_at": "2026-12-14T16:22:14.270635+00:00"
     },
     {
       "id": 26939,

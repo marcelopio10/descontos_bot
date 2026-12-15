@@ -1,9 +1,451 @@
 {
   "version": "2.0",
-  "generated_at": "2026-12-15T20:13:55.095681+00:00",
+  "generated_at": "2026-12-15T20:43:41.980028+00:00",
   "site_base_url": "https://descontos-bot.vercel.app",
   "disclosure": "Como Associado da Amazon, ganho por compras qualificadas.",
   "offers": [
+    {
+      "id": 27410,
+      "slug": "mixer-multifuncional-3-em-1-oster-black-omix500-127v-27410",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Mixer Multifuncional 3 em 1 Oster Black, OMIX500, 127V",
+      "short_description": "",
+      "current_price": "135.28",
+      "original_price": "249.00",
+      "discount_pct": "46.00",
+      "image_url": "https://m.media-amazon.com/images/I/516Ok36FgDL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0H34RKBWQ?linkCode=sl2&tag=desconto.bot-20&linkId=6c9aa1e134889858242f8438f6968c78&th=1",
+      "detail_url": "/oferta?slug=mixer-multifuncional-3-em-1-oster-black-omix500-127v-27410",
+      "price_collected_at": "2026-12-15T20:43:07.115829+00:00"
+    },
+    {
+      "id": 3088,
+      "slug": "cafeteira-oster-inox-compacta-07l-ocaf300-127-3088",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Cafeteira Oster Inox Compacta 0,7L OCAF300-127",
+      "short_description": "",
+      "current_price": "94.90",
+      "original_price": "105.90",
+      "discount_pct": "10.00",
+      "image_url": "https://m.media-amazon.com/images/I/41HPi4fiyzL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B093HBXB54?linkCode=sl2&tag=desconto.bot-20&linkId=42361492f43d9d08da625a721636c5f9&th=1",
+      "detail_url": "/oferta?slug=cafeteira-oster-inox-compacta-07l-ocaf300-127-3088",
+      "price_collected_at": "2026-12-15T20:43:01.162363+00:00"
+    },
+    {
+      "id": 27411,
+      "slug": "moedor-de-cafe-automatico-oster-precision-com-18-niveis-220-27411",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Moedor de Café Automático Oster Precision com 18 níveis - 220",
+      "short_description": "",
+      "current_price": "330.47",
+      "original_price": "399.90",
+      "discount_pct": "17.00",
+      "image_url": "https://m.media-amazon.com/images/I/51E9kjq9OrL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0H4RS5GD8?linkCode=sl2&tag=desconto.bot-20&linkId=95759b803f774bd0f57a67d02d0beffe&th=1",
+      "detail_url": "/oferta?slug=moedor-de-cafe-automatico-oster-precision-com-18-niveis-220-27411",
+      "price_collected_at": "2026-12-15T20:42:54.206816+00:00"
+    },
+    {
+      "id": 1113,
+      "slug": "tenis-nike-run-defy-feminino-1113",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Tênis Nike Run Defy Feminino",
+      "short_description": "",
+      "current_price": "249.00",
+      "original_price": "349.00",
+      "discount_pct": "28.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_743063-MLB112638981170_062026-V-tnis-nike-run-defy-feminino.webp",
+      "affiliate_link": "https://meli.la/1Dx3Wcu",
+      "detail_url": "/oferta?slug=tenis-nike-run-defy-feminino-1113",
+      "price_collected_at": "2026-12-15T20:42:46.893203+00:00"
+    },
+    {
+      "id": 27401,
+      "slug": "kit-3-meia-cano-medio-algodao-puma-47404510-27401",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Kit 3 Meia Cano Médio Algodão Puma 4740/4510",
+      "short_description": "",
+      "current_price": "39.00",
+      "original_price": "46.00",
+      "discount_pct": "14.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_879190-MLB73110114238_122023-V-kit-3-meia-cano-medio-algodo-puma-47404510.webp",
+      "affiliate_link": "https://meli.la/2qpJiZS",
+      "detail_url": "/oferta?slug=kit-3-meia-cano-medio-algodao-puma-47404510-27401",
+      "price_collected_at": "2026-12-15T20:42:35.800216+00:00"
+    },
+    {
+      "id": 27412,
+      "slug": "lego-speed-champions-relampago-mcqueen-77255-270-pecas-27412",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "LEGO Speed Champions Relâmpago McQueen 77255 (270 Peças)",
+      "short_description": "",
+      "current_price": "169.70",
+      "original_price": "249.99",
+      "discount_pct": "32.00",
+      "image_url": "https://m.media-amazon.com/images/I/818d7yw6E7L._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0FMS95QCV?linkCode=sl2&tag=desconto.bot-20&linkId=3aa1433299312c0e626242eaadfb4ab3&th=1",
+      "detail_url": "/oferta?slug=lego-speed-champions-relampago-mcqueen-77255-270-pecas-27412",
+      "price_collected_at": "2026-12-15T20:42:31.999356+00:00"
+    },
+    {
+      "id": 10032,
+      "slug": "kit-10-potes-750ml-com-tampa-trava-plastico-transparente-para-mantimentos-e-alimentos-marmita-organizador-de-cozinha-geladeira-e-freezer-jogo-de-potes-para-organizacao-ponte-lar-utilidades-10032",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Kit 10 Potes 750ml Com Tampa Trava Plástico Transparente Para Mantimentos E Alimentos Marmita Organizador De Cozinha Geladeira E Freezer Jogo De Potes Para Organização Ponte Lar Utilidades",
+      "short_description": "",
+      "current_price": "31.00",
+      "original_price": "55.00",
+      "discount_pct": "42.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_770265-MLA117214172384_102026-O.webp",
+      "affiliate_link": "https://meli.la/32giL7d",
+      "detail_url": "/oferta?slug=kit-10-potes-750ml-com-tampa-trava-plastico-transparente-para-mantimentos-e-alimentos-marmita-organizador-de-cozinha-geladeira-e-freezer-jogo-de-potes-para-organizacao-ponte-lar-utilidades-10032",
+      "price_collected_at": "2026-12-15T20:42:25.872416+00:00"
+    },
+    {
+      "id": 24214,
+      "slug": "2-panetones-chocotone-pistache-gotas-chocolate-recheado-500g-24214",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "2 Panetones Chocotone Pistache Gotas Chocolate Recheado 500g",
+      "short_description": "",
+      "current_price": "55.00",
+      "original_price": "78.00",
+      "discount_pct": "29.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_744629-MLA99351746956_112025-O.webp",
+      "affiliate_link": "https://meli.la/2mQJv4Y",
+      "detail_url": "/oferta?slug=2-panetones-chocotone-pistache-gotas-chocolate-recheado-500g-24214",
+      "price_collected_at": "2026-12-15T20:42:16.452573+00:00"
+    },
+    {
+      "id": 27413,
+      "slug": "perfume-maryaj-asrar-eau-de-parfum-100ml-27413",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Perfume Maryaj Asrar, Eau de Parfum, 100ml",
+      "short_description": "",
+      "current_price": "89.32",
+      "original_price": "239.40",
+      "discount_pct": "63.00",
+      "image_url": "https://m.media-amazon.com/images/I/61i82xcgTbL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0FPCNF4DL?linkCode=sl2&tag=desconto.bot-20&linkId=91afa45cb10ba16094726b69e425953b&th=1",
+      "detail_url": "/oferta?slug=perfume-maryaj-asrar-eau-de-parfum-100ml-27413",
+      "price_collected_at": "2026-12-15T20:42:11.990804+00:00"
+    },
+    {
+      "id": 27408,
+      "slug": "perfume-natura-una-senses-deo-parfum-75-ml-27408",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Natura Una Senses deo parfum 75 ml",
+      "short_description": "",
+      "current_price": "207.00",
+      "original_price": "319.00",
+      "discount_pct": "35.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_664155-MLU74111699046_012024-O.webp",
+      "affiliate_link": "https://meli.la/1KGTLgg",
+      "detail_url": "/oferta?slug=perfume-natura-una-senses-deo-parfum-75-ml-27408",
+      "price_collected_at": "2026-12-15T20:37:29.405916+00:00"
+    },
+    {
+      "id": 26486,
+      "slug": "perfume-rasasi-hawas-verde-100ml-citrico-fresco-toques-aquaticos-26486",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Rasasi Hawas Verde 100ml Cítrico Fresco Toques Aquáticos",
+      "short_description": "",
+      "current_price": "300.00",
+      "original_price": "300.00",
+      "discount_pct": "0.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_657300-MLA97502432408_112025-O.webp",
+      "affiliate_link": "https://meli.la/1SGFA3N",
+      "detail_url": "/oferta?slug=perfume-rasasi-hawas-verde-100ml-citrico-fresco-toques-aquaticos-26486",
+      "price_collected_at": "2026-12-15T20:37:24.760390+00:00"
+    },
+    {
+      "id": 27406,
+      "slug": "sapato-tenis-redley-casual-originals-presente-exclusivo-27406",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Sapato Tênis Redley Casual Originals Presente Exclusivo",
+      "short_description": "",
+      "current_price": "148.00",
+      "original_price": "259.00",
+      "discount_pct": "42.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_886310-MLB121750576367_112026-V-sapato-tnis-redley-casual-originals-presente-exclusivo.webp",
+      "affiliate_link": "https://meli.la/26y77tq",
+      "detail_url": "/oferta?slug=sapato-tenis-redley-casual-originals-presente-exclusivo-27406",
+      "price_collected_at": "2026-12-15T20:37:14.374892+00:00"
+    },
+    {
+      "id": 27409,
+      "slug": "colgate-luminous-white-kit-enxaguante-500ml-e-creme-dental-70g-kit-para-sorriso-mais-branco-27409",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Colgate Luminous White Kit Enxaguante 500ml e Creme Dental 70g | Kit para sorriso mais branco",
+      "short_description": "",
+      "current_price": "18.89",
+      "original_price": "25.24",
+      "discount_pct": "25.00",
+      "image_url": "https://m.media-amazon.com/images/I/71DLQZ4eU6L._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B07G5T7TNS?linkCode=sl2&tag=desconto.bot-20&linkId=c16f582dfcbf27d31934f19d482e7364&th=1",
+      "detail_url": "/oferta?slug=colgate-luminous-white-kit-enxaguante-500ml-e-creme-dental-70g-kit-para-sorriso-mais-branco-27409",
+      "price_collected_at": "2026-12-15T20:37:11.040779+00:00"
+    },
+    {
+      "id": 1583,
+      "slug": "kit-10-pares-meias-mash-invisivel-esportiva-algodao-original-1583",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Kit 10 Pares Meias Mash Invisível Esportiva Algodão Original",
+      "short_description": "",
+      "current_price": "44.00",
+      "original_price": "121.00",
+      "discount_pct": "63.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_789952-MLB83499685094_042025-V-kit-10-pares-meias-mash-invisivel-esportiva-algodo-original.webp",
+      "affiliate_link": "https://meli.la/2e2XC3i",
+      "detail_url": "/oferta?slug=kit-10-pares-meias-mash-invisivel-esportiva-algodao-original-1583",
+      "price_collected_at": "2026-12-15T20:32:14.629356+00:00"
+    },
+    {
+      "id": 27407,
+      "slug": "isdin-creme-corporal-woman-antiestrias-apto-para-gravidas-245g-27407",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "ISDIN Creme Corporal Woman Antiestrias Apto para Grávidas - 245g",
+      "short_description": "",
+      "current_price": "120.00",
+      "original_price": "140.90",
+      "discount_pct": "15.00",
+      "image_url": "https://m.media-amazon.com/images/I/61hgAZHlT8L._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B07VYYWYDK?linkCode=sl2&tag=desconto.bot-20&linkId=0e8f64bd48f2e6b884fecec5efc17f75&th=1",
+      "detail_url": "/oferta?slug=isdin-creme-corporal-woman-antiestrias-apto-para-gravidas-245g-27407",
+      "price_collected_at": "2026-12-15T20:32:09.384256+00:00"
+    },
+    {
+      "id": 4031,
+      "slug": "smartwatch-samsung-galaxy-watch-8-40mm-bt-gps-branco-com-pulseira-milanes-cinza-escuro-4031",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Samsung Galaxy Watch8 Smartwatch 40mm BT, Galaxy AI - Grafite",
+      "short_description": "",
+      "current_price": "1056.00",
+      "original_price": "2707.00",
+      "discount_pct": "60.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_783024-MLA110125232386_042026-O.webp",
+      "affiliate_link": "https://meli.la/2Dr5sfZ",
+      "detail_url": "/oferta?slug=smartwatch-samsung-galaxy-watch-8-40mm-bt-gps-branco-com-pulseira-milanes-cinza-escuro-4031",
+      "price_collected_at": "2026-12-15T20:28:30.651614+00:00"
+    },
+    {
+      "id": 26818,
+      "slug": "kit-combo-eudora-siage-pro-cronology-shampoo-250ml-condicionador-200-26818",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Kit Combo Eudora Siàge Pro Cronology: Shampoo 250ml + Condicionador 200",
+      "short_description": "",
+      "current_price": "54.00",
+      "original_price": "108.00",
+      "discount_pct": "49.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_746082-MLA99451551730_112025-O.webp",
+      "affiliate_link": "https://meli.la/2e9Z3m5",
+      "detail_url": "/oferta?slug=kit-combo-eudora-siage-pro-cronology-shampoo-250ml-condicionador-200-26818",
+      "price_collected_at": "2026-12-15T20:28:29.124283+00:00"
+    },
+    {
+      "id": 26274,
+      "slug": "electrolux-kit-6-potes-hermeticos-de-plastico-cinza-124l-safelock-empilhavel-e-modular-26274",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Kit 6 Potes Herméticos Electrolux Empilháveis Modular Cinza",
+      "short_description": "",
+      "current_price": "66.00",
+      "original_price": "89.00",
+      "discount_pct": "25.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_929111-MLA108657636819_032026-O.webp",
+      "affiliate_link": "https://meli.la/2SrLefy",
+      "detail_url": "/oferta?slug=electrolux-kit-6-potes-hermeticos-de-plastico-cinza-124l-safelock-empilhavel-e-modular-26274",
+      "price_collected_at": "2026-12-15T20:22:30.745724+00:00"
+    },
+    {
+      "id": 26371,
+      "slug": "shorts-volei-polo-wear-logo-em-silk-masculino-26371",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Shorts Vôlei Polo Wear Logo Em Silk Masculino",
+      "short_description": "",
+      "current_price": "55.00",
+      "original_price": "99.00",
+      "discount_pct": "44.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_837868-MLB119585116786_112026-V-shorts-vlei-polo-wear-logo-em-silk-masculino.webp",
+      "affiliate_link": "https://meli.la/1UYZs1T",
+      "detail_url": "/oferta?slug=shorts-volei-polo-wear-logo-em-silk-masculino-26371",
+      "price_collected_at": "2026-12-15T20:22:26.347378+00:00"
+    },
+    {
+      "id": 26610,
+      "slug": "perfume-eau-de-parfum-la-rive-her-choice-100ml-26610",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Eau de Parfum La Rive Her Choice 100ml",
+      "short_description": "",
+      "current_price": "69.00",
+      "original_price": "69.00",
+      "discount_pct": "0.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_963031-MLA118143811488_102026-O.webp",
+      "affiliate_link": "https://meli.la/1psDCnk",
+      "detail_url": "/oferta?slug=perfume-eau-de-parfum-la-rive-her-choice-100ml-26610",
+      "price_collected_at": "2026-12-15T20:22:21.717735+00:00"
+    },
+    {
+      "id": 27405,
+      "slug": "kit-2-camisas-agro-camiseta-termica-protecao-uv-pecuaria-27405",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Kit 2 Camisas Agro Camiseta Térmica Proteção Uv Pecuária",
+      "short_description": "",
+      "current_price": "78.00",
+      "original_price": "107.00",
+      "discount_pct": "26.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_626153-MLB80141515467_102024-V-kit-2-camisas-agro-camiseta-termica-proteco-uv-pecuaria.webp",
+      "affiliate_link": "https://meli.la/1RPhmxk",
+      "detail_url": "/oferta?slug=kit-2-camisas-agro-camiseta-termica-protecao-uv-pecuaria-27405",
+      "price_collected_at": "2026-12-15T20:22:17.059703+00:00"
+    },
+    {
+      "id": 11274,
+      "slug": "smart-tv-lg-uhd-ai-ua75-55-polegadas-hdr10-pro-processador-7-ai-ger-8-webos-25-11274",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Smart TV LG UHD AI UA75 55 polegadas HDR10 Pro Processador α7 AI Ger 8 webOS 25",
+      "short_description": "",
+      "current_price": "2393.05",
+      "original_price": "2999.00",
+      "discount_pct": "20.00",
+      "image_url": "https://m.media-amazon.com/images/I/51VHb3hbt0L._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0F8KQ2QXV?linkCode=sl2&tag=desconto.bot-20&linkId=8f5b39e7a56d33b2202b250241c02966&th=1",
+      "detail_url": "/oferta?slug=smart-tv-lg-uhd-ai-ua75-55-polegadas-hdr10-pro-processador-7-ai-ger-8-webos-25-11274",
+      "price_collected_at": "2026-12-15T20:22:11.385200+00:00"
+    },
+    {
+      "id": 27402,
+      "slug": "cetaphil-healthy-renew-serum-facial-antirrugas-e-antissinais-30g-rejuvenescedor-anti-idade-27402",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Cetaphil Healthy Renew Sérum Facial Antirrugas e Antissinais 30g - Rejuvenescedor, Anti-Idade",
+      "short_description": "",
+      "current_price": "119.00",
+      "original_price": "206.00",
+      "discount_pct": "42.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_988876-MLA114597774252_082026-O.webp",
+      "affiliate_link": "https://meli.la/2RYeNvD",
+      "detail_url": "/oferta?slug=cetaphil-healthy-renew-serum-facial-antirrugas-e-antissinais-30g-rejuvenescedor-anti-idade-27402",
+      "price_collected_at": "2026-12-15T20:17:35.128759+00:00"
+    },
+    {
+      "id": 27403,
+      "slug": "kit-5-cueca-samba-cancao-short-dormir-pijama-confortavel-27403",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Kit 5 Cueca Samba Cancao Short Dormir Pijama Confortavel",
+      "short_description": "",
+      "current_price": "58.00",
+      "original_price": "78.00",
+      "discount_pct": "25.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_825084-MLB78206090290_082024-V-kit-5-cueca-samba-cancao-short-dormir-pijama-confortavel.webp",
+      "affiliate_link": "https://meli.la/33ebDuD",
+      "detail_url": "/oferta?slug=kit-5-cueca-samba-cancao-short-dormir-pijama-confortavel-27403",
+      "price_collected_at": "2026-12-15T20:17:29.829189+00:00"
+    },
+    {
+      "id": 27404,
+      "slug": "perfume-arabe-masculino-khamrah-qahwa-eau-de-parfum-100ml-27404",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Arabe Masculino Khamrah Qahwa Eau De Parfum 100ml",
+      "short_description": "",
+      "current_price": "192.00",
+      "original_price": "253.00",
+      "discount_pct": "24.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_827170-MLA121576001464_122026-O.webp",
+      "affiliate_link": "https://meli.la/1Dped5T",
+      "detail_url": "/oferta?slug=perfume-arabe-masculino-khamrah-qahwa-eau-de-parfum-100ml-27404",
+      "price_collected_at": "2026-12-15T20:17:17.867488+00:00"
+    },
+    {
+      "id": 25481,
+      "slug": "stanley-garrafa-termica-aerolight-transit-cream-591ml-25481",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Stanley Garrafa Térmica Aerolight Transit Cream 591ml",
+      "short_description": "",
+      "current_price": "149.00",
+      "original_price": "259.00",
+      "discount_pct": "42.00",
+      "image_url": "https://m.media-amazon.com/images/I/412PpJ67YsL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0CZPSD2SC?linkCode=sl2&tag=desconto.bot-20&linkId=ecae142ac224a194c7caf1caf1b762a8&th=1",
+      "detail_url": "/oferta?slug=stanley-garrafa-termica-aerolight-transit-cream-591ml-25481",
+      "price_collected_at": "2026-12-15T20:17:12.580782+00:00"
+    },
     {
       "id": 26984,
       "slug": "fralda-pampers-confort-sec-tamanho-xxg-112-unidades-26984",
@@ -54,23 +496,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B0HJB5XQDW?linkCode=sl2&tag=desconto.bot-20&linkId=09ef7999ab342336412a2a91a7c6f018&th=1",
       "detail_url": "/oferta?slug=aspirador-de-po-e-agua-britania-bas08a-funcao-sopro-1500w-127v-po-e-agua-27361",
       "price_collected_at": "2026-12-15T20:13:02.192347+00:00"
-    },
-    {
-      "id": 25481,
-      "slug": "stanley-garrafa-termica-aerolight-transit-cream-591ml-25481",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Stanley Garrafa Térmica Aerolight Transit Cream 591ml",
-      "short_description": "",
-      "current_price": "149.00",
-      "original_price": "259.00",
-      "discount_pct": "42.00",
-      "image_url": "https://m.media-amazon.com/images/I/412PpJ67YsL._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B0CZPSD2SC?linkCode=sl2&tag=desconto.bot-20&linkId=ecae142ac224a194c7caf1caf1b762a8&th=1",
-      "detail_url": "/oferta?slug=stanley-garrafa-termica-aerolight-transit-cream-591ml-25481",
-      "price_collected_at": "2026-12-15T20:12:50.253460+00:00"
     },
     {
       "id": 13995,
@@ -2859,23 +3284,6 @@
       "affiliate_link": "https://meli.la/1De63vA",
       "detail_url": "/oferta?slug=panela-de-pressao-45-litros-antiaderente-fechamento-externo-preto-879",
       "price_collected_at": "2026-12-15T19:20:48.650364+00:00"
-    },
-    {
-      "id": 10032,
-      "slug": "kit-10-potes-750ml-com-tampa-trava-plastico-transparente-para-mantimentos-e-alimentos-marmita-organizador-de-cozinha-geladeira-e-freezer-jogo-de-potes-para-organizacao-ponte-lar-utilidades-10032",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Kit 10 Potes 750ml Com Tampa Trava Plástico Transparente Para Mantimentos E Alimentos Marmita Organizador De Cozinha Geladeira E Freezer Jogo De Potes Para Organização Ponte Lar Utilidades",
-      "short_description": "",
-      "current_price": "31.00",
-      "original_price": "55.00",
-      "discount_pct": "42.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_770265-MLA117214172384_102026-AB.webp",
-      "affiliate_link": "https://meli.la/32giL7d",
-      "detail_url": "/oferta?slug=kit-10-potes-750ml-com-tampa-trava-plastico-transparente-para-mantimentos-e-alimentos-marmita-organizador-de-cozinha-geladeira-e-freezer-jogo-de-potes-para-organizacao-ponte-lar-utilidades-10032",
-      "price_collected_at": "2026-12-15T19:20:48.639382+00:00"
     },
     {
       "id": 26736,
@@ -8369,23 +8777,6 @@
       "price_collected_at": "2026-12-15T16:42:49.279096+00:00"
     },
     {
-      "id": 24214,
-      "slug": "2-panetones-chocotone-pistache-gotas-chocolate-recheado-500g-24214",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "2 Panetones Chocotone Pistache Gotas Chocolate Recheado 500g",
-      "short_description": "",
-      "current_price": "55.00",
-      "original_price": "78.00",
-      "discount_pct": "29.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_744629-MLA99351746956_112025-O.webp",
-      "affiliate_link": "https://meli.la/2mQJv4Y",
-      "detail_url": "/oferta?slug=2-panetones-chocotone-pistache-gotas-chocolate-recheado-500g-24214",
-      "price_collected_at": "2026-12-15T16:42:40.662270+00:00"
-    },
-    {
       "id": 27334,
       "slug": "smart-tv-hisense-75-4k-qled-sistema-vidaa-u9-75q6qvv-dolby-vision-e-atmos-27334",
       "marketplace": {
@@ -8469,23 +8860,6 @@
       "affiliate_link": "https://meli.la/2hRqy1Y",
       "detail_url": "/oferta?slug=perfume-arabe-al-noble-safeer-lattafa-eau-de-parfum-100ml-masculino-6984",
       "price_collected_at": "2026-12-15T16:37:22.356561+00:00"
-    },
-    {
-      "id": 26818,
-      "slug": "kit-combo-eudora-siage-pro-cronology-shampoo-250ml-condicionador-200-26818",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Kit Combo Eudora Siàge Pro Cronology: Shampoo 250ml + Condicionador 200",
-      "short_description": "",
-      "current_price": "54.00",
-      "original_price": "108.00",
-      "discount_pct": "49.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_746082-MLA99451551730_112025-O.webp",
-      "affiliate_link": "https://meli.la/2e9Z3m5",
-      "detail_url": "/oferta?slug=kit-combo-eudora-siage-pro-cronology-shampoo-250ml-condicionador-200-26818",
-      "price_collected_at": "2026-12-15T16:37:16.615094+00:00"
     },
     {
       "id": 2707,
@@ -13622,23 +13996,6 @@
       "price_collected_at": "2026-12-15T16:28:42.654434+00:00"
     },
     {
-      "id": 4031,
-      "slug": "smartwatch-samsung-galaxy-watch-8-40mm-bt-gps-branco-com-pulseira-milanes-cinza-escuro-4031",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Samsung Galaxy Watch8 Smartwatch 40mm BT, Galaxy AI - Grafite",
-      "short_description": "",
-      "current_price": "1079.00",
-      "original_price": "2707.00",
-      "discount_pct": "60.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_783024-MLA110125232386_042026-O.webp",
-      "affiliate_link": "https://meli.la/2Dr5sfZ",
-      "detail_url": "/oferta?slug=smartwatch-samsung-galaxy-watch-8-40mm-bt-gps-branco-com-pulseira-milanes-cinza-escuro-4031",
-      "price_collected_at": "2026-12-15T16:27:57.557541+00:00"
-    },
-    {
       "id": 24362,
       "slug": "perfume-al-haramain-azure-mythique-edp-100ml-24362",
       "marketplace": {
@@ -14727,23 +15084,6 @@
       "price_collected_at": "2026-12-15T14:37:52.996041+00:00"
     },
     {
-      "id": 26274,
-      "slug": "electrolux-kit-6-potes-hermeticos-de-plastico-cinza-124l-safelock-empilhavel-e-modular-26274",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Kit 6 Potes Herméticos Electrolux Empilháveis Modular Cinza",
-      "short_description": "",
-      "current_price": "66.00",
-      "original_price": "89.00",
-      "discount_pct": "26.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_929111-MLA108657636819_032026-O.webp",
-      "affiliate_link": "https://meli.la/2SrLefy",
-      "detail_url": "/oferta?slug=electrolux-kit-6-potes-hermeticos-de-plastico-cinza-124l-safelock-empilhavel-e-modular-26274",
-      "price_collected_at": "2026-12-15T14:37:48.257726+00:00"
-    },
-    {
       "id": 27293,
       "slug": "hidratante-facial-lancome-hydra-zen-glow-50ml-tipo-de-pele-normal-27293",
       "marketplace": {
@@ -15354,23 +15694,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B07VZGC4LT?linkCode=sl2&tag=desconto.bot-20&linkId=d583a85c3cfe069aa98acc51fad419cc&th=1",
       "detail_url": "/oferta?slug=vitao-leite-condensado-zero-acucar-200g-sem-gluten-textura-cremosa-e-sabor-tradicional-24783",
       "price_collected_at": "2026-12-15T14:02:32.235124+00:00"
-    },
-    {
-      "id": 26371,
-      "slug": "shorts-volei-polo-wear-logo-em-silk-masculino-26371",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Shorts Vôlei Polo Wear Logo Em Silk Masculino",
-      "short_description": "",
-      "current_price": "55.00",
-      "original_price": "99.00",
-      "discount_pct": "44.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_837868-MLB119585116786_112026-V-shorts-vlei-polo-wear-logo-em-silk-masculino.webp",
-      "affiliate_link": "https://meli.la/1UYZs1T",
-      "detail_url": "/oferta?slug=shorts-volei-polo-wear-logo-em-silk-masculino-26371",
-      "price_collected_at": "2026-12-15T14:02:25.314081+00:00"
     },
     {
       "id": 24681,
@@ -27219,7 +27542,7 @@
       "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_867993-MLA99549896108_122025-O.webp",
       "affiliate_link": "https://meli.la/22XLUYS",
       "detail_url": "/oferta?slug=beta-alanina-100-pure-500g-dark-lab-sem-sabor-4387",
-      "price_collected_at": "2026-12-14T20:32:33.633220+00:00"
+      "price_collected_at": "2026-12-14T20:32:18.386897+00:00"
     },
     {
       "id": 27052,
@@ -30214,23 +30537,6 @@
       "price_collected_at": "2026-12-14T17:22:40.474746+00:00"
     },
     {
-      "id": 26486,
-      "slug": "perfume-rasasi-hawas-verde-100ml-citrico-fresco-toques-aquaticos-26486",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Perfume Rasasi Hawas Verde 100ml Cítrico Fresco Toques Aquáticos",
-      "short_description": "",
-      "current_price": "279.00",
-      "original_price": "527.00",
-      "discount_pct": "46.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_657300-MLA97502432408_112025-O.webp",
-      "affiliate_link": "https://meli.la/1QSXYuT",
-      "detail_url": "/oferta?slug=perfume-rasasi-hawas-verde-100ml-citrico-fresco-toques-aquaticos-26486",
-      "price_collected_at": "2026-12-14T17:22:37.029548+00:00"
-    },
-    {
       "id": 8314,
       "slug": "adaptador-de-corrente-usb-c-de-20-w-8314",
       "marketplace": {
@@ -30892,23 +31198,6 @@
       "affiliate_link": "https://produto.mercadolivre.com.br/MLB-5374628257",
       "detail_url": "/oferta?slug=bolsa-transversal-feminina-branca-de-couro-pu-com-fecho-magnetico-e-antirroubo-26945",
       "price_collected_at": "2026-12-14T16:47:55.169910+00:00"
-    },
-    {
-      "id": 1113,
-      "slug": "tenis-nike-run-defy-feminino-1113",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Tênis Nike Run Defy Feminino",
-      "short_description": "",
-      "current_price": "263.00",
-      "original_price": "349.00",
-      "discount_pct": "24.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_743063-MLB112638981170_062026-V-tnis-nike-run-defy-feminino.webp",
-      "affiliate_link": "https://produto.mercadolivre.com.br/MLB-4027798307-tnis-nike-run-defy-feminino-_JM",
-      "detail_url": "/oferta?slug=tenis-nike-run-defy-feminino-1113",
-      "price_collected_at": "2026-12-14T16:47:51.261467+00:00"
     },
     {
       "id": 12698,
@@ -31946,23 +32235,6 @@
       "affiliate_link": "https://produto.mercadolivre.com.br/MLB-7853262704",
       "detail_url": "/oferta?slug=carregador-super-rapido-25w-para-samsung-galaxy-s24-s23-s22-s21-s20-fe-ultra-motorola-m22-m31-m32-m62-m63-m64-g15-xiaomi-redmi-note-12-13-14-15-lg-super-fast-cabo-blindado-tipo-usb-c-fast-plug-19338",
       "price_collected_at": "2026-12-14T14:52:10.693448+00:00"
-    },
-    {
-      "id": 11274,
-      "slug": "smart-tv-lg-uhd-ai-ua75-55-polegadas-hdr10-pro-processador-7-ai-ger-8-webos-25-11274",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Smart TV LG UHD AI UA75 55 polegadas HDR10 Pro Processador α7 AI Ger 8 webOS 25",
-      "short_description": "",
-      "current_price": "2231.55",
-      "original_price": "2999.00",
-      "discount_pct": "26.00",
-      "image_url": "https://m.media-amazon.com/images/I/51VHb3hbt0L._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B0F8KQ2QXV?linkCode=sl2&tag=desconto.bot-20&linkId=8f5b39e7a56d33b2202b250241c02966&th=1",
-      "detail_url": "/oferta?slug=smart-tv-lg-uhd-ai-ua75-55-polegadas-hdr10-pro-processador-7-ai-ger-8-webos-25-11274",
-      "price_collected_at": "2026-12-14T14:47:43.160422+00:00"
     },
     {
       "id": 24676,

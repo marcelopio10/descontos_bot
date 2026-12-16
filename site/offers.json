@@ -1,9 +1,230 @@
 {
   "version": "2.0",
-  "generated_at": "2026-12-16T00:53:48.063004+00:00",
+  "generated_at": "2026-12-16T01:19:03.436391+00:00",
   "site_base_url": "https://descontos-bot.vercel.app",
   "disclosure": "Como Associado da Amazon, ganho por compras qualificadas.",
   "offers": [
+    {
+      "id": 1227,
+      "slug": "cerave-locao-hidratante-corporal-com-textura-fluida-e-acido-hialuronico-1227",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "CeraVe, Loção Hidratante Corporal, com textura Fluida e Ácido Hialurônico",
+      "short_description": "",
+      "current_price": "47.99",
+      "original_price": "84.90",
+      "discount_pct": "43.00",
+      "image_url": "https://m.media-amazon.com/images/I/51gNBxSK22L._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0CYVJYTDL?linkCode=sl2&tag=desconto.bot-20&linkId=5118270853b2590cccc66c33583d4e8b&th=1",
+      "detail_url": "/oferta?slug=cerave-locao-hidratante-corporal-com-textura-fluida-e-acido-hialuronico-1227",
+      "price_collected_at": "2026-12-16T01:17:38.845073+00:00"
+    },
+    {
+      "id": 27495,
+      "slug": "laminas-de-reposicao-originais-philips-oneblade-qp63051-aco-inoxidavel-raspa-apara-e-contorna-pacote-com-3-un-27495",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Lâminas de Reposição Originais Philips OneBlade QP630/51 Aço Inoxidável - Raspa, Apara e Contorna - Pacote com 3 un",
+      "short_description": "",
+      "current_price": "129.79",
+      "original_price": "239.90",
+      "discount_pct": "46.00",
+      "image_url": "https://m.media-amazon.com/images/I/81jIOcGhrTL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0C2J8XTYY?linkCode=sl2&tag=desconto.bot-20&linkId=dee65b6361837c7874eb1567bf97bf63&th=1",
+      "detail_url": "/oferta?slug=laminas-de-reposicao-originais-philips-oneblade-qp63051-aco-inoxidavel-raspa-apara-e-contorna-pacote-com-3-un-27495",
+      "price_collected_at": "2026-12-16T01:17:30.830313+00:00"
+    },
+    {
+      "id": 14741,
+      "slug": "creme-multirreparador-pele-sensivel-cicaplast-baume-b5-la-roche-posay-20ml-14741",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Creme Multirreparador Pele Sensível Cicaplast Baume B5+ La Roche-Posay 20ml",
+      "short_description": "",
+      "current_price": "39.00",
+      "original_price": "59.00",
+      "discount_pct": "34.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_906529-MLA115584916886_092026-O.webp",
+      "affiliate_link": "https://meli.la/1XgYsDK",
+      "detail_url": "/oferta?slug=creme-multirreparador-pele-sensivel-cicaplast-baume-b5-la-roche-posay-20ml-14741",
+      "price_collected_at": "2026-12-16T01:17:22.327355+00:00"
+    },
+    {
+      "id": 15385,
+      "slug": "le-male-le-parfum-jean-paul-gaultier-perfume-masculino-edp-125ml-15385",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Perfume Masculino Jean Paul Gaultier Le Male Le Parfum, EDP, 125ml",
+      "short_description": "",
+      "current_price": "476.00",
+      "original_price": "569.00",
+      "discount_pct": "16.00",
+      "image_url": "https://m.media-amazon.com/images/I/517nykNcMqL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B08FBQWRYC?linkCode=sl2&tag=desconto.bot-20&linkId=acbd2a7c81b935afa4e2b7f94ccaa37d&th=1",
+      "detail_url": "/oferta?slug=le-male-le-parfum-jean-paul-gaultier-perfume-masculino-edp-125ml-15385",
+      "price_collected_at": "2026-12-16T01:17:16.829054+00:00"
+    },
+    {
+      "id": 27412,
+      "slug": "lego-speed-champions-relampago-mcqueen-77255-270-pecas-27412",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "LEGO Speed Champions Relâmpago McQueen 77255 (270 Peças)",
+      "short_description": "",
+      "current_price": "169.70",
+      "original_price": "249.99",
+      "discount_pct": "32.00",
+      "image_url": "https://m.media-amazon.com/images/I/818d7yw6E7L._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0FMS95QCV?linkCode=sl2&tag=desconto.bot-20&linkId=3aa1433299312c0e626242eaadfb4ab3&th=1",
+      "detail_url": "/oferta?slug=lego-speed-champions-relampago-mcqueen-77255-270-pecas-27412",
+      "price_collected_at": "2026-12-16T01:12:06.453433+00:00"
+    },
+    {
+      "id": 19977,
+      "slug": "perfume-arabe-maison-alhambra-jean-lowe-vibe-100ml-19977",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Árabe Maison Alhambra Jean Lowe Vibe 100ml",
+      "short_description": "",
+      "current_price": "173.00",
+      "original_price": "173.00",
+      "discount_pct": "0.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_884647-MLA82953717167_032025-O.webp",
+      "affiliate_link": "https://meli.la/1Z1AmdW",
+      "detail_url": "/oferta?slug=perfume-arabe-maison-alhambra-jean-lowe-vibe-100ml-19977",
+      "price_collected_at": "2026-12-16T01:07:04.659258+00:00"
+    },
+    {
+      "id": 27415,
+      "slug": "anuncio-patrocinado-maquina-de-lavar-electrolux-15kg-branca-essential-care-com-cesto-inox-e-jetclean-led15-127v-27415",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Anúncio patrocinado – Máquina de Lavar Electrolux 15kg Branca Essential Care com Cesto Inox e Jet&Clean (LED15) - 127V",
+      "short_description": "",
+      "current_price": "1700.00",
+      "original_price": "3159.00",
+      "discount_pct": "46.00",
+      "image_url": "https://m.media-amazon.com/images/I/41pS08Q7EoL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B09B8W3KQP?linkCode=sl2&tag=desconto.bot-20&linkId=628a39c5aff9bb9d2e713a8ff74e7d80&th=1",
+      "detail_url": "/oferta?slug=anuncio-patrocinado-maquina-de-lavar-electrolux-15kg-branca-essential-care-com-cesto-inox-e-jetclean-led15-127v-27415",
+      "price_collected_at": "2026-12-16T01:03:44.166423+00:00"
+    },
+    {
+      "id": 27307,
+      "slug": "oleo-capilar-refil-com-nutricao-brilho-intenso-antifrizz-e-protecao-termica-elixir-ultime-kerastase-75ml-27307",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Óleo Capilar Refil com Nutrição, Brilho Intenso, Antifrizz e Proteção Térmica, Elixir Ultime, Kérastase, 75ml",
+      "short_description": "",
+      "current_price": "276.00",
+      "original_price": "418.00",
+      "discount_pct": "34.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_653995-MLA96419538920_102025-O.webp",
+      "affiliate_link": "https://meli.la/21gbNed",
+      "detail_url": "/oferta?slug=oleo-capilar-refil-com-nutricao-brilho-intenso-antifrizz-e-protecao-termica-elixir-ultime-kerastase-75ml-27307",
+      "price_collected_at": "2026-12-16T01:03:40.091099+00:00"
+    },
+    {
+      "id": 26915,
+      "slug": "travel-system-cosco-kids-toffy-trio-rosa-listras-26915",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Travel System Cosco Kids, Toffy Trio, Rosa Listras",
+      "short_description": "",
+      "current_price": "830.00",
+      "original_price": "1499.00",
+      "discount_pct": "44.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_837490-MLA110942293123_042026-O.webp",
+      "affiliate_link": "https://meli.la/2AzxX6g",
+      "detail_url": "/oferta?slug=travel-system-cosco-kids-toffy-trio-rosa-listras-26915",
+      "price_collected_at": "2026-12-16T01:03:36.634954+00:00"
+    },
+    {
+      "id": 14925,
+      "slug": "kit-12-pares-meia-soquete-cano-curto-algodao-anti-chule-14925",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Kit 12 Pares Meia Soquete Cano Curto Algodão Anti Chulé",
+      "short_description": "",
+      "current_price": "22.00",
+      "original_price": "30.00",
+      "discount_pct": "23.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_627422-MLB113777937812_072026-V-kit-12-pares-meia-soquete-cano-curto-algodo-anti-chule.webp",
+      "affiliate_link": "https://meli.la/1pnLtpX",
+      "detail_url": "/oferta?slug=kit-12-pares-meia-soquete-cano-curto-algodao-anti-chule-14925",
+      "price_collected_at": "2026-12-16T01:03:32.938012+00:00"
+    },
+    {
+      "id": 27151,
+      "slug": "kit-shampoo-condicionador-invigo-nutri-enrich-wella-1l-cad-27151",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Kit Shampoo + Condicionador Invigo Nutri Enrich Wella 1l Cad",
+      "short_description": "",
+      "current_price": "224.00",
+      "original_price": "244.00",
+      "discount_pct": "8.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_802647-MLA99864314199_112025-O.webp",
+      "affiliate_link": "https://meli.la/2kwkafJ",
+      "detail_url": "/oferta?slug=kit-shampoo-condicionador-invigo-nutri-enrich-wella-1l-cad-27151",
+      "price_collected_at": "2026-12-16T01:02:17.253731+00:00"
+    },
+    {
+      "id": 19290,
+      "slug": "isdin-protetor-solar-facial-fusion-water-magic-color-fps-50-cor-media-50ml-19290",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "ISDIN Protetor Solar Facial Fusion Water Magic Color FPS 50 - Cor Média - 50ml",
+      "short_description": "",
+      "current_price": "81.19",
+      "original_price": "89.90",
+      "discount_pct": "10.00",
+      "image_url": "https://m.media-amazon.com/images/I/717HiGlySXL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B07ML4WHQY?linkCode=sl2&tag=desconto.bot-20&linkId=38f1fd52dd15e0013b78931e614032c6&th=1",
+      "detail_url": "/oferta?slug=isdin-protetor-solar-facial-fusion-water-magic-color-fps-50-cor-media-50ml-19290",
+      "price_collected_at": "2026-12-16T00:57:08.361037+00:00"
+    },
+    {
+      "id": 3997,
+      "slug": "tenis-lacoste-t-base-lancamento-3997",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Tênis Lacoste T-base Lancamento",
+      "short_description": "",
+      "current_price": "235.00",
+      "original_price": "489.00",
+      "discount_pct": "52.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_618359-MLB120871248993_112026-V-tnis-lacoste-t-base-lancamento.webp",
+      "affiliate_link": "https://meli.la/2UTTn8x",
+      "detail_url": "/oferta?slug=tenis-lacoste-t-base-lancamento-3997",
+      "price_collected_at": "2026-12-16T00:56:00.597837+00:00"
+    },
     {
       "id": 24869,
       "slug": "perfume-vintage-radio-edp-lattafa-pride-100ml-24869",
@@ -13180,23 +13401,6 @@
       "price_collected_at": "2026-12-15T21:07:25.313330+00:00"
     },
     {
-      "id": 27415,
-      "slug": "anuncio-patrocinado-maquina-de-lavar-electrolux-15kg-branca-essential-care-com-cesto-inox-e-jetclean-led15-127v-27415",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Anúncio patrocinado – Máquina de Lavar Electrolux 15kg Branca Essential Care com Cesto Inox e Jet&Clean (LED15) - 127V",
-      "short_description": "",
-      "current_price": "1899.00",
-      "original_price": "3159.00",
-      "discount_pct": "40.00",
-      "image_url": "https://m.media-amazon.com/images/I/41pS08Q7EoL._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B09B8W3KQP?linkCode=sl2&tag=desconto.bot-20&linkId=628a39c5aff9bb9d2e713a8ff74e7d80&th=1",
-      "detail_url": "/oferta?slug=anuncio-patrocinado-maquina-de-lavar-electrolux-15kg-branca-essential-care-com-cesto-inox-e-jetclean-led15-127v-27415",
-      "price_collected_at": "2026-12-15T21:02:42.293631+00:00"
-    },
-    {
       "id": 24658,
       "slug": "pauliteiros-vinho-portugues-rose-750ml-24658",
       "marketplace": {
@@ -13331,23 +13535,6 @@
       "affiliate_link": "https://meli.la/2qpJiZS",
       "detail_url": "/oferta?slug=kit-3-meia-cano-medio-algodao-puma-47404510-27401",
       "price_collected_at": "2026-12-15T20:42:35.800216+00:00"
-    },
-    {
-      "id": 27412,
-      "slug": "lego-speed-champions-relampago-mcqueen-77255-270-pecas-27412",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "LEGO Speed Champions Relâmpago McQueen 77255 (270 Peças)",
-      "short_description": "",
-      "current_price": "169.70",
-      "original_price": "249.99",
-      "discount_pct": "32.00",
-      "image_url": "https://m.media-amazon.com/images/I/818d7yw6E7L._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B0FMS95QCV?linkCode=sl2&tag=desconto.bot-20&linkId=3aa1433299312c0e626242eaadfb4ab3&th=1",
-      "detail_url": "/oferta?slug=lego-speed-champions-relampago-mcqueen-77255-270-pecas-27412",
-      "price_collected_at": "2026-12-15T20:42:31.999356+00:00"
     },
     {
       "id": 27413,
@@ -19062,23 +19249,6 @@
       "price_collected_at": "2026-12-15T15:37:14.773632+00:00"
     },
     {
-      "id": 27307,
-      "slug": "oleo-capilar-refil-com-nutricao-brilho-intenso-antifrizz-e-protecao-termica-elixir-ultime-kerastase-75ml-27307",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Óleo Capilar Refil com Nutrição, Brilho Intenso, Antifrizz e Proteção Térmica, Elixir Ultime, Kérastase, 75ml",
-      "short_description": "",
-      "current_price": "276.00",
-      "original_price": "418.00",
-      "discount_pct": "34.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_653995-MLA96419538920_102025-O.webp",
-      "affiliate_link": "https://meli.la/21gbNed",
-      "detail_url": "/oferta?slug=oleo-capilar-refil-com-nutricao-brilho-intenso-antifrizz-e-protecao-termica-elixir-ultime-kerastase-75ml-27307",
-      "price_collected_at": "2026-12-15T15:33:00.138788+00:00"
-    },
-    {
       "id": 3282,
       "slug": "fogao-4-bocas-atlas-monaco-plus-com-mesa-de-inox-automatico-preto-bivolt-127220v-3282",
       "marketplace": {
@@ -23567,23 +23737,6 @@
       "price_collected_at": "2026-12-15T11:47:04.621956+00:00"
     },
     {
-      "id": 14925,
-      "slug": "kit-12-pares-meia-soquete-cano-curto-algodao-anti-chule-14925",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Kit 12 Pares Meia Soquete Cano Curto Algodão Anti Chulé",
-      "short_description": "",
-      "current_price": "22.00",
-      "original_price": "30.00",
-      "discount_pct": "23.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_627422-MLB113777937812_072026-V-kit-12-pares-meia-soquete-cano-curto-algodo-anti-chule.webp",
-      "affiliate_link": "https://meli.la/1pnLtpX",
-      "detail_url": "/oferta?slug=kit-12-pares-meia-soquete-cano-curto-algodao-anti-chule-14925",
-      "price_collected_at": "2026-12-15T11:37:18.253322+00:00"
-    },
-    {
       "id": 36,
       "slug": "echo-spot-com-alexa-geracao-mais-recente-despertador-inteligente-com-som-vibrante-cor-preta-36",
       "marketplace": {
@@ -27152,23 +27305,6 @@
       "affiliate_link": "https://meli.la/1fVyJ6B",
       "detail_url": "/oferta?slug=mochila-god-talent-notebook-40l-masculina-escolar-passeio-17246",
       "price_collected_at": "2026-12-15T01:07:31.720598+00:00"
-    },
-    {
-      "id": 27151,
-      "slug": "kit-shampoo-condicionador-invigo-nutri-enrich-wella-1l-cad-27151",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Kit Shampoo + Condicionador Invigo Nutri Enrich Wella 1l Cad",
-      "short_description": "",
-      "current_price": "224.00",
-      "original_price": "244.00",
-      "discount_pct": "8.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_802647-MLA99864314199_112025-O.webp",
-      "affiliate_link": "https://meli.la/2kwkafJ",
-      "detail_url": "/oferta?slug=kit-shampoo-condicionador-invigo-nutri-enrich-wella-1l-cad-27151",
-      "price_collected_at": "2026-12-15T01:07:26.581593+00:00"
     },
     {
       "id": 24108,
@@ -35484,23 +35620,6 @@
       "price_collected_at": "2026-12-14T14:47:12.318508+00:00"
     },
     {
-      "id": 26915,
-      "slug": "travel-system-cosco-kids-toffy-trio-rosa-listras-26915",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Travel System Cosco Kids, Toffy Trio, Rosa Listras",
-      "short_description": "",
-      "current_price": "830.00",
-      "original_price": "1499.00",
-      "discount_pct": "44.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_837490-MLA110942293123_042026-O.webp",
-      "affiliate_link": "https://produto.mercadolivre.com.br/MLB-4437396499",
-      "detail_url": "/oferta?slug=travel-system-cosco-kids-toffy-trio-rosa-listras-26915",
-      "price_collected_at": "2026-12-14T14:42:30.529217+00:00"
-    },
-    {
       "id": 11073,
       "slug": "smart-tv-lg-lb650-ai-full-hd-32-polegadas-2026-11073",
       "marketplace": {
@@ -36281,210 +36400,6 @@
       "affiliate_link": "https://produto.mercadolivre.com.br/MLB-5044902448",
       "detail_url": "/oferta?slug=jogo-conjunto-mesa-dobravel-70x70-c4-cadeiras-madeira-26883",
       "price_collected_at": "2026-12-14T13:22:10.129424+00:00"
-    },
-    {
-      "id": 19601,
-      "slug": "carolina-herrera-la-bomba-edp-perfume-feminino-30ml-19601",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Carolina Herrera La Bomba Edp Perfume Feminino 30ml",
-      "short_description": "",
-      "current_price": "415.00",
-      "original_price": "568.00",
-      "discount_pct": "27.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_656693-MLA89449461725_082025-O.webp",
-      "affiliate_link": "https://meli.la/2kJjzo1",
-      "detail_url": "/oferta?slug=carolina-herrera-la-bomba-edp-perfume-feminino-30ml-19601",
-      "price_collected_at": "2026-12-14T13:17:57.715941+00:00"
-    },
-    {
-      "id": 26881,
-      "slug": "frigobar-philco-pfg50p-6-niveis-de-ajustes-45l-1400w-127v-26881",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Frigobar Philco PFG50P 6 Níveis de ajustes 45L 1400W 127V",
-      "short_description": "",
-      "current_price": "699.00",
-      "original_price": "754.00",
-      "discount_pct": "7.00",
-      "image_url": "https://m.media-amazon.com/images/I/517Rw1FY0KL._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B0C6NJKMJW?linkCode=sl2&tag=desconto.bot-20&linkId=7df7261b251826649ff3299a290b7677&th=1",
-      "detail_url": "/oferta?slug=frigobar-philco-pfg50p-6-niveis-de-ajustes-45l-1400w-127v-26881",
-      "price_collected_at": "2026-12-14T13:17:38.801545+00:00"
-    },
-    {
-      "id": 26687,
-      "slug": "smart-tv-lg-55-4k-uhd-nano-ai-55un85cbpsabwz-26687",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Smart TV LG 55\" 4K UHD NANO AI 55UN85CBPSA.BWZ",
-      "short_description": "",
-      "current_price": "2198.99",
-      "original_price": "2314.73",
-      "discount_pct": "5.00",
-      "image_url": "https://m.media-amazon.com/images/I/71JvlwEntGL._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B0HCRPPXB1?linkCode=sl2&tag=desconto.bot-20&linkId=ad9664bae05043c61578c3764aa596b6&th=1",
-      "detail_url": "/oferta?slug=smart-tv-lg-55-4k-uhd-nano-ai-55un85cbpsabwz-26687",
-      "price_collected_at": "2026-12-14T13:17:32.254954+00:00"
-    },
-    {
-      "id": 26834,
-      "slug": "tenis-asics-dynablast-5-feminino-rosapreto-26834",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Tênis Asics Dynablast 5 - Feminino - Rosa/preto",
-      "short_description": "",
-      "current_price": "359.00",
-      "original_price": "359.00",
-      "discount_pct": "0.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_662181-MLB105119155362_012026-V-tnis-asics-dynablast-5-feminino-rosapreto.webp",
-      "affiliate_link": "https://meli.la/1Ct3CQJ",
-      "detail_url": "/oferta?slug=tenis-asics-dynablast-5-feminino-rosapreto-26834",
-      "price_collected_at": "2026-12-14T13:12:02.930788+00:00"
-    },
-    {
-      "id": 25608,
-      "slug": "garoto-baton-creme-tablete-de-chocolate-ao-leite-recheado-90g-25608",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Garoto Baton Creme Tablete de Chocolate ao Leite Recheado 90g",
-      "short_description": "",
-      "current_price": "8.99",
-      "original_price": "10.59",
-      "discount_pct": "15.00",
-      "image_url": "https://m.media-amazon.com/images/I/71oc+Oqo3jL._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B0GSGWFGKF?linkCode=sl2&tag=desconto.bot-20&linkId=09021c32290e38a797ac6ba9e131b9fa&th=1",
-      "detail_url": "/oferta?slug=garoto-baton-creme-tablete-de-chocolate-ao-leite-recheado-90g-25608",
-      "price_collected_at": "2026-12-14T13:02:21.657997+00:00"
-    },
-    {
-      "id": 11663,
-      "slug": "philips-fone-de-ouvido-sem-fio-tws-tat1109wt00-bluetooth-com-microfone-ate-24-horas-de-bateria-branco-11663",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "PHILIPS, Fone de Ouvido Sem Fio TWS, TAT1109WT/00, Bluetooth, Com Microfone, Até 24 horas de bateria, Branco",
-      "short_description": "",
-      "current_price": "99.00",
-      "original_price": "134.00",
-      "discount_pct": "26.00",
-      "image_url": "https://m.media-amazon.com/images/I/41fLbiUk-cL._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B0DVMZVMYQ?linkCode=sl2&tag=desconto.bot-20&linkId=b23d7a6d3b9bda66b25e7f5fb15908a0&th=1",
-      "detail_url": "/oferta?slug=philips-fone-de-ouvido-sem-fio-tws-tat1109wt00-bluetooth-com-microfone-ate-24-horas-de-bateria-branco-11663",
-      "price_collected_at": "2026-12-14T12:58:07.198129+00:00"
-    },
-    {
-      "id": 26872,
-      "slug": "i2go-carregador-portatil-power-bank-10000mah-4-em-1-com-cabos-acoplados-micro-usb-usb-c-lightning-e-usb-a-linha-e-26872",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "i2GO, Carregador Portátil (Power Bank), 10000mAh, 4 em 1 Com Cabos Acoplados (Micro USB, USB-C, Lightning e USB-A) Linha E...",
-      "short_description": "",
-      "current_price": "69.90",
-      "original_price": "99.90",
-      "discount_pct": "30.00",
-      "image_url": "https://m.media-amazon.com/images/I/713k3YnJWSL._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B0GWJFCKKD?linkCode=sl2&tag=desconto.bot-20&linkId=8fd838b1376656ba61fb2d0abab3f8e7&th=1",
-      "detail_url": "/oferta?slug=i2go-carregador-portatil-power-bank-10000mah-4-em-1-com-cabos-acoplados-micro-usb-usb-c-lightning-e-usb-a-linha-e-26872",
-      "price_collected_at": "2026-12-14T12:57:55.741667+00:00"
-    },
-    {
-      "id": 26873,
-      "slug": "vaporizador-mallory-power-steam-1470w-jato-de-vapor-continuo-higieniza-e-desamassa-reservatorio-185ml-dobravel-e-porta-26873",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Vaporizador Mallory Power Steam 1470W, Jato de Vapor Contínuo, Higieniza e Desamassa, Reservatório 185ml, Dobrável e Portá...",
-      "short_description": "",
-      "current_price": "135.39",
-      "original_price": "259.90",
-      "discount_pct": "48.00",
-      "image_url": "https://m.media-amazon.com/images/I/713sS4pDsiL._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B0FNN6K9LB?linkCode=sl2&tag=desconto.bot-20&linkId=54626e2f053258074c928175cc070ddd&th=1",
-      "detail_url": "/oferta?slug=vaporizador-mallory-power-steam-1470w-jato-de-vapor-continuo-higieniza-e-desamassa-reservatorio-185ml-dobravel-e-porta-26873",
-      "price_collected_at": "2026-12-14T12:57:43.494520+00:00"
-    },
-    {
-      "id": 393,
-      "slug": "purificador-de-agua-natural-e-gelada-bivolt-consul-branco-393",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Purificador De Água Consul refrigerado Natural E Gelada com proteção antibactérias Bivolt Consul Branco - CPB34ASVNA",
-      "short_description": "",
-      "current_price": "473.00",
-      "original_price": "559.00",
-      "discount_pct": "15.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_975106-MLA100053871947_122025-O.webp",
-      "affiliate_link": "https://meli.la/2765Xyr",
-      "detail_url": "/oferta?slug=purificador-de-agua-natural-e-gelada-bivolt-consul-branco-393",
-      "price_collected_at": "2026-12-14T12:57:37.285798+00:00"
-    },
-    {
-      "id": 26874,
-      "slug": "pipoqueira-mallory-stitch-pipocas-sequinhas-e-sem-oleo-bocal-expedidor-copo-medidor-para-manteiga-e-pes-antiderrapante-26874",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Pipoqueira Mallory Stitch – Pipocas Sequinhas e Sem Óleo, Bocal Expedidor, Copo Medidor para Manteiga e Pés Antiderrapante...",
-      "short_description": "",
-      "current_price": "96.88",
-      "original_price": "199.99",
-      "discount_pct": "52.00",
-      "image_url": "https://m.media-amazon.com/images/I/717xRIBZ5dL._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B0CV1H1RH6?linkCode=sl2&tag=desconto.bot-20&linkId=2a82a98d603cdab1531f34fb4d578acc&th=1",
-      "detail_url": "/oferta?slug=pipoqueira-mallory-stitch-pipocas-sequinhas-e-sem-oleo-bocal-expedidor-copo-medidor-para-manteiga-e-pes-antiderrapante-26874",
-      "price_collected_at": "2026-12-14T12:57:22.240829+00:00"
-    },
-    {
-      "id": 26875,
-      "slug": "lego-pokemon-eevee-72151-587-pecas-26875",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "LEGO Pokémon Eevee 72151 (587 Peças)",
-      "short_description": "",
-      "current_price": "301.63",
-      "original_price": "499.99",
-      "discount_pct": "40.00",
-      "image_url": "https://m.media-amazon.com/images/I/81j7pl1DC9L._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B0FMYXQVSQ?linkCode=sl2&tag=desconto.bot-20&linkId=cf4290e8d647ddce807dd858e423eb9a&th=1",
-      "detail_url": "/oferta?slug=lego-pokemon-eevee-72151-587-pecas-26875",
-      "price_collected_at": "2026-12-14T12:57:11.570339+00:00"
-    },
-    {
-      "id": 26444,
-      "slug": "caixa-de-som-bluetooth-jbl-boombox-4-com-auracast-ip68-azul-28913918-26444",
-      "marketplace": {
-        "code": "shopee",
-        "name": "Shopee"
-      },
-      "title": "Caixa de Som Bluetooth JBL Boombox 4, com Auracast, IP68 Azul - 28913918",
-      "short_description": "",
-      "current_price": "2699.00",
-      "original_price": "3911.59",
-      "discount_pct": "31.00",
-      "image_url": "https://cf.shopee.com.br/file/sg-11134201-821d7-mh7w8c1tekg93a",
-      "affiliate_link": "https://s.shopee.com.br/W8weouYBb",
-      "detail_url": "/oferta?slug=caixa-de-som-bluetooth-jbl-boombox-4-com-auracast-ip68-azul-28913918-26444",
-      "price_collected_at": "2026-12-14T12:54:46.243909+00:00"
     }
   ]
 }

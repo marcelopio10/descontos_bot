@@ -1,25 +1,382 @@
 {
   "version": "2.0",
-  "generated_at": "2026-12-16T21:53:04.043380+00:00",
+  "generated_at": "2026-12-16T22:23:07.426184+00:00",
   "site_base_url": "https://descontos-bot.vercel.app",
   "disclosure": "Como Associado da Amazon, ganho por compras qualificadas.",
   "offers": [
     {
-      "id": 27753,
-      "slug": "o-livro-do-bill-edicao-com-brinde-27753",
+      "id": 27654,
+      "slug": "serum-anti-idade-estee-lauder-advanced-night-repair-50ml-27654",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Sérum Anti-Idade Estée Lauder Advanced Night Repair 50ml",
+      "short_description": "",
+      "current_price": "496.00",
+      "original_price": "789.00",
+      "discount_pct": "37.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_817267-MLB123119978601_122026-O.webp",
+      "affiliate_link": "https://meli.la/1qH1FBJ",
+      "detail_url": "/oferta?slug=serum-anti-idade-estee-lauder-advanced-night-repair-50ml-27654",
+      "price_collected_at": "2026-12-16T22:23:02.931112+00:00"
+    },
+    {
+      "id": 24527,
+      "slug": "kit-sebastian-professional-dark-oil-shampoo-mascara-oil-24527",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Kit Sebastian Professional Dark Oil Shampoo Máscara Oil",
+      "short_description": "",
+      "current_price": "387.00",
+      "original_price": "614.00",
+      "discount_pct": "37.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_621106-MLB117671407670_102026-O.webp",
+      "affiliate_link": "https://meli.la/2QAux8L",
+      "detail_url": "/oferta?slug=kit-sebastian-professional-dark-oil-shampoo-mascara-oil-24527",
+      "price_collected_at": "2026-12-16T22:22:59.850082+00:00"
+    },
+    {
+      "id": 27650,
+      "slug": "multiprocessador-turbo-chef-5-em-1-mondial-1000w-mpn-01-b-27650",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Multiprocessador Turbo Chef 5 Em 1 Mondial 1000W MPN-01-B",
+      "short_description": "",
+      "current_price": "234.00",
+      "original_price": "462.00",
+      "discount_pct": "49.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_894335-MLA99469939386_112025-O.webp",
+      "affiliate_link": "https://meli.la/12zw6p8",
+      "detail_url": "/oferta?slug=multiprocessador-turbo-chef-5-em-1-mondial-1000w-mpn-01-b-27650",
+      "price_collected_at": "2026-12-16T22:22:56.180364+00:00"
+    },
+    {
+      "id": 12785,
+      "slug": "kit-2-camisetas-dry-wolf-alpha-12785",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Kit 2 Camisetas Dry Wolf Alpha",
+      "short_description": "",
+      "current_price": "59.00",
+      "original_price": "99.00",
+      "discount_pct": "40.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_656789-MLB111853706217_052026-V-kit-2-camisetas-dry-wolf-alpha.webp",
+      "affiliate_link": "https://meli.la/1gZrLQh",
+      "detail_url": "/oferta?slug=kit-2-camisetas-dry-wolf-alpha-12785",
+      "price_collected_at": "2026-12-16T22:22:25.777815+00:00"
+    },
+    {
+      "id": 3969,
+      "slug": "anuncio-patrocinado-la-roche-posay-mela-b3-serum-antimanchas-concentrado-com-novo-ativo-melasyltm-e-10-niacinamida-cor-3969",
       "marketplace": {
         "code": "amazon",
         "name": "Amazon"
       },
-      "title": "O livro do Bill - Edição com brinde!",
+      "title": "La Roche-Posay, Mela B3, Sérum Antimanchas Com Melasyl Ativo Patenteado + 10% Niacinamida",
       "short_description": "",
-      "current_price": "79.94",
-      "original_price": "169.90",
-      "discount_pct": "53.00",
-      "image_url": "https://m.media-amazon.com/images/I/71s7yaEL6UL._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/6556096679?linkCode=sl2&tag=desconto.bot-20&linkId=9205482af9495cb291d77593435859ec&th=1",
-      "detail_url": "/oferta?slug=o-livro-do-bill-edicao-com-brinde-27753",
-      "price_collected_at": "2026-12-16T21:52:35.693174+00:00"
+      "current_price": "152.30",
+      "original_price": "289.90",
+      "discount_pct": "47.00",
+      "image_url": "https://m.media-amazon.com/images/I/41ui4zKUuHL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0D6Z9YQFD?linkCode=sl2&tag=desconto.bot-20&linkId=bc50fbd540199e94cd7b13973763104a&th=1",
+      "detail_url": "/oferta?slug=anuncio-patrocinado-la-roche-posay-mela-b3-serum-antimanchas-concentrado-com-novo-ativo-melasyltm-e-10-niacinamida-cor-3969",
+      "price_collected_at": "2026-12-16T22:22:21.861324+00:00"
+    },
+    {
+      "id": 16939,
+      "slug": "fita-dental-reach-expansion-plus-50m-1-unidade-branca-1-unidade-16939",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Fita Dental Reach Expansion Plus, 50m, 1 Unidade | Limpeza que alcança mais espaços",
+      "short_description": "",
+      "current_price": "10.85",
+      "original_price": "17.59",
+      "discount_pct": "38.00",
+      "image_url": "https://m.media-amazon.com/images/I/61DRNagXvaL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B07FR86GP3?linkCode=sl2&tag=desconto.bot-20&linkId=a085eee47e9bed69c402637928ce7a0f&th=1",
+      "detail_url": "/oferta?slug=fita-dental-reach-expansion-plus-50m-1-unidade-branca-1-unidade-16939",
+      "price_collected_at": "2026-12-16T22:22:11.355572+00:00"
+    },
+    {
+      "id": 13844,
+      "slug": "perfume-feminino-l-eau-de-parfum-fragrancia-floral-gourmand-inebriante-com-notas-de-iris-nobre-baunilha-e-praline-la-vie-est-belle-lancome-frasco-com-100ml-13844",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Feminino L' Eau de Parfum Fragrância Floral Gourmand Inebriante com Notas de Íris Nobre, Baunilha e Pralinê La Vie Est Belle Lancôme, Frasco com 100ml",
+      "short_description": "",
+      "current_price": "664.00",
+      "original_price": "1249.00",
+      "discount_pct": "46.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_774774-MLA93502236706_102025-O.webp",
+      "affiliate_link": "https://meli.la/1NodbK2",
+      "detail_url": "/oferta?slug=perfume-feminino-l-eau-de-parfum-fragrancia-floral-gourmand-inebriante-com-notas-de-iris-nobre-baunilha-e-praline-la-vie-est-belle-lancome-frasco-com-100ml-13844",
+      "price_collected_at": "2026-12-16T22:22:04.812711+00:00"
+    },
+    {
+      "id": 6152,
+      "slug": "kit-3-meias-new-balance-cano-longo-39-ao-42-unissex-conforto-6152",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Kit 3 Meias New Balance Cano Longo 39 Ao 42 Unissex Conforto",
+      "short_description": "",
+      "current_price": "48.00",
+      "original_price": "69.00",
+      "discount_pct": "30.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_925008-MLB105495292600_012026-V-kit-3-meias-new-balance-cano-longo-39-ao-42-unissex-conforto.webp",
+      "affiliate_link": "https://meli.la/2ytWWBK",
+      "detail_url": "/oferta?slug=kit-3-meias-new-balance-cano-longo-39-ao-42-unissex-conforto-6152",
+      "price_collected_at": "2026-12-16T22:18:06.844244+00:00"
+    },
+    {
+      "id": 16090,
+      "slug": "sublime-badee-al-oud-edp-100-ml-16090",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Lattafa Bade'e Al Oud Sublime Eau de Parfum 100ml – Perfume Árabe Unissex. 100 Ml",
+      "short_description": "",
+      "current_price": "229.00",
+      "original_price": "229.00",
+      "discount_pct": "0.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_953902-MLU74993928592_032024-O.webp",
+      "affiliate_link": "https://meli.la/2NoHGYo",
+      "detail_url": "/oferta?slug=sublime-badee-al-oud-edp-100-ml-16090",
+      "price_collected_at": "2026-12-16T22:18:00.318172+00:00"
+    },
+    {
+      "id": 11991,
+      "slug": "perfume-club-de-nuit-iconic-armaf-105ml-eau-de-parfum-masculino-11991",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Club De Nuit Iconic ARMAF 105ml Eau De Parfum - Masculino",
+      "short_description": "",
+      "current_price": "199.00",
+      "original_price": "199.00",
+      "discount_pct": "0.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_926902-MLU73204723748_122023-O.webp",
+      "affiliate_link": "https://meli.la/1QvqrLE",
+      "detail_url": "/oferta?slug=perfume-club-de-nuit-iconic-armaf-105ml-eau-de-parfum-masculino-11991",
+      "price_collected_at": "2026-12-16T22:17:54.047556+00:00"
+    },
+    {
+      "id": 24971,
+      "slug": "hemmer-ketchup-zero-310g-24971",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Hemmer Ketchup Zero 310G",
+      "short_description": "",
+      "current_price": "11.59",
+      "original_price": "13.50",
+      "discount_pct": "14.00",
+      "image_url": "https://m.media-amazon.com/images/I/517QxFgA0YL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B08KHD814D?linkCode=sl2&tag=desconto.bot-20&linkId=a5802fe2a907b31572b0f79b57dc18cb&th=1",
+      "detail_url": "/oferta?slug=hemmer-ketchup-zero-310g-24971",
+      "price_collected_at": "2026-12-16T22:17:41.943132+00:00"
+    },
+    {
+      "id": 26745,
+      "slug": "regua-extensao-eletrica-6-tomadas-filtro-linha-10a-cabo-1-metro-26745",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Régua Extensão Elétrica 6 Tomadas Filtro Linha 10a Cabo 1 Metro",
+      "short_description": "",
+      "current_price": "25.00",
+      "original_price": "32.00",
+      "discount_pct": "21.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_685971-MLA95634606208_102025-O.webp",
+      "affiliate_link": "https://meli.la/2YmHLBp",
+      "detail_url": "/oferta?slug=regua-extensao-eletrica-6-tomadas-filtro-linha-10a-cabo-1-metro-26745",
+      "price_collected_at": "2026-12-16T22:12:47.428178+00:00"
+    },
+    {
+      "id": 26984,
+      "slug": "fralda-pampers-confort-sec-tamanho-xxg-112-unidades-26984",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Fralda Pampers Confort Sec Tamanho XXG 112 Unidades",
+      "short_description": "",
+      "current_price": "174.90",
+      "original_price": "174.90",
+      "discount_pct": "0.00",
+      "image_url": "https://m.media-amazon.com/images/I/61h-OqxUBNL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B09TF36S57?linkCode=sl2&tag=desconto.bot-20&linkId=e84c48f426ca155a8c7887919b7129dd&th=1",
+      "detail_url": "/oferta?slug=fralda-pampers-confort-sec-tamanho-xxg-112-unidades-26984",
+      "price_collected_at": "2026-12-16T22:12:41.822205+00:00"
+    },
+    {
+      "id": 22991,
+      "slug": "anuncio-patrocinado-nivea-hidratante-labial-melancia-shine-48g-hidratacao-intensa-24h-cor-suave-brilho-delicado-cui-22991",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "NIVEA Hidratante Labial Melancia Shine 4,8g, Hidratação Intensa 24h, Cor Suave, Brilho Delicado, Cuidado Diário, Manteiga ...",
+      "short_description": "",
+      "current_price": "14.55",
+      "original_price": "24.10",
+      "discount_pct": "40.00",
+      "image_url": "https://m.media-amazon.com/images/I/71qCC+EaQoL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B07F3823C1?linkCode=sl2&tag=desconto.bot-20&linkId=cdd5a1cf75d596a4dd887f33a228ecfc&th=1",
+      "detail_url": "/oferta?slug=anuncio-patrocinado-nivea-hidratante-labial-melancia-shine-48g-hidratacao-intensa-24h-cor-suave-brilho-delicado-cui-22991",
+      "price_collected_at": "2026-12-16T22:12:28.091364+00:00"
+    },
+    {
+      "id": 25029,
+      "slug": "granola-trad-zero-s-campo-200g-25029",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "GRANOLA TRAD ZERO S CAMPO 200G",
+      "short_description": "",
+      "current_price": "9.52",
+      "original_price": "9.52",
+      "discount_pct": "0.00",
+      "image_url": "https://m.media-amazon.com/images/I/61htSKuZDsL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0BQCKQLGN?linkCode=sl2&tag=desconto.bot-20&linkId=97236f4d433392e7224bc44a542f4798&th=1",
+      "detail_url": "/oferta?slug=granola-trad-zero-s-campo-200g-25029",
+      "price_collected_at": "2026-12-16T22:12:15.839732+00:00"
+    },
+    {
+      "id": 21271,
+      "slug": "bermuda-masculina-colorida-na-sarja-com-bolso-faca-e-lycra-21271",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Bermuda Masculina Colorida Na Sarja Com Bolso Faca E Lycra",
+      "short_description": "",
+      "current_price": "56.00",
+      "original_price": "69.00",
+      "discount_pct": "18.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_654783-MLB81201592224_122024-V-bermuda-masculina-colorida-na-sarja-com-bolso-faca-e-lycra.webp",
+      "affiliate_link": "https://meli.la/1YBpCfp",
+      "detail_url": "/oferta?slug=bermuda-masculina-colorida-na-sarja-com-bolso-faca-e-lycra-21271",
+      "price_collected_at": "2026-12-16T22:12:04.747923+00:00"
+    },
+    {
+      "id": 24675,
+      "slug": "perfume-montblanc-explorer-100-ml-24675",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Montblanc Explorer 100 ml",
+      "short_description": "",
+      "current_price": "409.00",
+      "original_price": "409.00",
+      "discount_pct": "0.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_881523-MLA45925425214_052021-O.webp",
+      "affiliate_link": "https://meli.la/1MKDNAx",
+      "detail_url": "/oferta?slug=perfume-montblanc-explorer-100-ml-24675",
+      "price_collected_at": "2026-12-16T22:07:34.487407+00:00"
+    },
+    {
+      "id": 24651,
+      "slug": "bermuda-short-masculino-speedo-academia-futebol-corrida-24651",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Bermuda Short Masculino Speedo Academia Futebol Corrida",
+      "short_description": "",
+      "current_price": "37.00",
+      "original_price": "115.00",
+      "discount_pct": "66.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_937359-MLB118694688350_102026-V-bermuda-short-masculino-speedo-academia-futebol-corrida.webp",
+      "affiliate_link": "https://meli.la/2u4CMac",
+      "detail_url": "/oferta?slug=bermuda-short-masculino-speedo-academia-futebol-corrida-24651",
+      "price_collected_at": "2026-12-16T22:07:28.496208+00:00"
+    },
+    {
+      "id": 27605,
+      "slug": "kit-presente-natal-malbec-gold-3-itens-2026-o-boticario-27605",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Kit Presente Natal Malbec Gold (3 itens) 2026 O Boticário",
+      "short_description": "",
+      "current_price": "250.00",
+      "original_price": "382.00",
+      "discount_pct": "34.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_864006-MLA117724018120_102026-O.webp",
+      "affiliate_link": "https://meli.la/2Kbff9k",
+      "detail_url": "/oferta?slug=kit-presente-natal-malbec-gold-3-itens-2026-o-boticario-27605",
+      "price_collected_at": "2026-12-16T22:04:00.478922+00:00"
+    },
+    {
+      "id": 27666,
+      "slug": "cadeira-escritorio-presidente-ergonomica-nr17-marqs-home-arcanis-cinza-com-apoio-lombar-e-encosto-mesh-premium-malha-27666",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Cadeira Escritório Presidente Ergonômica Nr17 Marqs Home Arcanis Cinza Com Apoio Lombar E Encosto Mesh Premium Malha",
+      "short_description": "",
+      "current_price": "799.00",
+      "original_price": "799.00",
+      "discount_pct": "0.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_976225-MLA109323074350_042026-V-cadeira-escritorio-presidente-ergonmica-nr17-marqs-home-arcanis-cinza-com-apoio-lombar-e-encosto-mesh-premium-malha.webp",
+      "affiliate_link": "https://produto.mercadolivre.com.br/MLB-5798864510-cadeira-escritorio-presidente-ergonmica-nr17-marqs-home-arcanis-cinza-com-apoio-lombar-e-encosto-mesh-premium-malha-_JM",
+      "detail_url": "/oferta?slug=cadeira-escritorio-presidente-ergonomica-nr17-marqs-home-arcanis-cinza-com-apoio-lombar-e-encosto-mesh-premium-malha-27666",
+      "price_collected_at": "2026-12-16T22:03:47.571685+00:00"
+    },
+    {
+      "id": 23865,
+      "slug": "kit-manicure-portatil-estojo-alicate-cortador-de-unha-12-pc-desencravador-de-unha-alicate-lixa-profissional-premium-tesoura-empurrador-de-cuticulas-marca-quicko-23865",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Kit Manicure Portátil Estojo Alicate Cortador De Unha 12 Pç - Desencravador De Unha Alicate Lixa Profissional Premium Tesoura Empurrador De Cutículas Marca Quicko",
+      "short_description": "",
+      "current_price": "22.00",
+      "original_price": "35.00",
+      "discount_pct": "36.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_965773-MLA122368440205_112026-O.webp",
+      "affiliate_link": "https://meli.la/2BLvGW7",
+      "detail_url": "/oferta?slug=kit-manicure-portatil-estojo-alicate-cortador-de-unha-12-pc-desencravador-de-unha-alicate-lixa-profissional-premium-tesoura-empurrador-de-cuticulas-marca-quicko-23865",
+      "price_collected_at": "2026-12-16T22:02:57.161210+00:00"
+    },
+    {
+      "id": 27755,
+      "slug": "laptop-notebook-educativo-infantil-menina-com-luzes-e-som-bilingue-mini-pc-computador-brinquedo-com-mouse-portugues-ingles-mompas-27755",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Laptop Notebook Educativo Infantil Menina Com Luzes E Som Bilingue Mini Pc Computador Brinquedo Com Mouse Português Inglês Mompas",
+      "short_description": "",
+      "current_price": "43.00",
+      "original_price": "59.00",
+      "discount_pct": "27.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_601589-MLA120797011421_112026-O.webp",
+      "affiliate_link": "https://meli.la/1NHEKqY",
+      "detail_url": "/oferta?slug=laptop-notebook-educativo-infantil-menina-com-luzes-e-som-bilingue-mini-pc-computador-brinquedo-com-mouse-portugues-ingles-mompas-27755",
+      "price_collected_at": "2026-12-16T22:02:46.769076+00:00"
     },
     {
       "id": 1881,
@@ -36,7 +393,41 @@
       "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_765079-MLB87929969346_072025-V-polo-masculina-lacoste-original.webp",
       "affiliate_link": "https://meli.la/1EzCc8j",
       "detail_url": "/oferta?slug=polo-masculina-lacoste-slim-fit-original-1881",
-      "price_collected_at": "2026-12-16T21:52:28.407328+00:00"
+      "price_collected_at": "2026-12-16T22:02:37.329091+00:00"
+    },
+    {
+      "id": 17137,
+      "slug": "armani-beauty-perfume-masculino-acqua-di-gio-eau-de-toilette-200ml-17137",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Armani Beauty Perfume Masculino Acqua Di Giò Eau de Toilette 200ml",
+      "short_description": "",
+      "current_price": "663.00",
+      "original_price": "1249.00",
+      "discount_pct": "46.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_685506-MLA99749900880_122025-O.webp",
+      "affiliate_link": "https://meli.la/1iYJQTh",
+      "detail_url": "/oferta?slug=armani-beauty-perfume-masculino-acqua-di-gio-eau-de-toilette-200ml-17137",
+      "price_collected_at": "2026-12-16T22:02:25.559877+00:00"
+    },
+    {
+      "id": 27753,
+      "slug": "o-livro-do-bill-edicao-com-brinde-27753",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "O livro do Bill - Edição com brinde!",
+      "short_description": "",
+      "current_price": "79.94",
+      "original_price": "169.90",
+      "discount_pct": "53.00",
+      "image_url": "https://m.media-amazon.com/images/I/71s7yaEL6UL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/6556096679?linkCode=sl2&tag=desconto.bot-20&linkId=9205482af9495cb291d77593435859ec&th=1",
+      "detail_url": "/oferta?slug=o-livro-do-bill-edicao-com-brinde-27753",
+      "price_collected_at": "2026-12-16T21:52:35.693174+00:00"
     },
     {
       "id": 24985,
@@ -73,23 +464,6 @@
       "price_collected_at": "2026-12-16T21:52:11.812078+00:00"
     },
     {
-      "id": 17137,
-      "slug": "armani-beauty-perfume-masculino-acqua-di-gio-eau-de-toilette-200ml-17137",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Armani Beauty Perfume Masculino Acqua Di Giò Eau de Toilette 200ml",
-      "short_description": "",
-      "current_price": "663.00",
-      "original_price": "1249.00",
-      "discount_pct": "46.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_685506-MLA99749900880_122025-O.webp",
-      "affiliate_link": "https://meli.la/1iYJQTh",
-      "detail_url": "/oferta?slug=armani-beauty-perfume-masculino-acqua-di-gio-eau-de-toilette-200ml-17137",
-      "price_collected_at": "2026-12-16T21:52:03.335045+00:00"
-    },
-    {
       "id": 16378,
       "slug": "perfume-carolina-herrera-212-vip-black-eau-de-parfum-100-ml-masculino-16378",
       "marketplace": {
@@ -105,23 +479,6 @@
       "affiliate_link": "https://meli.la/1JghwPM",
       "detail_url": "/oferta?slug=perfume-carolina-herrera-212-vip-black-eau-de-parfum-100-ml-masculino-16378",
       "price_collected_at": "2026-12-16T21:47:25.338730+00:00"
-    },
-    {
-      "id": 21271,
-      "slug": "bermuda-masculina-colorida-na-sarja-com-bolso-faca-e-lycra-21271",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Bermuda Masculina Colorida Na Sarja Com Bolso Faca E Lycra",
-      "short_description": "",
-      "current_price": "56.00",
-      "original_price": "69.00",
-      "discount_pct": "18.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_654783-MLB81201592224_122024-V-bermuda-masculina-colorida-na-sarja-com-bolso-faca-e-lycra.webp",
-      "affiliate_link": "https://meli.la/1YBpCfp",
-      "detail_url": "/oferta?slug=bermuda-masculina-colorida-na-sarja-com-bolso-faca-e-lycra-21271",
-      "price_collected_at": "2026-12-16T21:47:04.487696+00:00"
     },
     {
       "id": 27690,
@@ -173,23 +530,6 @@
       "affiliate_link": "https://meli.la/1XHgQpg",
       "detail_url": "/oferta?slug=perfume-benetton-we-are-tribe-edt-90ml-14591",
       "price_collected_at": "2026-12-16T21:42:47.488936+00:00"
-    },
-    {
-      "id": 12785,
-      "slug": "kit-2-camisetas-dry-wolf-alpha-12785",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Kit 2 Camisetas Dry Wolf Alpha",
-      "short_description": "",
-      "current_price": "59.00",
-      "original_price": "99.00",
-      "discount_pct": "40.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_656789-MLB111853706217_052026-V-kit-2-camisetas-dry-wolf-alpha.webp",
-      "affiliate_link": "https://meli.la/1gZrLQh",
-      "detail_url": "/oferta?slug=kit-2-camisetas-dry-wolf-alpha-12785",
-      "price_collected_at": "2026-12-16T21:42:43.934246+00:00"
     },
     {
       "id": 27752,
@@ -11395,23 +11735,6 @@
       "price_collected_at": "2026-12-16T18:57:57.680859+00:00"
     },
     {
-      "id": 27666,
-      "slug": "cadeira-escritorio-presidente-ergonomica-nr17-marqs-home-arcanis-cinza-com-apoio-lombar-e-encosto-mesh-premium-malha-27666",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Cadeira Escritório Presidente Ergonômica Nr17 Marqs Home Arcanis Cinza Com Apoio Lombar E Encosto Mesh Premium Malha",
-      "short_description": "",
-      "current_price": "799.00",
-      "original_price": "799.00",
-      "discount_pct": "0.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_976225-MLA109323074350_042026-V-cadeira-escritorio-presidente-ergonmica-nr17-marqs-home-arcanis-cinza-com-apoio-lombar-e-encosto-mesh-premium-malha.webp",
-      "affiliate_link": "https://produto.mercadolivre.com.br/MLB-5798864510-cadeira-escritorio-presidente-ergonmica-nr17-marqs-home-arcanis-cinza-com-apoio-lombar-e-encosto-mesh-premium-malha-_JM",
-      "detail_url": "/oferta?slug=cadeira-escritorio-presidente-ergonomica-nr17-marqs-home-arcanis-cinza-com-apoio-lombar-e-encosto-mesh-premium-malha-27666",
-      "price_collected_at": "2026-12-16T18:57:52.252832+00:00"
-    },
-    {
       "id": 27664,
       "slug": "pasta-de-amendoim-power-one-1kg-integral-natural-27664",
       "marketplace": {
@@ -11614,23 +11937,6 @@
       "affiliate_link": "https://meli.la/2GQvs9q",
       "detail_url": "/oferta?slug=varal-de-chao-grande-de-roupas-3-andares-dobravel-cor-azul-kontuz-170-cm-9736",
       "price_collected_at": "2026-12-16T18:42:31.093918+00:00"
-    },
-    {
-      "id": 24527,
-      "slug": "kit-sebastian-professional-dark-oil-shampoo-mascara-oil-24527",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Kit Sebastian Professional Dark Oil Shampoo Máscara Oil",
-      "short_description": "",
-      "current_price": "387.00",
-      "original_price": "614.00",
-      "discount_pct": "37.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_621106-MLB117671407670_102026-O.webp",
-      "affiliate_link": "https://meli.la/2QAux8L",
-      "detail_url": "/oferta?slug=kit-sebastian-professional-dark-oil-shampoo-mascara-oil-24527",
-      "price_collected_at": "2026-12-16T18:42:21.454768+00:00"
     },
     {
       "id": 27663,
@@ -12075,23 +12381,6 @@
       "price_collected_at": "2026-12-16T18:12:04.117032+00:00"
     },
     {
-      "id": 27654,
-      "slug": "serum-anti-idade-estee-lauder-advanced-night-repair-50ml-27654",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Sérum Anti-Idade Estée Lauder Advanced Night Repair 50ml",
-      "short_description": "",
-      "current_price": "496.00",
-      "original_price": "789.00",
-      "discount_pct": "37.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_817267-MLB123119978601_122026-O.webp",
-      "affiliate_link": "https://meli.la/1qH1FBJ",
-      "detail_url": "/oferta?slug=serum-anti-idade-estee-lauder-advanced-night-repair-50ml-27654",
-      "price_collected_at": "2026-12-16T18:02:07.972943+00:00"
-    },
-    {
       "id": 24695,
       "slug": "perfume-arabe-afnan-turathi-electric-90ml-unissex-24695",
       "marketplace": {
@@ -12226,23 +12515,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B0CV946GDT?linkCode=sl2&tag=desconto.bot-20&linkId=b2904fa532505350db55fa280c6dbf35&th=1",
       "detail_url": "/oferta?slug=anuncio-patrocinado-ar-condicionado-split-hi-wall-agratto-liv-top-inverter-18000-btus-frio-220v-r-32-27649",
       "price_collected_at": "2026-12-16T17:47:58.905496+00:00"
-    },
-    {
-      "id": 27650,
-      "slug": "multiprocessador-turbo-chef-5-em-1-mondial-1000w-mpn-01-b-27650",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Multiprocessador Turbo Chef 5 Em 1 Mondial 1000W MPN-01-B",
-      "short_description": "",
-      "current_price": "234.00",
-      "original_price": "462.00",
-      "discount_pct": "49.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_894335-MLA99469939386_112025-O.webp",
-      "affiliate_link": "https://meli.la/12zw6p8",
-      "detail_url": "/oferta?slug=multiprocessador-turbo-chef-5-em-1-mondial-1000w-mpn-01-b-27650",
-      "price_collected_at": "2026-12-16T17:47:51.943644+00:00"
     },
     {
       "id": 2662,
@@ -16172,23 +16444,6 @@
       "price_collected_at": "2026-12-16T16:02:38.372243+00:00"
     },
     {
-      "id": 13844,
-      "slug": "perfume-feminino-l-eau-de-parfum-fragrancia-floral-gourmand-inebriante-com-notas-de-iris-nobre-baunilha-e-praline-la-vie-est-belle-lancome-frasco-com-100ml-13844",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Perfume Feminino L' Eau de Parfum Fragrância Floral Gourmand Inebriante com Notas de Íris Nobre, Baunilha e Pralinê La Vie Est Belle Lancôme, Frasco com 100ml",
-      "short_description": "",
-      "current_price": "664.00",
-      "original_price": "1129.00",
-      "discount_pct": "41.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_774774-MLA93502236706_102025-O.webp",
-      "affiliate_link": "https://meli.la/1NodbK2",
-      "detail_url": "/oferta?slug=perfume-feminino-l-eau-de-parfum-fragrancia-floral-gourmand-inebriante-com-notas-de-iris-nobre-baunilha-e-praline-la-vie-est-belle-lancome-frasco-com-100ml-13844",
-      "price_collected_at": "2026-12-16T16:02:29.245029+00:00"
-    },
-    {
       "id": 1,
       "slug": "apple-iphone-16e-de-128-gb-preto-1",
       "marketplace": {
@@ -16289,23 +16544,6 @@
       "affiliate_link": "https://meli.la/1AbXJWF",
       "detail_url": "/oferta?slug=perfume-arabe-spectre-ghost-fragrance-world-80ml-13000",
       "price_collected_at": "2026-12-16T15:47:29.028142+00:00"
-    },
-    {
-      "id": 27605,
-      "slug": "kit-presente-natal-malbec-gold-3-itens-2026-o-boticario-27605",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Kit Presente Natal Malbec Gold (3 itens) 2026 O Boticário",
-      "short_description": "",
-      "current_price": "242.00",
-      "original_price": "399.00",
-      "discount_pct": "39.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_864006-MLA117724018120_102026-O.webp",
-      "affiliate_link": "https://meli.la/2zQW87P",
-      "detail_url": "/oferta?slug=kit-presente-natal-malbec-gold-3-itens-2026-o-boticario-27605",
-      "price_collected_at": "2026-12-16T15:47:24.563779+00:00"
     },
     {
       "id": 24935,
@@ -16561,23 +16799,6 @@
       "affiliate_link": "https://meli.la/197MbQ7",
       "detail_url": "/oferta?slug=wella-professionals-oil-reflections-shampoo-1l-7983",
       "price_collected_at": "2026-12-16T15:27:48.301928+00:00"
-    },
-    {
-      "id": 11991,
-      "slug": "perfume-club-de-nuit-iconic-armaf-105ml-eau-de-parfum-masculino-11991",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Perfume Club De Nuit Iconic ARMAF 105ml Eau De Parfum - Masculino",
-      "short_description": "",
-      "current_price": "215.00",
-      "original_price": "215.00",
-      "discount_pct": "0.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_926902-MLU73204723748_122023-O.webp",
-      "affiliate_link": "https://meli.la/1QvqrLE",
-      "detail_url": "/oferta?slug=perfume-club-de-nuit-iconic-armaf-105ml-eau-de-parfum-masculino-11991",
-      "price_collected_at": "2026-12-16T15:27:39.799522+00:00"
     },
     {
       "id": 19338,
@@ -19315,23 +19536,6 @@
       "affiliate_link": "https://meli.la/18DQmSH",
       "detail_url": "/oferta?slug=clash-100ml-o-boticario-6057",
       "price_collected_at": "2026-12-16T12:52:24.017996+00:00"
-    },
-    {
-      "id": 24651,
-      "slug": "bermuda-short-masculino-speedo-academia-futebol-corrida-24651",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Bermuda Short Masculino Speedo Academia Futebol Corrida",
-      "short_description": "",
-      "current_price": "37.00",
-      "original_price": "115.00",
-      "discount_pct": "66.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_937359-MLB118694688350_102026-V-bermuda-short-masculino-speedo-academia-futebol-corrida.webp",
-      "affiliate_link": "https://meli.la/2u4CMac",
-      "detail_url": "/oferta?slug=bermuda-short-masculino-speedo-academia-futebol-corrida-24651",
-      "price_collected_at": "2026-12-16T12:52:19.490248+00:00"
     },
     {
       "id": 25850,
@@ -26780,23 +26984,6 @@
       "price_collected_at": "2026-12-15T20:17:12.580782+00:00"
     },
     {
-      "id": 26984,
-      "slug": "fralda-pampers-confort-sec-tamanho-xxg-112-unidades-26984",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Fralda Pampers Confort Sec Tamanho XXG 112 Unidades",
-      "short_description": "",
-      "current_price": "174.90",
-      "original_price": "174.90",
-      "discount_pct": "0.00",
-      "image_url": "https://m.media-amazon.com/images/I/61h-OqxUBNL._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B09TF36S57?linkCode=sl2&tag=desconto.bot-20&linkId=e84c48f426ca155a8c7887919b7129dd&th=1",
-      "detail_url": "/oferta?slug=fralda-pampers-confort-sec-tamanho-xxg-112-unidades-26984",
-      "price_collected_at": "2026-12-15T20:13:13.806784+00:00"
-    },
-    {
       "id": 27361,
       "slug": "aspirador-de-po-e-agua-britania-bas08a-funcao-sopro-1500w-127v-po-e-agua-27361",
       "marketplace": {
@@ -26863,23 +27050,6 @@
       "affiliate_link": "https://meli.la/1fCvWM7",
       "detail_url": "/oferta?slug=creatina-hardcore-100-pura-120-capsulas-energia-e-forca-integralmedica-sem-sabor-4726",
       "price_collected_at": "2026-12-15T20:12:19.361481+00:00"
-    },
-    {
-      "id": 22991,
-      "slug": "anuncio-patrocinado-nivea-hidratante-labial-melancia-shine-48g-hidratacao-intensa-24h-cor-suave-brilho-delicado-cui-22991",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "NIVEA Hidratante Labial Melancia Shine 4,8g, Hidratação Intensa 24h, Cor Suave, Brilho Delicado, Cuidado Diário, Manteiga ...",
-      "short_description": "",
-      "current_price": "14.54",
-      "original_price": "24.10",
-      "discount_pct": "40.00",
-      "image_url": "https://m.media-amazon.com/images/I/71qCC+EaQoL._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B07F3823C1?linkCode=sl2&tag=desconto.bot-20&linkId=cdd5a1cf75d596a4dd887f33a228ecfc&th=1",
-      "detail_url": "/oferta?slug=anuncio-patrocinado-nivea-hidratante-labial-melancia-shine-48g-hidratacao-intensa-24h-cor-suave-brilho-delicado-cui-22991",
-      "price_collected_at": "2026-12-15T20:07:29.558721+00:00"
     },
     {
       "id": 27399,
@@ -30518,23 +30688,6 @@
       "affiliate_link": "https://meli.la/21AazQC",
       "detail_url": "/oferta?slug=o-boticario-the-blend-bourbon-eau-de-parfum-100ml-26309",
       "price_collected_at": "2026-12-15T15:57:19.261449+00:00"
-    },
-    {
-      "id": 26745,
-      "slug": "regua-extensao-eletrica-6-tomadas-filtro-linha-10a-cabo-1-metro-26745",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Régua Extensão Elétrica 6 Tomadas Filtro Linha 10a Cabo 1 Metro",
-      "short_description": "",
-      "current_price": "25.00",
-      "original_price": "32.00",
-      "discount_pct": "21.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_685971-MLA95634606208_102025-O.webp",
-      "affiliate_link": "https://meli.la/2YmHLBp",
-      "detail_url": "/oferta?slug=regua-extensao-eletrica-6-tomadas-filtro-linha-10a-cabo-1-metro-26745",
-      "price_collected_at": "2026-12-15T15:57:04.890783+00:00"
     },
     {
       "id": 27311,

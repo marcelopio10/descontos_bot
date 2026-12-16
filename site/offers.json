@@ -1,9 +1,315 @@
 {
   "version": "2.0",
-  "generated_at": "2026-12-16T17:33:41.809281+00:00",
+  "generated_at": "2026-12-16T17:48:40.486751+00:00",
   "site_base_url": "https://descontos-bot.vercel.app",
   "disclosure": "Como Associado da Amazon, ganho por compras qualificadas.",
   "offers": [
+    {
+      "id": 4873,
+      "slug": "whisky-chivas-regal-12-anos-blended-escoces-750-ml-4873",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Whisky Chivas Regal 12 anos Blended Escocês - 750 ml",
+      "short_description": "",
+      "current_price": "84.90",
+      "original_price": "149.90",
+      "discount_pct": "43.00",
+      "image_url": "https://m.media-amazon.com/images/I/51vXUyibQAL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B001HUBXJO?linkCode=sl2&tag=desconto.bot-20&linkId=6983f2e9bb025971e58638ad4debaa95&th=1",
+      "detail_url": "/oferta?slug=whisky-chivas-regal-12-anos-blended-escoces-750-ml-4873",
+      "price_collected_at": "2026-12-16T17:48:11.329632+00:00"
+    },
+    {
+      "id": 24569,
+      "slug": "coffret-armani-beauty-my-way-edp-feminino-90-ml-eau-de-parfum-24569",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Coffret Armani Beauty My Way Edp Feminino 90 Ml Eau De Parfum",
+      "short_description": "",
+      "current_price": "604.00",
+      "original_price": "1129.00",
+      "discount_pct": "46.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_810255-MLA111637760423_052026-O.webp",
+      "affiliate_link": "https://meli.la/2y4zGMp",
+      "detail_url": "/oferta?slug=coffret-armani-beauty-my-way-edp-feminino-90-ml-eau-de-parfum-24569",
+      "price_collected_at": "2026-12-16T17:48:04.769230+00:00"
+    },
+    {
+      "id": 27649,
+      "slug": "anuncio-patrocinado-ar-condicionado-split-hi-wall-agratto-liv-top-inverter-18000-btus-frio-220v-r-32-27649",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Anúncio patrocinado – Ar Condicionado Split Hi Wall Agratto Liv Top Inverter 18.000 Btus Frio 220v R-32",
+      "short_description": "",
+      "current_price": "2397.80",
+      "original_price": "3390.94",
+      "discount_pct": "29.00",
+      "image_url": "https://m.media-amazon.com/images/I/41eRon38SyL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0CV946GDT?linkCode=sl2&tag=desconto.bot-20&linkId=b2904fa532505350db55fa280c6dbf35&th=1",
+      "detail_url": "/oferta?slug=anuncio-patrocinado-ar-condicionado-split-hi-wall-agratto-liv-top-inverter-18000-btus-frio-220v-r-32-27649",
+      "price_collected_at": "2026-12-16T17:47:58.905496+00:00"
+    },
+    {
+      "id": 27650,
+      "slug": "multiprocessador-turbo-chef-5-em-1-mondial-1000w-mpn-01-b-27650",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Multiprocessador Turbo Chef 5 Em 1 Mondial 1000W MPN-01-B",
+      "short_description": "",
+      "current_price": "234.00",
+      "original_price": "462.00",
+      "discount_pct": "49.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_894335-MLA99469939386_112025-O.webp",
+      "affiliate_link": "https://meli.la/12zw6p8",
+      "detail_url": "/oferta?slug=multiprocessador-turbo-chef-5-em-1-mondial-1000w-mpn-01-b-27650",
+      "price_collected_at": "2026-12-16T17:47:51.943644+00:00"
+    },
+    {
+      "id": 27651,
+      "slug": "olympikus-tenis-olympikus-acqua-feminino-27651",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Olympikus Tênis Olympikus Acqua Feminino",
+      "short_description": "",
+      "current_price": "151.99",
+      "original_price": "199.99",
+      "discount_pct": "24.00",
+      "image_url": "https://m.media-amazon.com/images/I/71q0qWhZC+L._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0FPD5TCR8?linkCode=sl2&tag=desconto.bot-20&linkId=32a0b74711b30ae3bbac193344544590&th=1",
+      "detail_url": "/oferta?slug=olympikus-tenis-olympikus-acqua-feminino-27651",
+      "price_collected_at": "2026-12-16T17:47:46.955343+00:00"
+    },
+    {
+      "id": 2662,
+      "slug": "anuncio-patrocinado-johnnie-walker-whisky-blue-label-750ml-2662",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Johnnie Walker - Whisky Blue Label 750ml",
+      "short_description": "",
+      "current_price": "963.79",
+      "original_price": "1670.90",
+      "discount_pct": "42.00",
+      "image_url": "https://m.media-amazon.com/images/I/510Vecw1fiL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B007QR1NK6?linkCode=sl2&tag=desconto.bot-20&linkId=f071efde84789b1c92ba0faf55335af2&th=1",
+      "detail_url": "/oferta?slug=anuncio-patrocinado-johnnie-walker-whisky-blue-label-750ml-2662",
+      "price_collected_at": "2026-12-16T17:47:34.672608+00:00"
+    },
+    {
+      "id": 184,
+      "slug": "creatina-monohidratada-pura-500g-dark-lab-unidade-sem-sabor-184",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Creatina Dark Lab Premium Pure em pó Sem sabor x 500g",
+      "short_description": "",
+      "current_price": "49.00",
+      "original_price": "99.00",
+      "discount_pct": "49.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_734286-MLA115263082370_082026-O.webp",
+      "affiliate_link": "https://meli.la/2xTDT3e",
+      "detail_url": "/oferta?slug=creatina-monohidratada-pura-500g-dark-lab-unidade-sem-sabor-184",
+      "price_collected_at": "2026-12-16T17:47:29.003353+00:00"
+    },
+    {
+      "id": 2677,
+      "slug": "whisky-johnnie-walker-red-label-1l-2677",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Whisky Johnnie Walker Red Label, 1L",
+      "short_description": "",
+      "current_price": "74.20",
+      "original_price": "115.90",
+      "discount_pct": "36.00",
+      "image_url": "https://m.media-amazon.com/images/I/51zNcnEgdFL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B004Q47N5G?linkCode=sl2&tag=desconto.bot-20&linkId=867f7f3620178a877a09053cf8ca19d3&th=1",
+      "detail_url": "/oferta?slug=whisky-johnnie-walker-red-label-1l-2677",
+      "price_collected_at": "2026-12-16T17:47:23.425595+00:00"
+    },
+    {
+      "id": 279,
+      "slug": "basic-whey-1kg-growth-supplements-chocolate-279",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Proteína Growth Supplements Basic Whey em pó sabor Chocolate x 1kg",
+      "short_description": "",
+      "current_price": "69.00",
+      "original_price": "104.00",
+      "discount_pct": "33.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_819000-MLA101180020755_122025-O.webp",
+      "affiliate_link": "https://meli.la/2UcBzuU",
+      "detail_url": "/oferta?slug=basic-whey-1kg-growth-supplements-chocolate-279",
+      "price_collected_at": "2026-12-16T17:47:16.923988+00:00"
+    },
+    {
+      "id": 27652,
+      "slug": "conjunto-com-6-xicaras-de-80ml-vidro-para-cafe-de-parede-dupla-feito-de-vidro-borossilicato-kit-de-xicaras-para-cha-ca-27652",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Conjunto com 6 Xícaras de 80ml Vidro para Café de Parede Dupla, Feito de Vidro Borossilicato - Kit de Xícaras para Chá, Ca...",
+      "short_description": "",
+      "current_price": "56.99",
+      "original_price": "59.99",
+      "discount_pct": "5.00",
+      "image_url": "https://m.media-amazon.com/images/I/51BwZf31BtL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0G2GWYTWG?linkCode=sl2&tag=desconto.bot-20&linkId=c0df54c09bd8d9881eca5f67d8f62ea8&th=1",
+      "detail_url": "/oferta?slug=conjunto-com-6-xicaras-de-80ml-vidro-para-cafe-de-parede-dupla-feito-de-vidro-borossilicato-kit-de-xicaras-para-cha-ca-27652",
+      "price_collected_at": "2026-12-16T17:47:13.286421+00:00"
+    },
+    {
+      "id": 12383,
+      "slug": "kit-48-mini-carrinhos-infantil-colecionador-educativos-com-pista-container-vermelho-liga-metalica-kizumba-12383",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Kit 48 Mini Carrinhos de Metal Escala 1:64 com Container Vermelho que Vira Pista Carrinhos de Fricção Miniatura de Carro Colecionável Liga Metálica Infantil Kizumba",
+      "short_description": "",
+      "current_price": "59.00",
+      "original_price": "149.00",
+      "discount_pct": "60.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_803846-MLA113663786743_062026-O.webp",
+      "affiliate_link": "https://meli.la/1XodH5b",
+      "detail_url": "/oferta?slug=kit-48-mini-carrinhos-infantil-colecionador-educativos-com-pista-container-vermelho-liga-metalica-kizumba-12383",
+      "price_collected_at": "2026-12-16T17:47:04.981422+00:00"
+    },
+    {
+      "id": 25951,
+      "slug": "perfume-bidaya-sex-on-the-rocks-100ml-arabe-masculino-fresco-25951",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Bidaya Sex On The Rocks 100ml Árabe Masculino Fresco",
+      "short_description": "",
+      "current_price": "245.00",
+      "original_price": "245.00",
+      "discount_pct": "0.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_941615-MLA115549026176_082026-O.webp",
+      "affiliate_link": "https://meli.la/2mLfwwo",
+      "detail_url": "/oferta?slug=perfume-bidaya-sex-on-the-rocks-100ml-arabe-masculino-fresco-25951",
+      "price_collected_at": "2026-12-16T17:42:26.150589+00:00"
+    },
+    {
+      "id": 16535,
+      "slug": "kit-3-body-splash-masculino-vibration-blunn-infalivel-fero-by-primacial-body-man-16535",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Kit 3 Body Splash Masculino Vibration + Blunn + Infalível Fero By Primacial Body Man",
+      "short_description": "",
+      "current_price": "97.00",
+      "original_price": "210.00",
+      "discount_pct": "53.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_891665-MLA117257985142_102026-O.webp",
+      "affiliate_link": "https://meli.la/1nU7cHE",
+      "detail_url": "/oferta?slug=kit-3-body-splash-masculino-vibration-blunn-infalivel-fero-by-primacial-body-man-16535",
+      "price_collected_at": "2026-12-16T17:42:18.457646+00:00"
+    },
+    {
+      "id": 6742,
+      "slug": "creatina-creapure-120-comprimidos-growth-supplements-neutro-6742",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Creatina Growth Supplements em comprimidos Sem sabor de 120 un",
+      "short_description": "",
+      "current_price": "74.00",
+      "original_price": "119.00",
+      "discount_pct": "37.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_983185-MLA112115896554_062026-O.webp",
+      "affiliate_link": "https://meli.la/1uyjqCj",
+      "detail_url": "/oferta?slug=creatina-creapure-120-comprimidos-growth-supplements-neutro-6742",
+      "price_collected_at": "2026-12-16T17:37:27.782297+00:00"
+    },
+    {
+      "id": 27648,
+      "slug": "cetaphil-optimal-hydration-serum-hidratante-facial-para-pele-seca-e-sensivel-30ml-hidratacao-48h-27648",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Cetaphil Optimal Hydration Sérum Hidratante Facial para Pele Seca e Sensível 30ml - Hidratação 48h",
+      "short_description": "",
+      "current_price": "89.00",
+      "original_price": "129.00",
+      "discount_pct": "30.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_861687-MLA115961274937_082026-O.webp",
+      "affiliate_link": "https://meli.la/1rGxYxa",
+      "detail_url": "/oferta?slug=cetaphil-optimal-hydration-serum-hidratante-facial-para-pele-seca-e-sensivel-30ml-hidratacao-48h-27648",
+      "price_collected_at": "2026-12-16T17:37:19.080763+00:00"
+    },
+    {
+      "id": 22443,
+      "slug": "relogio-masculino-saint-germain-sg-classico-de-couro-preto-e-fundo-azul-42mm-22443",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Relógio Masculino Saint Germain SG Clássico de Couro Preto e Fundo Azul 42mm",
+      "short_description": "",
+      "current_price": "113.00",
+      "original_price": "229.00",
+      "discount_pct": "50.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_701037-MLA99938482621_112025-O.webp",
+      "affiliate_link": "https://meli.la/124frdb",
+      "detail_url": "/oferta?slug=relogio-masculino-saint-germain-sg-classico-de-couro-preto-e-fundo-azul-42mm-22443",
+      "price_collected_at": "2026-12-16T17:37:15.631777+00:00"
+    },
+    {
+      "id": 25420,
+      "slug": "kit-3-regatinhas-femininas-suplex-forro-duplo-basica-casual-25420",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Kit 3 Regatinhas Femininas Suplex Forro Duplo Básica Casual",
+      "short_description": "",
+      "current_price": "39.00",
+      "original_price": "48.00",
+      "discount_pct": "18.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_846985-MLB114903938631_072026-V-kit-3-regatinhas-femininas-suplex-forro-duplo-basica-casual.webp",
+      "affiliate_link": "https://meli.la/2NzhVQG",
+      "detail_url": "/oferta?slug=kit-3-regatinhas-femininas-suplex-forro-duplo-basica-casual-25420",
+      "price_collected_at": "2026-12-16T17:37:09.873000+00:00"
+    },
+    {
+      "id": 24525,
+      "slug": "perfume-masculino-eau-de-toilette-ralph-lauren-polo-blue-125-ml-24525",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Masculino Eau de Toilette Ralph Lauren Polo Blue 125 ml",
+      "short_description": "",
+      "current_price": "487.00",
+      "original_price": "829.00",
+      "discount_pct": "41.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_722811-MLA118846579875_102026-O.webp",
+      "affiliate_link": "https://meli.la/1uJWU3q",
+      "detail_url": "/oferta?slug=perfume-masculino-eau-de-toilette-ralph-lauren-polo-blue-125-ml-24525",
+      "price_collected_at": "2026-12-16T17:37:06.497086+00:00"
+    },
     {
       "id": 1772,
       "slug": "kit-com-10-cuecas-boxer-masculina-microfibra-original-1772",
@@ -173,23 +479,6 @@
       "affiliate_link": "https://meli.la/1cgzZFz",
       "detail_url": "/oferta?slug=calca-cargo-masculina-basica-sarja-100-algodao-14860",
       "price_collected_at": "2026-12-16T17:22:16.941398+00:00"
-    },
-    {
-      "id": 184,
-      "slug": "creatina-monohidratada-pura-500g-dark-lab-unidade-sem-sabor-184",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Creatina Dark Lab Premium Pure em pó Sem sabor x 500g",
-      "short_description": "",
-      "current_price": "49.00",
-      "original_price": "99.00",
-      "discount_pct": "49.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_734286-MLA115263082370_082026-O.webp",
-      "affiliate_link": "https://meli.la/2xTDT3e",
-      "detail_url": "/oferta?slug=creatina-monohidratada-pura-500g-dark-lab-unidade-sem-sabor-184",
-      "price_collected_at": "2026-12-16T17:22:13.504007+00:00"
     },
     {
       "id": 12407,
@@ -751,23 +1040,6 @@
       "affiliate_link": "https://meli.la/1EnjacW",
       "detail_url": "/oferta?slug=bolsa-phase-small-sports-puma-puma-black-lisa-5929",
       "price_collected_at": "2026-12-16T16:41:57.604419+00:00"
-    },
-    {
-      "id": 24525,
-      "slug": "perfume-masculino-eau-de-toilette-ralph-lauren-polo-blue-125-ml-24525",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Perfume Masculino Eau de Toilette Ralph Lauren Polo Blue 125 ml",
-      "short_description": "",
-      "current_price": "487.00",
-      "original_price": "829.00",
-      "discount_pct": "41.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_722811-MLA118846579875_102026-O.webp",
-      "affiliate_link": "https://meli.la/1uJWU3q",
-      "detail_url": "/oferta?slug=perfume-masculino-eau-de-toilette-ralph-lauren-polo-blue-125-ml-24525",
-      "price_collected_at": "2026-12-16T16:41:49.714768+00:00"
     },
     {
       "id": 26438,
@@ -1567,23 +1839,6 @@
       "affiliate_link": "https://meli.la/1ZMkg17",
       "detail_url": "/oferta?slug=secador-de-cabelo-gokoco-com-7-em-1-escova-hot-air-styler-cor-rosa-24614",
       "price_collected_at": "2026-12-16T16:21:11.003616+00:00"
-    },
-    {
-      "id": 16535,
-      "slug": "kit-3-body-splash-masculino-vibration-blunn-infalivel-fero-by-primacial-body-man-16535",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Kit 3 Body Splash Masculino Vibration + Blunn + Infalível Fero By Primacial Body Man",
-      "short_description": "",
-      "current_price": "97.00",
-      "original_price": "210.00",
-      "discount_pct": "53.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_891665-MLA117257985142_102026-AB.webp",
-      "affiliate_link": "https://meli.la/1nU7cHE",
-      "detail_url": "/oferta?slug=kit-3-body-splash-masculino-vibration-blunn-infalivel-fero-by-primacial-body-man-16535",
-      "price_collected_at": "2026-12-16T16:21:10.992950+00:00"
     },
     {
       "id": 27048,
@@ -2808,23 +3063,6 @@
       "affiliate_link": "https://meli.la/2pKAWKL",
       "detail_url": "/oferta?slug=oculos-de-sol-club-masculino-feminino-premium-original-uv400-12122",
       "price_collected_at": "2026-12-16T16:21:10.437056+00:00"
-    },
-    {
-      "id": 25420,
-      "slug": "kit-3-regatinhas-femininas-suplex-forro-duplo-basica-casual-25420",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Kit 3 Regatinhas Femininas Suplex Forro Duplo Básica Casual",
-      "short_description": "",
-      "current_price": "39.00",
-      "original_price": "48.00",
-      "discount_pct": "18.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_846985-MLB114903938631_072026-AB-kit-3-regatinhas-femininas-suplex-forro-duplo-basica-casual.webp",
-      "affiliate_link": "https://meli.la/2NzhVQG",
-      "detail_url": "/oferta?slug=kit-3-regatinhas-femininas-suplex-forro-duplo-basica-casual-25420",
-      "price_collected_at": "2026-12-16T16:21:10.428813+00:00"
     },
     {
       "id": 27626,
@@ -11939,23 +12177,6 @@
       "price_collected_at": "2026-12-16T14:02:26.071628+00:00"
     },
     {
-      "id": 279,
-      "slug": "basic-whey-1kg-growth-supplements-chocolate-279",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Proteína Growth Supplements Basic Whey em pó sabor Chocolate x 1kg",
-      "short_description": "",
-      "current_price": "69.00",
-      "original_price": "104.00",
-      "discount_pct": "33.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_819000-MLA101180020755_122025-O.webp",
-      "affiliate_link": "https://meli.la/2UcBzuU",
-      "detail_url": "/oferta?slug=basic-whey-1kg-growth-supplements-chocolate-279",
-      "price_collected_at": "2026-12-16T14:02:09.950369+00:00"
-    },
-    {
       "id": 2786,
       "slug": "calca-legging-lupo-sport-feminina-fitness-academia-original-2786",
       "marketplace": {
@@ -20233,23 +20454,6 @@
       "affiliate_link": "https://produto.mercadolivre.com.br/MLB-5194872096-deo-colnia-kaiak-o2-natura-masculino-100-ml-_JM",
       "detail_url": "/oferta?slug=deo-colonia-kaiak-o2-natura-masculino-100-ml-27452",
       "price_collected_at": "2026-12-15T22:37:24.788699+00:00"
-    },
-    {
-      "id": 24569,
-      "slug": "coffret-armani-beauty-my-way-edp-feminino-90-ml-eau-de-parfum-24569",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Coffret Armani Beauty My Way Edp Feminino 90 Ml Eau De Parfum",
-      "short_description": "",
-      "current_price": "604.00",
-      "original_price": "1129.00",
-      "discount_pct": "46.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_810255-MLA111637760423_052026-O.webp",
-      "affiliate_link": "https://meli.la/2y4zGMp",
-      "detail_url": "/oferta?slug=coffret-armani-beauty-my-way-edp-feminino-90-ml-eau-de-parfum-24569",
-      "price_collected_at": "2026-12-15T22:32:42.680494+00:00"
     },
     {
       "id": 22064,
@@ -29515,23 +29719,6 @@
       "affiliate_link": "https://meli.la/1pQB9JP",
       "detail_url": "/oferta?slug=fragrancia-masculina-azzaro-the-most-wanted-eau-de-toilette-intense-100ml-16976",
       "price_collected_at": "2026-12-15T13:10:43.256686+00:00"
-    },
-    {
-      "id": 25951,
-      "slug": "perfume-bidaya-sex-on-the-rocks-100ml-arabe-masculino-fresco-25951",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Perfume Bidaya Sex On The Rocks 100ml Árabe Masculino Fresco",
-      "short_description": "",
-      "current_price": "248.00",
-      "original_price": "265.00",
-      "discount_pct": "6.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_941615-MLA115549026176_082026-O.webp",
-      "affiliate_link": "https://meli.la/16Bk9gZ",
-      "detail_url": "/oferta?slug=perfume-bidaya-sex-on-the-rocks-100ml-arabe-masculino-fresco-25951",
-      "price_collected_at": "2026-12-15T13:10:34.193297+00:00"
     },
     {
       "id": 26950,

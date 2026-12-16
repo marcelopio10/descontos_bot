@@ -1,9 +1,94 @@
 {
   "version": "2.0",
-  "generated_at": "2026-12-16T12:19:16.051179+00:00",
+  "generated_at": "2026-12-16T12:24:48.960564+00:00",
   "site_base_url": "https://descontos-bot.vercel.app",
   "disclosure": "Como Associado da Amazon, ganho por compras qualificadas.",
   "offers": [
+    {
+      "id": 27340,
+      "slug": "granado-perfume-vintage-tropicalia-75-ml-tropicalia-e-inovacao-e-ousadia-27340",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Granado, Perfume, Vintage, Tropicália, 75 ml. | Tropicália é inovação e ousadia.",
+      "short_description": "",
+      "current_price": "198.08",
+      "original_price": "365.00",
+      "discount_pct": "46.00",
+      "image_url": "https://m.media-amazon.com/images/I/71qXDCzHypL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0G1PL9MVS?linkCode=sl2&tag=desconto.bot-20&linkId=c8a5064486f8123f21d3b973d20e7355&th=1",
+      "detail_url": "/oferta?slug=granado-perfume-vintage-tropicalia-75-ml-tropicalia-e-inovacao-e-ousadia-27340",
+      "price_collected_at": "2026-12-16T12:24:24.016911+00:00"
+    },
+    {
+      "id": 3951,
+      "slug": "jogo-de-4-toalhas-de-banho-toquio-altenburg-rosa-delicacy-e-cinza-grife-liso-3951",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Jogo De 4 Toalhas de banho Tóquio Altenburg",
+      "short_description": "",
+      "current_price": "85.00",
+      "original_price": "139.00",
+      "discount_pct": "38.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_865326-MLA95701668110_102025-O.webp",
+      "affiliate_link": "https://meli.la/1waAiUn",
+      "detail_url": "/oferta?slug=jogo-de-4-toalhas-de-banho-toquio-altenburg-rosa-delicacy-e-cinza-grife-liso-3951",
+      "price_collected_at": "2026-12-16T12:22:37.209373+00:00"
+    },
+    {
+      "id": 25523,
+      "slug": "versace-eros-flame-eau-de-parfum-masculino-200ml-25523",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Versace Eros Flame Eau de Parfum Masculino 200ml",
+      "short_description": "",
+      "current_price": "485.00",
+      "original_price": "988.00",
+      "discount_pct": "50.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_738103-MLA83560850518_042025-O.webp",
+      "affiliate_link": "https://meli.la/2nALmUm",
+      "detail_url": "/oferta?slug=versace-eros-flame-eau-de-parfum-masculino-200ml-25523",
+      "price_collected_at": "2026-12-16T12:22:26.178215+00:00"
+    },
+    {
+      "id": 172,
+      "slug": "creatina-monohidratada-1200g-soldiers-nutrition-100-pura-sem-sabor-172",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Creatina Soldiers Nutrition Em Pó Sem Sabor 2X 600g",
+      "short_description": "",
+      "current_price": "78.00",
+      "original_price": "229.00",
+      "discount_pct": "65.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_917220-MLB119848214055_102026-O.webp",
+      "affiliate_link": "https://meli.la/12w7qaa",
+      "detail_url": "/oferta?slug=creatina-monohidratada-1200g-soldiers-nutrition-100-pura-sem-sabor-172",
+      "price_collected_at": "2026-12-16T12:22:22.009332+00:00"
+    },
+    {
+      "id": 17321,
+      "slug": "perfume-rayhaan-corium-for-him-eau-de-parfum-amadeirado-100ml-17321",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Rayhaan Corium for Him Eau de Parfum Amadeirado 100ml",
+      "short_description": "",
+      "current_price": "219.00",
+      "original_price": "379.00",
+      "discount_pct": "42.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_937496-MLA114336760089_072026-O.webp",
+      "affiliate_link": "https://meli.la/1QhuWxW",
+      "detail_url": "/oferta?slug=perfume-rayhaan-corium-for-him-eau-de-parfum-amadeirado-100ml-17321",
+      "price_collected_at": "2026-12-16T12:22:17.930418+00:00"
+    },
     {
       "id": 802,
       "slug": "wap-aspirador-de-po-robo-robot-w400-3-em-1-automatico-300ml-compativel-com-assistentes-de-voz-30w-108vdc-bivolt-802",
@@ -12704,23 +12789,6 @@
       "price_collected_at": "2026-12-15T21:52:18.279719+00:00"
     },
     {
-      "id": 25523,
-      "slug": "versace-eros-flame-eau-de-parfum-masculino-200ml-25523",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Versace Eros Flame Eau de Parfum Masculino 200ml",
-      "short_description": "",
-      "current_price": "485.00",
-      "original_price": "988.00",
-      "discount_pct": "50.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_738103-MLA83560850518_042025-O.webp",
-      "affiliate_link": "https://meli.la/2nALmUm",
-      "detail_url": "/oferta?slug=versace-eros-flame-eau-de-parfum-masculino-200ml-25523",
-      "price_collected_at": "2026-12-15T21:52:13.753174+00:00"
-    },
-    {
       "id": 945,
       "slug": "edredom-casal-queen-400-fios-dupla-face-grosso-hotel-oferta-945",
       "marketplace": {
@@ -18909,23 +18977,6 @@
       "price_collected_at": "2026-12-15T16:47:28.605315+00:00"
     },
     {
-      "id": 27340,
-      "slug": "granado-perfume-vintage-tropicalia-75-ml-tropicalia-e-inovacao-e-ousadia-27340",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Granado, Perfume, Vintage, Tropicália, 75 ml. | Tropicália é inovação e ousadia.",
-      "short_description": "",
-      "current_price": "188.18",
-      "original_price": "365.00",
-      "discount_pct": "48.00",
-      "image_url": "https://m.media-amazon.com/images/I/71qXDCzHypL._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B0G1PL9MVS?linkCode=sl2&tag=desconto.bot-20&linkId=c8a5064486f8123f21d3b973d20e7355&th=1",
-      "detail_url": "/oferta?slug=granado-perfume-vintage-tropicalia-75-ml-tropicalia-e-inovacao-e-ousadia-27340",
-      "price_collected_at": "2026-12-15T16:47:13.247723+00:00"
-    },
-    {
       "id": 8211,
       "slug": "kit-bermuda-lobocamiseta-lobo-dry-fitness-academia-alpha-8211",
       "marketplace": {
@@ -22052,23 +22103,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B000GKUEVE?linkCode=sl2&tag=desconto.bot-20&linkId=9ad9418a7ac0b0dc39fd22532aebbddc&th=1",
       "detail_url": "/oferta?slug=anuncio-patrocinado-pacote-5-carros-sortidos-hot-wheels-mattel-multicor-nao-e-possivel-escolher-as-cores-15605",
       "price_collected_at": "2026-12-15T14:12:38.707180+00:00"
-    },
-    {
-      "id": 17321,
-      "slug": "perfume-rayhaan-corium-for-him-eau-de-parfum-amadeirado-100ml-17321",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Perfume Rayhaan Corium for Him Eau de Parfum Amadeirado 100ml",
-      "short_description": "",
-      "current_price": "219.00",
-      "original_price": "379.00",
-      "discount_pct": "42.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_937496-MLA114336760089_072026-O.webp",
-      "affiliate_link": "https://meli.la/1QhuWxW",
-      "detail_url": "/oferta?slug=perfume-rayhaan-corium-for-him-eau-de-parfum-amadeirado-100ml-17321",
-      "price_collected_at": "2026-12-15T14:12:31.277504+00:00"
     },
     {
       "id": 24757,
@@ -28988,74 +29022,6 @@
       "affiliate_link": "https://meli.la/2vcPwq8",
       "detail_url": "/oferta?slug=malikat-al-arab-manasik-edp-feminino-100ml-volume-da-unidade-100-ml-27148",
       "price_collected_at": "2026-12-15T00:27:16.079330+00:00"
-    },
-    {
-      "id": 26998,
-      "slug": "short-lupo-attack-feminino-academia-sem-costura-original-26998",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Short Lupo Attack Feminino Academia Sem Costura Original",
-      "short_description": "",
-      "current_price": "74.00",
-      "original_price": "95.00",
-      "discount_pct": "22.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_645806-MLB95618732650_102025-V-short-lupo-attack-feminino-academia-sem-costura-original.webp",
-      "affiliate_link": "https://meli.la/2m1zavf",
-      "detail_url": "/oferta?slug=short-lupo-attack-feminino-academia-sem-costura-original-26998",
-      "price_collected_at": "2026-12-15T00:22:15.859559+00:00"
-    },
-    {
-      "id": 27147,
-      "slug": "jogo-de-jantar-20-pecas-biona-ceramica-donna-margaridas-27147",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Jogo de Jantar 20 Peças Biona Cerâmica Donna Margaridas",
-      "short_description": "",
-      "current_price": "178.00",
-      "original_price": "299.00",
-      "discount_pct": "40.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_753850-MLA95668635310_102025-O.webp",
-      "affiliate_link": "https://meli.la/2pKWVCi",
-      "detail_url": "/oferta?slug=jogo-de-jantar-20-pecas-biona-ceramica-donna-margaridas-27147",
-      "price_collected_at": "2026-12-15T00:22:12.311588+00:00"
-    },
-    {
-      "id": 17347,
-      "slug": "maquina-barbearaparelho-de-barbear-eletrico-multifuncio-17347",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Maquina Barbear,aparelho De Barbear Eletrico Multifuncio",
-      "short_description": "",
-      "current_price": "57.00",
-      "original_price": "99.00",
-      "discount_pct": "41.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_875916-MLB117880336283_092026-V-maquina-barbearaparelho-de-barbear-eletrico-multifuncio.webp",
-      "affiliate_link": "https://meli.la/1BBa3Ne",
-      "detail_url": "/oferta?slug=maquina-barbearaparelho-de-barbear-eletrico-multifuncio-17347",
-      "price_collected_at": "2026-12-15T00:22:08.265239+00:00"
-    },
-    {
-      "id": 16403,
-      "slug": "dr-good-melatonina-fini-melatonina-em-gomas-16403",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Melatonina Em Gomas Fini Morango Dr Good",
-      "short_description": "",
-      "current_price": "43.00",
-      "original_price": "67.00",
-      "discount_pct": "34.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_791277-MLA112803327899_062026-O.webp",
-      "affiliate_link": "https://meli.la/1bogmq9",
-      "detail_url": "/oferta?slug=dr-good-melatonina-fini-melatonina-em-gomas-16403",
-      "price_collected_at": "2026-12-15T00:22:04.678567+00:00"
     }
   ]
 }

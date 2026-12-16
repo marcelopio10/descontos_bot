@@ -1,9 +1,128 @@
 {
   "version": "2.0",
-  "generated_at": "2026-12-16T21:43:42.463657+00:00",
+  "generated_at": "2026-12-16T21:53:04.043380+00:00",
   "site_base_url": "https://descontos-bot.vercel.app",
   "disclosure": "Como Associado da Amazon, ganho por compras qualificadas.",
   "offers": [
+    {
+      "id": 27753,
+      "slug": "o-livro-do-bill-edicao-com-brinde-27753",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "O livro do Bill - Edição com brinde!",
+      "short_description": "",
+      "current_price": "79.94",
+      "original_price": "169.90",
+      "discount_pct": "53.00",
+      "image_url": "https://m.media-amazon.com/images/I/71s7yaEL6UL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/6556096679?linkCode=sl2&tag=desconto.bot-20&linkId=9205482af9495cb291d77593435859ec&th=1",
+      "detail_url": "/oferta?slug=o-livro-do-bill-edicao-com-brinde-27753",
+      "price_collected_at": "2026-12-16T21:52:35.693174+00:00"
+    },
+    {
+      "id": 1881,
+      "slug": "polo-masculina-lacoste-slim-fit-original-1881",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Polo Masculina Lacoste - Original",
+      "short_description": "",
+      "current_price": "229.00",
+      "original_price": "487.00",
+      "discount_pct": "52.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_765079-MLB87929969346_072025-V-polo-masculina-lacoste-original.webp",
+      "affiliate_link": "https://meli.la/1EzCc8j",
+      "detail_url": "/oferta?slug=polo-masculina-lacoste-slim-fit-original-1881",
+      "price_collected_at": "2026-12-16T21:52:28.407328+00:00"
+    },
+    {
+      "id": 24985,
+      "slug": "ar-condicionado-tcl-split-hi-wall-elite-inverter-9000-btus-tac-09csgv-inv-220v-24985",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "AR CONDICIONADO TCL SPLIT HI WALL ELITE INVERTER 9.000 BTUS TAC-09CSGV-INV 220V",
+      "short_description": "",
+      "current_price": "1300.00",
+      "original_price": "2769.00",
+      "discount_pct": "53.00",
+      "image_url": "https://m.media-amazon.com/images/I/41r4GziOsBL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0FNRSTX1Y?linkCode=sl2&tag=desconto.bot-20&linkId=fd575c149008b0d91a2de56dca353afd&th=1",
+      "detail_url": "/oferta?slug=ar-condicionado-tcl-split-hi-wall-elite-inverter-9000-btus-tac-09csgv-inv-220v-24985",
+      "price_collected_at": "2026-12-16T21:52:22.671617+00:00"
+    },
+    {
+      "id": 22531,
+      "slug": "anuncio-patrocinado-i2go-carregador-portatil-power-bank-10000mah-2-saidas-usb-1-saidaentrada-usb-c-preto-i2go-plus-22531",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "I2GO, Carregador Portátil (Power Bank) 10000mAh, 2 Saídas USB + 1 Saída/Entrada USB-C, Preto, i2GO Plus",
+      "short_description": "",
+      "current_price": "69.89",
+      "original_price": "129.90",
+      "discount_pct": "46.00",
+      "image_url": "https://m.media-amazon.com/images/I/61dyA7XpzHS._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B094YS5TDH?linkCode=sl2&tag=desconto.bot-20&linkId=95642bc5558e0437bb495a5aacd17cfc&th=1",
+      "detail_url": "/oferta?slug=anuncio-patrocinado-i2go-carregador-portatil-power-bank-10000mah-2-saidas-usb-1-saidaentrada-usb-c-preto-i2go-plus-22531",
+      "price_collected_at": "2026-12-16T21:52:11.812078+00:00"
+    },
+    {
+      "id": 17137,
+      "slug": "armani-beauty-perfume-masculino-acqua-di-gio-eau-de-toilette-200ml-17137",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Armani Beauty Perfume Masculino Acqua Di Giò Eau de Toilette 200ml",
+      "short_description": "",
+      "current_price": "663.00",
+      "original_price": "1249.00",
+      "discount_pct": "46.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_685506-MLA99749900880_122025-O.webp",
+      "affiliate_link": "https://meli.la/1iYJQTh",
+      "detail_url": "/oferta?slug=armani-beauty-perfume-masculino-acqua-di-gio-eau-de-toilette-200ml-17137",
+      "price_collected_at": "2026-12-16T21:52:03.335045+00:00"
+    },
+    {
+      "id": 16378,
+      "slug": "perfume-carolina-herrera-212-vip-black-eau-de-parfum-100-ml-masculino-16378",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Carolina Herrera 212 VIP Black Eau de Parfum 100 ml masculino",
+      "short_description": "",
+      "current_price": "493.00",
+      "original_price": "759.00",
+      "discount_pct": "35.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_846302-MLA93401237749_092025-O.webp",
+      "affiliate_link": "https://meli.la/1JghwPM",
+      "detail_url": "/oferta?slug=perfume-carolina-herrera-212-vip-black-eau-de-parfum-100-ml-masculino-16378",
+      "price_collected_at": "2026-12-16T21:47:25.338730+00:00"
+    },
+    {
+      "id": 21271,
+      "slug": "bermuda-masculina-colorida-na-sarja-com-bolso-faca-e-lycra-21271",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Bermuda Masculina Colorida Na Sarja Com Bolso Faca E Lycra",
+      "short_description": "",
+      "current_price": "56.00",
+      "original_price": "69.00",
+      "discount_pct": "18.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_654783-MLB81201592224_122024-V-bermuda-masculina-colorida-na-sarja-com-bolso-faca-e-lycra.webp",
+      "affiliate_link": "https://meli.la/1YBpCfp",
+      "detail_url": "/oferta?slug=bermuda-masculina-colorida-na-sarja-com-bolso-faca-e-lycra-21271",
+      "price_collected_at": "2026-12-16T21:47:04.487696+00:00"
+    },
     {
       "id": 27690,
       "slug": "lava-roupas-po-lavanderia-omo-todo-ciclo-profissional-pacote-56kg-27690",
@@ -122,23 +241,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B0DK47MS8D?linkCode=sl2&tag=desconto.bot-20&linkId=4b4de84da2f2826ad4d4af4cfb6cbc28&th=1",
       "detail_url": "/oferta?slug=nivea-sun-protetor-solar-protect-hidrata-fps-50-200ml-nivea-sun-protetor-solar-facial-toque-seco-antissinais-fps-70-40ml-26079",
       "price_collected_at": "2026-12-16T21:42:11.525836+00:00"
-    },
-    {
-      "id": 21271,
-      "slug": "bermuda-masculina-colorida-na-sarja-com-bolso-faca-e-lycra-21271",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Bermuda Masculina Colorida Na Sarja Com Bolso Faca E Lycra",
-      "short_description": "",
-      "current_price": "56.00",
-      "original_price": "69.00",
-      "discount_pct": "18.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_654783-MLB81201592224_122024-V-bermuda-masculina-colorida-na-sarja-com-bolso-faca-e-lycra.webp",
-      "affiliate_link": "https://meli.la/1YBpCfp",
-      "detail_url": "/oferta?slug=bermuda-masculina-colorida-na-sarja-com-bolso-faca-e-lycra-21271",
-      "price_collected_at": "2026-12-16T21:42:04.393317+00:00"
     },
     {
       "id": 16328,
@@ -12889,23 +12991,6 @@
       "affiliate_link": "https://meli.la/2FTxeZ3",
       "detail_url": "/oferta?slug=fone-de-ouvido-headphone-dapon-h02d-bluetooth-51-over-ear-22-horas-de-bateria-cor-preto-2344",
       "price_collected_at": "2026-12-16T16:37:13.273743+00:00"
-    },
-    {
-      "id": 17137,
-      "slug": "armani-beauty-perfume-masculino-acqua-di-gio-eau-de-toilette-200ml-17137",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Armani Beauty Perfume Masculino Acqua Di Giò Eau de Toilette 200ml",
-      "short_description": "",
-      "current_price": "663.00",
-      "original_price": "1129.00",
-      "discount_pct": "41.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_685506-MLA99749900880_122025-O.webp",
-      "affiliate_link": "https://meli.la/1iYJQTh",
-      "detail_url": "/oferta?slug=armani-beauty-perfume-masculino-acqua-di-gio-eau-de-toilette-200ml-17137",
-      "price_collected_at": "2026-12-16T16:32:12.836540+00:00"
     },
     {
       "id": 27637,
@@ -28104,23 +28189,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B0CTW3HTHZ?linkCode=sl2&tag=desconto.bot-20&linkId=58a086df1996f50239e59b7f7be38b84&th=1",
       "detail_url": "/oferta?slug=biscoito-tostines-especiarias-150g-27367",
       "price_collected_at": "2026-12-15T18:37:13.133700+00:00"
-    },
-    {
-      "id": 1881,
-      "slug": "polo-masculina-lacoste-slim-fit-original-1881",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Polo Masculina Lacoste - Original",
-      "short_description": "",
-      "current_price": "229.00",
-      "original_price": "487.00",
-      "discount_pct": "52.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_765079-MLB87929969346_072025-V-polo-masculina-lacoste-original.webp",
-      "affiliate_link": "https://meli.la/1EzCc8j",
-      "detail_url": "/oferta?slug=polo-masculina-lacoste-slim-fit-original-1881",
-      "price_collected_at": "2026-12-15T18:32:30.992733+00:00"
     },
     {
       "id": 10314,

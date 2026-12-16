@@ -1,9 +1,417 @@
 {
   "version": "2.0",
-  "generated_at": "2026-12-16T15:38:42.099306+00:00",
+  "generated_at": "2026-12-16T16:12:56.420941+00:00",
   "site_base_url": "https://descontos-bot.vercel.app",
   "disclosure": "Como Associado da Amazon, ganho por compras qualificadas.",
   "offers": [
+    {
+      "id": 27608,
+      "slug": "copo-termico-sense-560-ml-verde-electrolux-tampa-hermetica-camada-dupla-bebidas-geladas-e-quentes-copo-viagem-copo-p-27608",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Copo Térmico Sense 560 ml Verde Electrolux | Tampa Hermética, Camada Dupla, Bebidas Geladas e Quentes, Copo Viagem, Copo p...",
+      "short_description": "",
+      "current_price": "57.86",
+      "original_price": "149.90",
+      "discount_pct": "61.00",
+      "image_url": "https://m.media-amazon.com/images/I/41Xds9jDufL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0CKKN7GLT?linkCode=sl2&tag=desconto.bot-20&linkId=d8c12acb253dfe95b6c897140ce6b01c&th=1",
+      "detail_url": "/oferta?slug=copo-termico-sense-560-ml-verde-electrolux-tampa-hermetica-camada-dupla-bebidas-geladas-e-quentes-copo-viagem-copo-p-27608",
+      "price_collected_at": "2026-12-16T16:12:11.743383+00:00"
+    },
+    {
+      "id": 27568,
+      "slug": "iphone-17-pro-1tb-laranja-cosmico-distribuidor-autorizado-27568",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "iPhone 17 Pro 1TB - Laranja-cósmico - Distribuidor Autorizado",
+      "short_description": "",
+      "current_price": "8834.00",
+      "original_price": "14499.00",
+      "discount_pct": "39.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_645436-MLA94698803490_102025-O.webp",
+      "affiliate_link": "https://meli.la/2fFDnPF",
+      "detail_url": "/oferta?slug=iphone-17-pro-1tb-laranja-cosmico-distribuidor-autorizado-27568",
+      "price_collected_at": "2026-12-16T16:07:17.860878+00:00"
+    },
+    {
+      "id": 22310,
+      "slug": "perfume-masculino-french-avenue-liquid-brun-100-ml-eau-de-parfum-22310",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Masculino French Avenue Liquid Brun 100 mL Eau de Parfum",
+      "short_description": "",
+      "current_price": "299.00",
+      "original_price": "654.00",
+      "discount_pct": "54.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_812292-MLA116240716855_082026-O.webp",
+      "affiliate_link": "https://meli.la/25di4J1",
+      "detail_url": "/oferta?slug=perfume-masculino-french-avenue-liquid-brun-100-ml-eau-de-parfum-22310",
+      "price_collected_at": "2026-12-16T16:07:13.895667+00:00"
+    },
+    {
+      "id": 9422,
+      "slug": "energy-gel-z2-pitaya-box-10-unidades-9422",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Z2 Gel Sabor Pitaya X 40g 10 Un",
+      "short_description": "",
+      "current_price": "94.00",
+      "original_price": "129.00",
+      "discount_pct": "27.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_746491-MLA108913416024_032026-O.webp",
+      "affiliate_link": "https://meli.la/1bvAXtc",
+      "detail_url": "/oferta?slug=energy-gel-z2-pitaya-box-10-unidades-9422",
+      "price_collected_at": "2026-12-16T16:07:09.783980+00:00"
+    },
+    {
+      "id": 16813,
+      "slug": "camiseta-nike-sportswear-just-do-it-masculina-16813",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Camiseta Nike Sportswear Just Do It Masculina",
+      "short_description": "",
+      "current_price": "79.00",
+      "original_price": "129.00",
+      "discount_pct": "38.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_964899-MLB100382159692_122025-V-camiseta-nike-sportswear-just-do-it-masculina.webp",
+      "affiliate_link": "https://meli.la/2VHUczg",
+      "detail_url": "/oferta?slug=camiseta-nike-sportswear-just-do-it-masculina-16813",
+      "price_collected_at": "2026-12-16T16:07:04.870329+00:00"
+    },
+    {
+      "id": 1052,
+      "slug": "robo-aspirador-robot-w90-varre-aspira-e-passa-pano-30w-wap-cor-preto-127220v-1052",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Robô aspirador Robot W90 varre aspira e passa pano 30w Wap cor preto",
+      "short_description": "",
+      "current_price": "339.00",
+      "original_price": "514.00",
+      "discount_pct": "33.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_748103-MLA99906601653_112025-O.webp",
+      "affiliate_link": "https://meli.la/1ZE5XTY",
+      "detail_url": "/oferta?slug=robo-aspirador-robot-w90-varre-aspira-e-passa-pano-30w-wap-cor-preto-127220v-1052",
+      "price_collected_at": "2026-12-16T16:02:38.372243+00:00"
+    },
+    {
+      "id": 13844,
+      "slug": "perfume-feminino-l-eau-de-parfum-fragrancia-floral-gourmand-inebriante-com-notas-de-iris-nobre-baunilha-e-praline-la-vie-est-belle-lancome-frasco-com-100ml-13844",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Feminino L' Eau de Parfum Fragrância Floral Gourmand Inebriante com Notas de Íris Nobre, Baunilha e Pralinê La Vie Est Belle Lancôme, Frasco com 100ml",
+      "short_description": "",
+      "current_price": "664.00",
+      "original_price": "1129.00",
+      "discount_pct": "41.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_774774-MLA93502236706_102025-O.webp",
+      "affiliate_link": "https://meli.la/1NodbK2",
+      "detail_url": "/oferta?slug=perfume-feminino-l-eau-de-parfum-fragrancia-floral-gourmand-inebriante-com-notas-de-iris-nobre-baunilha-e-praline-la-vie-est-belle-lancome-frasco-com-100ml-13844",
+      "price_collected_at": "2026-12-16T16:02:29.245029+00:00"
+    },
+    {
+      "id": 1070,
+      "slug": "deo-parfum-natura-ilia-florescer-50-ml-1070",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Deo Parfum Natura Ilía Florescer 50 Ml",
+      "short_description": "",
+      "current_price": "99.00",
+      "original_price": "199.00",
+      "discount_pct": "50.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_815268-MLA91036525334_092025-O.webp",
+      "affiliate_link": "https://meli.la/1WExVNp",
+      "detail_url": "/oferta?slug=deo-parfum-natura-ilia-florescer-50-ml-1070",
+      "price_collected_at": "2026-12-16T16:02:21.938699+00:00"
+    },
+    {
+      "id": 1,
+      "slug": "apple-iphone-16e-de-128-gb-preto-1",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Apple iPhone 16e de 128 GB — Preto",
+      "short_description": "",
+      "current_price": "3035.08",
+      "original_price": "5799.00",
+      "discount_pct": "48.00",
+      "image_url": "https://m.media-amazon.com/images/I/412RWxKFt8L._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0DXR7GNWJ?linkCode=sl2&tag=desconto.bot-20&linkId=87af6fe8220c4ebf19e111c59f998cb3&th=1",
+      "detail_url": "/oferta?slug=apple-iphone-16e-de-128-gb-preto-1",
+      "price_collected_at": "2026-12-16T16:02:12.296060+00:00"
+    },
+    {
+      "id": 25350,
+      "slug": "whey-concentrado-max-titanium-100-whey-dr-peanut-pote-900g-sabor-avela-25350",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Whey Concentrado Max Titanium 100% Whey Dr Peanut Pote 900g Sabor Avelã",
+      "short_description": "",
+      "current_price": "169.00",
+      "original_price": "329.00",
+      "discount_pct": "48.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_624703-MLA113724395816_072026-O.webp",
+      "affiliate_link": "https://meli.la/1QfT3kA",
+      "detail_url": "/oferta?slug=whey-concentrado-max-titanium-100-whey-dr-peanut-pote-900g-sabor-avela-25350",
+      "price_collected_at": "2026-12-16T16:02:04.684699+00:00"
+    },
+    {
+      "id": 7515,
+      "slug": "calca-legging-leg-zero-transparencia-cintura-alta-academia-7515",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Calça Legging Leg Zero Transparência Cintura Alta Academia",
+      "short_description": "",
+      "current_price": "34.00",
+      "original_price": "49.00",
+      "discount_pct": "30.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_939486-MLB90652136179_082025-V-calca-legging-leg-zero-transparncia-cintura-alta-academia.webp",
+      "affiliate_link": "https://meli.la/1SY7Yai",
+      "detail_url": "/oferta?slug=calca-legging-leg-zero-transparencia-cintura-alta-academia-7515",
+      "price_collected_at": "2026-12-16T15:55:57.546963+00:00"
+    },
+    {
+      "id": 3500,
+      "slug": "kit-6-pares-meias-soquete-invisivel-lupo-algodao-unissex-3500",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Kit 6 Pares Meias Soquete Invisível Lupo Algodão Unissex",
+      "short_description": "",
+      "current_price": "44.00",
+      "original_price": "82.00",
+      "discount_pct": "46.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_633001-MLB79675473627_092024-V-kit-6-pares-meias-soquete-invisivel-lupo-algodo-unissex.webp",
+      "affiliate_link": "https://meli.la/2EHUR1V",
+      "detail_url": "/oferta?slug=kit-6-pares-meias-soquete-invisivel-lupo-algodao-unissex-3500",
+      "price_collected_at": "2026-12-16T15:55:53.138404+00:00"
+    },
+    {
+      "id": 27607,
+      "slug": "natura-homem-evolutio-100-ml-27607",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Natura Homem Evolutio 100 ml",
+      "short_description": "",
+      "current_price": "195.00",
+      "original_price": "195.00",
+      "discount_pct": "0.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_956621-MLA120035417191_102026-O.webp",
+      "affiliate_link": "https://meli.la/2pRL5eB",
+      "detail_url": "/oferta?slug=natura-homem-evolutio-100-ml-27607",
+      "price_collected_at": "2026-12-16T15:52:26.942596+00:00"
+    },
+    {
+      "id": 18936,
+      "slug": "o-boticario-liz-flora-desodorante-colonia-100ml-18936",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Liz Flora Desodorante Colônia 100Ml",
+      "short_description": "",
+      "current_price": "105.00",
+      "original_price": "179.00",
+      "discount_pct": "41.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_837324-MLU75963465495_042024-O.webp",
+      "affiliate_link": "https://meli.la/2dVqNLG",
+      "detail_url": "/oferta?slug=o-boticario-liz-flora-desodorante-colonia-100ml-18936",
+      "price_collected_at": "2026-12-16T15:52:18.685554+00:00"
+    },
+    {
+      "id": 21730,
+      "slug": "grand-theft-auto-vi-playstation-5-21730",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Grand Theft Auto VI - PlayStation 5",
+      "short_description": "",
+      "current_price": "418.00",
+      "original_price": "511.00",
+      "discount_pct": "18.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_784667-MLA122383536461_112026-O.webp",
+      "affiliate_link": "https://meli.la/2uReVnb",
+      "detail_url": "/oferta?slug=grand-theft-auto-vi-playstation-5-21730",
+      "price_collected_at": "2026-12-16T15:52:13.323740+00:00"
+    },
+    {
+      "id": 13000,
+      "slug": "perfume-arabe-spectre-ghost-fragrance-world-80ml-13000",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Árabe Spectre Ghost Fragrance World 80ml",
+      "short_description": "",
+      "current_price": "298.00",
+      "original_price": "499.00",
+      "discount_pct": "40.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_753933-MLA113349069046_072026-O.webp",
+      "affiliate_link": "https://meli.la/1AbXJWF",
+      "detail_url": "/oferta?slug=perfume-arabe-spectre-ghost-fragrance-world-80ml-13000",
+      "price_collected_at": "2026-12-16T15:47:29.028142+00:00"
+    },
+    {
+      "id": 27605,
+      "slug": "kit-presente-natal-malbec-gold-3-itens-2026-o-boticario-27605",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Kit Presente Natal Malbec Gold (3 itens) 2026 O Boticário",
+      "short_description": "",
+      "current_price": "242.00",
+      "original_price": "399.00",
+      "discount_pct": "39.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_864006-MLA117724018120_102026-O.webp",
+      "affiliate_link": "https://meli.la/2zQW87P",
+      "detail_url": "/oferta?slug=kit-presente-natal-malbec-gold-3-itens-2026-o-boticario-27605",
+      "price_collected_at": "2026-12-16T15:47:24.563779+00:00"
+    },
+    {
+      "id": 24935,
+      "slug": "achocolatado-em-capsula-nescafe-dolce-gusto-kopenhagen-lingua-de-gato-10-capsulas-24935",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Achocolatado em Cápsula Nescafé Dolce Gusto Kopenhagen Língua de Gato 10 cápsulas",
+      "short_description": "",
+      "current_price": "21.68",
+      "original_price": "26.39",
+      "discount_pct": "18.00",
+      "image_url": "https://m.media-amazon.com/images/I/71L6tXXX1JL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0FDCLCBZB?linkCode=sl2&tag=desconto.bot-20&linkId=c985a43ea32507a742d9c38f558c09cc&th=1",
+      "detail_url": "/oferta?slug=achocolatado-em-capsula-nescafe-dolce-gusto-kopenhagen-lingua-de-gato-10-capsulas-24935",
+      "price_collected_at": "2026-12-16T15:47:18.469452+00:00"
+    },
+    {
+      "id": 438,
+      "slug": "jogo-toalhas-banho-grossas-macias-algodao-4pc-absorventes-438",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Jogo Toalhas Banho Grossas Macias Algodão 4pç Absorventes",
+      "short_description": "",
+      "current_price": "74.00",
+      "original_price": "139.00",
+      "discount_pct": "46.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_804202-MLB89014537708_082025-V-jogo-toalhas-banho-grossas-macias-algodo-4pc-absorventes.webp",
+      "affiliate_link": "https://meli.la/19WA7RQ",
+      "detail_url": "/oferta?slug=jogo-toalhas-banho-grossas-macias-algodao-4pc-absorventes-438",
+      "price_collected_at": "2026-12-16T15:47:09.415594+00:00"
+    },
+    {
+      "id": 23664,
+      "slug": "deo-parfum-natura-homem-verum-100ml-23664",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Masculino Natura Homem Verum 100ml",
+      "short_description": "",
+      "current_price": "138.00",
+      "original_price": "218.00",
+      "discount_pct": "36.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_638067-MLU73208529553_122023-O.webp",
+      "affiliate_link": "https://meli.la/24KyRkF",
+      "detail_url": "/oferta?slug=deo-parfum-natura-homem-verum-100ml-23664",
+      "price_collected_at": "2026-12-16T15:42:43.594608+00:00"
+    },
+    {
+      "id": 27214,
+      "slug": "espelho-organico-70x30cm-moldura-de-couro-preto-decorativos-sala-premium-luxo-closet-corpo-inteiro-para-quarto-sala-camarim-hall-moderno-reforcado-prime-vmex-27214",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Espelho Orgânico 70x30cm Moldura De Couro Preto Decorativos Sala Premium Luxo Closet Corpo Inteiro Para Quarto Sala Camarim Hall Moderno Reforçado Prime Vmex",
+      "short_description": "",
+      "current_price": "75.00",
+      "original_price": "219.00",
+      "discount_pct": "65.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_982921-MLA109947855486_042026-O.webp",
+      "affiliate_link": "https://meli.la/2LDvuBA",
+      "detail_url": "/oferta?slug=espelho-organico-70x30cm-moldura-de-couro-preto-decorativos-sala-premium-luxo-closet-corpo-inteiro-para-quarto-sala-camarim-hall-moderno-reforcado-prime-vmex-27214",
+      "price_collected_at": "2026-12-16T15:42:39.120110+00:00"
+    },
+    {
+      "id": 27606,
+      "slug": "sala-de-jantar-mesa-tampo-de-vidro-4-cadeiras-tifani-madesa-cor-rusticcremasintetico-bege-xmmdja040165-27606",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Sala De Jantar Mesa Tampo De Vidro 4 Cadeiras Tifani Madesa Cor Rustic/Crema/Sintético Bege XMMDJA040165",
+      "short_description": "",
+      "current_price": "689.00",
+      "original_price": "811.00",
+      "discount_pct": "15.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_656169-MLA119561554138_112026-O.webp",
+      "affiliate_link": "https://meli.la/1DKv2Jx",
+      "detail_url": "/oferta?slug=sala-de-jantar-mesa-tampo-de-vidro-4-cadeiras-tifani-madesa-cor-rusticcremasintetico-bege-xmmdja040165-27606",
+      "price_collected_at": "2026-12-16T15:42:27.059199+00:00"
+    },
+    {
+      "id": 10613,
+      "slug": "barbeador-eletrico-philips-shaver-serie-1000-para-uso-seco-e-umido-laminas-powercut-cabecas-flutuantes-3d-modo-de-operacao-de-35-minutos-s188200-10613",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Philips Barbeador Elétrico Série 1000 com Cabeças Flutuantes 3D Barbear rápido e confortável | Lâminas PowerCut | Uso seco e molhado | 35 min sem fio | S1882/00",
+      "short_description": "",
+      "current_price": "176.00",
+      "original_price": "224.00",
+      "discount_pct": "21.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_828874-MLA96187210595_102025-O.webp",
+      "affiliate_link": "https://meli.la/13Q5Sbw",
+      "detail_url": "/oferta?slug=barbeador-eletrico-philips-shaver-serie-1000-para-uso-seco-e-umido-laminas-powercut-cabecas-flutuantes-3d-modo-de-operacao-de-35-minutos-s188200-10613",
+      "price_collected_at": "2026-12-16T15:42:20.996705+00:00"
+    },
+    {
+      "id": 27604,
+      "slug": "esteira-knakasaki-motorizada-dobravel-cor-preta-27604",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Esteira KNakasaki Motorizada Dobrável Cor Preta",
+      "short_description": "",
+      "current_price": "597.00",
+      "original_price": "1990.00",
+      "discount_pct": "70.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_843784-MLA103748702866_012026-O.webp",
+      "affiliate_link": "https://meli.la/1nyHayz",
+      "detail_url": "/oferta?slug=esteira-knakasaki-motorizada-dobravel-cor-preta-27604",
+      "price_collected_at": "2026-12-16T15:42:14.844851+00:00"
+    },
     {
       "id": 13828,
       "slug": "cronograma-capilar-brae-repair-reparacao-3x13ml-13828",
@@ -37,40 +445,6 @@
       "affiliate_link": "https://meli.la/2M4mzFk",
       "detail_url": "/oferta?slug=perfume-arabe-maison-alhambra-jean-lowe-summer-vibes-100ml-14986",
       "price_collected_at": "2026-12-16T15:37:18.413091+00:00"
-    },
-    {
-      "id": 10613,
-      "slug": "barbeador-eletrico-philips-shaver-serie-1000-para-uso-seco-e-umido-laminas-powercut-cabecas-flutuantes-3d-modo-de-operacao-de-35-minutos-s188200-10613",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Philips Barbeador Elétrico Série 1000 com Cabeças Flutuantes 3D Barbear rápido e confortável | Lâminas PowerCut | Uso seco e molhado | 35 min sem fio | S1882/00",
-      "short_description": "",
-      "current_price": "176.00",
-      "original_price": "224.00",
-      "discount_pct": "21.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_828874-MLA96187210595_102025-O.webp",
-      "affiliate_link": "https://meli.la/13Q5Sbw",
-      "detail_url": "/oferta?slug=barbeador-eletrico-philips-shaver-serie-1000-para-uso-seco-e-umido-laminas-powercut-cabecas-flutuantes-3d-modo-de-operacao-de-35-minutos-s188200-10613",
-      "price_collected_at": "2026-12-16T15:35:17.305916+00:00"
-    },
-    {
-      "id": 27604,
-      "slug": "esteira-knakasaki-motorizada-dobravel-cor-preta-27604",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Esteira KNakasaki Motorizada Dobrável Cor Preta",
-      "short_description": "",
-      "current_price": "597.00",
-      "original_price": "1990.00",
-      "discount_pct": "70.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_843784-MLA103748702866_012026-O.webp",
-      "affiliate_link": "https://meli.la/1nyHayz",
-      "detail_url": "/oferta?slug=esteira-knakasaki-motorizada-dobravel-cor-preta-27604",
-      "price_collected_at": "2026-12-16T15:35:12.448376+00:00"
     },
     {
       "id": 27596,
@@ -292,23 +666,6 @@
       "affiliate_link": "https://meli.la/1QvqrLE",
       "detail_url": "/oferta?slug=perfume-club-de-nuit-iconic-armaf-105ml-eau-de-parfum-masculino-11991",
       "price_collected_at": "2026-12-16T15:27:39.799522+00:00"
-    },
-    {
-      "id": 3500,
-      "slug": "kit-6-pares-meias-soquete-invisivel-lupo-algodao-unissex-3500",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Kit 6 Pares Meias Soquete Invisível Lupo Algodão Unissex",
-      "short_description": "",
-      "current_price": "44.00",
-      "original_price": "82.00",
-      "discount_pct": "46.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_633001-MLB79675473627_092024-V-kit-6-pares-meias-soquete-invisivel-lupo-algodo-unissex.webp",
-      "affiliate_link": "https://meli.la/2EHUR1V",
-      "detail_url": "/oferta?slug=kit-6-pares-meias-soquete-invisivel-lupo-algodao-unissex-3500",
-      "price_collected_at": "2026-12-16T15:27:15.714381+00:00"
     },
     {
       "id": 19338,
@@ -1363,23 +1720,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B078YCD8P2?linkCode=sl2&tag=desconto.bot-20&linkId=79243dfe63949b2ffbb8967f1eb84208&th=1",
       "detail_url": "/oferta?slug=lapis-de-cor-grip-faber-castell-lata-com-24-cores-27574",
       "price_collected_at": "2026-12-16T14:32:18.031074+00:00"
-    },
-    {
-      "id": 27568,
-      "slug": "iphone-17-pro-1tb-laranja-cosmico-distribuidor-autorizado-27568",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "iPhone 17 Pro 1TB - Laranja-cósmico - Distribuidor Autorizado",
-      "short_description": "",
-      "current_price": "8834.00",
-      "original_price": "14499.00",
-      "discount_pct": "39.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_645436-MLA94698803490_102025-O.webp",
-      "affiliate_link": "https://meli.la/2fFDnPF",
-      "detail_url": "/oferta?slug=iphone-17-pro-1tb-laranja-cosmico-distribuidor-autorizado-27568",
-      "price_collected_at": "2026-12-16T14:22:55.715148+00:00"
     },
     {
       "id": 27570,
@@ -12891,23 +13231,6 @@
       "price_collected_at": "2026-12-16T11:02:57.459906+00:00"
     },
     {
-      "id": 1,
-      "slug": "apple-iphone-16e-de-128-gb-preto-1",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Apple iPhone 16e de 128 GB — Preto",
-      "short_description": "",
-      "current_price": "3035.08",
-      "original_price": "5799.00",
-      "discount_pct": "48.00",
-      "image_url": "https://m.media-amazon.com/images/I/412RWxKFt8L._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B0DXR7GNWJ?linkCode=sl2&tag=desconto.bot-20&linkId=87af6fe8220c4ebf19e111c59f998cb3&th=1",
-      "detail_url": "/oferta?slug=apple-iphone-16e-de-128-gb-preto-1",
-      "price_collected_at": "2026-12-16T11:02:51.114927+00:00"
-    },
-    {
       "id": 27288,
       "slug": "mondial-climatizador-flash-air-brancopreto-80w-220v-cl-03-27288",
       "marketplace": {
@@ -13042,23 +13365,6 @@
       "affiliate_link": "https://meli.la/1XYRbfa",
       "detail_url": "/oferta?slug=kit-body-splash-masculino-barbarius-e-midtown-200ml-primacial-perfume-fresco-amadeirado-156",
       "price_collected_at": "2026-12-16T01:42:17.275679+00:00"
-    },
-    {
-      "id": 22310,
-      "slug": "perfume-masculino-french-avenue-liquid-brun-100-ml-eau-de-parfum-22310",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Perfume Masculino French Avenue Liquid Brun 100 mL Eau de Parfum",
-      "short_description": "",
-      "current_price": "299.00",
-      "original_price": "654.00",
-      "discount_pct": "54.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_812292-MLA116240716855_082026-O.webp",
-      "affiliate_link": "https://meli.la/25di4J1",
-      "detail_url": "/oferta?slug=perfume-masculino-french-avenue-liquid-brun-100-ml-eau-de-parfum-22310",
-      "price_collected_at": "2026-12-16T01:42:12.449938+00:00"
     },
     {
       "id": 27497,
@@ -17634,23 +17940,6 @@
       "price_collected_at": "2026-12-15T22:27:04.779944+00:00"
     },
     {
-      "id": 23664,
-      "slug": "deo-parfum-natura-homem-verum-100ml-23664",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Perfume Masculino Natura Homem Verum 100ml",
-      "short_description": "",
-      "current_price": "138.00",
-      "original_price": "218.00",
-      "discount_pct": "36.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_638067-MLU73208529553_122023-O.webp",
-      "affiliate_link": "https://meli.la/24KyRkF",
-      "detail_url": "/oferta?slug=deo-parfum-natura-homem-verum-100ml-23664",
-      "price_collected_at": "2026-12-15T22:21:33.187899+00:00"
-    },
-    {
       "id": 755,
       "slug": "bota-de-compressao-pneumatica-massageador-pes-easezen-6-modos-6-intensidades-pretoazul-127220v-azulpreto-755",
       "marketplace": {
@@ -17921,23 +18210,6 @@
       "affiliate_link": "https://meli.la/33taPWz",
       "detail_url": "/oferta?slug=liz-kit-presente-natal-o-boticario-26985",
       "price_collected_at": "2026-12-15T21:52:27.843689+00:00"
-    },
-    {
-      "id": 438,
-      "slug": "jogo-toalhas-banho-grossas-macias-algodao-4pc-absorventes-438",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Jogo Toalhas Banho Grossas Macias Algodão 4pç Absorventes",
-      "short_description": "",
-      "current_price": "74.00",
-      "original_price": "139.00",
-      "discount_pct": "46.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_785463-MLB89373964059_082025-V-jogo-toalhas-banho-grossas-macias-algodo-4pc-absorventes.webp",
-      "affiliate_link": "https://meli.la/19WA7RQ",
-      "detail_url": "/oferta?slug=jogo-toalhas-banho-grossas-macias-algodao-4pc-absorventes-438",
-      "price_collected_at": "2026-12-15T21:52:22.860688+00:00"
     },
     {
       "id": 16957,
@@ -27324,23 +27596,6 @@
       "price_collected_at": "2026-12-15T13:42:28.141901+00:00"
     },
     {
-      "id": 13844,
-      "slug": "perfume-feminino-l-eau-de-parfum-fragrancia-floral-gourmand-inebriante-com-notas-de-iris-nobre-baunilha-e-praline-la-vie-est-belle-lancome-frasco-com-100ml-13844",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Perfume Feminino L' Eau de Parfum Fragrância Floral Gourmand Inebriante com Notas de Íris Nobre, Baunilha e Pralinê La Vie Est Belle Lancôme, Frasco com 100ml",
-      "short_description": "",
-      "current_price": "664.00",
-      "original_price": "1129.00",
-      "discount_pct": "41.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_774774-MLA93502236706_102025-O.webp",
-      "affiliate_link": "https://meli.la/1NodbK2",
-      "detail_url": "/oferta?slug=perfume-feminino-l-eau-de-parfum-fragrancia-floral-gourmand-inebriante-com-notas-de-iris-nobre-baunilha-e-praline-la-vie-est-belle-lancome-frasco-com-100ml-13844",
-      "price_collected_at": "2026-12-15T13:42:16.848742+00:00"
-    },
-    {
       "id": 14163,
       "slug": "sabonete-liquido-glicerina-camomila-johnsons-baby-400ml-14163",
       "marketplace": {
@@ -28835,23 +29090,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B0FTZ9CC1P?linkCode=sl2&tag=desconto.bot-20&linkId=48ea15ac893aefb0aad97abf96bd88ff&th=1",
       "detail_url": "/oferta?slug=conjunto-de-4-facas-de-cozinha-27213",
       "price_collected_at": "2026-12-15T11:47:45.247218+00:00"
-    },
-    {
-      "id": 27214,
-      "slug": "espelho-organico-70x30cm-moldura-de-couro-preto-decorativos-sala-premium-luxo-closet-corpo-inteiro-para-quarto-sala-camarim-hall-moderno-reforcado-prime-vmex-27214",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Espelho Orgânico 70x30cm Moldura De Couro Preto Decorativos Sala Premium Luxo Closet Corpo Inteiro Para Quarto Sala Camarim Hall Moderno Reforçado Prime Vmex",
-      "short_description": "",
-      "current_price": "76.00",
-      "original_price": "219.00",
-      "discount_pct": "64.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_982921-MLA109947855486_042026-O.webp",
-      "affiliate_link": "https://meli.la/2LDvuBA",
-      "detail_url": "/oferta?slug=espelho-organico-70x30cm-moldura-de-couro-preto-decorativos-sala-premium-luxo-closet-corpo-inteiro-para-quarto-sala-camarim-hall-moderno-reforcado-prime-vmex-27214",
-      "price_collected_at": "2026-12-15T11:47:38.821339+00:00"
     },
     {
       "id": 27215,

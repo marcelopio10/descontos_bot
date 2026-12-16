@@ -1,25 +1,127 @@
 {
   "version": "2.0",
-  "generated_at": "2026-12-16T00:23:44.337105+00:00",
+  "generated_at": "2026-12-16T00:53:48.063004+00:00",
   "site_base_url": "https://descontos-bot.vercel.app",
   "disclosure": "Como Associado da Amazon, ganho por compras qualificadas.",
   "offers": [
     {
-      "id": 25516,
-      "slug": "cafe-melitta-sabor-da-fazenda-pouch-500g-25516",
+      "id": 24869,
+      "slug": "perfume-vintage-radio-edp-lattafa-pride-100ml-24869",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Vintage Radio Edp Lattafa Pride 100ml",
+      "short_description": "",
+      "current_price": "240.00",
+      "original_price": "240.00",
+      "discount_pct": "0.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_917951-MLA85058439104_052025-O.webp",
+      "affiliate_link": "https://meli.la/28TMz69",
+      "detail_url": "/oferta?slug=perfume-vintage-radio-edp-lattafa-pride-100ml-24869",
+      "price_collected_at": "2026-12-16T00:52:29.998556+00:00"
+    },
+    {
+      "id": 27493,
+      "slug": "geladeira-consul-frost-free-455-litros-duplex-branca-crm53mb-27493",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Geladeira Consul Frost Free 455 Litros Duplex Branca - CRM53MB",
+      "short_description": "",
+      "current_price": "2807.00",
+      "original_price": "3051.00",
+      "discount_pct": "8.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_632712-MLA96144012285_102025-O.webp",
+      "affiliate_link": "https://meli.la/2Te6Ppc",
+      "detail_url": "/oferta?slug=geladeira-consul-frost-free-455-litros-duplex-branca-crm53mb-27493",
+      "price_collected_at": "2026-12-16T00:52:26.138349+00:00"
+    },
+    {
+      "id": 24901,
+      "slug": "fralda-descartavel-huggies-maxima-protecao-tamanho-xg-140-unidades-aberta-com-tecnologia-xtra-flex-canais-em-x-que-se-a-24901",
       "marketplace": {
         "code": "amazon",
         "name": "Amazon"
       },
-      "title": "CAFÉ MELITTA SABOR DA FAZENDA POUCH 500g",
+      "title": "Fralda Descartável Huggies Máxima Proteção Tamanho XG 140 unidades – aberta com tecnologia Xtra-Flex, canais em X que se a...",
       "short_description": "",
-      "current_price": "22.57",
-      "original_price": "29.03",
-      "discount_pct": "22.00",
-      "image_url": "https://m.media-amazon.com/images/I/61LvtiN8B2L._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B00G8301DY?linkCode=sl2&tag=desconto.bot-20&linkId=29307451eb08f1dc0e117de2c95b51f2&th=1",
-      "detail_url": "/oferta?slug=cafe-melitta-sabor-da-fazenda-pouch-500g-25516",
-      "price_collected_at": "2026-12-16T00:22:26.405924+00:00"
+      "current_price": "172.95",
+      "original_price": "229.90",
+      "discount_pct": "25.00",
+      "image_url": "https://m.media-amazon.com/images/I/81kCJKbN01L._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0BFXJHXDP?linkCode=sl2&tag=desconto.bot-20&linkId=d3141c39a93977c6d4e79d86e62d68e7&th=1",
+      "detail_url": "/oferta?slug=fralda-descartavel-huggies-maxima-protecao-tamanho-xg-140-unidades-aberta-com-tecnologia-xtra-flex-canais-em-x-que-se-a-24901",
+      "price_collected_at": "2026-12-16T00:52:22.158531+00:00"
+    },
+    {
+      "id": 15686,
+      "slug": "whey-protein-gourmet-800g-growth-supplements-banana-toffee-banana-toffee-15686",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Whey Protein Gourmet Growth Supplements Banana Toffee 800g",
+      "short_description": "",
+      "current_price": "159.00",
+      "original_price": "229.00",
+      "discount_pct": "30.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_872215-MLA109632594414_042026-O.webp",
+      "affiliate_link": "https://meli.la/18BJjqr",
+      "detail_url": "/oferta?slug=whey-protein-gourmet-800g-growth-supplements-banana-toffee-banana-toffee-15686",
+      "price_collected_at": "2026-12-16T00:52:14.483654+00:00"
+    },
+    {
+      "id": 11068,
+      "slug": "monitor-gamer-lg-ultragear-24-24gs60f-b-ips-full-hd-180hz-1ms-gtg-nvidia-g-sync-amd-freesynctm-hdr10-srgb-99-hdmi-dis-11068",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Anúncio patrocinado – Monitor Gamer LG UltraGear 24” IPS, Full HD, 180Hz, 1ms (GtG), HDMI, DisplayPort, HDR10, sRGB 99%, N...",
+      "short_description": "",
+      "current_price": "664.05",
+      "original_price": "1199.00",
+      "discount_pct": "45.00",
+      "image_url": "https://m.media-amazon.com/images/I/61aIuJu0M0L._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0D8DPT7ZY?linkCode=sl2&tag=desconto.bot-20&linkId=ed5b0d53bbeca6e1245fce6bf9e627ef&th=1",
+      "detail_url": "/oferta?slug=monitor-gamer-lg-ultragear-24-24gs60f-b-ips-full-hd-180hz-1ms-gtg-nvidia-g-sync-amd-freesynctm-hdr10-srgb-99-hdmi-dis-11068",
+      "price_collected_at": "2026-12-16T00:52:08.534353+00:00"
+    },
+    {
+      "id": 3081,
+      "slug": "lava-e-seca-samsung-wd11m-com-digital-inverter-inox-11kg-cor-inox-look-127v-3081",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Lava E Seca Samsung Wd11m Com Digital Inverter Inox 11kg Cor Inox look",
+      "short_description": "",
+      "current_price": "3267.00",
+      "original_price": "3699.00",
+      "discount_pct": "11.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_687549-MLA99986849451_112025-O.webp",
+      "affiliate_link": "https://meli.la/123Y9hv",
+      "detail_url": "/oferta?slug=lava-e-seca-samsung-wd11m-com-digital-inverter-inox-11kg-cor-inox-look-127v-3081",
+      "price_collected_at": "2026-12-16T00:47:18.124671+00:00"
+    },
+    {
+      "id": 2718,
+      "slug": "vinho-fino-tinto-portugues-intimista-alentejo-750ml-2718",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Vinho Fino Tinto Português Intimista Alentejo 750ml",
+      "short_description": "",
+      "current_price": "30.30",
+      "original_price": "35.28",
+      "discount_pct": "14.00",
+      "image_url": "https://m.media-amazon.com/images/I/41PxEWvG91L._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0D4NH9363?linkCode=sl2&tag=desconto.bot-20&linkId=c282d8aaf6fdc0cb80356460e2643f39&th=1",
+      "detail_url": "/oferta?slug=vinho-fino-tinto-portugues-intimista-alentejo-750ml-2718",
+      "price_collected_at": "2026-12-16T00:47:12.533109+00:00"
     },
     {
       "id": 2344,
@@ -36,7 +138,109 @@
       "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_673950-MLA99394598783_112025-O.webp",
       "affiliate_link": "https://meli.la/2FTxeZ3",
       "detail_url": "/oferta?slug=fone-de-ouvido-headphone-dapon-h02d-bluetooth-51-over-ear-22-horas-de-bateria-cor-preto-2344",
-      "price_collected_at": "2026-12-16T00:22:19.644287+00:00"
+      "price_collected_at": "2026-12-16T00:42:09.443221+00:00"
+    },
+    {
+      "id": 23844,
+      "slug": "apple-earpods-fone-de-ouvido-usb-c-branco-distribuidor-autorizado-distribuidor-autorizado-23844",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Apple Earpods Fone de ouvido USB-C Branco Distribuidor Autorizado - Distribuidor Autorizado",
+      "short_description": "",
+      "current_price": "158.00",
+      "original_price": "339.00",
+      "discount_pct": "53.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_919673-MLA95657512364_102025-O.webp",
+      "affiliate_link": "https://meli.la/13LYihR",
+      "detail_url": "/oferta?slug=apple-earpods-fone-de-ouvido-usb-c-branco-distribuidor-autorizado-distribuidor-autorizado-23844",
+      "price_collected_at": "2026-12-16T00:38:50.303971+00:00"
+    },
+    {
+      "id": 11656,
+      "slug": "perfume-arabe-lattafa-opulent-dubai-eau-de-parfum-100-ml-11656",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Árabe Lattafa Opulent Dubai Eau De Parfum 100 ML",
+      "short_description": "",
+      "current_price": "153.00",
+      "original_price": "184.00",
+      "discount_pct": "17.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_695369-MLA88593541334_072025-O.webp",
+      "affiliate_link": "https://meli.la/2vgHzHA",
+      "detail_url": "/oferta?slug=perfume-arabe-lattafa-opulent-dubai-eau-de-parfum-100-ml-11656",
+      "price_collected_at": "2026-12-16T00:37:16.446126+00:00"
+    },
+    {
+      "id": 22081,
+      "slug": "fone-de-ouvido-dapon-h02d-bluetooth-51-sem-fio-e-p2-com-microfone-integrado-e-almofadas-macias-na-cor-bege-22081",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Fone de Ouvido Dapon H02D Bluetooth 5.1, Sem Fio e P2, com Microfone Integrado e Almofadas Macias na Cor Bege",
+      "short_description": "",
+      "current_price": "75.00",
+      "original_price": "149.00",
+      "discount_pct": "49.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_672724-MLA99248419824_112025-O.webp",
+      "affiliate_link": "https://meli.la/2MedE1z",
+      "detail_url": "/oferta?slug=fone-de-ouvido-dapon-h02d-bluetooth-51-sem-fio-e-p2-com-microfone-integrado-e-almofadas-macias-na-cor-bege-22081",
+      "price_collected_at": "2026-12-16T00:32:04.645151+00:00"
+    },
+    {
+      "id": 5739,
+      "slug": "2-conjunto-fitness-feminino-top-e-short-de-academia-5739",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "2 Conjunto Fitness Feminino Top E Short De Academia",
+      "short_description": "",
+      "current_price": "62.00",
+      "original_price": "78.00",
+      "discount_pct": "21.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_699054-MLB119471170945_102026-V-2-conjunto-fitness-feminino-top-e-short-de-academia.webp",
+      "affiliate_link": "https://meli.la/323rQ8G",
+      "detail_url": "/oferta?slug=2-conjunto-fitness-feminino-top-e-short-de-academia-5739",
+      "price_collected_at": "2026-12-16T00:27:18.056494+00:00"
+    },
+    {
+      "id": 24878,
+      "slug": "pack-racao-umida-whiskas-sache-frango-ao-molho-para-gatos-adultos-leve-20-pague-16-24878",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Pack Ração Úmida Whiskas Sachê Frango ao Molho para Gatos Adultos - Leve 20 Pague 16",
+      "short_description": "",
+      "current_price": "43.60",
+      "original_price": "54.20",
+      "discount_pct": "20.00",
+      "image_url": "https://m.media-amazon.com/images/I/811NwSk-AgL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0DPXVPRGC?linkCode=sl2&tag=desconto.bot-20&linkId=8107b010a56e4e63b15e1cbe62a28f51&th=1",
+      "detail_url": "/oferta?slug=pack-racao-umida-whiskas-sache-frango-ao-molho-para-gatos-adultos-leve-20-pague-16-24878",
+      "price_collected_at": "2026-12-16T00:27:13.761329+00:00"
+    },
+    {
+      "id": 25516,
+      "slug": "cafe-melitta-sabor-da-fazenda-pouch-500g-25516",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "CAFÉ MELITTA SABOR DA FAZENDA POUCH 500g",
+      "short_description": "",
+      "current_price": "22.57",
+      "original_price": "29.03",
+      "discount_pct": "22.00",
+      "image_url": "https://m.media-amazon.com/images/I/61LvtiN8B2L._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B00G8301DY?linkCode=sl2&tag=desconto.bot-20&linkId=29307451eb08f1dc0e117de2c95b51f2&th=1",
+      "detail_url": "/oferta?slug=cafe-melitta-sabor-da-fazenda-pouch-500g-25516",
+      "price_collected_at": "2026-12-16T00:22:26.405924+00:00"
     },
     {
       "id": 27492,
@@ -20337,23 +20541,6 @@
       "price_collected_at": "2026-12-15T13:52:44.377601+00:00"
     },
     {
-      "id": 23844,
-      "slug": "apple-earpods-fone-de-ouvido-usb-c-branco-distribuidor-autorizado-distribuidor-autorizado-23844",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Apple Earpods Fone de ouvido USB-C Branco Distribuidor Autorizado - Distribuidor Autorizado",
-      "short_description": "",
-      "current_price": "157.00",
-      "original_price": "339.00",
-      "discount_pct": "53.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_919673-MLA95657512364_102025-O.webp",
-      "affiliate_link": "https://meli.la/13LYihR",
-      "detail_url": "/oferta?slug=apple-earpods-fone-de-ouvido-usb-c-branco-distribuidor-autorizado-distribuidor-autorizado-23844",
-      "price_collected_at": "2026-12-15T13:52:39.916597+00:00"
-    },
-    {
       "id": 26879,
       "slug": "lava-loucas-brastemp-8-servicos-inox-blf08bs-26879",
       "marketplace": {
@@ -36298,329 +36485,6 @@
       "affiliate_link": "https://s.shopee.com.br/W8weouYBb",
       "detail_url": "/oferta?slug=caixa-de-som-bluetooth-jbl-boombox-4-com-auracast-ip68-azul-28913918-26444",
       "price_collected_at": "2026-12-14T12:54:46.243909+00:00"
-    },
-    {
-      "id": 26863,
-      "slug": "biscoito-com-chocolate-chocobiscuit-nestle-ao-leite-78g-26863",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Biscoito com Chocolate Chocobiscuit NESTLÉ Ao Leite 78g",
-      "short_description": "",
-      "current_price": "5.99",
-      "original_price": "7.29",
-      "discount_pct": "18.00",
-      "image_url": "https://m.media-amazon.com/images/I/71AW0zCQHkL._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B0D8GFPZCG?linkCode=sl2&tag=desconto.bot-20&linkId=67c21cde271fe5e5f6cf4fb205b8dd63&th=1",
-      "detail_url": "/oferta?slug=biscoito-com-chocolate-chocobiscuit-nestle-ao-leite-78g-26863",
-      "price_collected_at": "2026-12-14T12:52:31.287434+00:00"
-    },
-    {
-      "id": 19976,
-      "slug": "tenis-nike-run-defy-masculino-19976",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Tênis Nike Run Defy Masculino",
-      "short_description": "",
-      "current_price": "249.00",
-      "original_price": "349.00",
-      "discount_pct": "28.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_610700-MLB89574544646_082025-V-tnis-nike-run-defy-masculino.webp",
-      "affiliate_link": "https://meli.la/1ropfos",
-      "detail_url": "/oferta?slug=tenis-nike-run-defy-masculino-19976",
-      "price_collected_at": "2026-12-14T12:47:12.258468+00:00"
-    },
-    {
-      "id": 26868,
-      "slug": "lego-pokemon-rayquaza-72168-conjunto-de-construcao-colecionavel-para-adultos-anos-18-kit-de-modelo-pokemon-articulado-26868",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "LEGO Pokémon Rayquaza 72168 | Conjunto De Construção Colecionável Para Adultos, Anos 18+, Kit De Modelo Pokémon Articulado...",
-      "short_description": "",
-      "current_price": "699.00",
-      "original_price": "1099.99",
-      "discount_pct": "36.00",
-      "image_url": "https://m.media-amazon.com/images/I/81AjKwLCdqL._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B0G2SYFR2F?linkCode=sl2&tag=desconto.bot-20&linkId=a08afb3d97dd0b0905fb9a10d74ac119&th=1",
-      "detail_url": "/oferta?slug=lego-pokemon-rayquaza-72168-conjunto-de-construcao-colecionavel-para-adultos-anos-18-kit-de-modelo-pokemon-articulado-26868",
-      "price_collected_at": "2026-12-14T12:42:23.985607+00:00"
-    },
-    {
-      "id": 26869,
-      "slug": "geladeira-consul-cycle-defrost-332-litros-duplex-crd37mb-26869",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Geladeira Consul Cycle Defrost 332 Litros Duplex - CRD37MB",
-      "short_description": "",
-      "current_price": "1999.00",
-      "original_price": "2099.00",
-      "discount_pct": "4.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_980792-MLA105507030150_012026-O.webp",
-      "affiliate_link": "https://produto.mercadolivre.com.br/MLB-7404919360",
-      "detail_url": "/oferta?slug=geladeira-consul-cycle-defrost-332-litros-duplex-crd37mb-26869",
-      "price_collected_at": "2026-12-14T12:42:15.941648+00:00"
-    },
-    {
-      "id": 26870,
-      "slug": "perfume-feminino-dolcegabbana-my-devotion-edpi-100-ml-26870",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Perfume feminino Dolce&Gabbana My Devotion Edpi 100 ml",
-      "short_description": "",
-      "current_price": "750.00",
-      "original_price": "1159.00",
-      "discount_pct": "35.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_837305-MLA110915692831_042026-O.webp",
-      "affiliate_link": "https://produto.mercadolivre.com.br/MLB-7443477206",
-      "detail_url": "/oferta?slug=perfume-feminino-dolcegabbana-my-devotion-edpi-100-ml-26870",
-      "price_collected_at": "2026-12-14T12:41:43.153378+00:00"
-    },
-    {
-      "id": 25905,
-      "slug": "caixa-de-som-jbl-amplificada-partybox-club-130-200w-branca-25905",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Caixa De Som Jbl Amplificada Partybox Club 130 200w Branca",
-      "short_description": "",
-      "current_price": "1981.00",
-      "original_price": "2499.00",
-      "discount_pct": "20.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_966424-MLA113954470934_072026-O.webp",
-      "affiliate_link": "https://meli.la/1NieAPb",
-      "detail_url": "/oferta?slug=caixa-de-som-jbl-amplificada-partybox-club-130-200w-branca-25905",
-      "price_collected_at": "2026-12-14T12:41:30.534403+00:00"
-    },
-    {
-      "id": 26861,
-      "slug": "perfume-banderas-blue-seduction-eau-de-toilette-200-ml-masculino-26861",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Perfume Banderas Blue Seduction Eau de Toilette 200 ml Masculino",
-      "short_description": "",
-      "current_price": "170.00",
-      "original_price": "288.00",
-      "discount_pct": "41.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_618941-MLA87726824011_072025-O.webp",
-      "affiliate_link": "https://produto.mercadolivre.com.br/MLB-6624004908",
-      "detail_url": "/oferta?slug=perfume-banderas-blue-seduction-eau-de-toilette-200-ml-masculino-26861",
-      "price_collected_at": "2026-12-14T12:41:10.300575+00:00"
-    },
-    {
-      "id": 26866,
-      "slug": "kit-shampoo-e-mascara-loreal-professionnel-absolut-repair-26866",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Kit Shampoo E Máscara L'oréal Professionnel Absolut Repair",
-      "short_description": "",
-      "current_price": "244.00",
-      "original_price": "304.00",
-      "discount_pct": "19.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_881635-MLB121993105753_112026-O.webp",
-      "affiliate_link": "https://produto.mercadolivre.com.br/MLB-5587023189",
-      "detail_url": "/oferta?slug=kit-shampoo-e-mascara-loreal-professionnel-absolut-repair-26866",
-      "price_collected_at": "2026-12-14T12:37:52.612596+00:00"
-    },
-    {
-      "id": 187,
-      "slug": "camiseta-termica-feminina-uv50-puma-manga-curta-original-187",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Camiseta Térmica Feminina Uv50+ Puma Manga Curta Original",
-      "short_description": "",
-      "current_price": "69.00",
-      "original_price": "225.00",
-      "discount_pct": "68.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_755485-MLB116714524527_082026-V-camiseta-termica-feminina-uv50-puma-manga-curta-original.webp",
-      "affiliate_link": "https://meli.la/24exGvQ",
-      "detail_url": "/oferta?slug=camiseta-termica-feminina-uv50-puma-manga-curta-original-187",
-      "price_collected_at": "2026-12-14T12:37:20.227754+00:00"
-    },
-    {
-      "id": 26867,
-      "slug": "nanlac-comfor-formula-infantil-800g-26867",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Nanlac Comfor - Fórmula Infantil, 800G",
-      "short_description": "",
-      "current_price": "68.90",
-      "original_price": "68.90",
-      "discount_pct": "0.00",
-      "image_url": "https://m.media-amazon.com/images/I/61NKHNAQL1L._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B07M73V8QT?linkCode=sl2&tag=desconto.bot-20&linkId=ec110c6cff56cf6f936a83ad5137e49f&th=1",
-      "detail_url": "/oferta?slug=nanlac-comfor-formula-infantil-800g-26867",
-      "price_collected_at": "2026-12-14T12:37:14.831612+00:00"
-    },
-    {
-      "id": 25977,
-      "slug": "perfume-arabe-philos-pura-unisex-eau-de-parfum-100ml-25977",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Perfume Arabe Philos Pura Unisex Eau de Parfum 100ml",
-      "short_description": "",
-      "current_price": "181.00",
-      "original_price": "258.00",
-      "discount_pct": "29.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_983234-MLA123479047043_122026-O.webp",
-      "affiliate_link": "https://meli.la/1JNw2tQ",
-      "detail_url": "/oferta?slug=perfume-arabe-philos-pura-unisex-eau-de-parfum-100ml-25977",
-      "price_collected_at": "2026-12-14T12:34:22.759078+00:00"
-    },
-    {
-      "id": 25423,
-      "slug": "kit-60-bolas-bolinhas-enfeite-natal-3cm-lisa-fosca-glitter-25423",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Kit 60 Bolas Bolinhas Enfeite Natal 3cm Lisa Fosca Glitter",
-      "short_description": "",
-      "current_price": "29.00",
-      "original_price": "59.00",
-      "discount_pct": "50.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_697879-MLB80737024684_112024-V-kit-60-bolas-bolinhas-enfeite-natal-3cm-lisa-fosca-glitter.webp",
-      "affiliate_link": "https://meli.la/2TQXP4F",
-      "detail_url": "/oferta?slug=kit-60-bolas-bolinhas-enfeite-natal-3cm-lisa-fosca-glitter-25423",
-      "price_collected_at": "2026-12-14T12:32:51.929527+00:00"
-    },
-    {
-      "id": 26857,
-      "slug": "tenis-feminino-streettalk-slip-on-adidas-preto-liso-37-br-26857",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Tênis Feminino Streettalk Slip On adidas Preto Liso 37 Br",
-      "short_description": "",
-      "current_price": "299.00",
-      "original_price": "399.00",
-      "discount_pct": "25.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_622289-MLB119117431702_112026-V-tnis-feminino-streettalk-slip-on-adidas-preto-liso-37-br.webp",
-      "affiliate_link": "https://produto.mercadolivre.com.br/MLB-6722221844-tnis-feminino-streettalk-slip-on-adidas-preto-liso-37-br-_JM",
-      "detail_url": "/oferta?slug=tenis-feminino-streettalk-slip-on-adidas-preto-liso-37-br-26857",
-      "price_collected_at": "2026-12-14T12:32:35.395995+00:00"
-    },
-    {
-      "id": 719,
-      "slug": "kit-presente-cuide-se-bem-deleite-o-boticario-3-itens-719",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "kit Presente Cuide-Se Bem Deleite O Boticário 3 itens",
-      "short_description": "",
-      "current_price": "99.00",
-      "original_price": "109.00",
-      "discount_pct": "9.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_774946-MLA106898902116_022026-O.webp",
-      "affiliate_link": "https://meli.la/2tpf6qj",
-      "detail_url": "/oferta?slug=kit-presente-cuide-se-bem-deleite-o-boticario-3-itens-719",
-      "price_collected_at": "2026-12-14T12:32:28.445858+00:00"
-    },
-    {
-      "id": 25518,
-      "slug": "cafe-starbucks-frappuccino-caramelo-280ml-25518",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Café STARBUCKS Frappuccino Caramelo 280ml",
-      "short_description": "",
-      "current_price": "10.99",
-      "original_price": "10.99",
-      "discount_pct": "0.00",
-      "image_url": "https://m.media-amazon.com/images/I/41aTYtZaEtL._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B0CR4J8B67?linkCode=sl2&tag=desconto.bot-20&linkId=337f754b6c17c2f20b1d0bcd421e05a6&th=1",
-      "detail_url": "/oferta?slug=cafe-starbucks-frappuccino-caramelo-280ml-25518",
-      "price_collected_at": "2026-12-14T12:32:11.371333+00:00"
-    },
-    {
-      "id": 26865,
-      "slug": "burberry-goddess-perfume-feminino-edp-50ml-26865",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Burberry Goddess Perfume Feminino Edp 50ml",
-      "short_description": "",
-      "current_price": "508.00",
-      "original_price": "808.00",
-      "discount_pct": "37.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_964704-MLA84841212117_052025-O.webp",
-      "affiliate_link": "https://produto.mercadolivre.com.br/MLB-7183607590",
-      "detail_url": "/oferta?slug=burberry-goddess-perfume-feminino-edp-50ml-26865",
-      "price_collected_at": "2026-12-14T12:32:04.158990+00:00"
-    },
-    {
-      "id": 26862,
-      "slug": "biscoito-calipso-chocolate-130g-pacote-de-1-26862",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Biscoito, Calipso, Chocolate, 130g, Pacote de 1",
-      "short_description": "",
-      "current_price": "7.68",
-      "original_price": "11.59",
-      "discount_pct": "34.00",
-      "image_url": "https://m.media-amazon.com/images/I/71E9kuAWTbL._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B07ZD8RR5C?linkCode=sl2&tag=desconto.bot-20&linkId=46f7def8e3e0c17b6e51e42ecb3df379&th=1",
-      "detail_url": "/oferta?slug=biscoito-calipso-chocolate-130g-pacote-de-1-26862",
-      "price_collected_at": "2026-12-14T12:27:35.458207+00:00"
-    },
-    {
-      "id": 5479,
-      "slug": "camiseta-masculina-basica-slim-algodao-varias-cores-ogochi-5479",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Camiseta Masculina Básica Slim Algodão - Várias Cores Ogochi",
-      "short_description": "",
-      "current_price": "53.00",
-      "original_price": "69.00",
-      "discount_pct": "23.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_951368-MLB107638587427_022026-V-camiseta-masculina-basica-slim-algodo-varias-cores-ogochi.webp",
-      "affiliate_link": "https://meli.la/23bGNxr",
-      "detail_url": "/oferta?slug=camiseta-masculina-basica-slim-algodao-varias-cores-ogochi-5479",
-      "price_collected_at": "2026-12-14T12:27:16.361635+00:00"
-    },
-    {
-      "id": 26864,
-      "slug": "pack-nestle-purina-friskies-racao-umida-para-gatos-adultos-frango-ao-molho-com-15-saches-85g-26864",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Pack Nestlé Purina Friskies Ração Úmida Para Gatos Adultos Frango Ao Molho - Com 15 Sachês 85g",
-      "short_description": "",
-      "current_price": "36.33",
-      "original_price": "57.44",
-      "discount_pct": "37.00",
-      "image_url": "https://m.media-amazon.com/images/I/61YBuWx60gL._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B08T1TW43G?linkCode=sl2&tag=desconto.bot-20&linkId=a4e4cce20cb9b62aeac220ae53bb8459&th=1",
-      "detail_url": "/oferta?slug=pack-nestle-purina-friskies-racao-umida-para-gatos-adultos-frango-ao-molho-com-15-saches-85g-26864",
-      "price_collected_at": "2026-12-14T12:27:11.125563+00:00"
     }
   ]
 }

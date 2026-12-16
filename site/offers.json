@@ -1,9 +1,94 @@
 {
   "version": "2.0",
-  "generated_at": "2026-12-16T22:33:00.583325+00:00",
+  "generated_at": "2026-12-16T22:37:57.381402+00:00",
   "site_base_url": "https://descontos-bot.vercel.app",
   "disclosure": "Como Associado da Amazon, ganho por compras qualificadas.",
   "offers": [
+    {
+      "id": 999,
+      "slug": "kit-2-calcas-jogger-tactel-com-elastano-impulse-999",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Kit 2 Calças Jogger Tactel Com Elastano Impulse",
+      "short_description": "",
+      "current_price": "60.00",
+      "original_price": "112.00",
+      "discount_pct": "46.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_664658-MLB96932532195_112025-V-kit-2-calcas-jogger-tactel-com-elastano-impulse.webp",
+      "affiliate_link": "https://meli.la/2pJJ1HJ",
+      "detail_url": "/oferta?slug=kit-2-calcas-jogger-tactel-com-elastano-impulse-999",
+      "price_collected_at": "2026-12-16T22:37:27.675358+00:00"
+    },
+    {
+      "id": 27758,
+      "slug": "enxaguante-bucal-sem-alcool-colgate-plax-odor-control-1l-controle-do-halito-em-litro-27758",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Enxaguante Bucal Sem Álcool Colgate Plax Odor Control 1L | Controle do hálito em litro",
+      "short_description": "",
+      "current_price": "19.99",
+      "original_price": "33.97",
+      "discount_pct": "41.00",
+      "image_url": "https://m.media-amazon.com/images/I/813Me1LF8SL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0BF822DBD?linkCode=sl2&tag=desconto.bot-20&linkId=c860366873829307145e1e2baeb4da40&th=1",
+      "detail_url": "/oferta?slug=enxaguante-bucal-sem-alcool-colgate-plax-odor-control-1l-controle-do-halito-em-litro-27758",
+      "price_collected_at": "2026-12-16T22:37:23.284332+00:00"
+    },
+    {
+      "id": 7970,
+      "slug": "carregador-portatil-power-bank-i2go-10000mah-cor-preto-7970",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Carregador Portatil (power Bank) I2go 10000mah 2 Saidas USB Preto - I2go Plus Preto",
+      "short_description": "",
+      "current_price": "69.00",
+      "original_price": "149.00",
+      "discount_pct": "53.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_974034-MLA118564893844_102026-O.webp",
+      "affiliate_link": "https://meli.la/2c8Ev7h",
+      "detail_url": "/oferta?slug=carregador-portatil-power-bank-i2go-10000mah-cor-preto-7970",
+      "price_collected_at": "2026-12-16T22:37:17.162311+00:00"
+    },
+    {
+      "id": 25171,
+      "slug": "toshiba-smart-tv-qled-fhd-50-polegadas-50v45ss-com-processador-hg-inteligencia-toshiba-ai-e-audio-potente-multicanal-25171",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Toshiba Smart TV QLED FHD 50\" Polegadas 50V45SS com Processador HG Inteligência Toshiba AI e Áudio Potente multicanal",
+      "short_description": "",
+      "current_price": "1842.03",
+      "original_price": "2299.00",
+      "discount_pct": "20.00",
+      "image_url": "https://m.media-amazon.com/images/I/81xWZT8E1pL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0HCRDWF9C?linkCode=sl2&tag=desconto.bot-20&linkId=cfd67a520fc9aa0d7d3f2c397ec14618&th=1",
+      "detail_url": "/oferta?slug=toshiba-smart-tv-qled-fhd-50-polegadas-50v45ss-com-processador-hg-inteligencia-toshiba-ai-e-audio-potente-multicanal-25171",
+      "price_collected_at": "2026-12-16T22:37:11.369895+00:00"
+    },
+    {
+      "id": 17137,
+      "slug": "armani-beauty-perfume-masculino-acqua-di-gio-eau-de-toilette-200ml-17137",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Armani Beauty Perfume Masculino Acqua Di Giò Eau de Toilette 200ml",
+      "short_description": "",
+      "current_price": "663.00",
+      "original_price": "1249.00",
+      "discount_pct": "46.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_685506-MLA99749900880_122025-O.webp",
+      "affiliate_link": "https://meli.la/1iYJQTh",
+      "detail_url": "/oferta?slug=armani-beauty-perfume-masculino-acqua-di-gio-eau-de-toilette-200ml-17137",
+      "price_collected_at": "2026-12-16T22:37:04.654962+00:00"
+    },
     {
       "id": 24766,
       "slug": "uber-gift-card-r50-digital-24766",
@@ -54,23 +139,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B0B46TH84S?linkCode=sl2&tag=desconto.bot-20&linkId=04cb700f200b6bb7df498fda600932e0&th=1",
       "detail_url": "/oferta?slug=loreal-paris-revitalift-serum-facial-noturno-com-retinol-puro-corrige-rugas-profundas-uniformiza-o-tom-da-pele-melhora-26871",
       "price_collected_at": "2026-12-16T22:32:24.518344+00:00"
-    },
-    {
-      "id": 7970,
-      "slug": "carregador-portatil-power-bank-i2go-10000mah-cor-preto-7970",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Carregador Portatil (power Bank) I2go 10000mah 2 Saidas USB Preto - I2go Plus Preto",
-      "short_description": "",
-      "current_price": "69.00",
-      "original_price": "149.00",
-      "discount_pct": "53.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_974034-MLA118564893844_102026-O.webp",
-      "affiliate_link": "https://meli.la/2c8Ev7h",
-      "detail_url": "/oferta?slug=carregador-portatil-power-bank-i2go-10000mah-cor-preto-7970",
-      "price_collected_at": "2026-12-16T22:32:18.181854+00:00"
     },
     {
       "id": 20577,
@@ -513,23 +581,6 @@
       "affiliate_link": "https://meli.la/1EzCc8j",
       "detail_url": "/oferta?slug=polo-masculina-lacoste-slim-fit-original-1881",
       "price_collected_at": "2026-12-16T22:02:37.329091+00:00"
-    },
-    {
-      "id": 17137,
-      "slug": "armani-beauty-perfume-masculino-acqua-di-gio-eau-de-toilette-200ml-17137",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Armani Beauty Perfume Masculino Acqua Di Giò Eau de Toilette 200ml",
-      "short_description": "",
-      "current_price": "663.00",
-      "original_price": "1249.00",
-      "discount_pct": "46.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_685506-MLA99749900880_122025-O.webp",
-      "affiliate_link": "https://meli.la/1iYJQTh",
-      "detail_url": "/oferta?slug=armani-beauty-perfume-masculino-acqua-di-gio-eau-de-toilette-200ml-17137",
-      "price_collected_at": "2026-12-16T22:02:25.559877+00:00"
     },
     {
       "id": 27753,
@@ -1193,23 +1244,6 @@
       "affiliate_link": "https://meli.la/2BApysB",
       "detail_url": "/oferta?slug=perfume-jean-paul-gaultier-scandal-absolu-parfum-concentre-for-him-100-ml-masculino-25132",
       "price_collected_at": "2026-12-16T21:12:13.839087+00:00"
-    },
-    {
-      "id": 999,
-      "slug": "kit-2-calcas-jogger-tactel-com-elastano-impulse-999",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Kit 2 Calças Jogger Tactel Com Elastano Impulse",
-      "short_description": "",
-      "current_price": "60.00",
-      "original_price": "112.00",
-      "discount_pct": "46.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_664658-MLB96932532195_112025-V-kit-2-calcas-jogger-tactel-com-elastano-impulse.webp",
-      "affiliate_link": "https://meli.la/2pJJ1HJ",
-      "detail_url": "/oferta?slug=kit-2-calcas-jogger-tactel-com-elastano-impulse-999",
-      "price_collected_at": "2026-12-16T21:12:07.923528+00:00"
     },
     {
       "id": 27740,
@@ -21576,23 +21610,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B07XLMGFG5?linkCode=sl2&tag=desconto.bot-20&linkId=01e7060636ff9f154939b95f6a05c7ce&th=1",
       "detail_url": "/oferta?slug=casa-perini-espumante-brut-rose-750-ml-27498",
       "price_collected_at": "2026-12-16T11:02:30.658848+00:00"
-    },
-    {
-      "id": 25171,
-      "slug": "toshiba-smart-tv-qled-fhd-50-polegadas-50v45ss-com-processador-hg-inteligencia-toshiba-ai-e-audio-potente-multicanal-25171",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Toshiba Smart TV QLED FHD 50\" Polegadas 50V45SS com Processador HG Inteligência Toshiba AI e Áudio Potente multicanal",
-      "short_description": "",
-      "current_price": "1842.03",
-      "original_price": "2299.00",
-      "discount_pct": "20.00",
-      "image_url": "https://m.media-amazon.com/images/I/81xWZT8E1pL._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B0HCRDWF9C?linkCode=sl2&tag=desconto.bot-20&linkId=cfd67a520fc9aa0d7d3f2c397ec14618&th=1",
-      "detail_url": "/oferta?slug=toshiba-smart-tv-qled-fhd-50-polegadas-50v45ss-com-processador-hg-inteligencia-toshiba-ai-e-audio-potente-multicanal-25171",
-      "price_collected_at": "2026-12-16T11:02:22.281222+00:00"
     },
     {
       "id": 18652,

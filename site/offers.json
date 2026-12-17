@@ -1,9 +1,43 @@
 {
   "version": "2.0",
-  "generated_at": "2026-12-17T22:13:32.704360+00:00",
+  "generated_at": "2026-12-17T22:18:04.886255+00:00",
   "site_base_url": "https://descontos-bot.vercel.app",
   "disclosure": "Como Associado da Amazon, ganho por compras qualificadas.",
   "offers": [
+    {
+      "id": 19825,
+      "slug": "1-million-elixir-rabanne-masc-edp-200ml-19825",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "1 Million Elixir Rabanne Masc Edp 200ml",
+      "short_description": "",
+      "current_price": "674.00",
+      "original_price": "1229.00",
+      "discount_pct": "45.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_795322-MLB74246691315_012024-O.webp",
+      "affiliate_link": "https://meli.la/1Vk3nVT",
+      "detail_url": "/oferta?slug=1-million-elixir-rabanne-masc-edp-200ml-19825",
+      "price_collected_at": "2026-12-17T22:17:37.798388+00:00"
+    },
+    {
+      "id": 2666,
+      "slug": "aperitivo-bitter-campari-748ml-2666",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Aperitivo Bitter Campari 748ml",
+      "short_description": "",
+      "current_price": "45.24",
+      "original_price": "59.90",
+      "discount_pct": "24.00",
+      "image_url": "https://m.media-amazon.com/images/I/71a8-9BtUVL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0CPFJMNZB?linkCode=sl2&tag=desconto.bot-20&linkId=a1af103158e772e67fe50491a983a412&th=1",
+      "detail_url": "/oferta?slug=aperitivo-bitter-campari-748ml-2666",
+      "price_collected_at": "2026-12-17T22:17:24.561179+00:00"
+    },
     {
       "id": 27887,
       "slug": "cafe-especial-orfeu-intenso-em-graos-250g-torra-escura-27887",

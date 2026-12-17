@@ -1,9 +1,43 @@
 {
   "version": "2.0",
-  "generated_at": "2026-12-17T11:27:44.444105+00:00",
+  "generated_at": "2026-12-17T11:37:56.162084+00:00",
   "site_base_url": "https://descontos-bot.vercel.app",
   "disclosure": "Como Associado da Amazon, ganho por compras qualificadas.",
   "offers": [
+    {
+      "id": 24757,
+      "slug": "gillette-mach3-carbono-carga-para-aparelho-de-barbear-com-carvao-8-unidades-24757",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Gillette Mach3 Carbono Carga para Aparelho de Barbear com Carvão 8 Unidades",
+      "short_description": "",
+      "current_price": "39.99",
+      "original_price": "99.88",
+      "discount_pct": "60.00",
+      "image_url": "https://m.media-amazon.com/images/I/61hOMCUJU2L._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0D84WRDBB?linkCode=sl2&tag=desconto.bot-20&linkId=907f85bdc0be5021312a7e6add39ba08&th=1",
+      "detail_url": "/oferta?slug=gillette-mach3-carbono-carga-para-aparelho-de-barbear-com-carvao-8-unidades-24757",
+      "price_collected_at": "2026-12-17T11:37:26.599380+00:00"
+    },
+    {
+      "id": 25265,
+      "slug": "oculos-de-sol-ray-ban-hexagonal-rb3548nl-unissex-25265",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Óculos de Sol Ray-Ban Hexagonal RB3548NL Unissex",
+      "short_description": "",
+      "current_price": "499.90",
+      "original_price": "940.00",
+      "discount_pct": "47.00",
+      "image_url": "https://m.media-amazon.com/images/I/51eu2ztv1CL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B07RHFXSN2?linkCode=sl2&tag=desconto.bot-20&linkId=89de3d0893742f31f5c7c793e5b504e0&th=1",
+      "detail_url": "/oferta?slug=oculos-de-sol-ray-ban-hexagonal-rb3548nl-unissex-25265",
+      "price_collected_at": "2026-12-17T11:37:18.157790+00:00"
+    },
     {
       "id": 24504,
       "slug": "stanley-copo-termico-stacking-dried-pine-354ml-24504",
@@ -19,7 +53,75 @@
       "image_url": "https://m.media-amazon.com/images/I/5164JNPQuWL._AC_SL1000_.jpg",
       "affiliate_link": "https://www.amazon.com.br/dp/B0G3RVSWLH?linkCode=sl2&tag=desconto.bot-20&linkId=ea8d8ecd38eaba0cf1898405ac5682da&th=1",
       "detail_url": "/oferta?slug=stanley-copo-termico-stacking-dried-pine-354ml-24504",
-      "price_collected_at": "2026-12-17T11:27:14.808024+00:00"
+      "price_collected_at": "2026-12-17T11:37:12.182072+00:00"
+    },
+    {
+      "id": 20913,
+      "slug": "calca-masculina-social-bolso-faca-embutido-lycra-sarja-slim-20913",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Calça Masculina Social Bolso Faca Embutido Lycra Sarja Slim",
+      "short_description": "",
+      "current_price": "78.00",
+      "original_price": "129.00",
+      "discount_pct": "38.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_648695-MLB86118941158_062025-V-calca-masculina-social-bolso-faca-embutido-lycra-sarja-slim.webp",
+      "affiliate_link": "https://meli.la/14ouRTv",
+      "detail_url": "/oferta?slug=calca-masculina-social-bolso-faca-embutido-lycra-sarja-slim-20913",
+      "price_collected_at": "2026-12-17T11:37:05.538537+00:00"
+    },
+    {
+      "id": 2607,
+      "slug": "revlon-profissional-uniq-one-leave-in-150ml-2607",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Revlon Profissional Uniq One - Leave-in 150ml",
+      "short_description": "",
+      "current_price": "54.15",
+      "original_price": "67.90",
+      "discount_pct": "20.00",
+      "image_url": "https://m.media-amazon.com/images/I/71PXeuNTL+L._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B00CZC5F0G?linkCode=sl2&tag=desconto.bot-20&linkId=141c0c83e5ab275559011c81f8d789cb&th=1",
+      "detail_url": "/oferta?slug=revlon-profissional-uniq-one-leave-in-150ml-2607",
+      "price_collected_at": "2026-12-17T11:32:06.672697+00:00"
+    },
+    {
+      "id": 140,
+      "slug": "tenis-kappa-pulse-unissex-academia-caminhada-140",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Tênis Kappa Pulse Unissex Academia Caminhada",
+      "short_description": "",
+      "current_price": "108.00",
+      "original_price": "229.00",
+      "discount_pct": "52.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_932856-MLB113427111477_062026-V-tnis-kappa-pulse-unissex-academia-caminhada.webp",
+      "affiliate_link": "https://meli.la/1j2hbP6",
+      "detail_url": "/oferta?slug=tenis-kappa-pulse-unissex-academia-caminhada-140",
+      "price_collected_at": "2026-12-17T11:31:10.406961+00:00"
+    },
+    {
+      "id": 12695,
+      "slug": "perfume-masculino-azzaro-wanted-edt-100ml-12695",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Masculino Azzaro Wanted Edt 100ml",
+      "short_description": "",
+      "current_price": "402.00",
+      "original_price": "919.00",
+      "discount_pct": "56.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_970371-MLA114307069732_082026-O.webp",
+      "affiliate_link": "https://meli.la/334Yg2b",
+      "detail_url": "/oferta?slug=perfume-masculino-azzaro-wanted-edt-100ml-12695",
+      "price_collected_at": "2026-12-17T11:31:06.336894+00:00"
     },
     {
       "id": 27543,
@@ -2842,23 +2944,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B07LFLRQXP?linkCode=sl2&tag=desconto.bot-20&linkId=b2c43667db38f398e83bdb2b6e1eb67b&th=1",
       "detail_url": "/oferta?slug=nivea-hidratante-labial-amora-shine-48g-hidratacao-intensa-24h-cor-suave-brilho-delicado-cuidado-diario-manteiga-de-2545",
       "price_collected_at": "2026-12-17T11:02:59.498827+00:00"
-    },
-    {
-      "id": 2607,
-      "slug": "revlon-profissional-uniq-one-leave-in-150ml-2607",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Revlon Profissional Uniq One - Leave-in 150ml",
-      "short_description": "",
-      "current_price": "54.15",
-      "original_price": "67.90",
-      "discount_pct": "20.00",
-      "image_url": "https://m.media-amazon.com/images/I/71PXeuNTL+L._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B00CZC5F0G?linkCode=sl2&tag=desconto.bot-20&linkId=141c0c83e5ab275559011c81f8d789cb&th=1",
-      "detail_url": "/oferta?slug=revlon-profissional-uniq-one-leave-in-150ml-2607",
-      "price_collected_at": "2026-12-17T11:02:59.482785+00:00"
     },
     {
       "id": 2544,
@@ -16087,23 +16172,6 @@
       "price_collected_at": "2026-12-16T20:18:01.413358+00:00"
     },
     {
-      "id": 140,
-      "slug": "tenis-kappa-pulse-unissex-academia-caminhada-140",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Tênis Kappa Pulse Unissex Academia Caminhada",
-      "short_description": "",
-      "current_price": "108.00",
-      "original_price": "229.00",
-      "discount_pct": "52.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_932856-MLB113427111477_062026-V-tnis-kappa-pulse-unissex-academia-caminhada.webp",
-      "affiliate_link": "https://meli.la/1j2hbP6",
-      "detail_url": "/oferta?slug=tenis-kappa-pulse-unissex-academia-caminhada-140",
-      "price_collected_at": "2026-12-16T20:17:54.749503+00:00"
-    },
-    {
       "id": 39,
       "slug": "dove-serum-hidratante-corporal-niacinamida-uniformizador-380ml-39",
       "marketplace": {
@@ -22241,23 +22309,6 @@
       "price_collected_at": "2026-12-16T15:07:49.367476+00:00"
     },
     {
-      "id": 24757,
-      "slug": "gillette-mach3-carbono-carga-para-aparelho-de-barbear-com-carvao-8-unidades-24757",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Gillette Mach3 Carbono Carga para Aparelho de Barbear com Carvão 8 Unidades",
-      "short_description": "",
-      "current_price": "39.99",
-      "original_price": "99.88",
-      "discount_pct": "60.00",
-      "image_url": "https://m.media-amazon.com/images/I/61hOMCUJU2L._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B0D84WRDBB?linkCode=sl2&tag=desconto.bot-20&linkId=907f85bdc0be5021312a7e6add39ba08&th=1",
-      "detail_url": "/oferta?slug=gillette-mach3-carbono-carga-para-aparelho-de-barbear-com-carvao-8-unidades-24757",
-      "price_collected_at": "2026-12-16T15:07:44.122928+00:00"
-    },
-    {
       "id": 14741,
       "slug": "creme-multirreparador-pele-sensivel-cicaplast-baume-b5-la-roche-posay-20ml-14741",
       "marketplace": {
@@ -23871,23 +23922,6 @@
       "affiliate_link": "https://meli.la/2UpqsrH",
       "detail_url": "/oferta?slug=vittak-conjunto-3-bowls-de-inox-com-tampas-plasticas-utensilios-de-cozinha-tamanhos-variados-25841",
       "price_collected_at": "2026-12-16T13:22:31.404986+00:00"
-    },
-    {
-      "id": 12695,
-      "slug": "perfume-masculino-azzaro-wanted-edt-100ml-12695",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Perfume Masculino Azzaro Wanted Edt 100ml",
-      "short_description": "",
-      "current_price": "402.00",
-      "original_price": "829.00",
-      "discount_pct": "51.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_970371-MLA114307069732_082026-O.webp",
-      "affiliate_link": "https://meli.la/334Yg2b",
-      "detail_url": "/oferta?slug=perfume-masculino-azzaro-wanted-edt-100ml-12695",
-      "price_collected_at": "2026-12-16T13:17:50.167212+00:00"
     },
     {
       "id": 27540,
@@ -28512,57 +28546,6 @@
       "affiliate_link": "https://meli.la/2e2XC3i",
       "detail_url": "/oferta?slug=kit-10-pares-meias-mash-invisivel-esportiva-algodao-original-1583",
       "price_collected_at": "2026-12-15T23:38:00.887008+00:00"
-    },
-    {
-      "id": 14870,
-      "slug": "creme-hidratante-epidrat-corpo-intensivo-500g-14870",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Creme Hidratante Epidrat Corpo Intensivo 500g",
-      "short_description": "",
-      "current_price": "87.00",
-      "original_price": "129.00",
-      "discount_pct": "33.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_897128-MLU73616595070_122023-O.webp",
-      "affiliate_link": "https://meli.la/14rhqLf",
-      "detail_url": "/oferta?slug=creme-hidratante-epidrat-corpo-intensivo-500g-14870",
-      "price_collected_at": "2026-12-15T23:37:25.195740+00:00"
-    },
-    {
-      "id": 27471,
-      "slug": "wolff-conjunto-3-pecas-para-banheiro-de-ceramica-oca-branco-27471",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "WOLFF - Conjunto 3 Peças para Banheiro de Cerâmica Oca Branco",
-      "short_description": "",
-      "current_price": "56.90",
-      "original_price": "96.30",
-      "discount_pct": "41.00",
-      "image_url": "https://m.media-amazon.com/images/I/41iCilM3msL._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B0DPJ5MXPF?linkCode=sl2&tag=desconto.bot-20&linkId=04849417ef0788a2ae93e92f3e5cc3ae&th=1",
-      "detail_url": "/oferta?slug=wolff-conjunto-3-pecas-para-banheiro-de-ceramica-oca-branco-27471",
-      "price_collected_at": "2026-12-15T23:32:22.428254+00:00"
-    },
-    {
-      "id": 4843,
-      "slug": "laminas-de-reposicao-originais-philips-oneblade-qp22051-aco-inoxidavel-raspa-apara-e-contorna-pacote-com-2-compative-4843",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Philips OneBlade QP220/51 Lâminas de Reposição Masculinas em Aço Inoxidável – Pacote com 2 Unidades",
-      "short_description": "",
-      "current_price": "94.91",
-      "original_price": "159.90",
-      "discount_pct": "41.00",
-      "image_url": "https://m.media-amazon.com/images/I/61Nh-2olwUL._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B00T5AVD0C?linkCode=sl2&tag=desconto.bot-20&linkId=4dad17692ff8e4ac10ca2fb6f42c9752&th=1",
-      "detail_url": "/oferta?slug=laminas-de-reposicao-originais-philips-oneblade-qp22051-aco-inoxidavel-raspa-apara-e-contorna-pacote-com-2-compative-4843",
-      "price_collected_at": "2026-12-15T23:32:11.387686+00:00"
     }
   ]
 }

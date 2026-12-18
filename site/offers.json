@@ -1,9 +1,315 @@
 {
   "version": "2.0",
-  "generated_at": "2026-12-18T13:38:40.298944+00:00",
+  "generated_at": "2026-12-18T13:53:36.684781+00:00",
   "site_base_url": "https://descontos-bot.vercel.app",
   "disclosure": "Como Associado da Amazon, ganho por compras qualificadas.",
   "offers": [
+    {
+      "id": 9457,
+      "slug": "kit-sabonete-phebo-amarelo-720g-9457",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Kit Sabonete, PHEBO, Amarelo, 720g",
+      "short_description": "",
+      "current_price": "34.99",
+      "original_price": "50.00",
+      "discount_pct": "30.00",
+      "image_url": "https://m.media-amazon.com/images/I/51rOgkMtK5L._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B00N6AKNQW?linkCode=sl2&tag=desconto.bot-20&linkId=dff997de3baba0e1d6bc3be2ff5da4ca&th=1",
+      "detail_url": "/oferta?slug=kit-sabonete-phebo-amarelo-720g-9457",
+      "price_collected_at": "2026-12-18T13:53:07.167300+00:00"
+    },
+    {
+      "id": 28211,
+      "slug": "nescafe-dolce-gusto-pinterest-choco-glamour-10-capsulas-28211",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Nescafé Dolce Gusto Pinterest Choco Glamour 10 Capsulas",
+      "short_description": "",
+      "current_price": "19.99",
+      "original_price": "28.89",
+      "discount_pct": "31.00",
+      "image_url": "https://m.media-amazon.com/images/I/61V3r1aaQwL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0HHTF1YXR?linkCode=sl2&tag=desconto.bot-20&linkId=758a638df8257618a6dad8c59e12d7e6&th=1",
+      "detail_url": "/oferta?slug=nescafe-dolce-gusto-pinterest-choco-glamour-10-capsulas-28211",
+      "price_collected_at": "2026-12-18T13:53:02.118517+00:00"
+    },
+    {
+      "id": 28212,
+      "slug": "vult-protetor-labial-amora-35g-28212",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Vult Protetor Labial Amora - 3,5g",
+      "short_description": "",
+      "current_price": "6.99",
+      "original_price": "17.99",
+      "discount_pct": "61.00",
+      "image_url": "https://m.media-amazon.com/images/I/51ewgcKYDRL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0C2ZP5TR2?linkCode=sl2&tag=desconto.bot-20&linkId=13edc57741e8d5da3fce43677d1869ca&th=1",
+      "detail_url": "/oferta?slug=vult-protetor-labial-amora-35g-28212",
+      "price_collected_at": "2026-12-18T13:52:56.765222+00:00"
+    },
+    {
+      "id": 28213,
+      "slug": "massageador-eletrico-corporal-portatil-body-therapy-com-aquecimento-e-7-acessorios-relaxmedic-127-28213",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Massageador Elétrico Corporal Portátil Body Therapy Com Aquecimento e 7 Acessórios - Relaxmedic (127)",
+      "short_description": "",
+      "current_price": "189.90",
+      "original_price": "315.90",
+      "discount_pct": "40.00",
+      "image_url": "https://m.media-amazon.com/images/I/41Jf8m2E0uL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0BN92B8SR?linkCode=sl2&tag=desconto.bot-20&linkId=7ee7033335c7066dca144f60b53e7c78&th=1",
+      "detail_url": "/oferta?slug=massageador-eletrico-corporal-portatil-body-therapy-com-aquecimento-e-7-acessorios-relaxmedic-127-28213",
+      "price_collected_at": "2026-12-18T13:52:47.116901+00:00"
+    },
+    {
+      "id": 23837,
+      "slug": "conjunto-assadeiras-6-pecas-com-tampa-vermelha-marinex-23837",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Conjunto Assadeiras 6 peças com Tampa Vermelha Marinex",
+      "short_description": "",
+      "current_price": "119.00",
+      "original_price": "199.00",
+      "discount_pct": "40.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_820404-MLA99457486300_112025-O.webp",
+      "affiliate_link": "https://meli.la/2u53CYK",
+      "detail_url": "/oferta?slug=conjunto-assadeiras-6-pecas-com-tampa-vermelha-marinex-23837",
+      "price_collected_at": "2026-12-18T13:52:40.424749+00:00"
+    },
+    {
+      "id": 2674,
+      "slug": "whisky-johnnie-walker-blonde-750ml-2674",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Whisky Johnnie Walker Blonde 750ml",
+      "short_description": "",
+      "current_price": "44.90",
+      "original_price": "115.90",
+      "discount_pct": "61.00",
+      "image_url": "https://m.media-amazon.com/images/I/51JsUkgA+KL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B08VBXJY7P?linkCode=sl2&tag=desconto.bot-20&linkId=79e4f78f77b95d2b3f4caea12da9a2fa&th=1",
+      "detail_url": "/oferta?slug=whisky-johnnie-walker-blonde-750ml-2674",
+      "price_collected_at": "2026-12-18T13:52:35.124866+00:00"
+    },
+    {
+      "id": 19512,
+      "slug": "mondial-ventilador-de-mesa-40cm-super-power-pretoprata-140w-110v-vsp-40-b-19512",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "MONDIAL Ventilador de Mesa 40cm Super Power, Preto/Prata, 140W, 110V - VSP-40-B",
+      "short_description": "",
+      "current_price": "125.90",
+      "original_price": "189.90",
+      "discount_pct": "34.00",
+      "image_url": "https://m.media-amazon.com/images/I/81r2JL+Ru5L._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B09B15RDJ6?linkCode=sl2&tag=desconto.bot-20&linkId=7497f709ce4b174e486d0c08836839da&th=1",
+      "detail_url": "/oferta?slug=mondial-ventilador-de-mesa-40cm-super-power-pretoprata-140w-110v-vsp-40-b-19512",
+      "price_collected_at": "2026-12-18T13:52:23.105602+00:00"
+    },
+    {
+      "id": 25168,
+      "slug": "parafusadeira-com-2-baterias-e-maleta-de-acessorios-mackie-sem-fio-recarregavel-com-luz-de-led-uso-domestico-25168",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Parafusadeira Com 2 Baterias e Maleta de Acessórios Mackie Sem Fio Recarregável Com Luz De Led Uso Doméstico",
+      "short_description": "",
+      "current_price": "99.00",
+      "original_price": "219.00",
+      "discount_pct": "54.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_610931-MLA121520695252_122026-O.webp",
+      "affiliate_link": "https://meli.la/1sKc4pY",
+      "detail_url": "/oferta?slug=parafusadeira-com-2-baterias-e-maleta-de-acessorios-mackie-sem-fio-recarregavel-com-luz-de-led-uso-domestico-25168",
+      "price_collected_at": "2026-12-18T13:52:15.647489+00:00"
+    },
+    {
+      "id": 24504,
+      "slug": "stanley-copo-termico-stacking-dried-pine-354ml-24504",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Stanley Copo Térmico Stacking Dried Pine 354ml",
+      "short_description": "",
+      "current_price": "68.75",
+      "original_price": "109.00",
+      "discount_pct": "37.00",
+      "image_url": "https://m.media-amazon.com/images/I/5164JNPQuWL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0G3RVSWLH?linkCode=sl2&tag=desconto.bot-20&linkId=ea8d8ecd38eaba0cf1898405ac5682da&th=1",
+      "detail_url": "/oferta?slug=stanley-copo-termico-stacking-dried-pine-354ml-24504",
+      "price_collected_at": "2026-12-18T13:52:11.734308+00:00"
+    },
+    {
+      "id": 13154,
+      "slug": "airfryer-wap-prosdocimo-af01-45-litros-visor-e-luz-interna-13154",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Airfryer Wap Prosdócimo Af01 4,5 Litros Visor E Luz Interna",
+      "short_description": "",
+      "current_price": "215.00",
+      "original_price": "381.00",
+      "discount_pct": "43.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_746996-MLA108835451610_032026-O.webp",
+      "affiliate_link": "https://meli.la/1eJXB7o",
+      "detail_url": "/oferta?slug=airfryer-wap-prosdocimo-af01-45-litros-visor-e-luz-interna-13154",
+      "price_collected_at": "2026-12-18T13:52:04.437834+00:00"
+    },
+    {
+      "id": 28209,
+      "slug": "polidora-eletrica-de-mao-holtter-ferramentas-lixadeira-politriz-600w-cor-azul-28209",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Polidora elétrica de mão Holtter Ferramentas Lixadeira Politriz 600W Cor Azul",
+      "short_description": "",
+      "current_price": "95.00",
+      "original_price": "119.00",
+      "discount_pct": "20.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_626405-MLA99475875498_112025-O.webp",
+      "affiliate_link": "https://meli.la/2rqzyxU",
+      "detail_url": "/oferta?slug=polidora-eletrica-de-mao-holtter-ferramentas-lixadeira-politriz-600w-cor-azul-28209",
+      "price_collected_at": "2026-12-18T13:47:34.113890+00:00"
+    },
+    {
+      "id": 13954,
+      "slug": "camiseta-nike-sportswear-tee-icon-futura-masculina-13954",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Camiseta Nike Sportswear Tee Icon Futura Masculina",
+      "short_description": "",
+      "current_price": "73.00",
+      "original_price": "129.00",
+      "discount_pct": "43.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_806365-MLB100379818270_122025-V-camiseta-nike-sportswear-tee-icon-futura-masculina.webp",
+      "affiliate_link": "https://meli.la/2qDYZsH",
+      "detail_url": "/oferta?slug=camiseta-nike-sportswear-tee-icon-futura-masculina-13954",
+      "price_collected_at": "2026-12-18T13:47:29.005762+00:00"
+    },
+    {
+      "id": 4097,
+      "slug": "calca-legging-leg-flare-zero-transparencia-grossa-academia-4097",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Calça Legging Leg Flare Zero Transparência Grossa Academia",
+      "short_description": "",
+      "current_price": "35.00",
+      "original_price": "59.00",
+      "discount_pct": "40.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_658388-MLB90869609638_082025-V-calca-legging-leg-flare-zero-transparncia-grossa-academia.webp",
+      "affiliate_link": "https://meli.la/1V5GVhB",
+      "detail_url": "/oferta?slug=calca-legging-leg-flare-zero-transparencia-grossa-academia-4097",
+      "price_collected_at": "2026-12-18T13:47:23.923850+00:00"
+    },
+    {
+      "id": 12,
+      "slug": "bundle-nintendo-switch-super-mario-bros-wonder-3-meses-de-assinatura-nintendo-switch-online-12",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Anúncio patrocinado – Bundle Nintendo Switch + Super Mario Bros. Wonder + 3 Meses de Assinatura Nintendo Switch Online",
+      "short_description": "",
+      "current_price": "1599.00",
+      "original_price": "2299.00",
+      "discount_pct": "30.00",
+      "image_url": "https://m.media-amazon.com/images/I/61zaf8R7S7L._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0FR6N4WWH?linkCode=sl2&tag=desconto.bot-20&linkId=76ab080fa3f5845b9861fb6635c9f3af&th=1",
+      "detail_url": "/oferta?slug=bundle-nintendo-switch-super-mario-bros-wonder-3-meses-de-assinatura-nintendo-switch-online-12",
+      "price_collected_at": "2026-12-18T13:47:19.741267+00:00"
+    },
+    {
+      "id": 28210,
+      "slug": "batom-liquido-maybelline-superstay-vinyl-ink-gloss-16h-20-coy-42ml-batom-liquido-20-coy-vegano-nao-borra-e-nao-transf-28210",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Batom Líquido Maybelline SuperStay Vinyl Ink Gloss 16h 20 Coy 4,2ml | Batom Líquido 20 Coy, Vegano, Não Borra e Não Transf...",
+      "short_description": "",
+      "current_price": "79.48",
+      "original_price": "110.69",
+      "discount_pct": "28.00",
+      "image_url": "https://m.media-amazon.com/images/I/610cXoVC60L._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B09QH981L7?linkCode=sl2&tag=desconto.bot-20&linkId=d5694ad64447cac7120199833dd7b002&th=1",
+      "detail_url": "/oferta?slug=batom-liquido-maybelline-superstay-vinyl-ink-gloss-16h-20-coy-42ml-batom-liquido-20-coy-vegano-nao-borra-e-nao-transf-28210",
+      "price_collected_at": "2026-12-18T13:47:13.174757+00:00"
+    },
+    {
+      "id": 28018,
+      "slug": "mochila-mizuno-energy-28018",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Mochila Mizuno Energy",
+      "short_description": "",
+      "current_price": "107.00",
+      "original_price": "169.00",
+      "discount_pct": "37.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_970443-MLA102975193951_122025-O.webp",
+      "affiliate_link": "https://meli.la/1t8dFdX",
+      "detail_url": "/oferta?slug=mochila-mizuno-energy-28018",
+      "price_collected_at": "2026-12-18T13:47:05.763143+00:00"
+    },
+    {
+      "id": 6304,
+      "slug": "principia-kit-protetor-solar-facial-ps-01-fps60-6304",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Principia Kit Protetor Solar Facial Ps-01 Fps60",
+      "short_description": "",
+      "current_price": "80.00",
+      "original_price": "98.00",
+      "discount_pct": "17.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_690342-MLA120266304738_112026-O.webp",
+      "affiliate_link": "https://meli.la/12pVBzX",
+      "detail_url": "/oferta?slug=principia-kit-protetor-solar-facial-ps-01-fps60-6304",
+      "price_collected_at": "2026-12-18T13:42:26.056278+00:00"
+    },
+    {
+      "id": 24678,
+      "slug": "capsula-melitta-ristretto-intensidade-11-compativel-nespresso-24678",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Capsula Melitta Ristretto - Intensidade 11 - Compativel Nespresso",
+      "short_description": "",
+      "current_price": "15.00",
+      "original_price": "21.90",
+      "discount_pct": "32.00",
+      "image_url": "https://m.media-amazon.com/images/I/618-O5O+x+L._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0C9JV3CY6?linkCode=sl2&tag=desconto.bot-20&linkId=eebd0bab02e41dc06bf6288eed808acf&th=1",
+      "detail_url": "/oferta?slug=capsula-melitta-ristretto-intensidade-11-compativel-nespresso-24678",
+      "price_collected_at": "2026-12-18T13:42:12.802581+00:00"
+    },
     {
       "id": 28204,
       "slug": "limpador-multiuso-power-fusion-limao-veja-500ml-limpeza-poderosa-com-limao-28204",
@@ -90,23 +396,6 @@
       "price_collected_at": "2026-12-18T13:37:36.755517+00:00"
     },
     {
-      "id": 28018,
-      "slug": "mochila-mizuno-energy-28018",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Mochila Mizuno Energy",
-      "short_description": "",
-      "current_price": "107.00",
-      "original_price": "169.00",
-      "discount_pct": "37.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_970443-MLA102975193951_122025-O.webp",
-      "affiliate_link": "https://meli.la/1t8dFdX",
-      "detail_url": "/oferta?slug=mochila-mizuno-energy-28018",
-      "price_collected_at": "2026-12-18T13:37:29.158993+00:00"
-    },
-    {
       "id": 28207,
       "slug": "creamy-skincare-protetor-solar-50g-fps-60-watery-lotion-toque-seco-efeito-matte-rapida-absorcao-resistente-a-agua-e-28207",
       "marketplace": {
@@ -122,23 +411,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B0BZXJDPWY?linkCode=sl2&tag=desconto.bot-20&linkId=97861eecb2aa886389d839cee57dccfa&th=1",
       "detail_url": "/oferta?slug=creamy-skincare-protetor-solar-50g-fps-60-watery-lotion-toque-seco-efeito-matte-rapida-absorcao-resistente-a-agua-e-28207",
       "price_collected_at": "2026-12-18T13:37:24.918414+00:00"
-    },
-    {
-      "id": 13154,
-      "slug": "airfryer-wap-prosdocimo-af01-45-litros-visor-e-luz-interna-13154",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Airfryer Wap Prosdócimo Af01 4,5 Litros Visor E Luz Interna",
-      "short_description": "",
-      "current_price": "215.00",
-      "original_price": "381.00",
-      "discount_pct": "43.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_746996-MLA108835451610_032026-O.webp",
-      "affiliate_link": "https://meli.la/1eJXB7o",
-      "detail_url": "/oferta?slug=airfryer-wap-prosdocimo-af01-45-litros-visor-e-luz-interna-13154",
-      "price_collected_at": "2026-12-18T13:37:17.498248+00:00"
     },
     {
       "id": 28208,
@@ -328,23 +600,6 @@
       "price_collected_at": "2026-12-18T13:22:51.837768+00:00"
     },
     {
-      "id": 23837,
-      "slug": "conjunto-assadeiras-6-pecas-com-tampa-vermelha-marinex-23837",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Conjunto Assadeiras 6 peças com Tampa Vermelha Marinex",
-      "short_description": "",
-      "current_price": "119.00",
-      "original_price": "199.00",
-      "discount_pct": "40.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_820404-MLA99457486300_112025-O.webp",
-      "affiliate_link": "https://meli.la/2u53CYK",
-      "detail_url": "/oferta?slug=conjunto-assadeiras-6-pecas-com-tampa-vermelha-marinex-23837",
-      "price_collected_at": "2026-12-18T13:22:45.169158+00:00"
-    },
-    {
       "id": 24913,
       "slug": "amaciante-de-roupa-concentrado-downy-brisa-suave-15l-rende-6l-24913",
       "marketplace": {
@@ -411,23 +666,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B00DAPQT3O?linkCode=sl2&tag=desconto.bot-20&linkId=00915aa367055b5ace338adf59b9ba1c&th=1",
       "detail_url": "/oferta?slug=thermos-garrafa-infantil-carros-funtainer-aco-inoxidavel-354-ml-rosa-garrafa-de-agua-infantil-isolada-de-aco-inoxidav-28203",
       "price_collected_at": "2026-12-18T13:22:22.046513+00:00"
-    },
-    {
-      "id": 6304,
-      "slug": "principia-kit-protetor-solar-facial-ps-01-fps60-6304",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Principia Kit Protetor Solar Facial Ps-01 Fps60",
-      "short_description": "",
-      "current_price": "80.00",
-      "original_price": "98.00",
-      "discount_pct": "17.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_690342-MLA120266304738_112026-O.webp",
-      "affiliate_link": "https://meli.la/12pVBzX",
-      "detail_url": "/oferta?slug=principia-kit-protetor-solar-facial-ps-01-fps60-6304",
-      "price_collected_at": "2026-12-18T13:22:14.394024+00:00"
     },
     {
       "id": 25481,
@@ -24077,23 +24315,6 @@
       "price_collected_at": "2026-12-17T15:33:08.531475+00:00"
     },
     {
-      "id": 9457,
-      "slug": "kit-sabonete-phebo-amarelo-720g-9457",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Kit Sabonete, PHEBO, Amarelo, 720g",
-      "short_description": "",
-      "current_price": "34.99",
-      "original_price": "50.00",
-      "discount_pct": "30.00",
-      "image_url": "https://m.media-amazon.com/images/I/51rOgkMtK5L._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B00N6AKNQW?linkCode=sl2&tag=desconto.bot-20&linkId=dff997de3baba0e1d6bc3be2ff5da4ca&th=1",
-      "detail_url": "/oferta?slug=kit-sabonete-phebo-amarelo-720g-9457",
-      "price_collected_at": "2026-12-17T15:33:02.853580+00:00"
-    },
-    {
       "id": 18724,
       "slug": "versace-eros-parfum-masculino-amadeirado-200ml-18724",
       "marketplace": {
@@ -26593,23 +26814,6 @@
       "price_collected_at": "2026-12-17T13:27:11.691994+00:00"
     },
     {
-      "id": 13954,
-      "slug": "camiseta-nike-sportswear-tee-icon-futura-masculina-13954",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Camiseta Nike Sportswear Tee Icon Futura Masculina",
-      "short_description": "",
-      "current_price": "69.00",
-      "original_price": "129.00",
-      "discount_pct": "46.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_806365-MLB100379818270_122025-V-camiseta-nike-sportswear-tee-icon-futura-masculina.webp",
-      "affiliate_link": "https://meli.la/2qDYZsH",
-      "detail_url": "/oferta?slug=camiseta-nike-sportswear-tee-icon-futura-masculina-13954",
-      "price_collected_at": "2026-12-17T13:27:03.895923+00:00"
-    },
-    {
       "id": 27870,
       "slug": "kit-relogio-colar-e-brincos-ponto-de-luz-dourado-feminino-luxo-golden-saint-germain-presente-original-joias-elegante-classico-38mm-27870",
       "marketplace": {
@@ -27817,23 +28021,6 @@
       "price_collected_at": "2026-12-17T11:37:18.157790+00:00"
     },
     {
-      "id": 24504,
-      "slug": "stanley-copo-termico-stacking-dried-pine-354ml-24504",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Stanley Copo Térmico Stacking Dried Pine 354ml",
-      "short_description": "",
-      "current_price": "68.75",
-      "original_price": "109.00",
-      "discount_pct": "37.00",
-      "image_url": "https://m.media-amazon.com/images/I/5164JNPQuWL._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B0G3RVSWLH?linkCode=sl2&tag=desconto.bot-20&linkId=ea8d8ecd38eaba0cf1898405ac5682da&th=1",
-      "detail_url": "/oferta?slug=stanley-copo-termico-stacking-dried-pine-354ml-24504",
-      "price_collected_at": "2026-12-17T11:37:12.182072+00:00"
-    },
-    {
       "id": 20913,
       "slug": "calca-masculina-social-bolso-faca-embutido-lycra-sarja-slim-20913",
       "marketplace": {
@@ -28835,74 +29022,6 @@
       "affiliate_link": "https://meli.la/1Fj33Nt",
       "detail_url": "/oferta?slug=tenis-nike-court-vision-low-next-nature-masculino-12064",
       "price_collected_at": "2026-12-17T02:06:16.572561+00:00"
-    },
-    {
-      "id": 27742,
-      "slug": "pack-maionese-hellmanns-supreme-squeeze-330g-2-unidades-embalagem-pode-variar-27742",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Pack Maionese Hellmann's Supreme Squeeze 330g 2 unidades (Embalagem pode variar)",
-      "short_description": "",
-      "current_price": "17.99",
-      "original_price": "27.99",
-      "discount_pct": "36.00",
-      "image_url": "https://m.media-amazon.com/images/I/81O6qQlZaZL._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B0BZNZ74RM?linkCode=sl2&tag=desconto.bot-20&linkId=d0da8c74bec8bb40cd9148f3983207ec&th=1",
-      "detail_url": "/oferta?slug=pack-maionese-hellmanns-supreme-squeeze-330g-2-unidades-embalagem-pode-variar-27742",
-      "price_collected_at": "2026-12-17T01:52:53.662034+00:00"
-    },
-    {
-      "id": 27751,
-      "slug": "carregador-portatil-turbo-45w-power-bank-20000mah-rapido-2-saidas-cabo-embutido-tipo-c-e-iphone-para-notebook-ate-45w-iphone-samsung-xiaomi-motorola-tablet-smartwatch-branco-27751",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Carregador Portátil Turbo 45w Power Bank 20000mAh Rápido 2 Saídas Cabo Embutido Tipo C e iPhone Para Notebook Até 45w iPhone Samsung Xiaomi Motorola Tablet Smartwatch Branco",
-      "short_description": "",
-      "current_price": "159.00",
-      "original_price": "239.00",
-      "discount_pct": "33.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_997243-MLA115313348656_082026-O.webp",
-      "affiliate_link": "https://meli.la/33fnDMU",
-      "detail_url": "/oferta?slug=carregador-portatil-turbo-45w-power-bank-20000mah-rapido-2-saidas-cabo-embutido-tipo-c-e-iphone-para-notebook-ate-45w-iphone-samsung-xiaomi-motorola-tablet-smartwatch-branco-27751",
-      "price_collected_at": "2026-12-17T01:52:48.433686+00:00"
-    },
-    {
-      "id": 20577,
-      "slug": "anuncio-patrocinado-power-bank-10200mah-bateria-portatil-universal-carga-rapida-display-indicador-entradas-micro-usb-20577",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "ELG Power Bank 10200mAh Carregador Portátil Turbo 22,5W com Display Branco | PD 20W na USB-C, QC 3.0 nas USB-A, Carrega 3 ...",
-      "short_description": "",
-      "current_price": "88.78",
-      "original_price": "139.90",
-      "discount_pct": "37.00",
-      "image_url": "https://m.media-amazon.com/images/I/41cD2D9DNaL._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B0DJ3M81FP?linkCode=sl2&tag=desconto.bot-20&linkId=ad999fe477d298ea4e41d8b3579b077a&th=1",
-      "detail_url": "/oferta?slug=anuncio-patrocinado-power-bank-10200mah-bateria-portatil-universal-carga-rapida-display-indicador-entradas-micro-usb-20577",
-      "price_collected_at": "2026-12-17T01:52:42.784667+00:00"
-    },
-    {
-      "id": 8314,
-      "slug": "adaptador-de-corrente-usb-c-de-20-w-8314",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Adaptador de corrente USB-C de 20 W",
-      "short_description": "",
-      "current_price": "131.39",
-      "original_price": "219.00",
-      "discount_pct": "40.00",
-      "image_url": "https://m.media-amazon.com/images/I/51bbCvTcRvL._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B0CX5DHV4Q?linkCode=sl2&tag=desconto.bot-20&linkId=ebfec01e26839a955a9d02800ba3d43b&th=1",
-      "detail_url": "/oferta?slug=adaptador-de-corrente-usb-c-de-20-w-8314",
-      "price_collected_at": "2026-12-17T01:52:06.054876+00:00"
     }
   ]
 }

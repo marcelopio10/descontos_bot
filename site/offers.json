@@ -1,9 +1,451 @@
 {
   "version": "2.0",
-  "generated_at": "2026-12-18T19:38:25.267766+00:00",
+  "generated_at": "2026-12-18T19:58:20.797771+00:00",
   "site_base_url": "https://descontos-bot.vercel.app",
   "disclosure": "Como Associado da Amazon, ganho por compras qualificadas.",
   "offers": [
+    {
+      "id": 14591,
+      "slug": "perfume-benetton-we-are-tribe-edt-90ml-14591",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Benetton We Are Tribe Edt 90ml",
+      "short_description": "",
+      "current_price": "106.00",
+      "original_price": "239.00",
+      "discount_pct": "55.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_994300-MLA80306497877_102024-O.webp",
+      "affiliate_link": "https://meli.la/1XHgQpg",
+      "detail_url": "/oferta?slug=perfume-benetton-we-are-tribe-edt-90ml-14591",
+      "price_collected_at": "2026-12-18T19:57:48.214293+00:00"
+    },
+    {
+      "id": 14860,
+      "slug": "calca-cargo-masculina-basica-sarja-100-algodao-14860",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Calça Cargo Masculina Básica Sarja 100% Algodão",
+      "short_description": "",
+      "current_price": "56.00",
+      "original_price": "89.00",
+      "discount_pct": "36.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_637173-MLB93193506735_092025-V-calca-cargo-masculina-basica-sarja-100-algodo.webp",
+      "affiliate_link": "https://meli.la/1cgzZFz",
+      "detail_url": "/oferta?slug=calca-cargo-masculina-basica-sarja-100-algodao-14860",
+      "price_collected_at": "2026-12-18T19:57:43.019700+00:00"
+    },
+    {
+      "id": 3500,
+      "slug": "kit-6-pares-meias-soquete-invisivel-lupo-algodao-unissex-3500",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Kit 6 Pares Meias Soquete Invisível Lupo Algodão Unissex",
+      "short_description": "",
+      "current_price": "44.00",
+      "original_price": "82.00",
+      "discount_pct": "46.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_633001-MLB79675473627_092024-V-kit-6-pares-meias-soquete-invisivel-lupo-algodo-unissex.webp",
+      "affiliate_link": "https://meli.la/2EHUR1V",
+      "detail_url": "/oferta?slug=kit-6-pares-meias-soquete-invisivel-lupo-algodao-unissex-3500",
+      "price_collected_at": "2026-12-18T19:57:34.343548+00:00"
+    },
+    {
+      "id": 27407,
+      "slug": "isdin-creme-corporal-woman-antiestrias-apto-para-gravidas-245g-27407",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "ISDIN Creme Corporal Woman Antiestrias Apto para Grávidas - 245g",
+      "short_description": "",
+      "current_price": "113.26",
+      "original_price": "140.90",
+      "discount_pct": "20.00",
+      "image_url": "https://m.media-amazon.com/images/I/61hgAZHlT8L._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B07VYYWYDK?linkCode=sl2&tag=desconto.bot-20&linkId=0e8f64bd48f2e6b884fecec5efc17f75&th=1",
+      "detail_url": "/oferta?slug=isdin-creme-corporal-woman-antiestrias-apto-para-gravidas-245g-27407",
+      "price_collected_at": "2026-12-18T19:57:21.718016+00:00"
+    },
+    {
+      "id": 19844,
+      "slug": "st-dalfour-geleia-de-morango-fraises-284g-19844",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "St Dalfour Geleia de Morango (Fraises), 284g",
+      "short_description": "",
+      "current_price": "33.98",
+      "original_price": "38.90",
+      "discount_pct": "13.00",
+      "image_url": "https://m.media-amazon.com/images/I/51b9tArEuOL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B009LJ1Y42?linkCode=sl2&tag=desconto.bot-20&linkId=43f49b32285fe015ec8d85be5715e66b&th=1",
+      "detail_url": "/oferta?slug=st-dalfour-geleia-de-morango-fraises-284g-19844",
+      "price_collected_at": "2026-12-18T19:57:10.184810+00:00"
+    },
+    {
+      "id": 28045,
+      "slug": "eudora-siage-hidratacao-micelar-mascara-capilar-250g-hidratacao-intensa-e-maciez-28045",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Eudora Siàge Hidratação Micelar Máscara Capilar 250g | Hidratação intensa e maciez",
+      "short_description": "",
+      "current_price": "40.90",
+      "original_price": "67.99",
+      "discount_pct": "40.00",
+      "image_url": "https://m.media-amazon.com/images/I/51zwIB7dqSL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0B2KQMTQ3?linkCode=sl2&tag=desconto.bot-20&linkId=dd626d4d8881416cf1a5a8258930d5cf&th=1",
+      "detail_url": "/oferta?slug=eudora-siage-hidratacao-micelar-mascara-capilar-250g-hidratacao-intensa-e-maciez-28045",
+      "price_collected_at": "2026-12-18T19:54:08.122298+00:00"
+    },
+    {
+      "id": 3,
+      "slug": "apple-iphone-15-128-gb-azul-3",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Apple iPhone 15 (128 GB) — Azul",
+      "short_description": "",
+      "current_price": "3499.00",
+      "original_price": "5999.00",
+      "discount_pct": "42.00",
+      "image_url": "https://m.media-amazon.com/images/I/41+jLq6yJKL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0CP6CR795?linkCode=sl2&tag=desconto.bot-20&linkId=d72ccc8d0141482f1b9a82c99f737b48&th=1",
+      "detail_url": "/oferta?slug=apple-iphone-15-128-gb-azul-3",
+      "price_collected_at": "2026-12-18T19:53:23.570893+00:00"
+    },
+    {
+      "id": 25080,
+      "slug": "britania-pipoqueira-poplite-inox-bpi01vi-vermelho-220v-62552004-plastico-e-metal-25080",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Britânia Pipoqueira, Poplite Inox Bpi01vi, Vermelho, 220V, 62552004 Plástico e Metal",
+      "short_description": "",
+      "current_price": "117.26",
+      "original_price": "199.90",
+      "discount_pct": "41.00",
+      "image_url": "https://m.media-amazon.com/images/I/41lxL7tqKnL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B076HZCFMY?linkCode=sl2&tag=desconto.bot-20&linkId=1aca96e38b3eb279244d841da71a9e4c&th=1",
+      "detail_url": "/oferta?slug=britania-pipoqueira-poplite-inox-bpi01vi-vermelho-220v-62552004-plastico-e-metal-25080",
+      "price_collected_at": "2026-12-18T19:53:19.755913+00:00"
+    },
+    {
+      "id": 26244,
+      "slug": "kit-jogo-de-ferramentas-completo-122-pecas-com-soquetes-chaves-martelo-trena-alicate-bits-maleta-tbnt13-the-black-tools-26244",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Kit Jogo De Ferramentas Completo 122 Peças Com Soquetes Chaves Martelo Trena Alicate Bits Maleta TBNT13 The Black Tools",
+      "short_description": "",
+      "current_price": "74.00",
+      "original_price": "169.00",
+      "discount_pct": "56.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_666540-MLA114108111681_072026-O.webp",
+      "affiliate_link": "https://meli.la/1xFDt6B",
+      "detail_url": "/oferta?slug=kit-jogo-de-ferramentas-completo-122-pecas-com-soquetes-chaves-martelo-trena-alicate-bits-maleta-tbnt13-the-black-tools-26244",
+      "price_collected_at": "2026-12-18T19:52:33.876955+00:00"
+    },
+    {
+      "id": 27455,
+      "slug": "kit-4-tops-alcinha-sem-bojo-academia-fitness-roupas-feminina-27455",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Kit 4 Tops Alcinha Sem Bojo Academia Fitness Roupas Feminina",
+      "short_description": "",
+      "current_price": "49.00",
+      "original_price": "53.00",
+      "discount_pct": "7.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_988963-MLB115248654963_072026-V-kit-4-tops-alcinha-sem-bojo-academia-fitness-roupas-feminina.webp",
+      "affiliate_link": "https://meli.la/2RvhDQB",
+      "detail_url": "/oferta?slug=kit-4-tops-alcinha-sem-bojo-academia-fitness-roupas-feminina-27455",
+      "price_collected_at": "2026-12-18T19:52:29.582004+00:00"
+    },
+    {
+      "id": 999,
+      "slug": "kit-2-calcas-jogger-tactel-com-elastano-impulse-999",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Kit 2 Calças Jogger Tactel Com Elastano Impulse",
+      "short_description": "",
+      "current_price": "60.00",
+      "original_price": "112.00",
+      "discount_pct": "46.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_664658-MLB96932532195_112025-V-kit-2-calcas-jogger-tactel-com-elastano-impulse.webp",
+      "affiliate_link": "https://meli.la/2pJJ1HJ",
+      "detail_url": "/oferta?slug=kit-2-calcas-jogger-tactel-com-elastano-impulse-999",
+      "price_collected_at": "2026-12-18T19:52:16.988336+00:00"
+    },
+    {
+      "id": 5479,
+      "slug": "camiseta-masculina-basica-slim-algodao-varias-cores-ogochi-5479",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Camiseta Masculina Básica Slim Algodão - Várias Cores Ogochi",
+      "short_description": "",
+      "current_price": "53.00",
+      "original_price": "69.00",
+      "discount_pct": "23.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_951368-MLB107638587427_022026-V-camiseta-masculina-basica-slim-algodo-varias-cores-ogochi.webp",
+      "affiliate_link": "https://meli.la/23bGNxr",
+      "detail_url": "/oferta?slug=camiseta-masculina-basica-slim-algodao-varias-cores-ogochi-5479",
+      "price_collected_at": "2026-12-18T19:52:04.211221+00:00"
+    },
+    {
+      "id": 27313,
+      "slug": "perfume-rabanne-million-gold-eau-de-parfum-intense-100-ml-masculino-amadeirado-apimentado-perfume-importado-elegante-e-ousado-27313",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Rabanne Million Gold Eau de Parfum Intense 100 ml Masculino - Amadeirado Apimentado - perfume importado elegante e ousado",
+      "short_description": "",
+      "current_price": "513.00",
+      "original_price": "828.00",
+      "discount_pct": "38.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_606396-MLU78445712737_082024-O.webp",
+      "affiliate_link": "https://meli.la/1GDXMad",
+      "detail_url": "/oferta?slug=perfume-rabanne-million-gold-eau-de-parfum-intense-100-ml-masculino-amadeirado-apimentado-perfume-importado-elegante-e-ousado-27313",
+      "price_collected_at": "2026-12-18T19:47:40.582220+00:00"
+    },
+    {
+      "id": 21658,
+      "slug": "perfume-rabanne-olympea-parfum-80ml-feminino-21658",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Rabanne Olympéa Parfum 80ml feminino",
+      "short_description": "",
+      "current_price": "520.00",
+      "original_price": "999.00",
+      "discount_pct": "47.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_876666-MLU76050542695_042024-O.webp",
+      "affiliate_link": "https://meli.la/2kNxHcu",
+      "detail_url": "/oferta?slug=perfume-rabanne-olympea-parfum-80ml-feminino-21658",
+      "price_collected_at": "2026-12-18T19:47:35.358580+00:00"
+    },
+    {
+      "id": 26771,
+      "slug": "perfume-masculino-rasasi-hawas-elixir-edp-100ml-notas-gourmand-26771",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Masculino Rasasi Hawas Elixir EDP 100ml Notas Gourmand",
+      "short_description": "",
+      "current_price": "189.00",
+      "original_price": "289.00",
+      "discount_pct": "34.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_856944-MLA91924210524_092025-O.webp",
+      "affiliate_link": "https://meli.la/1kyL6qb",
+      "detail_url": "/oferta?slug=perfume-masculino-rasasi-hawas-elixir-edp-100ml-notas-gourmand-26771",
+      "price_collected_at": "2026-12-18T19:47:23.195073+00:00"
+    },
+    {
+      "id": 26830,
+      "slug": "kit-6-pares-meias-lupo-cano-medio-sport-academia-original-26830",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Kit 6 Pares Meias Lupo Cano Médio Sport Academia Original",
+      "short_description": "",
+      "current_price": "48.00",
+      "original_price": "140.00",
+      "discount_pct": "65.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_948101-MLB112022668667_052026-V-kit-6-pares-meias-lupo-cano-medio-sport-academia-original.webp",
+      "affiliate_link": "https://meli.la/2QZtpFy",
+      "detail_url": "/oferta?slug=kit-6-pares-meias-lupo-cano-medio-sport-academia-original-26830",
+      "price_collected_at": "2026-12-18T19:47:15.704608+00:00"
+    },
+    {
+      "id": 25970,
+      "slug": "hellmanns-maionese-supreme-330g-25970",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Hellmann's Maionese Supreme 330G",
+      "short_description": "",
+      "current_price": "10.29",
+      "original_price": "14.99",
+      "discount_pct": "31.00",
+      "image_url": "https://m.media-amazon.com/images/I/61T2WaWKDzL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0B3NHTPGY?linkCode=sl2&tag=desconto.bot-20&linkId=e114f9d4a210983e30a1c8bd8acbd318&th=1",
+      "detail_url": "/oferta?slug=hellmanns-maionese-supreme-330g-25970",
+      "price_collected_at": "2026-12-18T19:47:10.412308+00:00"
+    },
+    {
+      "id": 19601,
+      "slug": "carolina-herrera-la-bomba-edp-perfume-feminino-30ml-19601",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Carolina Herrera La Bomba Edp Perfume Feminino 30ml",
+      "short_description": "",
+      "current_price": "415.00",
+      "original_price": "568.00",
+      "discount_pct": "27.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_656693-MLA89449461725_082025-O.webp",
+      "affiliate_link": "https://meli.la/1sutpda",
+      "detail_url": "/oferta?slug=carolina-herrera-la-bomba-edp-perfume-feminino-30ml-19601",
+      "price_collected_at": "2026-12-18T19:43:03.464359+00:00"
+    },
+    {
+      "id": 26931,
+      "slug": "carolina-herrera-212-nyc-men-edt-para-masculino-26931",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Carolina Herrera 212 Nyc Men Edt Para Masculino",
+      "short_description": "",
+      "current_price": "649.00",
+      "original_price": "998.00",
+      "discount_pct": "35.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_709209-MLA74558590879_022024-O.webp",
+      "affiliate_link": "https://meli.la/33GQ85F",
+      "detail_url": "/oferta?slug=carolina-herrera-212-nyc-men-edt-para-masculino-26931",
+      "price_collected_at": "2026-12-18T19:42:58.302082+00:00"
+    },
+    {
+      "id": 28323,
+      "slug": "jogo-c-4-toalha-de-banho-gigante-toalhao-algodao-28323",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Jogo C/ 4 Toalha De Banho Gigante Toalhão Algodão",
+      "short_description": "",
+      "current_price": "60.00",
+      "original_price": "129.00",
+      "discount_pct": "53.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_753043-MLA110476514677_042026-O.webp",
+      "affiliate_link": "https://meli.la/2GXgATc",
+      "detail_url": "/oferta?slug=jogo-c-4-toalha-de-banho-gigante-toalhao-algodao-28323",
+      "price_collected_at": "2026-12-18T19:42:54.359517+00:00"
+    },
+    {
+      "id": 16289,
+      "slug": "body-splash-masculino-blunn-200ml-by-primacial-perfume-floral-citrico-16289",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Body Splash Masculino Blunn 200ml By Primacial - Perfume Floral Cítrico",
+      "short_description": "",
+      "current_price": "41.00",
+      "original_price": "69.00",
+      "discount_pct": "41.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_942068-MLA119875246615_102026-O.webp",
+      "affiliate_link": "https://meli.la/33H7LP2",
+      "detail_url": "/oferta?slug=body-splash-masculino-blunn-200ml-by-primacial-perfume-floral-citrico-16289",
+      "price_collected_at": "2026-12-18T19:42:49.159737+00:00"
+    },
+    {
+      "id": 22808,
+      "slug": "perfume-vodka-man-paris-elysees-masculino-intense-100ml-22808",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Vodka Man Paris Elysees Masculino Intense 100ml",
+      "short_description": "",
+      "current_price": "68.00",
+      "original_price": "74.00",
+      "discount_pct": "8.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_734920-MLA107812342530_032026-O.webp",
+      "affiliate_link": "https://meli.la/1FHi4XC",
+      "detail_url": "/oferta?slug=perfume-vodka-man-paris-elysees-masculino-intense-100ml-22808",
+      "price_collected_at": "2026-12-18T19:42:44.267642+00:00"
+    },
+    {
+      "id": 28324,
+      "slug": "capacete-aberto-pro-tork-new-liberty-3-solid-preto-tam-58-inmetro-28324",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Capacete Aberto PRO TORK New Liberty 3 Solid Preto Tam. 58 INMETRO",
+      "short_description": "",
+      "current_price": "76.94",
+      "original_price": "110.97",
+      "discount_pct": "31.00",
+      "image_url": "https://m.media-amazon.com/images/I/51FxKR8cWyL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B07QX1558J?linkCode=sl2&tag=desconto.bot-20&linkId=ceb9541748117aad301e2d67773c4a6c&th=1",
+      "detail_url": "/oferta?slug=capacete-aberto-pro-tork-new-liberty-3-solid-preto-tam-58-inmetro-28324",
+      "price_collected_at": "2026-12-18T19:42:35.850188+00:00"
+    },
+    {
+      "id": 28325,
+      "slug": "maquina-de-lavar-roupas-145kg-wave-impeller-titanium-midea-28325",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Máquina de Lavar Roupas 14,5kg Wave Impeller Titanium Midea",
+      "short_description": "",
+      "current_price": "1499.00",
+      "original_price": "1949.00",
+      "discount_pct": "23.00",
+      "image_url": "https://m.media-amazon.com/images/I/41GceunBy0L._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0H9YXLZNT?linkCode=sl2&tag=desconto.bot-20&linkId=07b6eb4be4ab92538642a2765d6d124c&th=1",
+      "detail_url": "/oferta?slug=maquina-de-lavar-roupas-145kg-wave-impeller-titanium-midea-28325",
+      "price_collected_at": "2026-12-18T19:42:22.477604+00:00"
+    },
+    {
+      "id": 17137,
+      "slug": "armani-beauty-perfume-masculino-acqua-di-gio-eau-de-toilette-200ml-17137",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Armani Beauty Perfume Masculino Acqua Di Giò Eau de Toilette 200ml",
+      "short_description": "",
+      "current_price": "663.00",
+      "original_price": "1249.00",
+      "discount_pct": "46.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_685506-MLA99749900880_122025-O.webp",
+      "affiliate_link": "https://meli.la/1iYJQTh",
+      "detail_url": "/oferta?slug=armani-beauty-perfume-masculino-acqua-di-gio-eau-de-toilette-200ml-17137",
+      "price_collected_at": "2026-12-18T19:42:17.134534+00:00"
+    },
+    {
+      "id": 19345,
+      "slug": "boss-bottled-beyond-eau-de-parfum-for-him-50ml-19345",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Boss Bottled Beyond Eau De Parfum For Him 50ml",
+      "short_description": "",
+      "current_price": "378.00",
+      "original_price": "719.00",
+      "discount_pct": "47.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_910453-MLA113216393878_072026-O.webp",
+      "affiliate_link": "https://meli.la/1QrAqiW",
+      "detail_url": "/oferta?slug=boss-bottled-beyond-eau-de-parfum-for-him-50ml-19345",
+      "price_collected_at": "2026-12-18T19:42:04.226409+00:00"
+    },
     {
       "id": 25952,
       "slug": "oculos-escuro-retangular-unissex-uv400-frete-gratis-25952",
@@ -173,23 +615,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B09D197XLR?linkCode=sl2&tag=desconto.bot-20&linkId=6c06896878f0d74c65ecdbbcc85a5314&th=1",
       "detail_url": "/oferta?slug=jogo-conjunto-panelas-antiaderente-13-pecas-rose-28321",
       "price_collected_at": "2026-12-18T19:32:26.711998+00:00"
-    },
-    {
-      "id": 999,
-      "slug": "kit-2-calcas-jogger-tactel-com-elastano-impulse-999",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Kit 2 Calças Jogger Tactel Com Elastano Impulse",
-      "short_description": "",
-      "current_price": "60.00",
-      "original_price": "112.00",
-      "discount_pct": "46.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_664658-MLB96932532195_112025-V-kit-2-calcas-jogger-tactel-com-elastano-impulse.webp",
-      "affiliate_link": "https://meli.la/2pJJ1HJ",
-      "detail_url": "/oferta?slug=kit-2-calcas-jogger-tactel-com-elastano-impulse-999",
-      "price_collected_at": "2026-12-18T19:32:19.232715+00:00"
     },
     {
       "id": 26651,
@@ -923,23 +1348,6 @@
       "price_collected_at": "2026-12-18T18:42:03.735346+00:00"
     },
     {
-      "id": 27455,
-      "slug": "kit-4-tops-alcinha-sem-bojo-academia-fitness-roupas-feminina-27455",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Kit 4 Tops Alcinha Sem Bojo Academia Fitness Roupas Feminina",
-      "short_description": "",
-      "current_price": "49.00",
-      "original_price": "53.00",
-      "discount_pct": "7.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_988963-MLB115248654963_072026-V-kit-4-tops-alcinha-sem-bojo-academia-fitness-roupas-feminina.webp",
-      "affiliate_link": "https://meli.la/2RvhDQB",
-      "detail_url": "/oferta?slug=kit-4-tops-alcinha-sem-bojo-academia-fitness-roupas-feminina-27455",
-      "price_collected_at": "2026-12-18T18:41:51.026269+00:00"
-    },
-    {
       "id": 483,
       "slug": "chinelo-sandalia-top-praia-verao-cores-original-havaianas-483",
       "marketplace": {
@@ -1329,23 +1737,6 @@
       "affiliate_link": "https://meli.la/1aaeTNa",
       "detail_url": "/oferta?slug=coffret-azzaro-the-most-wanted-edp-intense-masculino-eau-de-parfum-100-ml-hair-and-75ml-travel-size-10ml-26052",
       "price_collected_at": "2026-12-18T18:17:50.074729+00:00"
-    },
-    {
-      "id": 14591,
-      "slug": "perfume-benetton-we-are-tribe-edt-90ml-14591",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Perfume Benetton We Are Tribe Edt 90ml",
-      "short_description": "",
-      "current_price": "112.00",
-      "original_price": "239.00",
-      "discount_pct": "53.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_994300-MLA80306497877_102024-O.webp",
-      "affiliate_link": "https://meli.la/1XHgQpg",
-      "detail_url": "/oferta?slug=perfume-benetton-we-are-tribe-edt-90ml-14591",
-      "price_collected_at": "2026-12-18T18:17:36.394446+00:00"
     },
     {
       "id": 2786,
@@ -11939,23 +12330,6 @@
       "price_collected_at": "2026-12-18T16:37:44.357938+00:00"
     },
     {
-      "id": 25080,
-      "slug": "britania-pipoqueira-poplite-inox-bpi01vi-vermelho-220v-62552004-plastico-e-metal-25080",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Britânia Pipoqueira, Poplite Inox Bpi01vi, Vermelho, 220V, 62552004 Plástico e Metal",
-      "short_description": "",
-      "current_price": "117.26",
-      "original_price": "199.90",
-      "discount_pct": "41.00",
-      "image_url": "https://m.media-amazon.com/images/I/41lxL7tqKnL._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B076HZCFMY?linkCode=sl2&tag=desconto.bot-20&linkId=1aca96e38b3eb279244d841da71a9e4c&th=1",
-      "detail_url": "/oferta?slug=britania-pipoqueira-poplite-inox-bpi01vi-vermelho-220v-62552004-plastico-e-metal-25080",
-      "price_collected_at": "2026-12-18T16:37:25.235618+00:00"
-    },
-    {
       "id": 9484,
       "slug": "protetor-solar-em-bastao-com-cor-fps-9520-9484",
       "marketplace": {
@@ -12092,40 +12466,6 @@
       "price_collected_at": "2026-12-18T16:22:13.451996+00:00"
     },
     {
-      "id": 5479,
-      "slug": "camiseta-masculina-basica-slim-algodao-varias-cores-ogochi-5479",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Camiseta Masculina Básica Slim Algodão - Várias Cores Ogochi",
-      "short_description": "",
-      "current_price": "53.00",
-      "original_price": "69.00",
-      "discount_pct": "23.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_951368-MLB107638587427_022026-V-camiseta-masculina-basica-slim-algodo-varias-cores-ogochi.webp",
-      "affiliate_link": "https://meli.la/23bGNxr",
-      "detail_url": "/oferta?slug=camiseta-masculina-basica-slim-algodao-varias-cores-ogochi-5479",
-      "price_collected_at": "2026-12-18T16:22:04.266803+00:00"
-    },
-    {
-      "id": 28045,
-      "slug": "eudora-siage-hidratacao-micelar-mascara-capilar-250g-hidratacao-intensa-e-maciez-28045",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Eudora Siàge Hidratação Micelar Máscara Capilar 250g | Hidratação intensa e maciez",
-      "short_description": "",
-      "current_price": "40.90",
-      "original_price": "67.99",
-      "discount_pct": "40.00",
-      "image_url": "https://m.media-amazon.com/images/I/51zwIB7dqSL._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B0B2KQMTQ3?linkCode=sl2&tag=desconto.bot-20&linkId=dd626d4d8881416cf1a5a8258930d5cf&th=1",
-      "detail_url": "/oferta?slug=eudora-siage-hidratacao-micelar-mascara-capilar-250g-hidratacao-intensa-e-maciez-28045",
-      "price_collected_at": "2026-12-18T16:18:10.442505+00:00"
-    },
-    {
       "id": 28023,
       "slug": "gillette-mach3-carga-para-aparelho-de-barbear-16-unidades-28023",
       "marketplace": {
@@ -12141,23 +12481,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B08VCP7GMD?linkCode=sl2&tag=desconto.bot-20&linkId=9f9a26193cae32900ef322bc19d5b9b6&th=1",
       "detail_url": "/oferta?slug=gillette-mach3-carga-para-aparelho-de-barbear-16-unidades-28023",
       "price_collected_at": "2026-12-18T16:18:07.716273+00:00"
-    },
-    {
-      "id": 3,
-      "slug": "apple-iphone-15-128-gb-azul-3",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Apple iPhone 15 (128 GB) — Azul",
-      "short_description": "",
-      "current_price": "3499.00",
-      "original_price": "5999.00",
-      "discount_pct": "42.00",
-      "image_url": "https://m.media-amazon.com/images/I/41+jLq6yJKL._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B0CP6CR795?linkCode=sl2&tag=desconto.bot-20&linkId=d72ccc8d0141482f1b9a82c99f737b48&th=1",
-      "detail_url": "/oferta?slug=apple-iphone-15-128-gb-azul-3",
-      "price_collected_at": "2026-12-18T16:18:04.623691+00:00"
     },
     {
       "id": 3672,
@@ -14198,23 +14521,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B076X7CZLP?linkCode=sl2&tag=desconto.bot-20&linkId=b62946d733b9f92d8fc08749bfabf84c&th=1",
       "detail_url": "/oferta?slug=agua-de-passar-giorno-casa-lavanda-500ml-borrife-nas-pecas-antes-do-ferro-tambem-perfuma-cortinas-e-lencois-e-deixa-20048",
       "price_collected_at": "2026-12-18T15:24:14.525487+00:00"
-    },
-    {
-      "id": 17137,
-      "slug": "armani-beauty-perfume-masculino-acqua-di-gio-eau-de-toilette-200ml-17137",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Armani Beauty Perfume Masculino Acqua Di Giò Eau de Toilette 200ml",
-      "short_description": "",
-      "current_price": "663.00",
-      "original_price": "1249.00",
-      "discount_pct": "46.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_685506-MLA99749900880_122025-O.webp",
-      "affiliate_link": "https://meli.la/1iYJQTh",
-      "detail_url": "/oferta?slug=armani-beauty-perfume-masculino-acqua-di-gio-eau-de-toilette-200ml-17137",
-      "price_collected_at": "2026-12-18T15:22:19.349158+00:00"
     },
     {
       "id": 12738,
@@ -20286,23 +20592,6 @@
       "price_collected_at": "2026-12-18T01:48:16.429203+00:00"
     },
     {
-      "id": 26830,
-      "slug": "kit-6-pares-meias-lupo-cano-medio-sport-academia-original-26830",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Kit 6 Pares Meias Lupo Cano Médio Sport Academia Original",
-      "short_description": "",
-      "current_price": "48.00",
-      "original_price": "140.00",
-      "discount_pct": "65.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_948101-MLB112022668667_052026-V-kit-6-pares-meias-lupo-cano-medio-sport-academia-original.webp",
-      "affiliate_link": "https://meli.la/2QZtpFy",
-      "detail_url": "/oferta?slug=kit-6-pares-meias-lupo-cano-medio-sport-academia-original-26830",
-      "price_collected_at": "2026-12-18T01:47:03.587737+00:00"
-    },
-    {
       "id": 11695,
       "slug": "balanca-digital-corporal-bioimpedancia-pholex-com-aplicativo-bluetooth-android-e-ios-vidro-temperado-alta-capacidade-balanca-academia-personal-banheiro-homologada-anatel-11695",
       "marketplace": {
@@ -25267,23 +25556,6 @@
       "price_collected_at": "2026-12-17T20:47:44.487013+00:00"
     },
     {
-      "id": 22808,
-      "slug": "perfume-vodka-man-paris-elysees-masculino-intense-100ml-22808",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Perfume Vodka Man Paris Elysees Masculino Intense 100ml",
-      "short_description": "",
-      "current_price": "69.00",
-      "original_price": "69.00",
-      "discount_pct": "0.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_734920-MLA107812342530_032026-O.webp",
-      "affiliate_link": "https://meli.la/2jTWx6X",
-      "detail_url": "/oferta?slug=perfume-vodka-man-paris-elysees-masculino-intense-100ml-22808",
-      "price_collected_at": "2026-12-17T20:47:33.314685+00:00"
-    },
-    {
       "id": 17804,
       "slug": "philips-caixa-de-som-bluetooth-party-speaker-tax400078-com-luzes-led-entradas-usb-auxiliar-microfoneguitarra-e-alc-17804",
       "marketplace": {
@@ -25896,23 +26168,6 @@
       "price_collected_at": "2026-12-17T19:47:41.128264+00:00"
     },
     {
-      "id": 16954,
-      "slug": "oculos-de-sol-masculino-redondo-uv400-steampunk-16954",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Óculos De Sol Masculino Redondo Uv400 Steampunk",
-      "short_description": "",
-      "current_price": "54.00",
-      "original_price": "114.00",
-      "discount_pct": "52.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_657064-MLB115886350175_082026-V-oculos-de-sol-masculino-redondo-uv400-steampunk.webp",
-      "affiliate_link": "https://meli.la/12geaLM",
-      "detail_url": "/oferta?slug=oculos-de-sol-masculino-redondo-uv400-steampunk-16954",
-      "price_collected_at": "2026-12-17T19:47:28.658151+00:00"
-    },
-    {
       "id": 25363,
       "slug": "controle-sem-fio-playstation-dualshock-4tm-preto-25363",
       "marketplace": {
@@ -25962,6 +26217,23 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B0B5B7ZCZZ?linkCode=sl2&tag=desconto.bot-20&linkId=9eff858672161f240fe76d9b880ad742&th=1",
       "detail_url": "/oferta?slug=sanduicheira-e-grill-britania-bgr27i-press-2-em-1-850w-220v-980",
       "price_collected_at": "2026-12-17T19:47:11.205699+00:00"
+    },
+    {
+      "id": 16954,
+      "slug": "oculos-de-sol-masculino-redondo-uv400-steampunk-16954",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Óculos De Sol Masculino Redondo Uv400 Steampunk",
+      "short_description": "",
+      "current_price": "54.00",
+      "original_price": "114.00",
+      "discount_pct": "52.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_657064-MLB115886350175_082026-V-oculos-de-sol-masculino-redondo-uv400-steampunk.webp",
+      "affiliate_link": "https://meli.la/12geaLM",
+      "detail_url": "/oferta?slug=oculos-de-sol-masculino-redondo-uv400-steampunk-16954",
+      "price_collected_at": "2026-12-17T19:47:04.077618+00:00"
     },
     {
       "id": 25295,

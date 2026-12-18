@@ -1,25 +1,93 @@
 {
   "version": "2.0",
-  "generated_at": "2026-12-18T19:03:28.149507+00:00",
+  "generated_at": "2026-12-18T19:18:25.660073+00:00",
   "site_base_url": "https://descontos-bot.vercel.app",
   "disclosure": "Como Associado da Amazon, ganho por compras qualificadas.",
   "offers": [
     {
-      "id": 13723,
-      "slug": "tenis-adidas-feminino-corrida-caminhada-leve-confortavel-13723",
+      "id": 21731,
+      "slug": "armani-beauty-perfume-masculino-acqua-di-gio-profondo-parfum-200ml-21731",
       "marketplace": {
         "code": "mercadolivre",
         "name": "Mercado Livre"
       },
-      "title": "Tênis adidas Feminino Corrida Caminhada Leve Confortável",
+      "title": "Armani Beauty, Perfume Masculino, Acqua di Giò Profondo Parfum, 200ml",
       "short_description": "",
-      "current_price": "216.00",
-      "original_price": "499.00",
-      "discount_pct": "56.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_788383-MLB120676168257_112026-V-tnis-adidas-feminino-corrida-caminhada-leve-confortavel.webp",
-      "affiliate_link": "https://meli.la/1cseZsL",
-      "detail_url": "/oferta?slug=tenis-adidas-feminino-corrida-caminhada-leve-confortavel-13723",
-      "price_collected_at": "2026-12-18T19:02:59.605575+00:00"
+      "current_price": "792.00",
+      "original_price": "1299.00",
+      "discount_pct": "39.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_608282-MLA91146351737_082025-O.webp",
+      "affiliate_link": "https://meli.la/2TaJToM",
+      "detail_url": "/oferta?slug=armani-beauty-perfume-masculino-acqua-di-gio-profondo-parfum-200ml-21731",
+      "price_collected_at": "2026-12-18T19:17:54.447806+00:00"
+    },
+    {
+      "id": 26497,
+      "slug": "perfume-essencial-oud-vanilla-masculino-deo-parfum-natura-100-ml-26497",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Essencial Oud Vanilla Masculino Deo Parfum 100 Ml",
+      "short_description": "",
+      "current_price": "139.00",
+      "original_price": "189.00",
+      "discount_pct": "26.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_616824-MLB48080747395_102021-O.webp",
+      "affiliate_link": "https://meli.la/1rAvpM5",
+      "detail_url": "/oferta?slug=perfume-essencial-oud-vanilla-masculino-deo-parfum-natura-100-ml-26497",
+      "price_collected_at": "2026-12-18T19:17:48.817606+00:00"
+    },
+    {
+      "id": 21704,
+      "slug": "devotion-dolce-gabbana-edp-perfume-feminino-50ml-volume-da-unidade-50-ml-21704",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Devotion Dolce & Gabbana Edp - Perfume Feminino 50ml Volume da unidade 50 mL",
+      "short_description": "",
+      "current_price": "429.00",
+      "original_price": "887.00",
+      "discount_pct": "51.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_750952-MLA84840628987_052025-O.webp",
+      "affiliate_link": "https://meli.la/1GEEGe8",
+      "detail_url": "/oferta?slug=devotion-dolce-gabbana-edp-perfume-feminino-50ml-volume-da-unidade-50-ml-21704",
+      "price_collected_at": "2026-12-18T19:17:44.231988+00:00"
+    },
+    {
+      "id": 999,
+      "slug": "kit-2-calcas-jogger-tactel-com-elastano-impulse-999",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Kit 2 Calças Jogger Tactel Com Elastano Impulse",
+      "short_description": "",
+      "current_price": "60.00",
+      "original_price": "112.00",
+      "discount_pct": "46.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_664658-MLB96932532195_112025-V-kit-2-calcas-jogger-tactel-com-elastano-impulse.webp",
+      "affiliate_link": "https://meli.la/2pJJ1HJ",
+      "detail_url": "/oferta?slug=kit-2-calcas-jogger-tactel-com-elastano-impulse-999",
+      "price_collected_at": "2026-12-18T19:17:34.235928+00:00"
+    },
+    {
+      "id": 19346,
+      "slug": "perfume-arabe-special-oud-unissex-100-ml-com-nf-19346",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Arabe Special Oud Unissex 100 ML Com NF",
+      "short_description": "",
+      "current_price": "148.00",
+      "original_price": "185.00",
+      "discount_pct": "20.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_939687-MLA119717089573_102026-O.webp",
+      "affiliate_link": "https://meli.la/1SVidGh",
+      "detail_url": "/oferta?slug=perfume-arabe-special-oud-unissex-100-ml-com-nf-19346",
+      "price_collected_at": "2026-12-18T19:17:26.076358+00:00"
     },
     {
       "id": 12049,
@@ -36,7 +104,279 @@
       "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_913040-MLA90893496960_082025-O.webp",
       "affiliate_link": "https://meli.la/15QBvd8",
       "detail_url": "/oferta?slug=perfume-jean-paul-gaultier-le-male-eau-de-parfum-intense-75-ml-masculino-12049",
-      "price_collected_at": "2026-12-18T19:02:35.158147+00:00"
+      "price_collected_at": "2026-12-18T19:17:20.716043+00:00"
+    },
+    {
+      "id": 9474,
+      "slug": "smartwatch-huawei-band-10-caixa-de-polimeros-duraveis-analise-do-sono-em-nivel-profissional-assistente-de-bem-estar-emocional-relogio-smartwatch-compativel-com-android-e-ios-preto-9474",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Smartwatch HUAWEI Band 10 Caixa de Polímeros Duráveis Análise do Sono em Nível Profissional Assistente de Bem-estar Emocional Relógio Smartwatch Compatível com Android e iOS Preto",
+      "short_description": "",
+      "current_price": "197.00",
+      "original_price": "249.00",
+      "discount_pct": "20.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_772291-MLA100008466405_122025-O.webp",
+      "affiliate_link": "https://meli.la/1owz8AW",
+      "detail_url": "/oferta?slug=smartwatch-huawei-band-10-caixa-de-polimeros-duraveis-analise-do-sono-em-nivel-profissional-assistente-de-bem-estar-emocional-relogio-smartwatch-compativel-com-android-e-ios-preto-9474",
+      "price_collected_at": "2026-12-18T19:17:16.996279+00:00"
+    },
+    {
+      "id": 28318,
+      "slug": "granado-hidratante-corporal-terrapeutics-castanha-do-brasil-300ml-28318",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Granado Hidratante Corporal Terrapeutics, Castanha Do Brasil, 300ml",
+      "short_description": "",
+      "current_price": "24.21",
+      "original_price": "44.00",
+      "discount_pct": "45.00",
+      "image_url": "https://m.media-amazon.com/images/I/615Eh2TVMEL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B00N6EKPUW?linkCode=sl2&tag=desconto.bot-20&linkId=70731a1f8149db8214402ba6d13f855d&th=1",
+      "detail_url": "/oferta?slug=granado-hidratante-corporal-terrapeutics-castanha-do-brasil-300ml-28318",
+      "price_collected_at": "2026-12-18T19:17:11.803083+00:00"
+    },
+    {
+      "id": 4835,
+      "slug": "tenis-flyer-runner-mesh-bdp-puma-4835",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Tênis Flyer Runner Mesh Bdp Puma",
+      "short_description": "",
+      "current_price": "199.00",
+      "original_price": "349.00",
+      "discount_pct": "42.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_931746-MLB121990592509_112026-V-tnis-flyer-runner-mesh-bdp-puma.webp",
+      "affiliate_link": "https://meli.la/1PymMau",
+      "detail_url": "/oferta?slug=tenis-flyer-runner-mesh-bdp-puma-4835",
+      "price_collected_at": "2026-12-18T19:17:04.128839+00:00"
+    },
+    {
+      "id": 26949,
+      "slug": "perfume-carolina-herrera-bad-boy-extreme-eau-de-parfum-extreme-100-ml-masculino-26949",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Carolina Herrera Bad Boy Extreme Eau de Parfum Extreme 100 ml Masculino",
+      "short_description": "",
+      "current_price": "543.00",
+      "original_price": "849.00",
+      "discount_pct": "36.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_853207-MLU73267261259_122023-O.webp",
+      "affiliate_link": "https://meli.la/2Yfyc7n",
+      "detail_url": "/oferta?slug=perfume-carolina-herrera-bad-boy-extreme-eau-de-parfum-extreme-100-ml-masculino-26949",
+      "price_collected_at": "2026-12-18T19:12:31.918557+00:00"
+    },
+    {
+      "id": 20556,
+      "slug": "maison-alhambra-athena-edp-perfume-feminino-100ml-20556",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Maison Alhambra Athena EDP - Perfume Feminino 100ml",
+      "short_description": "",
+      "current_price": "197.00",
+      "original_price": "197.00",
+      "discount_pct": "0.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_807886-MLA117198781429_092026-O.webp",
+      "affiliate_link": "https://meli.la/1SU7wqb",
+      "detail_url": "/oferta?slug=maison-alhambra-athena-edp-perfume-feminino-100ml-20556",
+      "price_collected_at": "2026-12-18T19:12:26.511130+00:00"
+    },
+    {
+      "id": 4580,
+      "slug": "perfume-feminino-212-vip-rose-ny-rodeo-carolina-herrera-eau-de-parfum-80ml-floral-frutado-edicao-limitada-4580",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Feminino 212 VIP Rosé NY Rodeo Carolina Herrera Eau de Parfum 80ml - Floral Frutado - Edição Limitada",
+      "short_description": "",
+      "current_price": "495.00",
+      "original_price": "839.00",
+      "discount_pct": "41.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_681220-MLA106493119635_022026-O.webp",
+      "affiliate_link": "https://meli.la/1akKLAV",
+      "detail_url": "/oferta?slug=perfume-feminino-212-vip-rose-ny-rodeo-carolina-herrera-eau-de-parfum-80ml-floral-frutado-edicao-limitada-4580",
+      "price_collected_at": "2026-12-18T19:12:18.116013+00:00"
+    },
+    {
+      "id": 26834,
+      "slug": "tenis-asics-dynablast-5-feminino-rosapreto-26834",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Tênis Asics Dynablast 5 - Feminino - Rosa/preto",
+      "short_description": "",
+      "current_price": "359.00",
+      "original_price": "359.00",
+      "discount_pct": "0.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_662181-MLB105119155362_012026-V-tnis-asics-dynablast-5-feminino-rosapreto.webp",
+      "affiliate_link": "https://meli.la/1Ct3CQJ",
+      "detail_url": "/oferta?slug=tenis-asics-dynablast-5-feminino-rosapreto-26834",
+      "price_collected_at": "2026-12-18T19:12:08.753829+00:00"
+    },
+    {
+      "id": 16657,
+      "slug": "perfume-natura-aura-alba-eau-de-parfum-feminino-75ml-16657",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Natura Aura Alba Eau de Parfum Feminino 75ml",
+      "short_description": "",
+      "current_price": "225.00",
+      "original_price": "225.00",
+      "discount_pct": "0.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_785427-MLA83114589217_032025-O.webp",
+      "affiliate_link": "https://meli.la/1L122Fv",
+      "detail_url": "/oferta?slug=perfume-natura-aura-alba-eau-de-parfum-feminino-75ml-16657",
+      "price_collected_at": "2026-12-18T19:07:27.977368+00:00"
+    },
+    {
+      "id": 28093,
+      "slug": "lattafa-asad-eau-de-parfum-bourbon-masculino-28093",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Lattafa Asad Eau De Parfum Bourbon Masculino",
+      "short_description": "",
+      "current_price": "159.00",
+      "original_price": "159.00",
+      "discount_pct": "0.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_678395-MLA91142701836_092025-O.webp",
+      "affiliate_link": "https://meli.la/21j6mL1",
+      "detail_url": "/oferta?slug=lattafa-asad-eau-de-parfum-bourbon-masculino-28093",
+      "price_collected_at": "2026-12-18T19:07:22.373328+00:00"
+    },
+    {
+      "id": 28316,
+      "slug": "perfume-jean-paul-gaultier-scandal-intense-eau-de-parfum-intense-for-him-150-ml-masculino-28316",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Jean Paul Gaultier Scandal Intense Eau de Parfum Intense For Him 150 ml Masculino",
+      "short_description": "",
+      "current_price": "725.00",
+      "original_price": "1169.00",
+      "discount_pct": "37.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_783566-MLA98231300911_112025-O.webp",
+      "affiliate_link": "https://meli.la/1cM9c4P",
+      "detail_url": "/oferta?slug=perfume-jean-paul-gaultier-scandal-intense-eau-de-parfum-intense-for-him-150-ml-masculino-28316",
+      "price_collected_at": "2026-12-18T19:07:16.651678+00:00"
+    },
+    {
+      "id": 1881,
+      "slug": "polo-masculina-lacoste-slim-fit-original-1881",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Polo Masculina Lacoste - Original",
+      "short_description": "",
+      "current_price": "229.00",
+      "original_price": "487.00",
+      "discount_pct": "52.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_765079-MLB87929969346_072025-V-polo-masculina-lacoste-original.webp",
+      "affiliate_link": "https://meli.la/1EzCc8j",
+      "detail_url": "/oferta?slug=polo-masculina-lacoste-slim-fit-original-1881",
+      "price_collected_at": "2026-12-18T19:07:11.560079+00:00"
+    },
+    {
+      "id": 24525,
+      "slug": "perfume-masculino-eau-de-toilette-ralph-lauren-polo-blue-125-ml-24525",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Masculino Eau de Toilette Ralph Lauren Polo Blue 125 ml",
+      "short_description": "",
+      "current_price": "487.00",
+      "original_price": "919.00",
+      "discount_pct": "46.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_722811-MLA118846579875_102026-O.webp",
+      "affiliate_link": "https://meli.la/1uJWU3q",
+      "detail_url": "/oferta?slug=perfume-masculino-eau-de-toilette-ralph-lauren-polo-blue-125-ml-24525",
+      "price_collected_at": "2026-12-18T19:07:04.087207+00:00"
+    },
+    {
+      "id": 477,
+      "slug": "kit-4-shorts-2-em-1-duplo-dryfit-masculino-compressao-termic-477",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Kit 4 Shorts 2 Em 1 Duplo Dryfit Masculino Compressão Térmic",
+      "short_description": "",
+      "current_price": "84.00",
+      "original_price": "142.00",
+      "discount_pct": "40.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_878492-MLB108664426620_032026-V-kit-4-shorts-2-em-1-duplo-dryfit-masculino-compresso-termic.webp",
+      "affiliate_link": "https://meli.la/2kiNGV8",
+      "detail_url": "/oferta?slug=kit-4-shorts-2-em-1-duplo-dryfit-masculino-compressao-termic-477",
+      "price_collected_at": "2026-12-18T19:03:47.872083+00:00"
+    },
+    {
+      "id": 28317,
+      "slug": "caixa-termica-32-l-com-mesa-e-cadeira-praia-camping-5-em-1-cor-azul-28317",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Caixa Térmica 32 L Com Mesa E Cadeira Praia Camping 5 Em 1 Cor Azul",
+      "short_description": "",
+      "current_price": "331.00",
+      "original_price": "353.00",
+      "discount_pct": "6.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_648071-MLA111196433026_052026-O.webp",
+      "affiliate_link": "https://meli.la/1g3zQnv",
+      "detail_url": "/oferta?slug=caixa-termica-32-l-com-mesa-e-cadeira-praia-camping-5-em-1-cor-azul-28317",
+      "price_collected_at": "2026-12-18T19:03:36.732018+00:00"
+    },
+    {
+      "id": 4113,
+      "slug": "kit-10-calcinhas-algodao-tanga-lisa-conforto-basica-feminina-4113",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Kit 10 Calcinhas Algodão Tanga Lisa Conforto Basica Feminina",
+      "short_description": "",
+      "current_price": "39.00",
+      "original_price": "48.00",
+      "discount_pct": "18.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_787121-MLB87574985017_072025-V-kit-10-calcinhas-algodo-tanga-lisa-conforto-basica-feminina.webp",
+      "affiliate_link": "https://meli.la/2bkrpuK",
+      "detail_url": "/oferta?slug=kit-10-calcinhas-algodao-tanga-lisa-conforto-basica-feminina-4113",
+      "price_collected_at": "2026-12-18T19:03:24.542492+00:00"
+    },
+    {
+      "id": 13723,
+      "slug": "tenis-adidas-feminino-corrida-caminhada-leve-confortavel-13723",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Tênis adidas Feminino Corrida Caminhada Leve Confortável",
+      "short_description": "",
+      "current_price": "216.00",
+      "original_price": "499.00",
+      "discount_pct": "56.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_788383-MLB120676168257_112026-V-tnis-adidas-feminino-corrida-caminhada-leve-confortavel.webp",
+      "affiliate_link": "https://meli.la/1cseZsL",
+      "detail_url": "/oferta?slug=tenis-adidas-feminino-corrida-caminhada-leve-confortavel-13723",
+      "price_collected_at": "2026-12-18T19:02:59.605575+00:00"
     },
     {
       "id": 28314,
@@ -105,23 +445,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B07H64DCRV?linkCode=sl2&tag=desconto.bot-20&linkId=f02b7db4015c74d87c3fcc1fa0d629cc&th=1",
       "detail_url": "/oferta?slug=concha-y-toro-reservado-malbec-750ml-3513",
       "price_collected_at": "2026-12-18T19:02:11.632598+00:00"
-    },
-    {
-      "id": 9474,
-      "slug": "smartwatch-huawei-band-10-caixa-de-polimeros-duraveis-analise-do-sono-em-nivel-profissional-assistente-de-bem-estar-emocional-relogio-smartwatch-compativel-com-android-e-ios-preto-9474",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Smartwatch HUAWEI Band 10 Caixa de Polímeros Duráveis Análise do Sono em Nível Profissional Assistente de Bem-estar Emocional Relógio Smartwatch Compatível com Android e iOS Preto",
-      "short_description": "",
-      "current_price": "197.00",
-      "original_price": "249.00",
-      "discount_pct": "20.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_772291-MLA100008466405_122025-O.webp",
-      "affiliate_link": "https://meli.la/1owz8AW",
-      "detail_url": "/oferta?slug=smartwatch-huawei-band-10-caixa-de-polimeros-duraveis-analise-do-sono-em-nivel-profissional-assistente-de-bem-estar-emocional-relogio-smartwatch-compativel-com-android-e-ios-preto-9474",
-      "price_collected_at": "2026-12-18T18:57:36.441986+00:00"
     },
     {
       "id": 26263,
@@ -241,23 +564,6 @@
       "affiliate_link": "https://meli.la/2VmLLMe",
       "detail_url": "/oferta?slug=eps-6905-balanca-epsilon-inteligente-bluetooth-com-app-lcd-vidro-temperado-180kg-12319",
       "price_collected_at": "2026-12-18T18:52:08.288308+00:00"
-    },
-    {
-      "id": 1881,
-      "slug": "polo-masculina-lacoste-slim-fit-original-1881",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Polo Masculina Lacoste - Original",
-      "short_description": "",
-      "current_price": "229.00",
-      "original_price": "487.00",
-      "discount_pct": "52.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_765079-MLB87929969346_072025-V-polo-masculina-lacoste-original.webp",
-      "affiliate_link": "https://meli.la/1EzCc8j",
-      "detail_url": "/oferta?slug=polo-masculina-lacoste-slim-fit-original-1881",
-      "price_collected_at": "2026-12-18T18:52:04.713874+00:00"
     },
     {
       "id": 20019,
@@ -702,23 +1008,6 @@
       "price_collected_at": "2026-12-18T18:27:12.306846+00:00"
     },
     {
-      "id": 4835,
-      "slug": "tenis-flyer-runner-mesh-bdp-puma-4835",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Tênis Flyer Runner Mesh Bdp Puma",
-      "short_description": "",
-      "current_price": "199.00",
-      "original_price": "349.00",
-      "discount_pct": "42.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_931746-MLB121990592509_112026-V-tnis-flyer-runner-mesh-bdp-puma.webp",
-      "affiliate_link": "https://meli.la/1PymMau",
-      "detail_url": "/oferta?slug=tenis-flyer-runner-mesh-bdp-puma-4835",
-      "price_collected_at": "2026-12-18T18:27:08.074874+00:00"
-    },
-    {
       "id": 281,
       "slug": "kit-4-camiseta-dry-fit-sandrini-masculina-academia-caminhada-281",
       "marketplace": {
@@ -904,23 +1193,6 @@
       "affiliate_link": "https://meli.la/1M1MU3z",
       "detail_url": "/oferta?slug=aspirador-de-po-e-agua-electrolux-1500w-de-potencia-capacidade-12l-total-85l-util-funcao-sopro-compacto-liquidos-quimicos-protetor-termico-gt12i-inox-27579",
       "price_collected_at": "2026-12-18T18:07:30.677926+00:00"
-    },
-    {
-      "id": 4113,
-      "slug": "kit-10-calcinhas-algodao-tanga-lisa-conforto-basica-feminina-4113",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Kit 10 Calcinhas Algodão Tanga Lisa Conforto Basica Feminina",
-      "short_description": "",
-      "current_price": "39.00",
-      "original_price": "48.00",
-      "discount_pct": "18.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_787121-MLB87574985017_072025-V-kit-10-calcinhas-algodo-tanga-lisa-conforto-basica-feminina.webp",
-      "affiliate_link": "https://meli.la/2bkrpuK",
-      "detail_url": "/oferta?slug=kit-10-calcinhas-algodao-tanga-lisa-conforto-basica-feminina-4113",
-      "price_collected_at": "2026-12-18T18:07:26.765622+00:00"
     },
     {
       "id": 17307,
@@ -14608,23 +14880,6 @@
       "price_collected_at": "2026-12-18T14:02:47.483800+00:00"
     },
     {
-      "id": 16657,
-      "slug": "perfume-natura-aura-alba-eau-de-parfum-feminino-75ml-16657",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Perfume Natura Aura Alba Eau de Parfum Feminino 75ml",
-      "short_description": "",
-      "current_price": "225.00",
-      "original_price": "225.00",
-      "discount_pct": "0.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_785427-MLA83114589217_032025-O.webp",
-      "affiliate_link": "https://meli.la/1L122Fv",
-      "detail_url": "/oferta?slug=perfume-natura-aura-alba-eau-de-parfum-feminino-75ml-16657",
-      "price_collected_at": "2026-12-18T14:02:33.883972+00:00"
-    },
-    {
       "id": 23806,
       "slug": "garrafa-termica-de-800-ml-com-dupla-parede-de-inox-e-alca-23806",
       "marketplace": {
@@ -17190,23 +17445,6 @@
       "affiliate_link": "https://meli.la/2DQd3hA",
       "detail_url": "/oferta?slug=monitor-gigabyte-gs24f14-238-pol-full-hd-ips-144hz-1ms-27539",
       "price_collected_at": "2026-12-18T12:47:30.939138+00:00"
-    },
-    {
-      "id": 26834,
-      "slug": "tenis-asics-dynablast-5-feminino-rosapreto-26834",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Tênis Asics Dynablast 5 - Feminino - Rosa/preto",
-      "short_description": "",
-      "current_price": "359.00",
-      "original_price": "359.00",
-      "discount_pct": "0.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_662181-MLB105119155362_012026-V-tnis-asics-dynablast-5-feminino-rosapreto.webp",
-      "affiliate_link": "https://meli.la/1Ct3CQJ",
-      "detail_url": "/oferta?slug=tenis-asics-dynablast-5-feminino-rosapreto-26834",
-      "price_collected_at": "2026-12-18T12:47:04.332396+00:00"
     },
     {
       "id": 12058,
@@ -22564,40 +22802,6 @@
       "price_collected_at": "2026-12-17T23:27:16.910354+00:00"
     },
     {
-      "id": 21731,
-      "slug": "armani-beauty-perfume-masculino-acqua-di-gio-profondo-parfum-200ml-21731",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Armani Beauty, Perfume Masculino, Acqua di Giò Profondo Parfum, 200ml",
-      "short_description": "",
-      "current_price": "792.00",
-      "original_price": "1299.00",
-      "discount_pct": "39.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_608282-MLA91146351737_082025-O.webp",
-      "affiliate_link": "https://meli.la/2TaJToM",
-      "detail_url": "/oferta?slug=armani-beauty-perfume-masculino-acqua-di-gio-profondo-parfum-200ml-21731",
-      "price_collected_at": "2026-12-17T23:27:07.954613+00:00"
-    },
-    {
-      "id": 24525,
-      "slug": "perfume-masculino-eau-de-toilette-ralph-lauren-polo-blue-125-ml-24525",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Perfume Masculino Eau de Toilette Ralph Lauren Polo Blue 125 ml",
-      "short_description": "",
-      "current_price": "487.00",
-      "original_price": "919.00",
-      "discount_pct": "46.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_722811-MLA118846579875_102026-O.webp",
-      "affiliate_link": "https://meli.la/1uJWU3q",
-      "detail_url": "/oferta?slug=perfume-masculino-eau-de-toilette-ralph-lauren-polo-blue-125-ml-24525",
-      "price_collected_at": "2026-12-17T23:22:21.697345+00:00"
-    },
-    {
       "id": 28101,
       "slug": "eudora-diva-colonia-100ml-28101",
       "marketplace": {
@@ -23004,23 +23208,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B07YNYMP5B?linkCode=sl2&tag=desconto.bot-20&linkId=a5e016e237223beab017dca2b11fb563&th=1",
       "detail_url": "/oferta?slug=whisky-ballantines-finest-blended-escoces-750-ml-2704",
       "price_collected_at": "2026-12-17T22:47:11.754168+00:00"
-    },
-    {
-      "id": 28093,
-      "slug": "lattafa-asad-eau-de-parfum-bourbon-masculino-28093",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Lattafa Asad Eau De Parfum Bourbon Masculino",
-      "short_description": "",
-      "current_price": "159.00",
-      "original_price": "159.00",
-      "discount_pct": "0.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_678395-MLA91142701836_092025-O.webp",
-      "affiliate_link": "https://meli.la/21j6mL1",
-      "detail_url": "/oferta?slug=lattafa-asad-eau-de-parfum-bourbon-masculino-28093",
-      "price_collected_at": "2026-12-17T22:42:13.793367+00:00"
     },
     {
       "id": 28091,
@@ -24143,23 +24330,6 @@
       "affiliate_link": "https://meli.la/2LvoFru",
       "detail_url": "/oferta?slug=vaso-sanitario-tubrax-monobloco-vab0002-caixa-acoplada-completo-privada-cor-branco-7992",
       "price_collected_at": "2026-12-17T20:58:16.307779+00:00"
-    },
-    {
-      "id": 21704,
-      "slug": "devotion-dolce-gabbana-edp-perfume-feminino-50ml-volume-da-unidade-50-ml-21704",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Devotion Dolce & Gabbana Edp - Perfume Feminino 50ml Volume da unidade 50 mL",
-      "short_description": "",
-      "current_price": "429.00",
-      "original_price": "887.00",
-      "discount_pct": "51.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_750952-MLA84840628987_052025-O.webp",
-      "affiliate_link": "https://meli.la/1GEEGe8",
-      "detail_url": "/oferta?slug=devotion-dolce-gabbana-edp-perfume-feminino-50ml-volume-da-unidade-50-ml-21704",
-      "price_collected_at": "2026-12-17T20:57:12.757190+00:00"
     },
     {
       "id": 28061,
@@ -26948,23 +27118,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B076FFGXKK?linkCode=sl2&tag=desconto.bot-20&linkId=97906936a0108b2eeb177735be5dc9f7&th=1",
       "detail_url": "/oferta?slug=mondial-espremedor-premium-preto-30w-110v-e-02-27989",
       "price_collected_at": "2026-12-17T18:27:10.936806+00:00"
-    },
-    {
-      "id": 999,
-      "slug": "kit-2-calcas-jogger-tactel-com-elastano-impulse-999",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Kit 2 Calças Jogger Tactel Com Elastano Impulse",
-      "short_description": "",
-      "current_price": "60.00",
-      "original_price": "112.00",
-      "discount_pct": "46.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_664658-MLB96932532195_112025-V-kit-2-calcas-jogger-tactel-com-elastano-impulse.webp",
-      "affiliate_link": "https://meli.la/2pJJ1HJ",
-      "detail_url": "/oferta?slug=kit-2-calcas-jogger-tactel-com-elastano-impulse-999",
-      "price_collected_at": "2026-12-17T18:27:04.286750+00:00"
     },
     {
       "id": 24527,
@@ -32014,23 +32167,6 @@
       "affiliate_link": "https://meli.la/31zK1dH",
       "detail_url": "/oferta?slug=deoparfum-masculino-natura-homem-coragio-100-ml-24692",
       "price_collected_at": "2026-12-17T12:57:33.897064+00:00"
-    },
-    {
-      "id": 26949,
-      "slug": "perfume-carolina-herrera-bad-boy-extreme-eau-de-parfum-extreme-100-ml-masculino-26949",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Perfume Carolina Herrera Bad Boy Extreme Eau de Parfum Extreme 100 ml Masculino",
-      "short_description": "",
-      "current_price": "560.00",
-      "original_price": "849.00",
-      "discount_pct": "34.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_853207-MLU73267261259_122023-O.webp",
-      "affiliate_link": "https://meli.la/2Yfyc7n",
-      "detail_url": "/oferta?slug=perfume-carolina-herrera-bad-boy-extreme-eau-de-parfum-extreme-100-ml-masculino-26949",
-      "price_collected_at": "2026-12-17T12:57:29.461697+00:00"
     },
     {
       "id": 27872,

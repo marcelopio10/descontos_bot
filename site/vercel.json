@@ -11,7 +11,7 @@
     { "source": "/dashboard", "destination": "/dashboard.html" },
     { "source": "/inteligencia", "destination": "/inteligencia.html" },
     { "source": "/login", "destination": "/login.html" },
-    { "source": "/:code(st|ig|fb|ct|gr|dir|ads)", "destination": "/api/go.js?code=:code" },
+    { "source": "/:code(st|ig|fb|ct|gr|dir|ads)", "destination": "/api/go?code=:code" },
     { "source": "/api/click", "destination": "/api/click.js" },
     { "source": "/api/clicks", "destination": "/api/clicks.js" },
     { "source": "/api/login", "destination": "/api/login.js" },

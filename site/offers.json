@@ -1,25 +1,59 @@
 {
   "version": "2.0",
-  "generated_at": "2026-12-18T23:18:03.698872+00:00",
+  "generated_at": "2026-12-18T23:22:56.490061+00:00",
   "site_base_url": "https://descontos-bot.vercel.app",
   "disclosure": "Como Associado da Amazon, ganho por compras qualificadas.",
   "offers": [
     {
-      "id": 25968,
-      "slug": "protetor-solar-corporal-em-gel-creme-australian-gold-fps-50-200g-alta-protecao-contra-o-sol-25968",
+      "id": 3538,
+      "slug": "kit-com-4-cuecas-boxer-microfibra-mash-box-sem-costura-3538",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Kit Com 4 Cuecas Boxer Microfibra Mash Box Sem Costura",
+      "short_description": "",
+      "current_price": "66.00",
+      "original_price": "154.00",
+      "discount_pct": "56.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_938137-MLB98191733852_112025-V-kit-com-4-cuecas-boxer-microfibra-mash-box-sem-costura.webp",
+      "affiliate_link": "https://meli.la/2oMGfes",
+      "detail_url": "/oferta?slug=kit-com-4-cuecas-boxer-microfibra-mash-box-sem-costura-3538",
+      "price_collected_at": "2026-12-18T23:22:23.997806+00:00"
+    },
+    {
+      "id": 25733,
+      "slug": "buddemeyer-lencol-queen-percal-180-fios-basic-percalle-100-algodao-branco-25733",
       "marketplace": {
         "code": "amazon",
         "name": "Amazon"
       },
-      "title": "Protetor Solar Corporal em Gel Creme Australian Gold, FPS 50, 200g | Alta proteção contra o sol",
+      "title": "Buddemeyer Lençol Queen Percal 180 Fios Basic Percalle 100% Algodão Branco",
       "short_description": "",
-      "current_price": "46.46",
-      "original_price": "89.99",
-      "discount_pct": "48.00",
-      "image_url": "https://m.media-amazon.com/images/I/51RzUZDCdLL._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B08HSFTVP1?linkCode=sl2&tag=desconto.bot-20&linkId=807a748cf323139ccdc6d93af9740b00&th=1",
-      "detail_url": "/oferta?slug=protetor-solar-corporal-em-gel-creme-australian-gold-fps-50-200g-alta-protecao-contra-o-sol-25968",
-      "price_collected_at": "2026-12-18T23:17:34.477101+00:00"
+      "current_price": "126.90",
+      "original_price": "209.90",
+      "discount_pct": "40.00",
+      "image_url": "https://m.media-amazon.com/images/I/31jFEx67IqL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B086TS6XZR?linkCode=sl2&tag=desconto.bot-20&linkId=575ce3b62155e30ff80728a7b0cbe8ae&th=1",
+      "detail_url": "/oferta?slug=buddemeyer-lencol-queen-percal-180-fios-basic-percalle-100-algodao-branco-25733",
+      "price_collected_at": "2026-12-18T23:22:20.594082+00:00"
+    },
+    {
+      "id": 8283,
+      "slug": "eudora-club-6-voyage-deo-colonia-95ml-para-masculino-8283",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Club 6 Voyage Desodorante Colônia 95ml",
+      "short_description": "",
+      "current_price": "109.00",
+      "original_price": "169.00",
+      "discount_pct": "35.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_888890-MLA109484188480_042026-O.webp",
+      "affiliate_link": "https://meli.la/2Wnztpv",
+      "detail_url": "/oferta?slug=eudora-club-6-voyage-deo-colonia-95ml-para-masculino-8283",
+      "price_collected_at": "2026-12-18T23:22:13.229048+00:00"
     },
     {
       "id": 28387,
@@ -36,7 +70,24 @@
       "image_url": "https://m.media-amazon.com/images/I/51sXdJFcJgL._AC_SL1000_.jpg",
       "affiliate_link": "https://www.amazon.com.br/dp/B0F1HLLKSL?linkCode=sl2&tag=desconto.bot-20&linkId=9a9d30cfeecbbce02ad171fb30c8604d&th=1",
       "detail_url": "/oferta?slug=ar-condicionado-split-hi-wall-inverter-samsung-windfree-ai-12000-btuh-frio-ar12dyfaawknaz-220-volts-28387",
-      "price_collected_at": "2026-12-18T23:17:24.663594+00:00"
+      "price_collected_at": "2026-12-18T23:22:08.546629+00:00"
+    },
+    {
+      "id": 25968,
+      "slug": "protetor-solar-corporal-em-gel-creme-australian-gold-fps-50-200g-alta-protecao-contra-o-sol-25968",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Protetor Solar Corporal em Gel Creme Australian Gold, FPS 50, 200g | Alta proteção contra o sol",
+      "short_description": "",
+      "current_price": "46.46",
+      "original_price": "89.99",
+      "discount_pct": "48.00",
+      "image_url": "https://m.media-amazon.com/images/I/51RzUZDCdLL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B08HSFTVP1?linkCode=sl2&tag=desconto.bot-20&linkId=807a748cf323139ccdc6d93af9740b00&th=1",
+      "detail_url": "/oferta?slug=protetor-solar-corporal-em-gel-creme-australian-gold-fps-50-200g-alta-protecao-contra-o-sol-25968",
+      "price_collected_at": "2026-12-18T23:17:34.477101+00:00"
     },
     {
       "id": 25133,
@@ -17360,23 +17411,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B07Y2C1PWG?linkCode=sl2&tag=desconto.bot-20&linkId=652a869b8607e446ef31eda9500197c9&th=1",
       "detail_url": "/oferta?slug=la-roche-posay-effaclar-gel-alta-tolerancia-limpeza-facial-limpa-a-pele-suavemente-reduzindo-a-oleosidade-e-eliminando-o-4812",
       "price_collected_at": "2026-12-18T16:27:11.946566+00:00"
-    },
-    {
-      "id": 8283,
-      "slug": "eudora-club-6-voyage-deo-colonia-95ml-para-masculino-8283",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Club 6 Voyage Desodorante Colônia 95ml",
-      "short_description": "",
-      "current_price": "109.00",
-      "original_price": "109.00",
-      "discount_pct": "0.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_888890-MLA109484188480_042026-O.webp",
-      "affiliate_link": "https://meli.la/2ENyhoJ",
-      "detail_url": "/oferta?slug=eudora-club-6-voyage-deo-colonia-95ml-para-masculino-8283",
-      "price_collected_at": "2026-12-18T16:27:03.439597+00:00"
     },
     {
       "id": 25439,

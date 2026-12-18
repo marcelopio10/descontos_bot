@@ -1,9 +1,468 @@
 {
   "version": "2.0",
-  "generated_at": "2026-12-18T15:47:57.546474+00:00",
+  "generated_at": "2026-12-18T16:23:10.074332+00:00",
   "site_base_url": "https://descontos-bot.vercel.app",
   "disclosure": "Como Associado da Amazon, ganho por compras qualificadas.",
   "offers": [
+    {
+      "id": 25439,
+      "slug": "panettone-recheado-doce-de-leite-com-gotas-de-chocolate-santa-edwiges-500g-25439",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Panettone Recheado Doce de Leite Com Gotas de Chocolate Santa Edwiges 500g",
+      "short_description": "",
+      "current_price": "34.89",
+      "original_price": "34.89",
+      "discount_pct": "0.00",
+      "image_url": "https://m.media-amazon.com/images/I/619tczneHqL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0BG8SW8NJ?linkCode=sl2&tag=desconto.bot-20&linkId=0e2ca1532d5c6b49108e5d012df4032e&th=1",
+      "detail_url": "/oferta?slug=panettone-recheado-doce-de-leite-com-gotas-de-chocolate-santa-edwiges-500g-25439",
+      "price_collected_at": "2026-12-18T16:22:35.090274+00:00"
+    },
+    {
+      "id": 14741,
+      "slug": "creme-multirreparador-pele-sensivel-cicaplast-baume-b5-la-roche-posay-20ml-14741",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Creme Multirreparador Pele Sensível Cicaplast Baume B5+ La Roche-Posay 20ml",
+      "short_description": "",
+      "current_price": "39.00",
+      "original_price": "59.00",
+      "discount_pct": "34.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_906529-MLA115584916886_092026-O.webp",
+      "affiliate_link": "https://meli.la/1XgYsDK",
+      "detail_url": "/oferta?slug=creme-multirreparador-pele-sensivel-cicaplast-baume-b5-la-roche-posay-20ml-14741",
+      "price_collected_at": "2026-12-18T16:22:28.944951+00:00"
+    },
+    {
+      "id": 10495,
+      "slug": "fralda-descartavel-huggies-maxima-protecao-tamanho-g-160-unidades-aberta-com-tecnologia-xtra-flex-canais-em-x-que-se-ad-10495",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Fralda Descartável Huggies Máxima Proteção Tamanho G 160 unidades – aberta com tecnologia Xtra-Flex, canais em X que se ad...",
+      "short_description": "",
+      "current_price": "171.40",
+      "original_price": "229.90",
+      "discount_pct": "25.00",
+      "image_url": "https://m.media-amazon.com/images/I/81fNk6kKaoL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0BFXKZQ2Y?linkCode=sl2&tag=desconto.bot-20&linkId=1bfd09e4415a2ebf9c337b5452da3ab2&th=1",
+      "detail_url": "/oferta?slug=fralda-descartavel-huggies-maxima-protecao-tamanho-g-160-unidades-aberta-com-tecnologia-xtra-flex-canais-em-x-que-se-ad-10495",
+      "price_collected_at": "2026-12-18T16:22:24.574744+00:00"
+    },
+    {
+      "id": 27251,
+      "slug": "clear-men-shampoo-anticaspa-ice-cool-menthol-400ml-anticaspa-refrescante-mentolado-27251",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Clear Men Shampoo Anticaspa Ice Cool Menthol 400ml | Anticaspa refrescante mentolado",
+      "short_description": "",
+      "current_price": "21.59",
+      "original_price": "27.99",
+      "discount_pct": "23.00",
+      "image_url": "https://m.media-amazon.com/images/I/51C8izsPHPL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B07LFFKW7Z?linkCode=sl2&tag=desconto.bot-20&linkId=d10d9e921e833417ec994a754a920721&th=1",
+      "detail_url": "/oferta?slug=clear-men-shampoo-anticaspa-ice-cool-menthol-400ml-anticaspa-refrescante-mentolado-27251",
+      "price_collected_at": "2026-12-18T16:22:13.451996+00:00"
+    },
+    {
+      "id": 5479,
+      "slug": "camiseta-masculina-basica-slim-algodao-varias-cores-ogochi-5479",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Camiseta Masculina Básica Slim Algodão - Várias Cores Ogochi",
+      "short_description": "",
+      "current_price": "53.00",
+      "original_price": "69.00",
+      "discount_pct": "23.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_951368-MLB107638587427_022026-V-camiseta-masculina-basica-slim-algodo-varias-cores-ogochi.webp",
+      "affiliate_link": "https://meli.la/23bGNxr",
+      "detail_url": "/oferta?slug=camiseta-masculina-basica-slim-algodao-varias-cores-ogochi-5479",
+      "price_collected_at": "2026-12-18T16:22:04.266803+00:00"
+    },
+    {
+      "id": 25673,
+      "slug": "fechadura-digital-de-sobrepor-intelbras-fr-101v-25673",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Fechadura Digital de Sobrepor Intelbras FR 101V",
+      "short_description": "",
+      "current_price": "243.54",
+      "original_price": "379.90",
+      "discount_pct": "36.00",
+      "image_url": "https://m.media-amazon.com/images/I/51O7ixGHZxL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0GJDM2B38?linkCode=sl2&tag=desconto.bot-20&linkId=ad6810f5c98e7bcbca59627b95f17a41&th=1",
+      "detail_url": "/oferta?slug=fechadura-digital-de-sobrepor-intelbras-fr-101v-25673",
+      "price_collected_at": "2026-12-18T16:18:48.473199+00:00"
+    },
+    {
+      "id": 28045,
+      "slug": "eudora-siage-hidratacao-micelar-mascara-capilar-250g-hidratacao-intensa-e-maciez-28045",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Eudora Siàge Hidratação Micelar Máscara Capilar 250g | Hidratação intensa e maciez",
+      "short_description": "",
+      "current_price": "40.90",
+      "original_price": "67.99",
+      "discount_pct": "40.00",
+      "image_url": "https://m.media-amazon.com/images/I/51zwIB7dqSL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0B2KQMTQ3?linkCode=sl2&tag=desconto.bot-20&linkId=dd626d4d8881416cf1a5a8258930d5cf&th=1",
+      "detail_url": "/oferta?slug=eudora-siage-hidratacao-micelar-mascara-capilar-250g-hidratacao-intensa-e-maciez-28045",
+      "price_collected_at": "2026-12-18T16:18:10.442505+00:00"
+    },
+    {
+      "id": 28023,
+      "slug": "gillette-mach3-carga-para-aparelho-de-barbear-16-unidades-28023",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Gillette Mach3 Carga para Aparelho de Barbear 16 Unidades",
+      "short_description": "",
+      "current_price": "98.70",
+      "original_price": "151.92",
+      "discount_pct": "35.00",
+      "image_url": "https://m.media-amazon.com/images/I/71trWiva9mL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B08VCP7GMD?linkCode=sl2&tag=desconto.bot-20&linkId=9f9a26193cae32900ef322bc19d5b9b6&th=1",
+      "detail_url": "/oferta?slug=gillette-mach3-carga-para-aparelho-de-barbear-16-unidades-28023",
+      "price_collected_at": "2026-12-18T16:18:07.716273+00:00"
+    },
+    {
+      "id": 3,
+      "slug": "apple-iphone-15-128-gb-azul-3",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Apple iPhone 15 (128 GB) — Azul",
+      "short_description": "",
+      "current_price": "3499.00",
+      "original_price": "5999.00",
+      "discount_pct": "42.00",
+      "image_url": "https://m.media-amazon.com/images/I/41+jLq6yJKL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0CP6CR795?linkCode=sl2&tag=desconto.bot-20&linkId=d72ccc8d0141482f1b9a82c99f737b48&th=1",
+      "detail_url": "/oferta?slug=apple-iphone-15-128-gb-azul-3",
+      "price_collected_at": "2026-12-18T16:18:04.623691+00:00"
+    },
+    {
+      "id": 3672,
+      "slug": "bicicleta-bmx-pro-x-serie-1-aro-20-quadro-aco-carbono-pretobranco-3672",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Bicicleta BMX Pro-X Série 1 Aro 20 Quadro Aço Carbono Preto/Branco",
+      "short_description": "",
+      "current_price": "599.00",
+      "original_price": "799.00",
+      "discount_pct": "25.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_622551-MLA99524077404_122025-O.webp",
+      "affiliate_link": "https://meli.la/2yZ7Q1r",
+      "detail_url": "/oferta?slug=bicicleta-bmx-pro-x-serie-1-aro-20-quadro-aco-carbono-pretobranco-3672",
+      "price_collected_at": "2026-12-18T16:17:07.807606+00:00"
+    },
+    {
+      "id": 1763,
+      "slug": "perfume-masculino-emporio-armani-stronger-with-you-edt-100ml-1763",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Masculino Emporio Armani Stronger With You Edt 100ml",
+      "short_description": "",
+      "current_price": "421.00",
+      "original_price": "789.00",
+      "discount_pct": "46.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_733398-MLA114453273457_072026-O.webp",
+      "affiliate_link": "https://meli.la/1BLX5kC",
+      "detail_url": "/oferta?slug=perfume-masculino-emporio-armani-stronger-with-you-edt-100ml-1763",
+      "price_collected_at": "2026-12-18T16:17:03.857144+00:00"
+    },
+    {
+      "id": 21431,
+      "slug": "aparelho-jogo-kit-de-jantar-16-pecas-opalino-branco-pratos-e-bowl-mesa-moderno-martelado-resistente-solar-21431",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Aparelho de Jantar Sólar 16 Peças em Vidro Opalino Branco com Pratos e Bowls, Design Liso e Moderno para Mesa Posta, Resistente para Usar no Dia a Dia",
+      "short_description": "",
+      "current_price": "146.00",
+      "original_price": "229.00",
+      "discount_pct": "36.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_780717-MLA123143125097_122026-O.webp",
+      "affiliate_link": "https://meli.la/1QCZoxN",
+      "detail_url": "/oferta?slug=aparelho-jogo-kit-de-jantar-16-pecas-opalino-branco-pratos-e-bowl-mesa-moderno-martelado-resistente-solar-21431",
+      "price_collected_at": "2026-12-18T16:12:24.043619+00:00"
+    },
+    {
+      "id": 26525,
+      "slug": "perfume-leau-issey-miyake-pour-homme-edt-125ml-masculino-26525",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume L'eau Issey Miyake Pour Homme EDT 125ml Masculino",
+      "short_description": "",
+      "current_price": "393.00",
+      "original_price": "393.00",
+      "discount_pct": "0.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_785832-MLU76995118759_062024-O.webp",
+      "affiliate_link": "https://meli.la/1MJJL3C",
+      "detail_url": "/oferta?slug=perfume-leau-issey-miyake-pour-homme-edt-125ml-masculino-26525",
+      "price_collected_at": "2026-12-18T16:12:14.267028+00:00"
+    },
+    {
+      "id": 25649,
+      "slug": "calca-esportiva-fitness-masculina-slim-fit-com-elastano-st-25649",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Calça Esportiva Fitness Masculina Slim Fit Com Elastano St",
+      "short_description": "",
+      "current_price": "48.00",
+      "original_price": "78.00",
+      "discount_pct": "37.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_932078-MLB84393151529_052025-V-calca-esportiva-fitness-masculina-slim-fit-com-elastano-st.webp",
+      "affiliate_link": "https://meli.la/1rQfmEJ",
+      "detail_url": "/oferta?slug=calca-esportiva-fitness-masculina-slim-fit-com-elastano-st-25649",
+      "price_collected_at": "2026-12-18T16:12:09.037770+00:00"
+    },
+    {
+      "id": 27246,
+      "slug": "perfume-feminino-eau-de-parfum-fragrancia-floral-oriental-com-notas-de-rosa-negra-orquidea-baunilha-e-patchouli-la-nuit-tresor-lancome-frasco-com-50ml-27246",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Feminino Eau de Parfum Fragrância Floral Oriental com Notas de Rosa Negra, Orquídea, Baunilha e Patchouli La Nuit Trésor Lancôme Frasco com 50ml",
+      "short_description": "",
+      "current_price": "492.00",
+      "original_price": "1129.00",
+      "discount_pct": "56.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_633409-MLA87302577894_072025-O.webp",
+      "affiliate_link": "https://meli.la/1iJUCU6",
+      "detail_url": "/oferta?slug=perfume-feminino-eau-de-parfum-fragrancia-floral-oriental-com-notas-de-rosa-negra-orquidea-baunilha-e-patchouli-la-nuit-tresor-lancome-frasco-com-50ml-27246",
+      "price_collected_at": "2026-12-18T16:07:18.184880+00:00"
+    },
+    {
+      "id": 88,
+      "slug": "creatina-monohidratada-1kg-soldiers-nutrition-100-pura-importada-alta-performance-musculo-treino-sem-sabor-88",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Creatina Soldiers Nutrition em pó Sem sabor x 1kg",
+      "short_description": "",
+      "current_price": "68.00",
+      "original_price": "99.00",
+      "discount_pct": "31.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_688379-MLB118205018580_102026-O.webp",
+      "affiliate_link": "https://meli.la/2kicsTn",
+      "detail_url": "/oferta?slug=creatina-monohidratada-1kg-soldiers-nutrition-100-pura-importada-alta-performance-musculo-treino-sem-sabor-88",
+      "price_collected_at": "2026-12-18T16:07:13.352152+00:00"
+    },
+    {
+      "id": 25254,
+      "slug": "mochila-masculina-reforcada-para-notebook-17-polegadas-preta-escolar-viagem-executiva-impermeavel-expansivel-ate-38-litros-25254",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Mochila Masculina Reforçada Para Notebook 17 Polegadas Preta Escolar Viagem Executiva Impermeável Expansível Até 38 Litros",
+      "short_description": "",
+      "current_price": "65.00",
+      "original_price": "121.00",
+      "discount_pct": "45.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_879080-MLA123233788651_122026-O.webp",
+      "affiliate_link": "https://meli.la/1iysgSq",
+      "detail_url": "/oferta?slug=mochila-masculina-reforcada-para-notebook-17-polegadas-preta-escolar-viagem-executiva-impermeavel-expansivel-ate-38-litros-25254",
+      "price_collected_at": "2026-12-18T16:07:07.778511+00:00"
+    },
+    {
+      "id": 281,
+      "slug": "kit-4-camiseta-dry-fit-sandrini-masculina-academia-caminhada-281",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Kit 4 Camiseta Dry-fit Sandrini Masculina Academia Caminhada",
+      "short_description": "",
+      "current_price": "69.00",
+      "original_price": "135.00",
+      "discount_pct": "48.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_774830-MLB122193134687_112026-V-kit-4-camiseta-dry-fit-sandrini-masculina-academia-caminhada.webp",
+      "affiliate_link": "https://meli.la/2RMDUbW",
+      "detail_url": "/oferta?slug=kit-4-camiseta-dry-fit-sandrini-masculina-academia-caminhada-281",
+      "price_collected_at": "2026-12-18T16:07:04.082096+00:00"
+    },
+    {
+      "id": 3488,
+      "slug": "kit-3-calca-jeans-masculina-slim-fit-lycra-direto-da-fabrica-3488",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Kit 3 Calça Jeans Masculina Slim Fit Lycra Direto Da Fabrica",
+      "short_description": "",
+      "current_price": "119.00",
+      "original_price": "299.00",
+      "discount_pct": "60.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_961048-MLB75865109254_042024-V-kit-3-calca-jeans-masculina-slim-fit-lycra-direto-da-fabrica.webp",
+      "affiliate_link": "https://meli.la/1MzURf4",
+      "detail_url": "/oferta?slug=kit-3-calca-jeans-masculina-slim-fit-lycra-direto-da-fabrica-3488",
+      "price_collected_at": "2026-12-18T16:02:32.550368+00:00"
+    },
+    {
+      "id": 28254,
+      "slug": "body-splash-deo-colonia-ricca-flor-rosa-branca-150ml-28254",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Body Splash Deo Colônia Ricca Flor Rosa Branca 150ml",
+      "short_description": "",
+      "current_price": "29.00",
+      "original_price": "59.00",
+      "discount_pct": "50.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_769689-MLA117432042425_092026-O.webp",
+      "affiliate_link": "https://meli.la/2np1RHn",
+      "detail_url": "/oferta?slug=body-splash-deo-colonia-ricca-flor-rosa-branca-150ml-28254",
+      "price_collected_at": "2026-12-18T16:02:20.753891+00:00"
+    },
+    {
+      "id": 21271,
+      "slug": "bermuda-masculina-colorida-na-sarja-com-bolso-faca-e-lycra-21271",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Bermuda Masculina Colorida Na Sarja Com Bolso Faca E Lycra",
+      "short_description": "",
+      "current_price": "56.00",
+      "original_price": "69.00",
+      "discount_pct": "18.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_654783-MLB81201592224_122024-V-bermuda-masculina-colorida-na-sarja-com-bolso-faca-e-lycra.webp",
+      "affiliate_link": "https://meli.la/1YBpCfp",
+      "detail_url": "/oferta?slug=bermuda-masculina-colorida-na-sarja-com-bolso-faca-e-lycra-21271",
+      "price_collected_at": "2026-12-18T15:57:34.156212+00:00"
+    },
+    {
+      "id": 27821,
+      "slug": "perfume-masculino-rabanne-one-million-night-elixir-parfum-100-ml-27821",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Masculino Rabanne One Million Night Elixir Parfum 100 mL",
+      "short_description": "",
+      "current_price": "719.00",
+      "original_price": "899.00",
+      "discount_pct": "20.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_638278-MLA109729241062_042026-O.webp",
+      "affiliate_link": "https://meli.la/2EGPGXE",
+      "detail_url": "/oferta?slug=perfume-masculino-rabanne-one-million-night-elixir-parfum-100-ml-27821",
+      "price_collected_at": "2026-12-18T15:57:29.116693+00:00"
+    },
+    {
+      "id": 28250,
+      "slug": "relogio-mormaii-masculino-digital-prova-dagua-100-metros-preto-cinza-28250",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Relógio Mormaii Masculino Digital Prova D'água 100 Metros Preto Cinza",
+      "short_description": "",
+      "current_price": "110.00",
+      "original_price": "298.00",
+      "discount_pct": "62.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_829326-MLA114380724682_082026-O.webp",
+      "affiliate_link": "https://meli.la/2Cb7Y2x",
+      "detail_url": "/oferta?slug=relogio-mormaii-masculino-digital-prova-dagua-100-metros-preto-cinza-28250",
+      "price_collected_at": "2026-12-18T15:57:24.908359+00:00"
+    },
+    {
+      "id": 640,
+      "slug": "kit-9-pares-meias-puma-sapatilha-soquete-invisivel-original-640",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Kit 9 Pares Meias Puma Algodão Sapatilha Invisível Original",
+      "short_description": "",
+      "current_price": "69.00",
+      "original_price": "199.00",
+      "discount_pct": "65.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_872253-MLB96642336275_102025-V-kit-9-pares-meias-puma-algodo-sapatilha-invisivel-original.webp",
+      "affiliate_link": "https://meli.la/2iUitRX",
+      "detail_url": "/oferta?slug=kit-9-pares-meias-puma-sapatilha-soquete-invisivel-original-640",
+      "price_collected_at": "2026-12-18T15:57:16.942443+00:00"
+    },
+    {
+      "id": 28253,
+      "slug": "essencia-de-pinho-coala-transparente-120ml-limpeza-eficiente-versao-pinho-28253",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Essência de Pinho Coala, Transparente, 120ml | Limpeza eficiente, versão pinho",
+      "short_description": "",
+      "current_price": "15.90",
+      "original_price": "15.90",
+      "discount_pct": "0.00",
+      "image_url": "https://m.media-amazon.com/images/I/51HWb0d51AL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0843GRGGT?linkCode=sl2&tag=desconto.bot-20&linkId=deea7d6db7c07c4a27a516871b04eae3&th=1",
+      "detail_url": "/oferta?slug=essencia-de-pinho-coala-transparente-120ml-limpeza-eficiente-versao-pinho-28253",
+      "price_collected_at": "2026-12-18T15:57:11.352722+00:00"
+    },
+    {
+      "id": 1482,
+      "slug": "calca-sarja-social-masculina-esporte-fino-com-elastano-1482",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Calça Sarja Social Masculina Esporte Fino Com Elastano",
+      "short_description": "",
+      "current_price": "78.00",
+      "original_price": "85.00",
+      "discount_pct": "8.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_797798-MLB117746531181_092026-V-calca-sarja-social-masculina-esporte-fino-com-elastano.webp",
+      "affiliate_link": "https://meli.la/33gtPJj",
+      "detail_url": "/oferta?slug=calca-sarja-social-masculina-esporte-fino-com-elastano-1482",
+      "price_collected_at": "2026-12-18T15:52:27.860422+00:00"
+    },
+    {
+      "id": 19435,
+      "slug": "kit-2-chinelos-estampados-polo-wear-19435",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Kit 2 Chinelos Estampados Polo Wear",
+      "short_description": "",
+      "current_price": "59.00",
+      "original_price": "99.00",
+      "discount_pct": "40.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_695648-MLB118262083275_092026-V-kit-2-chinelos-estampados-polo-wear.webp",
+      "affiliate_link": "https://meli.la/2YmMQdU",
+      "detail_url": "/oferta?slug=kit-2-chinelos-estampados-polo-wear-19435",
+      "price_collected_at": "2026-12-18T15:52:04.088072+00:00"
+    },
     {
       "id": 242,
       "slug": "creatina-monohidratada-500g-soldiers-nutrition-100-pura-importada-alta-performance-musculo-treino-sem-sabor-242",
@@ -56,23 +515,6 @@
       "price_collected_at": "2026-12-18T15:47:12.542748+00:00"
     },
     {
-      "id": 640,
-      "slug": "kit-9-pares-meias-puma-sapatilha-soquete-invisivel-original-640",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Kit 9 Pares Meias Puma Algodão Sapatilha Invisível Original",
-      "short_description": "",
-      "current_price": "69.00",
-      "original_price": "199.00",
-      "discount_pct": "65.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_872253-MLB96642336275_102025-V-kit-9-pares-meias-puma-algodo-sapatilha-invisivel-original.webp",
-      "affiliate_link": "https://meli.la/2iUitRX",
-      "detail_url": "/oferta?slug=kit-9-pares-meias-puma-sapatilha-soquete-invisivel-original-640",
-      "price_collected_at": "2026-12-18T15:47:04.382303+00:00"
-    },
-    {
       "id": 5415,
       "slug": "ralphs-club-new-york-eau-de-parfum-110ml-5415",
       "marketplace": {
@@ -88,23 +530,6 @@
       "affiliate_link": "https://meli.la/342ZoCR",
       "detail_url": "/oferta?slug=ralphs-club-new-york-eau-de-parfum-110ml-5415",
       "price_collected_at": "2026-12-18T15:41:33.956074+00:00"
-    },
-    {
-      "id": 28250,
-      "slug": "relogio-mormaii-masculino-digital-prova-dagua-100-metros-preto-cinza-28250",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Relógio Mormaii Masculino Digital Prova D'água 100 Metros Preto Cinza",
-      "short_description": "",
-      "current_price": "110.00",
-      "original_price": "298.00",
-      "discount_pct": "62.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_829326-MLA114380724682_082026-O.webp",
-      "affiliate_link": "https://meli.la/2Cb7Y2x",
-      "detail_url": "/oferta?slug=relogio-mormaii-masculino-digital-prova-dagua-100-metros-preto-cinza-28250",
-      "price_collected_at": "2026-12-18T15:41:29.696770+00:00"
     },
     {
       "id": 16994,
@@ -156,23 +581,6 @@
       "affiliate_link": "https://meli.la/2YjXeR7",
       "detail_url": "/oferta?slug=chinelo-kenner-new-summer-preto-e-laranja-28144",
       "price_collected_at": "2026-12-18T15:41:15.049852+00:00"
-    },
-    {
-      "id": 3672,
-      "slug": "bicicleta-bmx-pro-x-serie-1-aro-20-quadro-aco-carbono-pretobranco-3672",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Bicicleta BMX Pro-X Série 1 Aro 20 Quadro Aço Carbono Preto/Branco",
-      "short_description": "",
-      "current_price": "599.00",
-      "original_price": "799.00",
-      "discount_pct": "25.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_622551-MLA99524077404_122025-O.webp",
-      "affiliate_link": "https://meli.la/2yZ7Q1r",
-      "detail_url": "/oferta?slug=bicicleta-bmx-pro-x-serie-1-aro-20-quadro-aco-carbono-pretobranco-3672",
-      "price_collected_at": "2026-12-18T15:37:17.667429+00:00"
     },
     {
       "id": 24098,
@@ -241,40 +649,6 @@
       "affiliate_link": "https://meli.la/2WE83NY",
       "detail_url": "/oferta?slug=tenis-kappa-pulse-rx-unissex-corrida-conforto-3470",
       "price_collected_at": "2026-12-18T15:32:32.191931+00:00"
-    },
-    {
-      "id": 1763,
-      "slug": "perfume-masculino-emporio-armani-stronger-with-you-edt-100ml-1763",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Perfume Masculino Emporio Armani Stronger With You Edt 100ml",
-      "short_description": "",
-      "current_price": "421.00",
-      "original_price": "789.00",
-      "discount_pct": "46.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_733398-MLA114453273457_072026-O.webp",
-      "affiliate_link": "https://meli.la/1BLX5kC",
-      "detail_url": "/oferta?slug=perfume-masculino-emporio-armani-stronger-with-you-edt-100ml-1763",
-      "price_collected_at": "2026-12-18T15:32:04.672144+00:00"
-    },
-    {
-      "id": 27251,
-      "slug": "clear-men-shampoo-anticaspa-ice-cool-menthol-400ml-anticaspa-refrescante-mentolado-27251",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Clear Men Shampoo Anticaspa Ice Cool Menthol 400ml | Anticaspa refrescante mentolado",
-      "short_description": "",
-      "current_price": "21.59",
-      "original_price": "27.99",
-      "discount_pct": "23.00",
-      "image_url": "https://m.media-amazon.com/images/I/51C8izsPHPL._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B07LFFKW7Z?linkCode=sl2&tag=desconto.bot-20&linkId=d10d9e921e833417ec994a754a920721&th=1",
-      "detail_url": "/oferta?slug=clear-men-shampoo-anticaspa-ice-cool-menthol-400ml-anticaspa-refrescante-mentolado-27251",
-      "price_collected_at": "2026-12-18T15:28:05.754933+00:00"
     },
     {
       "id": 28247,
@@ -972,23 +1346,6 @@
       "affiliate_link": "https://meli.la/1X5Wbqk",
       "detail_url": "/oferta?slug=bicicleta-ergometrica-bike-spinning-garrafa-6kg-sensacao-inercia-com-medidor-cardiaco-fitness-preto-e-rosa-sevenfit-para-cardio-e-musculacao-12428",
       "price_collected_at": "2026-12-18T15:26:51.053610+00:00"
-    },
-    {
-      "id": 88,
-      "slug": "creatina-monohidratada-1kg-soldiers-nutrition-100-pura-importada-alta-performance-musculo-treino-sem-sabor-88",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Creatina Soldiers Nutrition em pó Sem sabor x 1kg",
-      "short_description": "",
-      "current_price": "68.00",
-      "original_price": "99.00",
-      "discount_pct": "31.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_688379-MLB118205018580_102026-AB.webp",
-      "affiliate_link": "https://meli.la/2kicsTn",
-      "detail_url": "/oferta?slug=creatina-monohidratada-1kg-soldiers-nutrition-100-pura-importada-alta-performance-musculo-treino-sem-sabor-88",
-      "price_collected_at": "2026-12-18T15:26:51.047781+00:00"
     },
     {
       "id": 151,
@@ -2485,23 +2842,6 @@
       "affiliate_link": "https://meli.la/2YvREQs",
       "detail_url": "/oferta?slug=calca-brim-pesado-100-algodao-reforcada-entre-pernas-23636",
       "price_collected_at": "2026-12-18T15:26:50.397182+00:00"
-    },
-    {
-      "id": 3488,
-      "slug": "kit-3-calca-jeans-masculina-slim-fit-lycra-direto-da-fabrica-3488",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Kit 3 Calça Jeans Masculina Slim Fit Lycra Direto Da Fabrica",
-      "short_description": "",
-      "current_price": "119.00",
-      "original_price": "299.00",
-      "discount_pct": "60.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_961048-MLB75865109254_042024-AB-kit-3-calca-jeans-masculina-slim-fit-lycra-direto-da-fabrica.webp",
-      "affiliate_link": "https://meli.la/1MzURf4",
-      "detail_url": "/oferta?slug=kit-3-calca-jeans-masculina-slim-fit-lycra-direto-da-fabrica-3488",
-      "price_collected_at": "2026-12-18T15:26:50.390028+00:00"
     },
     {
       "id": 1233,
@@ -6667,23 +7007,6 @@
       "affiliate_link": "https://meli.la/2SrgrBp",
       "detail_url": "/oferta?slug=philco-96662932-eletrica-branco-28229",
       "price_collected_at": "2026-12-18T14:47:36.217419+00:00"
-    },
-    {
-      "id": 25649,
-      "slug": "calca-esportiva-fitness-masculina-slim-fit-com-elastano-st-25649",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Calça Esportiva Fitness Masculina Slim Fit Com Elastano St",
-      "short_description": "",
-      "current_price": "48.00",
-      "original_price": "78.00",
-      "discount_pct": "37.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_932078-MLB84393151529_052025-V-calca-esportiva-fitness-masculina-slim-fit-com-elastano-st.webp",
-      "affiliate_link": "https://meli.la/1rQfmEJ",
-      "detail_url": "/oferta?slug=calca-esportiva-fitness-masculina-slim-fit-com-elastano-st-25649",
-      "price_collected_at": "2026-12-18T14:47:24.238799+00:00"
     },
     {
       "id": 28226,
@@ -12755,23 +13078,6 @@
       "price_collected_at": "2026-12-18T12:42:34.603930+00:00"
     },
     {
-      "id": 3,
-      "slug": "apple-iphone-15-128-gb-azul-3",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Apple iPhone 15 (128 GB) — Azul",
-      "short_description": "",
-      "current_price": "3499.00",
-      "original_price": "5999.00",
-      "discount_pct": "42.00",
-      "image_url": "https://m.media-amazon.com/images/I/41+jLq6yJKL._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B0CP6CR795?linkCode=sl2&tag=desconto.bot-20&linkId=d72ccc8d0141482f1b9a82c99f737b48&th=1",
-      "detail_url": "/oferta?slug=apple-iphone-15-128-gb-azul-3",
-      "price_collected_at": "2026-12-18T12:42:25.907548+00:00"
-    },
-    {
       "id": 27236,
       "slug": "forno-fryer-oster-13l-1800w-digital-pro-8-em-1-tela-touch-27236",
       "marketplace": {
@@ -13486,40 +13792,6 @@
       "price_collected_at": "2026-12-18T11:52:06.317973+00:00"
     },
     {
-      "id": 28045,
-      "slug": "eudora-siage-hidratacao-micelar-mascara-capilar-250g-hidratacao-intensa-e-maciez-28045",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Eudora Siàge Hidratação Micelar Máscara Capilar 250g | Hidratação intensa e maciez",
-      "short_description": "",
-      "current_price": "40.90",
-      "original_price": "67.99",
-      "discount_pct": "40.00",
-      "image_url": "https://m.media-amazon.com/images/I/51zwIB7dqSL._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B0B2KQMTQ3?linkCode=sl2&tag=desconto.bot-20&linkId=dd626d4d8881416cf1a5a8258930d5cf&th=1",
-      "detail_url": "/oferta?slug=eudora-siage-hidratacao-micelar-mascara-capilar-250g-hidratacao-intensa-e-maciez-28045",
-      "price_collected_at": "2026-12-18T11:49:34.033179+00:00"
-    },
-    {
-      "id": 28023,
-      "slug": "gillette-mach3-carga-para-aparelho-de-barbear-16-unidades-28023",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Gillette Mach3 Carga para Aparelho de Barbear 16 Unidades",
-      "short_description": "",
-      "current_price": "98.70",
-      "original_price": "151.92",
-      "discount_pct": "35.00",
-      "image_url": "https://m.media-amazon.com/images/I/71trWiva9mL._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B08VCP7GMD?linkCode=sl2&tag=desconto.bot-20&linkId=9f9a26193cae32900ef322bc19d5b9b6&th=1",
-      "detail_url": "/oferta?slug=gillette-mach3-carga-para-aparelho-de-barbear-16-unidades-28023",
-      "price_collected_at": "2026-12-18T11:49:30.102339+00:00"
-    },
-    {
       "id": 28160,
       "slug": "duopack-pringles-nacho-200g-28160",
       "marketplace": {
@@ -13637,23 +13909,6 @@
       "affiliate_link": "https://meli.la/25qUYTh",
       "detail_url": "/oferta?slug=mochila-sem-genero-impermeavel-reforcada-com-capacidade-ampliada-de-30-42l-adequada-para-portatil-viagens-diarias-cor-preta-14472",
       "price_collected_at": "2026-12-18T11:47:07.585568+00:00"
-    },
-    {
-      "id": 25673,
-      "slug": "fechadura-digital-de-sobrepor-intelbras-fr-101v-25673",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Fechadura Digital de Sobrepor Intelbras FR 101V",
-      "short_description": "",
-      "current_price": "243.54",
-      "original_price": "379.90",
-      "discount_pct": "36.00",
-      "image_url": "https://m.media-amazon.com/images/I/51O7ixGHZxL._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B0GJDM2B38?linkCode=sl2&tag=desconto.bot-20&linkId=ad6810f5c98e7bcbca59627b95f17a41&th=1",
-      "detail_url": "/oferta?slug=fechadura-digital-de-sobrepor-intelbras-fr-101v-25673",
-      "price_collected_at": "2026-12-18T11:42:27.439313+00:00"
     },
     {
       "id": 7901,
@@ -15728,23 +15983,6 @@
       "affiliate_link": "https://meli.la/2u6hUK4",
       "detail_url": "/oferta?slug=camisetas-raglan-protecao-uv-termica-camisas-dry-fit-27237",
       "price_collected_at": "2026-12-18T00:57:12.266990+00:00"
-    },
-    {
-      "id": 21271,
-      "slug": "bermuda-masculina-colorida-na-sarja-com-bolso-faca-e-lycra-21271",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Bermuda Masculina Colorida Na Sarja Com Bolso Faca E Lycra",
-      "short_description": "",
-      "current_price": "56.00",
-      "original_price": "69.00",
-      "discount_pct": "18.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_654783-MLB81201592224_122024-V-bermuda-masculina-colorida-na-sarja-com-bolso-faca-e-lycra.webp",
-      "affiliate_link": "https://meli.la/1YBpCfp",
-      "detail_url": "/oferta?slug=bermuda-masculina-colorida-na-sarja-com-bolso-faca-e-lycra-21271",
-      "price_collected_at": "2026-12-18T00:52:04.067902+00:00"
     },
     {
       "id": 4659,
@@ -19096,23 +19334,6 @@
       "price_collected_at": "2026-12-17T23:12:11.931208+00:00"
     },
     {
-      "id": 5479,
-      "slug": "camiseta-masculina-basica-slim-algodao-varias-cores-ogochi-5479",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Camiseta Masculina Básica Slim Algodão - Várias Cores Ogochi",
-      "short_description": "",
-      "current_price": "53.00",
-      "original_price": "69.00",
-      "discount_pct": "23.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_951368-MLB107638587427_022026-V-camiseta-masculina-basica-slim-algodo-varias-cores-ogochi.webp",
-      "affiliate_link": "https://meli.la/23bGNxr",
-      "detail_url": "/oferta?slug=camiseta-masculina-basica-slim-algodao-varias-cores-ogochi-5479",
-      "price_collected_at": "2026-12-17T23:12:04.675187+00:00"
-    },
-    {
       "id": 20671,
       "slug": "air-fryer-oven-britania-11l-8-funcoes-1800w-painel-digital-baf11a-20671",
       "marketplace": {
@@ -21918,23 +22139,6 @@
       "price_collected_at": "2026-12-17T20:12:11.656335+00:00"
     },
     {
-      "id": 19435,
-      "slug": "kit-2-chinelos-estampados-polo-wear-19435",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Kit 2 Chinelos Estampados Polo Wear",
-      "short_description": "",
-      "current_price": "59.00",
-      "original_price": "99.00",
-      "discount_pct": "40.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_695648-MLB118262083275_092026-V-kit-2-chinelos-estampados-polo-wear.webp",
-      "affiliate_link": "https://meli.la/2YmMQdU",
-      "detail_url": "/oferta?slug=kit-2-chinelos-estampados-polo-wear-19435",
-      "price_collected_at": "2026-12-17T20:12:04.028554+00:00"
-    },
-    {
       "id": 16240,
       "slug": "armani-beauty-perfume-masculino-stronger-with-you-parfum-100ml-16240",
       "marketplace": {
@@ -24026,23 +24230,6 @@
       "price_collected_at": "2026-12-17T18:02:47.393265+00:00"
     },
     {
-      "id": 281,
-      "slug": "kit-4-camiseta-dry-fit-sandrini-masculina-academia-caminhada-281",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Kit 4 Camiseta Dry-fit Sandrini Masculina Academia Caminhada",
-      "short_description": "",
-      "current_price": "69.00",
-      "original_price": "135.00",
-      "discount_pct": "48.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_774830-MLB122193134687_112026-V-kit-4-camiseta-dry-fit-sandrini-masculina-academia-caminhada.webp",
-      "affiliate_link": "https://meli.la/2RMDUbW",
-      "detail_url": "/oferta?slug=kit-4-camiseta-dry-fit-sandrini-masculina-academia-caminhada-281",
-      "price_collected_at": "2026-12-17T18:02:40.399280+00:00"
-    },
-    {
       "id": 27983,
       "slug": "o-boticario-estojo-cuide-se-bem-pessegura-4-itens-27983",
       "marketplace": {
@@ -24823,23 +25010,6 @@
       "affiliate_link": "https://meli.la/1Mo3vJz",
       "detail_url": "/oferta?slug=elixir-de-blush-feminino-carolina-herrera-good-girl-edp-30-ml-20946",
       "price_collected_at": "2026-12-17T17:02:42.592934+00:00"
-    },
-    {
-      "id": 26525,
-      "slug": "perfume-leau-issey-miyake-pour-homme-edt-125ml-masculino-26525",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Perfume L'eau Issey Miyake Pour Homme EDT 125ml Masculino",
-      "short_description": "",
-      "current_price": "379.00",
-      "original_price": "379.00",
-      "discount_pct": "0.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_785832-MLU76995118759_062024-O.webp",
-      "affiliate_link": "https://meli.la/25XpFnq",
-      "detail_url": "/oferta?slug=perfume-leau-issey-miyake-pour-homme-edt-125ml-masculino-26525",
-      "price_collected_at": "2026-12-17T17:02:31.038392+00:00"
     },
     {
       "id": 12112,

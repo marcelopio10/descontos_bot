@@ -1,9 +1,247 @@
 {
   "version": "2.0",
-  "generated_at": "2026-12-18T21:07:55.269819+00:00",
+  "generated_at": "2026-12-18T21:22:47.094112+00:00",
   "site_base_url": "https://descontos-bot.vercel.app",
   "disclosure": "Como Associado da Amazon, ganho por compras qualificadas.",
   "offers": [
+    {
+      "id": 27083,
+      "slug": "mondial-aparador-de-pelos-classic-pretoprata-bateria-tr-01-27083",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "MONDIAL Aparador de Pelos Classic, Preto/Prata, Bateria - TR-01",
+      "short_description": "",
+      "current_price": "22.04",
+      "original_price": "29.90",
+      "discount_pct": "26.00",
+      "image_url": "https://m.media-amazon.com/images/I/41papjHAHwL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B076X67F9V?linkCode=sl2&tag=desconto.bot-20&linkId=1386d2be855dc7f545f1e1bfe4a7810a&th=1",
+      "detail_url": "/oferta?slug=mondial-aparador-de-pelos-classic-pretoprata-bateria-tr-01-27083",
+      "price_collected_at": "2026-12-18T21:22:19.386468+00:00"
+    },
+    {
+      "id": 25503,
+      "slug": "apple-iphone-16-plus-256-gb-branco-25503",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Apple iPhone 16 Plus (256 GB) – Branco",
+      "short_description": "",
+      "current_price": "5699.05",
+      "original_price": "9299.00",
+      "discount_pct": "39.00",
+      "image_url": "https://m.media-amazon.com/images/I/616ZS8HNbXL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0DGMFW4VB?linkCode=sl2&tag=desconto.bot-20&linkId=9b93c76ac7a4263eb9e2ccd9e25a66c7&th=1",
+      "detail_url": "/oferta?slug=apple-iphone-16-plus-256-gb-branco-25503",
+      "price_collected_at": "2026-12-18T21:22:13.517794+00:00"
+    },
+    {
+      "id": 2704,
+      "slug": "whisky-ballantines-finest-blended-escoces-750-ml-2704",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Whisky Ballantine's Finest Blended Escocês - 750 ml",
+      "short_description": "",
+      "current_price": "54.90",
+      "original_price": "84.90",
+      "discount_pct": "35.00",
+      "image_url": "https://m.media-amazon.com/images/I/51eQv8xcN-L._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B07YNYMP5B?linkCode=sl2&tag=desconto.bot-20&linkId=a5e016e237223beab017dca2b11fb563&th=1",
+      "detail_url": "/oferta?slug=whisky-ballantines-finest-blended-escoces-750-ml-2704",
+      "price_collected_at": "2026-12-18T21:22:06.526885+00:00"
+    },
+    {
+      "id": 9523,
+      "slug": "creatina-7-belo-300g-creatina-monohidratada-sabor-framboesa-forca-energia-alta-performance-treino-9523",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Creatina Max Titanium 7 Belo em pó x 300g",
+      "short_description": "",
+      "current_price": "43.00",
+      "original_price": "49.00",
+      "discount_pct": "11.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_676100-MLA110120181598_042026-O.webp",
+      "affiliate_link": "https://meli.la/1GtvQns",
+      "detail_url": "/oferta?slug=creatina-7-belo-300g-creatina-monohidratada-sabor-framboesa-forca-energia-alta-performance-treino-9523",
+      "price_collected_at": "2026-12-18T21:20:09.984080+00:00"
+    },
+    {
+      "id": 5260,
+      "slug": "kit-3-bermudas-dry-fit-de-seda-gelada-esportivas-premium-5260",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Kit 3 Bermudas Dry Fit De Seda Gelada | Esportivas Premium",
+      "short_description": "",
+      "current_price": "87.00",
+      "original_price": "134.00",
+      "discount_pct": "35.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_678695-MLB79856041189_102024-V-kit-3-bermudas-dry-fit-de-seda-gelada-esportivas-premium.webp",
+      "affiliate_link": "https://meli.la/2n1AYbd",
+      "detail_url": "/oferta?slug=kit-3-bermudas-dry-fit-de-seda-gelada-esportivas-premium-5260",
+      "price_collected_at": "2026-12-18T21:18:38.893431+00:00"
+    },
+    {
+      "id": 2676,
+      "slug": "licor-seco-de-whisky-caramelo-baunilha-ballantines-sweet-blend-garrafa-700ml-2676",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Licor Seco de Whisky Caramelo & Baunilha Ballantine's Sweet Blend Garrafa 700ml",
+      "short_description": "",
+      "current_price": "54.90",
+      "original_price": "84.90",
+      "discount_pct": "35.00",
+      "image_url": "https://m.media-amazon.com/images/I/618s7QDlcQL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0DZDVTJVZ?linkCode=sl2&tag=desconto.bot-20&linkId=094165d9b6768aa8155d9276dff50cd2&th=1",
+      "detail_url": "/oferta?slug=licor-seco-de-whisky-caramelo-baunilha-ballantines-sweet-blend-garrafa-700ml-2676",
+      "price_collected_at": "2026-12-18T21:17:43.218341+00:00"
+    },
+    {
+      "id": 21169,
+      "slug": "maquina-cortar-cabelo-kemei-km-032-lamina-titanio-acabamento-oxae-21169",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Maquina Cortar Cabelo Kemei Km-032 Lâmina Titânio Acabamento Oxae",
+      "short_description": "",
+      "current_price": "39.00",
+      "original_price": "41.00",
+      "discount_pct": "5.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_903895-MLA91824528856_092025-O.webp",
+      "affiliate_link": "https://meli.la/1ezMLBA",
+      "detail_url": "/oferta?slug=maquina-cortar-cabelo-kemei-km-032-lamina-titanio-acabamento-oxae-21169",
+      "price_collected_at": "2026-12-18T21:17:28.685849+00:00"
+    },
+    {
+      "id": 25475,
+      "slug": "esponja-de-maquiagem-oceane-flat-drop-preto-25475",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Esponja de Maquiagem Océane Flat Drop, Preto",
+      "short_description": "",
+      "current_price": "23.41",
+      "original_price": "35.45",
+      "discount_pct": "34.00",
+      "image_url": "https://m.media-amazon.com/images/I/71hSqshxFlL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0BWPQK6HH?linkCode=sl2&tag=desconto.bot-20&linkId=79e1db81e3015593834b75e510a3dd69&th=1",
+      "detail_url": "/oferta?slug=esponja-de-maquiagem-oceane-flat-drop-preto-25475",
+      "price_collected_at": "2026-12-18T21:17:23.075817+00:00"
+    },
+    {
+      "id": 17321,
+      "slug": "perfume-rayhaan-corium-for-him-eau-de-parfum-amadeirado-100ml-17321",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Rayhaan Corium for Him Eau de Parfum Amadeirado 100ml",
+      "short_description": "",
+      "current_price": "219.00",
+      "original_price": "379.00",
+      "discount_pct": "42.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_937496-MLA114336760089_072026-O.webp",
+      "affiliate_link": "https://meli.la/1QhuWxW",
+      "detail_url": "/oferta?slug=perfume-rayhaan-corium-for-him-eau-de-parfum-amadeirado-100ml-17321",
+      "price_collected_at": "2026-12-18T21:17:16.278382+00:00"
+    },
+    {
+      "id": 12,
+      "slug": "bundle-nintendo-switch-super-mario-bros-wonder-3-meses-de-assinatura-nintendo-switch-online-12",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Bundle Nintendo Switch + Super Mario Bros. Wonder + 3 Meses de Assinatura Nintendo Switch Online",
+      "short_description": "",
+      "current_price": "1599.00",
+      "original_price": "2299.00",
+      "discount_pct": "30.00",
+      "image_url": "https://m.media-amazon.com/images/I/61zaf8R7S7L._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0FR6N4WWH?linkCode=sl2&tag=desconto.bot-20&linkId=76ab080fa3f5845b9861fb6635c9f3af&th=1",
+      "detail_url": "/oferta?slug=bundle-nintendo-switch-super-mario-bros-wonder-3-meses-de-assinatura-nintendo-switch-online-12",
+      "price_collected_at": "2026-12-18T21:17:10.945005+00:00"
+    },
+    {
+      "id": 1908,
+      "slug": "monitor-gamer-samsung-odyssey-g5-27-qhd-165hz-cor-preto-1908",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Monitor Gamer Samsung Com Tela De 27 165hz E Resolução Qhd+ Preto",
+      "short_description": "",
+      "current_price": "989.00",
+      "original_price": "989.00",
+      "discount_pct": "0.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_929601-MLA99994006017_112025-O.webp",
+      "affiliate_link": "https://meli.la/1XHVGZY",
+      "detail_url": "/oferta?slug=monitor-gamer-samsung-odyssey-g5-27-qhd-165hz-cor-preto-1908",
+      "price_collected_at": "2026-12-18T21:12:47.078917+00:00"
+    },
+    {
+      "id": 28348,
+      "slug": "fritadeira-air-fryer-philco-4l-redstone-1500w-paf40a-28348",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Fritadeira Air Fryer Philco 4L Redstone 1500W Paf40A",
+      "short_description": "",
+      "current_price": "206.00",
+      "original_price": "379.00",
+      "discount_pct": "45.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_829560-MLA82792900619_022025-O.webp",
+      "affiliate_link": "https://meli.la/2UGXYJE",
+      "detail_url": "/oferta?slug=fritadeira-air-fryer-philco-4l-redstone-1500w-paf40a-28348",
+      "price_collected_at": "2026-12-18T21:12:36.149031+00:00"
+    },
+    {
+      "id": 28349,
+      "slug": "05-mini-espumantes-monte-paschoal-moscatel-rose-187ml-28349",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "05 Mini Espumantes Monte Paschoal Moscatel Rose 187ml",
+      "short_description": "",
+      "current_price": "78.00",
+      "original_price": "93.00",
+      "discount_pct": "16.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_762029-MLB82033291677_012025-O.webp",
+      "affiliate_link": "https://meli.la/1v4BCCg",
+      "detail_url": "/oferta?slug=05-mini-espumantes-monte-paschoal-moscatel-rose-187ml-28349",
+      "price_collected_at": "2026-12-18T21:12:26.024910+00:00"
+    },
+    {
+      "id": 6285,
+      "slug": "the-secret-edt-200ml-para-masculino-distribuidor-autorizado-6285",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Masculino Banderas The Secret EDT 200 ml",
+      "short_description": "",
+      "current_price": "140.00",
+      "original_price": "329.00",
+      "discount_pct": "57.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_662524-MLA80089375935_102024-O.webp",
+      "affiliate_link": "https://meli.la/18PdJBa",
+      "detail_url": "/oferta?slug=the-secret-edt-200ml-para-masculino-distribuidor-autorizado-6285",
+      "price_collected_at": "2026-12-18T21:12:04.206771+00:00"
+    },
     {
       "id": 25651,
       "slug": "whisky-escoces-blended-grain-royal-salute-21-anos-700ml-25651",
@@ -224,23 +462,6 @@
       "affiliate_link": "https://meli.la/1XDpnqP",
       "detail_url": "/oferta?slug=drone-profissional-gt8-4k-ultra-hd-camera-dupla-fpv-controle-com-display-2-baterias-recarregaveis-gps-sensor-obstaculos-motor-brushless-dobravel-estavel-alta-distancia-27746",
       "price_collected_at": "2026-12-18T20:47:46.607290+00:00"
-    },
-    {
-      "id": 6285,
-      "slug": "the-secret-edt-200ml-para-masculino-distribuidor-autorizado-6285",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Perfume Masculino Banderas The Secret EDT 200 ml",
-      "short_description": "",
-      "current_price": "140.00",
-      "original_price": "329.00",
-      "discount_pct": "57.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_662524-MLA80089375935_102024-O.webp",
-      "affiliate_link": "https://meli.la/18PdJBa",
-      "detail_url": "/oferta?slug=the-secret-edt-200ml-para-masculino-distribuidor-autorizado-6285",
-      "price_collected_at": "2026-12-18T20:47:42.236269+00:00"
     },
     {
       "id": 24820,
@@ -13809,23 +14030,6 @@
       "price_collected_at": "2026-12-18T17:27:39.113916+00:00"
     },
     {
-      "id": 5260,
-      "slug": "kit-3-bermudas-dry-fit-de-seda-gelada-esportivas-premium-5260",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Kit 3 Bermudas Dry Fit De Seda Gelada | Esportivas Premium",
-      "short_description": "",
-      "current_price": "87.00",
-      "original_price": "134.00",
-      "discount_pct": "35.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_678695-MLB79856041189_102024-V-kit-3-bermudas-dry-fit-de-seda-gelada-esportivas-premium.webp",
-      "affiliate_link": "https://meli.la/2n1AYbd",
-      "detail_url": "/oferta?slug=kit-3-bermudas-dry-fit-de-seda-gelada-esportivas-premium-5260",
-      "price_collected_at": "2026-12-18T17:27:30.450683+00:00"
-    },
-    {
       "id": 5055,
       "slug": "la-roche-posay-effaclar-gel-de-limpeza-facial-antiacne-concentrado-com-acido-salicilico-zinco-e-lha-limpeza-profunda-re-5055",
       "marketplace": {
@@ -17717,23 +17921,6 @@
       "affiliate_link": "https://meli.la/2qDYZsH",
       "detail_url": "/oferta?slug=camiseta-nike-sportswear-tee-icon-futura-masculina-13954",
       "price_collected_at": "2026-12-18T13:47:29.005762+00:00"
-    },
-    {
-      "id": 12,
-      "slug": "bundle-nintendo-switch-super-mario-bros-wonder-3-meses-de-assinatura-nintendo-switch-online-12",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Anúncio patrocinado – Bundle Nintendo Switch + Super Mario Bros. Wonder + 3 Meses de Assinatura Nintendo Switch Online",
-      "short_description": "",
-      "current_price": "1599.00",
-      "original_price": "2299.00",
-      "discount_pct": "30.00",
-      "image_url": "https://m.media-amazon.com/images/I/61zaf8R7S7L._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B0FR6N4WWH?linkCode=sl2&tag=desconto.bot-20&linkId=76ab080fa3f5845b9861fb6635c9f3af&th=1",
-      "detail_url": "/oferta?slug=bundle-nintendo-switch-super-mario-bros-wonder-3-meses-de-assinatura-nintendo-switch-online-12",
-      "price_collected_at": "2026-12-18T13:47:19.741267+00:00"
     },
     {
       "id": 28210,
@@ -25199,23 +25386,6 @@
       "price_collected_at": "2026-12-17T22:47:16.385640+00:00"
     },
     {
-      "id": 2704,
-      "slug": "whisky-ballantines-finest-blended-escoces-750-ml-2704",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Whisky Ballantine's Finest Blended Escocês - 750 ml",
-      "short_description": "",
-      "current_price": "54.90",
-      "original_price": "84.90",
-      "discount_pct": "35.00",
-      "image_url": "https://m.media-amazon.com/images/I/51eQv8xcN-L._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B07YNYMP5B?linkCode=sl2&tag=desconto.bot-20&linkId=a5e016e237223beab017dca2b11fb563&th=1",
-      "detail_url": "/oferta?slug=whisky-ballantines-finest-blended-escoces-750-ml-2704",
-      "price_collected_at": "2026-12-17T22:47:11.754168+00:00"
-    },
-    {
       "id": 28091,
       "slug": "fone-de-ouvido-gamer-headset-havit-h2015d-pcxboxps4ps5-28091",
       "marketplace": {
@@ -25743,23 +25913,6 @@
       "price_collected_at": "2026-12-17T21:47:26.683843+00:00"
     },
     {
-      "id": 9523,
-      "slug": "creatina-7-belo-300g-creatina-monohidratada-sabor-framboesa-forca-energia-alta-performance-treino-9523",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Creatina Max Titanium 7 Belo em pó x 300g",
-      "short_description": "",
-      "current_price": "47.00",
-      "original_price": "52.00",
-      "discount_pct": "9.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_676100-MLA110120181598_042026-O.webp",
-      "affiliate_link": "https://meli.la/2yEcd4C",
-      "detail_url": "/oferta?slug=creatina-7-belo-300g-creatina-monohidratada-sabor-framboesa-forca-energia-alta-performance-treino-9523",
-      "price_collected_at": "2026-12-17T21:47:17.805668+00:00"
-    },
-    {
       "id": 28080,
       "slug": "conjunto-academia-shorts-top-alca-fitness-suplex-premium-28080",
       "marketplace": {
@@ -26030,23 +26183,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B07KYSSMFS?linkCode=sl2&tag=desconto.bot-20&linkId=019477b83ff62f345d6739f043006aa5&th=1",
       "detail_url": "/oferta?slug=isdin-protetor-solar-corporal-gel-cream-fps-50-198g-25337",
       "price_collected_at": "2026-12-17T21:07:09.623759+00:00"
-    },
-    {
-      "id": 17321,
-      "slug": "perfume-rayhaan-corium-for-him-eau-de-parfum-amadeirado-100ml-17321",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Perfume Rayhaan Corium for Him Eau de Parfum Amadeirado 100ml",
-      "short_description": "",
-      "current_price": "219.00",
-      "original_price": "379.00",
-      "discount_pct": "42.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_937496-MLA114336760089_072026-O.webp",
-      "affiliate_link": "https://meli.la/1QhuWxW",
-      "detail_url": "/oferta?slug=perfume-rayhaan-corium-for-him-eau-de-parfum-amadeirado-100ml-17321",
-      "price_collected_at": "2026-12-17T21:02:28.602543+00:00"
     },
     {
       "id": 26996,
@@ -29039,23 +29175,6 @@
       "affiliate_link": "https://meli.la/1Y1F2sE",
       "detail_url": "/oferta?slug=celular-samsung-galaxy-a08-128gb-4gb-ram-6000mah-azul-escuro-25934",
       "price_collected_at": "2026-12-17T18:17:45.103288+00:00"
-    },
-    {
-      "id": 1908,
-      "slug": "monitor-gamer-samsung-odyssey-g5-27-qhd-165hz-cor-preto-1908",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Monitor Gamer Samsung Com Tela De 27 165hz E Resolução Qhd+ Preto",
-      "short_description": "",
-      "current_price": "906.00",
-      "original_price": "1999.00",
-      "discount_pct": "54.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_929601-MLA99994006017_112025-O.webp",
-      "affiliate_link": "https://meli.la/2vv7nvi",
-      "detail_url": "/oferta?slug=monitor-gamer-samsung-odyssey-g5-27-qhd-165hz-cor-preto-1908",
-      "price_collected_at": "2026-12-17T18:17:36.593598+00:00"
     },
     {
       "id": 338,

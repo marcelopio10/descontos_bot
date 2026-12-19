@@ -1,9 +1,94 @@
 {
   "version": "2.0",
-  "generated_at": "2026-12-19T18:27:39.372374+00:00",
+  "generated_at": "2026-12-19T18:33:00.816063+00:00",
   "site_base_url": "https://descontos-bot.vercel.app",
   "disclosure": "Como Associado da Amazon, ganho por compras qualificadas.",
   "offers": [
+    {
+      "id": 7306,
+      "slug": "kit-5-camisetas-dry-all-black-alpha-7306",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Kit 5 Camisetas Dry All Black Alpha",
+      "short_description": "",
+      "current_price": "119.00",
+      "original_price": "249.00",
+      "discount_pct": "52.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_800634-MLB104003692977_012026-V-kit-5-camisetas-dry-all-black-alpha.webp",
+      "affiliate_link": "https://meli.la/1X2hoYU",
+      "detail_url": "/oferta?slug=kit-5-camisetas-dry-all-black-alpha-7306",
+      "price_collected_at": "2026-12-19T18:32:25.819801+00:00"
+    },
+    {
+      "id": 28584,
+      "slug": "vicosa-doce-de-leite-puro-400g-tradicional-produzido-desde-1980-28584",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Viçosa Doce De Leite Puro 400G | Tradicional, produzido desde 1980",
+      "short_description": "",
+      "current_price": "31.90",
+      "original_price": "31.90",
+      "discount_pct": "0.00",
+      "image_url": "https://m.media-amazon.com/images/I/51pYRzn5b8L._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B086DTVT58?linkCode=sl2&tag=desconto.bot-20&linkId=58715cedb3e081d852e7311a1700913f&th=1",
+      "detail_url": "/oferta?slug=vicosa-doce-de-leite-puro-400g-tradicional-produzido-desde-1980-28584",
+      "price_collected_at": "2026-12-19T18:32:21.147007+00:00"
+    },
+    {
+      "id": 275,
+      "slug": "kit-10-cuecas-boxer-lupo-algodao-confortavel-box-original-275",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Kit 10 Cuecas Boxer Lupo Algodão Confortável Box Original",
+      "short_description": "",
+      "current_price": "175.00",
+      "original_price": "449.00",
+      "discount_pct": "61.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_753249-MLB84466321970_052025-V-kit-10-cuecas-boxer-lupo-algodo-confortavel-box-original.webp",
+      "affiliate_link": "https://meli.la/2CoJwGh",
+      "detail_url": "/oferta?slug=kit-10-cuecas-boxer-lupo-algodao-confortavel-box-original-275",
+      "price_collected_at": "2026-12-19T18:32:16.271913+00:00"
+    },
+    {
+      "id": 26508,
+      "slug": "batom-liquido-maybelline-superstay-vinyl-ink-gloss-16h-15-peachy-42ml-batom-liquido-15-peachy-vegano-nao-borra-e-nao-26508",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Batom Líquido Maybelline SuperStay Vinyl Ink Gloss 16h 15 Peachy 4,2ml | Batom Líquido 15 Peachy, Vegano, Não Borra e Não ...",
+      "short_description": "",
+      "current_price": "80.98",
+      "original_price": "110.69",
+      "discount_pct": "27.00",
+      "image_url": "https://m.media-amazon.com/images/I/61qfpplrWiL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B09QH7SS43?linkCode=sl2&tag=desconto.bot-20&linkId=bd37796886b6a72d719c8bf61184277d&th=1",
+      "detail_url": "/oferta?slug=batom-liquido-maybelline-superstay-vinyl-ink-gloss-16h-15-peachy-42ml-batom-liquido-15-peachy-vegano-nao-borra-e-nao-26508",
+      "price_collected_at": "2026-12-19T18:32:12.643359+00:00"
+    },
+    {
+      "id": 14986,
+      "slug": "perfume-arabe-maison-alhambra-jean-lowe-summer-vibes-100ml-14986",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Árabe - Maison Alhambra Jean Lowe Summer Vibes 100ml",
+      "short_description": "",
+      "current_price": "184.00",
+      "original_price": "381.00",
+      "discount_pct": "51.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_667704-MLA111493889831_052026-O.webp",
+      "affiliate_link": "https://meli.la/2M4mzFk",
+      "detail_url": "/oferta?slug=perfume-arabe-maison-alhambra-jean-lowe-summer-vibes-100ml-14986",
+      "price_collected_at": "2026-12-19T18:32:03.782737+00:00"
+    },
     {
       "id": 28583,
       "slug": "smart-tv-rig-vizzion-50-4k-led-com-google-tv-e-dolby-audio-28583",
@@ -139,23 +224,6 @@
       "affiliate_link": "https://meli.la/1EzCc8j",
       "detail_url": "/oferta?slug=polo-masculina-lacoste-slim-fit-original-1881",
       "price_collected_at": "2026-12-19T18:17:20.000167+00:00"
-    },
-    {
-      "id": 7306,
-      "slug": "kit-5-camisetas-dry-all-black-alpha-7306",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Kit 5 Camisetas Dry All Black Alpha",
-      "short_description": "",
-      "current_price": "119.00",
-      "original_price": "249.00",
-      "discount_pct": "52.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_800634-MLB104003692977_012026-V-kit-5-camisetas-dry-all-black-alpha.webp",
-      "affiliate_link": "https://meli.la/1X2hoYU",
-      "detail_url": "/oferta?slug=kit-5-camisetas-dry-all-black-alpha-7306",
-      "price_collected_at": "2026-12-19T18:17:16.105420+00:00"
     },
     {
       "id": 26473,
@@ -10101,23 +10169,6 @@
       "affiliate_link": "https://meli.la/1Zi5Mfh",
       "detail_url": "/oferta?slug=sanduicheira-e-grill-britania-bgre01-2-em-1-750w-cor-preto-28544",
       "price_collected_at": "2026-12-19T15:18:01.174020+00:00"
-    },
-    {
-      "id": 14986,
-      "slug": "perfume-arabe-maison-alhambra-jean-lowe-summer-vibes-100ml-14986",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Perfume Árabe - Maison Alhambra Jean Lowe Summer Vibes 100ml",
-      "short_description": "",
-      "current_price": "184.00",
-      "original_price": "381.00",
-      "discount_pct": "51.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_667704-MLA111493889831_052026-O.webp",
-      "affiliate_link": "https://meli.la/2M4mzFk",
-      "detail_url": "/oferta?slug=perfume-arabe-maison-alhambra-jean-lowe-summer-vibes-100ml-14986",
-      "price_collected_at": "2026-12-19T15:18:00.161033+00:00"
     },
     {
       "id": 23691,

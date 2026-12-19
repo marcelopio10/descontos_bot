@@ -1,25 +1,212 @@
 {
   "version": "2.0",
-  "generated_at": "2026-12-19T11:26:43.383763+00:00",
+  "generated_at": "2026-12-19T11:34:45.405886+00:00",
   "site_base_url": "https://descontos-bot.vercel.app",
   "disclosure": "Como Associado da Amazon, ganho por compras qualificadas.",
   "offers": [
     {
-      "id": 3647,
-      "slug": "perfume-banderas-the-secret-absolu-eau-de-parfum-100-ml-3647",
+      "id": 28470,
+      "slug": "ventilador-de-coluna-mallory-eolo-126w-silencioso-helice-de-6-pas-grade-especial-em-sistema-ts-maxima-vazao-e-minimo-r-28470",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Ventilador de Coluna Mallory Éolo 126W, Silencioso, Hélice de 6 pás, Grade Especial em Sistema TS, Máxima Vazão e Mínimo R...",
+      "short_description": "",
+      "current_price": "154.99",
+      "original_price": "299.99",
+      "discount_pct": "48.00",
+      "image_url": "https://m.media-amazon.com/images/I/713jokdjyOL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0BTQR3WGX?linkCode=sl2&tag=desconto.bot-20&linkId=744fa5b21db91be2d404c6723d05cdd3&th=1",
+      "detail_url": "/oferta?slug=ventilador-de-coluna-mallory-eolo-126w-silencioso-helice-de-6-pas-grade-especial-em-sistema-ts-maxima-vazao-e-minimo-r-28470",
+      "price_collected_at": "2026-12-19T11:33:10.467794+00:00"
+    },
+    {
+      "id": 103,
+      "slug": "apple-iphone-16-128-gb-preto-103",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Apple iPhone 16 (128 GB) – Preto",
+      "short_description": "",
+      "current_price": "4699.00",
+      "original_price": "6799.00",
+      "discount_pct": "31.00",
+      "image_url": "https://m.media-amazon.com/images/I/41uUYcqfLxL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0DJFTJ6LX?linkCode=sl2&tag=desconto.bot-20&linkId=08559ea3ae56aadd42c0945dffa0a959&th=1",
+      "detail_url": "/oferta?slug=apple-iphone-16-128-gb-preto-103",
+      "price_collected_at": "2026-12-19T11:33:04.168279+00:00"
+    },
+    {
+      "id": 3,
+      "slug": "apple-iphone-15-128-gb-azul-3",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Apple iPhone 15 (128 GB) — Azul",
+      "short_description": "",
+      "current_price": "3499.00",
+      "original_price": "5999.00",
+      "discount_pct": "42.00",
+      "image_url": "https://m.media-amazon.com/images/I/41+jLq6yJKL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0CP6CR795?linkCode=sl2&tag=desconto.bot-20&linkId=d72ccc8d0141482f1b9a82c99f737b48&th=1",
+      "detail_url": "/oferta?slug=apple-iphone-15-128-gb-azul-3",
+      "price_collected_at": "2026-12-19T11:32:58.149905+00:00"
+    },
+    {
+      "id": 1,
+      "slug": "apple-iphone-16e-de-128-gb-preto-1",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Apple iPhone 16e de 128 GB — Preto",
+      "short_description": "",
+      "current_price": "3035.08",
+      "original_price": "5799.00",
+      "discount_pct": "48.00",
+      "image_url": "https://m.media-amazon.com/images/I/412RWxKFt8L._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0DXR7GNWJ?linkCode=sl2&tag=desconto.bot-20&linkId=87af6fe8220c4ebf19e111c59f998cb3&th=1",
+      "detail_url": "/oferta?slug=apple-iphone-16e-de-128-gb-preto-1",
+      "price_collected_at": "2026-12-19T11:32:50.881479+00:00"
+    },
+    {
+      "id": 25032,
+      "slug": "stanley-copo-quencher-frost-887ml-25032",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Stanley Copo Quencher Frost 887ml",
+      "short_description": "",
+      "current_price": "139.00",
+      "original_price": "319.00",
+      "discount_pct": "56.00",
+      "image_url": "https://m.media-amazon.com/images/I/41KFc9GvMsL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0DY2NSYX6?linkCode=sl2&tag=desconto.bot-20&linkId=37b26d66181d2be3bb3ada5d4696fa7d&th=1",
+      "detail_url": "/oferta?slug=stanley-copo-quencher-frost-887ml-25032",
+      "price_collected_at": "2026-12-19T11:32:44.572221+00:00"
+    },
+    {
+      "id": 26008,
+      "slug": "fralda-pampers-premium-care-tamanho-g-136-unidades-26008",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Fralda Pampers Premium Care Tamanho G 136 Unidades",
+      "short_description": "",
+      "current_price": "224.82",
+      "original_price": "242.27",
+      "discount_pct": "7.00",
+      "image_url": "https://m.media-amazon.com/images/I/61KXSX2M+ML._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0DDTZD5BS?linkCode=sl2&tag=desconto.bot-20&linkId=ac149201b6ffd5ef9f9a67af9b1877c8&th=1",
+      "detail_url": "/oferta?slug=fralda-pampers-premium-care-tamanho-g-136-unidades-26008",
+      "price_collected_at": "2026-12-19T11:32:37.409290+00:00"
+    },
+    {
+      "id": 27955,
+      "slug": "cafeteira-espresso-digital-touch-oster-ocaf915-017-ocaf915-057-1l-110v-27955",
+      "marketplace": {
+        "code": "shopee",
+        "name": "Shopee"
+      },
+      "title": "Cafeteira Espresso Digital Touch Oster OCAF915-017 - OCAF915-057 1L 110V",
+      "short_description": "",
+      "current_price": "699.90",
+      "original_price": "699.90",
+      "discount_pct": "0.00",
+      "image_url": "https://cf.shopee.com.br/file/sg-11134201-82585-mvw9habdmdq89c",
+      "affiliate_link": "https://s.shopee.com.br/A009jLNUFA",
+      "detail_url": "/oferta?slug=cafeteira-espresso-digital-touch-oster-ocaf915-017-ocaf915-057-1l-110v-27955",
+      "price_collected_at": "2026-12-19T11:32:32.230105+00:00"
+    },
+    {
+      "id": 28471,
+      "slug": "gamesir-x5-lite-controle-para-celular-usb-c-gamepad-mobile-para-android-e-iphone-1516-ipad-mini-7-joystick-com-hall-ef-28471",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "GameSir X5 Lite Controle para Celular USB-C, Gamepad Mobile para Android e iPhone 15/16, iPad Mini 7, Joystick com Hall Ef...",
+      "short_description": "",
+      "current_price": "144.87",
+      "original_price": "359.00",
+      "discount_pct": "60.00",
+      "image_url": "https://m.media-amazon.com/images/I/71vXGd4aMwL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0F4WWQ738?linkCode=sl2&tag=desconto.bot-20&linkId=630a814ceda7cf6f7d263f826c3d0d66&th=1",
+      "detail_url": "/oferta?slug=gamesir-x5-lite-controle-para-celular-usb-c-gamepad-mobile-para-android-e-iphone-1516-ipad-mini-7-joystick-com-hall-ef-28471",
+      "price_collected_at": "2026-12-19T11:32:27.991798+00:00"
+    },
+    {
+      "id": 27879,
+      "slug": "fritadeira-air-fryer-philco-paf12a-preto-com-acabamento-em-inox-27879",
       "marketplace": {
         "code": "mercadolivre",
         "name": "Mercado Livre"
       },
-      "title": "Perfume Banderas The Secret Absolu Eau de Parfum 100 ml",
+      "title": "Fritadeira Air Fryer Philco Paf12a Preto Com Acabamento Em Inox",
       "short_description": "",
-      "current_price": "146.00",
-      "original_price": "272.00",
-      "discount_pct": "46.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_636125-MLA103227116340_012026-O.webp",
-      "affiliate_link": "https://produto.mercadolivre.com.br/MLB-4098641477",
-      "detail_url": "/oferta?slug=perfume-banderas-the-secret-absolu-eau-de-parfum-100-ml-3647",
-      "price_collected_at": "2026-12-19T11:26:40.280774+00:00"
+      "current_price": "449.00",
+      "original_price": "1254.00",
+      "discount_pct": "64.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_916965-MLA101160891558_122025-O.webp",
+      "affiliate_link": "https://meli.la/1qyCTkP",
+      "detail_url": "/oferta?slug=fritadeira-air-fryer-philco-paf12a-preto-com-acabamento-em-inox-27879",
+      "price_collected_at": "2026-12-19T11:32:22.056637+00:00"
+    },
+    {
+      "id": 28393,
+      "slug": "caixa-de-som-jbl-boombox-4-210w-bluetooth-ip68-bateria-34h-preto-28393",
+      "marketplace": {
+        "code": "shopee",
+        "name": "Shopee"
+      },
+      "title": "Caixa de Som JBL Boombox 4 210W Bluetooth IP68 Bateria 34h Preto",
+      "short_description": "",
+      "current_price": "2277.00",
+      "original_price": "2678.82",
+      "discount_pct": "15.00",
+      "image_url": "https://cf.shopee.com.br/file/sg-11134201-825a2-mty547h0ufwgb9",
+      "affiliate_link": "https://s.shopee.com.br/6VQJbx9aFK",
+      "detail_url": "/oferta?slug=caixa-de-som-jbl-boombox-4-210w-bluetooth-ip68-bateria-34h-preto-28393",
+      "price_collected_at": "2026-12-19T11:32:16.635690+00:00"
+    },
+    {
+      "id": 28472,
+      "slug": "suggar-depurador-de-ar-slim-80cm-3-vel-prata-110v-dps181pr-28472",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Suggar Depurador de Ar Slim 80Cm 3 Vel. Prata 110V DPS181PR",
+      "short_description": "",
+      "current_price": "389.00",
+      "original_price": "409.47",
+      "discount_pct": "5.00",
+      "image_url": "https://m.media-amazon.com/images/I/51+0hnz1SkL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0B3SJBVK6?linkCode=sl2&tag=desconto.bot-20&linkId=4dfcb6fc2edf26ec53c2cb521a74403f&th=1",
+      "detail_url": "/oferta?slug=suggar-depurador-de-ar-slim-80cm-3-vel-prata-110v-dps181pr-28472",
+      "price_collected_at": "2026-12-19T11:32:12.467742+00:00"
+    },
+    {
+      "id": 26743,
+      "slug": "copo-termico-stanley-everyday-tumbler-473-ml-na-cor-dried-pine-26743",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Copo Térmico Stanley Everyday Tumbler 473 mL na Cor Dried Pine",
+      "short_description": "",
+      "current_price": "96.00",
+      "original_price": "271.00",
+      "discount_pct": "64.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_993033-MLA114542713388_082026-O.webp",
+      "affiliate_link": "https://meli.la/1YQJQa4",
+      "detail_url": "/oferta?slug=copo-termico-stanley-everyday-tumbler-473-ml-na-cor-dried-pine-26743",
+      "price_collected_at": "2026-12-19T11:32:04.888375+00:00"
     },
     {
       "id": 6285,
@@ -37,57 +224,6 @@
       "affiliate_link": "https://produto.mercadolivre.com.br/MLB-6048163766",
       "detail_url": "/oferta?slug=the-secret-edt-200ml-para-masculino-distribuidor-autorizado-6285",
       "price_collected_at": "2026-12-19T11:26:40.272605+00:00"
-    },
-    {
-      "id": 20913,
-      "slug": "calca-masculina-social-bolso-faca-embutido-lycra-sarja-slim-20913",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Calça Masculina Social Bolso Faca Embutido Lycra Sarja Slim",
-      "short_description": "",
-      "current_price": "78.00",
-      "original_price": "129.00",
-      "discount_pct": "38.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_648695-MLB86118941158_062025-V-calca-masculina-social-bolso-faca-embutido-lycra-sarja-slim.webp",
-      "affiliate_link": "https://meli.la/14ouRTv",
-      "detail_url": "/oferta?slug=calca-masculina-social-bolso-faca-embutido-lycra-sarja-slim-20913",
-      "price_collected_at": "2026-12-19T11:26:40.242787+00:00"
-    },
-    {
-      "id": 27212,
-      "slug": "top-esportivo-alta-sustentacao-fitness-academia-koenig-27212",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Top Esportivo Alta Sustentação Fitness Academia Koenig",
-      "short_description": "",
-      "current_price": "29.00",
-      "original_price": "78.00",
-      "discount_pct": "62.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_631868-MLB116376874659_082026-V-top-esportivo-alta-sustentaco-fitness-academia-koenig.webp",
-      "affiliate_link": "https://meli.la/1NTMjKi",
-      "detail_url": "/oferta?slug=top-esportivo-alta-sustentacao-fitness-academia-koenig-27212",
-      "price_collected_at": "2026-12-19T11:26:40.236373+00:00"
-    },
-    {
-      "id": 27746,
-      "slug": "drone-profissional-gt8-4k-ultra-hd-camera-dupla-fpv-controle-com-display-2-baterias-recarregaveis-gps-sensor-obstaculos-motor-brushless-dobravel-estavel-alta-distancia-27746",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Drone Profissional GT8 4K Ultra HD Câmera Dupla FPV Controle Com Display 2 Baterias Recarregáveis GPS Sensor Obstáculos Motor Brushless Dobrável Estável Alta Distância",
-      "short_description": "",
-      "current_price": "599.00",
-      "original_price": "2499.00",
-      "discount_pct": "75.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_652294-MLA116382175089_082026-O.webp",
-      "affiliate_link": "https://meli.la/1XDpnqP",
-      "detail_url": "/oferta?slug=drone-profissional-gt8-4k-ultra-hd-camera-dupla-fpv-controle-com-display-2-baterias-recarregaveis-gps-sensor-obstaculos-motor-brushless-dobravel-estavel-alta-distancia-27746",
-      "price_collected_at": "2026-12-19T11:26:40.229126+00:00"
     },
     {
       "id": 21934,
@@ -445,23 +581,6 @@
       "affiliate_link": "https://meli.la/2WYTS1G",
       "detail_url": "/oferta?slug=skate-eletrico-hoverboard-polegadas-65-rosa-camuflado-brinovar-28300",
       "price_collected_at": "2026-12-19T11:26:40.015044+00:00"
-    },
-    {
-      "id": 88,
-      "slug": "creatina-monohidratada-1kg-soldiers-nutrition-100-pura-importada-alta-performance-musculo-treino-sem-sabor-88",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Creatina Soldiers Nutrition em pó Sem sabor x 1kg",
-      "short_description": "",
-      "current_price": "68.00",
-      "original_price": "99.00",
-      "discount_pct": "31.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_688379-MLB118205018580_102026-AB.webp",
-      "affiliate_link": "https://meli.la/2kicsTn",
-      "detail_url": "/oferta?slug=creatina-monohidratada-1kg-soldiers-nutrition-100-pura-importada-alta-performance-musculo-treino-sem-sabor-88",
-      "price_collected_at": "2026-12-19T11:26:40.008990+00:00"
     },
     {
       "id": 151,
@@ -838,23 +957,6 @@
       "price_collected_at": "2026-12-19T11:26:39.889209+00:00"
     },
     {
-      "id": 28305,
-      "slug": "presente-celebre-agora-feminino-o-boticario-28305",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Presente Celebre Agora Feminino - O Boticário",
-      "short_description": "",
-      "current_price": "105.00",
-      "original_price": "149.00",
-      "discount_pct": "29.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_999098-MLA94298226295_102025-AB.webp",
-      "affiliate_link": "https://meli.la/1VsX1Z5",
-      "detail_url": "/oferta?slug=presente-celebre-agora-feminino-o-boticario-28305",
-      "price_collected_at": "2026-12-19T11:26:39.884917+00:00"
-    },
-    {
       "id": 5221,
       "slug": "kit-serum-facial-creme-anti-idade-revitalift-loreal-paris-5221",
       "marketplace": {
@@ -906,23 +1008,6 @@
       "price_collected_at": "2026-12-19T11:26:39.870904+00:00"
     },
     {
-      "id": 18694,
-      "slug": "body-splash-masculino-vibration-200ml-primacial-perfume-bergamota-fresco-18694",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Body Splash Masculino Vibration 200ml - Primacial Perfume Bergamota Fresco",
-      "short_description": "",
-      "current_price": "38.00",
-      "original_price": "69.00",
-      "discount_pct": "45.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_617155-MLA118231595864_102026-AB.webp",
-      "affiliate_link": "https://meli.la/1ubbfb8",
-      "detail_url": "/oferta?slug=body-splash-masculino-vibration-200ml-primacial-perfume-bergamota-fresco-18694",
-      "price_collected_at": "2026-12-19T11:26:39.858424+00:00"
-    },
-    {
       "id": 8057,
       "slug": "perfume-feminino-eau-de-parfum-fragrancia-floral-gourmand-inebriante-com-iris-nobre-e-baunilha-aroma-de-felicidade-e-feminilidade-la-vie-est-belle-lancome-frasco-com-30ml-8057",
       "marketplace": {
@@ -938,23 +1023,6 @@
       "affiliate_link": "https://meli.la/31athaW",
       "detail_url": "/oferta?slug=perfume-feminino-eau-de-parfum-fragrancia-floral-gourmand-inebriante-com-iris-nobre-e-baunilha-aroma-de-felicidade-e-feminilidade-la-vie-est-belle-lancome-frasco-com-30ml-8057",
       "price_collected_at": "2026-12-19T11:26:39.853656+00:00"
-    },
-    {
-      "id": 1557,
-      "slug": "principia-kit-primeira-rotina-c-gl-02-ah-2-ps-01-fps60-1557",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Principia Kit Primeira Rotina C/ Gl-02 + Ah-2 + Ps-01 Fps60",
-      "short_description": "",
-      "current_price": "85.00",
-      "original_price": "162.00",
-      "discount_pct": "47.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_805750-MLA101175903019_122025-AB.webp",
-      "affiliate_link": "https://meli.la/2X54chw",
-      "detail_url": "/oferta?slug=principia-kit-primeira-rotina-c-gl-02-ah-2-ps-01-fps60-1557",
-      "price_collected_at": "2026-12-19T11:26:39.847478+00:00"
     },
     {
       "id": 4247,
@@ -1348,40 +1416,6 @@
       "price_collected_at": "2026-12-19T11:26:39.689980+00:00"
     },
     {
-      "id": 7149,
-      "slug": "carregador-super-rapido-25w-para-samsung-galaxy-s24-s23-s22-s21-s20-fe-ultra-motorola-m22-m31-m32-m62-m63-m64-g15-xiaomi-redmi-note-12-13-14-15-lg-super-fast-cabo-blindado-tipo-usb-c-dtimp-preto-7149",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Carregador Super Rápido 25w Para Samsung Galaxy S24 S23 S22 S21 S20 Fe Ultra Motorola M22 M31 M32 M62 M63 M64 G15 Xiaomi Redmi Note 12 13 14 15 LG - Super Fast Cabo Blindado Tipo Usb C -Dtimp",
-      "short_description": "",
-      "current_price": "29.00",
-      "original_price": "78.00",
-      "discount_pct": "62.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_923598-MLA113044313715_062026-AB.webp",
-      "affiliate_link": "https://meli.la/2FehXdg",
-      "detail_url": "/oferta?slug=carregador-super-rapido-25w-para-samsung-galaxy-s24-s23-s22-s21-s20-fe-ultra-motorola-m22-m31-m32-m62-m63-m64-g15-xiaomi-redmi-note-12-13-14-15-lg-super-fast-cabo-blindado-tipo-usb-c-dtimp-preto-7149",
-      "price_collected_at": "2026-12-19T11:26:39.685611+00:00"
-    },
-    {
-      "id": 18956,
-      "slug": "power-bank-20000mah-carga-rapida-225w-para-iphone-e-samsung-com-cabos-embutidos-e-display-pretobranco-18956",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Power Bank 20000mAh Carga Rápida 22.5W para iPhone e Samsung, Com Cabos Embutidos e Display preto/branco",
-      "short_description": "",
-      "current_price": "97.00",
-      "original_price": "299.00",
-      "discount_pct": "67.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_777263-MLA119727893867_102026-AB.webp",
-      "affiliate_link": "https://meli.la/2uHJkfP",
-      "detail_url": "/oferta?slug=power-bank-20000mah-carga-rapida-225w-para-iphone-e-samsung-com-cabos-embutidos-e-display-pretobranco-18956",
-      "price_collected_at": "2026-12-19T11:26:39.681409+00:00"
-    },
-    {
       "id": 9633,
       "slug": "fone-de-ouvido-soundcore-by-anker-p20i-graves-poderosos-e-impactantes-bluetooth-53-30h-de-reproducao-resistencia-a-agua-2-mics-ia-para-chamadas-claras-personalizacao-de-som-via-app-cor-preto-9633",
       "marketplace": {
@@ -1618,40 +1652,6 @@
       "affiliate_link": "https://meli.la/33k2uaS",
       "detail_url": "/oferta?slug=short-jeans-feminino-shorts-cargo-com-lycra-cintura-alta-7814",
       "price_collected_at": "2026-12-19T11:26:39.576113+00:00"
-    },
-    {
-      "id": 2786,
-      "slug": "calca-legging-lupo-sport-feminina-fitness-academia-original-2786",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Calça Legging Trifil Lupo Feminina Fitness Academia Original",
-      "short_description": "",
-      "current_price": "75.00",
-      "original_price": "119.00",
-      "discount_pct": "36.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_981662-MLB120564782035_102026-AB-calca-legging-trifil-lupo-feminina-fitness-academia-original.webp",
-      "affiliate_link": "https://meli.la/11neafA",
-      "detail_url": "/oferta?slug=calca-legging-lupo-sport-feminina-fitness-academia-original-2786",
-      "price_collected_at": "2026-12-19T11:26:39.569929+00:00"
-    },
-    {
-      "id": 24447,
-      "slug": "kit-camisetas-tommy-hilfiger-basica-2-unidades-original-24447",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Kit Camisetas Tommy Hilfiger Básica 2 Unidades Original",
-      "short_description": "",
-      "current_price": "263.00",
-      "original_price": "528.00",
-      "discount_pct": "50.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_922792-MLB116988570334_102026-AB-kit-camisetas-tommy-hilfiger-basica-2-unidades-original.webp",
-      "affiliate_link": "https://meli.la/1N2aVfS",
-      "detail_url": "/oferta?slug=kit-camisetas-tommy-hilfiger-basica-2-unidades-original-24447",
-      "price_collected_at": "2026-12-19T11:26:39.563341+00:00"
     },
     {
       "id": 5038,
@@ -1994,23 +1994,6 @@
       "price_collected_at": "2026-12-19T11:26:39.423987+00:00"
     },
     {
-      "id": 3488,
-      "slug": "kit-3-calca-jeans-masculina-slim-fit-lycra-direto-da-fabrica-3488",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Kit 3 Calça Jeans Masculina Slim Fit Lycra Direto Da Fabrica",
-      "short_description": "",
-      "current_price": "119.00",
-      "original_price": "299.00",
-      "discount_pct": "60.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_961048-MLB75865109254_042024-AB-kit-3-calca-jeans-masculina-slim-fit-lycra-direto-da-fabrica.webp",
-      "affiliate_link": "https://meli.la/1MzURf4",
-      "detail_url": "/oferta?slug=kit-3-calca-jeans-masculina-slim-fit-lycra-direto-da-fabrica-3488",
-      "price_collected_at": "2026-12-19T11:26:39.417148+00:00"
-    },
-    {
       "id": 27959,
       "slug": "kit-com-6-camisetas-slim-cores-sortidas-em-algodao-premium-27959",
       "marketplace": {
@@ -2145,23 +2128,6 @@
       "affiliate_link": "https://meli.la/2Jn7fGC",
       "detail_url": "/oferta?slug=calca-cargo-feminina-wide-leg-cintura-alta-jeans-stillger-2093",
       "price_collected_at": "2026-12-19T11:26:39.302729+00:00"
-    },
-    {
-      "id": 144,
-      "slug": "calca-jeans-wide-leg-feminina-cintura-alta-sem-lycra-stillge-144",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Calça Jeans Wide Leg Feminina Pantalona Larga Cintura Alta",
-      "short_description": "",
-      "current_price": "47.00",
-      "original_price": "109.00",
-      "discount_pct": "56.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_715684-MLB121520504880_122026-AB-calca-jeans-wide-leg-feminina-pantalona-larga-cintura-alta.webp",
-      "affiliate_link": "https://meli.la/2Z67dRN",
-      "detail_url": "/oferta?slug=calca-jeans-wide-leg-feminina-cintura-alta-sem-lycra-stillge-144",
-      "price_collected_at": "2026-12-19T11:26:39.295865+00:00"
     },
     {
       "id": 638,
@@ -2504,23 +2470,6 @@
       "price_collected_at": "2026-12-19T11:26:39.180652+00:00"
     },
     {
-      "id": 10032,
-      "slug": "kit-10-potes-750ml-com-tampa-trava-plastico-transparente-para-mantimentos-e-alimentos-marmita-organizador-de-cozinha-geladeira-e-freezer-jogo-de-potes-para-organizacao-ponte-lar-utilidades-10032",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Kit 10 Potes 750ml Com Tampa Trava Plástico Transparente Para Mantimentos E Alimentos Marmita Organizador De Cozinha Geladeira E Freezer Jogo De Potes Para Organização Ponte Lar Utilidades",
-      "short_description": "",
-      "current_price": "31.00",
-      "original_price": "55.00",
-      "discount_pct": "42.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_770265-MLA117214172384_102026-AB.webp",
-      "affiliate_link": "https://meli.la/32giL7d",
-      "detail_url": "/oferta?slug=kit-10-potes-750ml-com-tampa-trava-plastico-transparente-para-mantimentos-e-alimentos-marmita-organizador-de-cozinha-geladeira-e-freezer-jogo-de-potes-para-organizacao-ponte-lar-utilidades-10032",
-      "price_collected_at": "2026-12-19T11:26:39.176298+00:00"
-    },
-    {
       "id": 7044,
       "slug": "deckcasa-escova-eletrica-de-limpeza-jy-6010-branco-unidade-1-7044",
       "marketplace": {
@@ -2655,23 +2604,6 @@
       "affiliate_link": "https://meli.la/2LvoFru",
       "detail_url": "/oferta?slug=vaso-sanitario-monobloco-caixa-acoplada-completo-privada-cor-branco-vab0002-1792",
       "price_collected_at": "2026-12-19T11:26:39.084040+00:00"
-    },
-    {
-      "id": 25080,
-      "slug": "britania-pipoqueira-poplite-inox-bpi01vi-vermelho-220v-62552004-plastico-e-metal-25080",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Britânia Pipoqueira, Poplite Inox Bpi01vi, Vermelho, 220V, 62552004 Plástico e Metal",
-      "short_description": "",
-      "current_price": "117.26",
-      "original_price": "199.90",
-      "discount_pct": "41.00",
-      "image_url": "https://m.media-amazon.com/images/I/41lxL7tqKnL._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B076HZCFMY?linkCode=sl2&tag=desconto.bot-20&linkId=1aca96e38b3eb279244d841da71a9e4c&th=1",
-      "detail_url": "/oferta?slug=britania-pipoqueira-poplite-inox-bpi01vi-vermelho-220v-62552004-plastico-e-metal-25080",
-      "price_collected_at": "2026-12-19T11:24:17.058208+00:00"
     },
     {
       "id": 12791,
@@ -2878,23 +2810,6 @@
       "price_collected_at": "2026-12-19T11:24:16.886744+00:00"
     },
     {
-      "id": 3351,
-      "slug": "nivea-sun-protetor-solar-facial-toque-seco-antissinais-fps-70-40ml-com-muito-alta-protecao-contra-raios-uvauvb-control-3351",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "NIVEA SUN Protetor Solar Facial Toque Seco Antissinais FPS 70 40ml - Com muito alta proteção contra raios UVA/UVB, control...",
-      "short_description": "",
-      "current_price": "27.99",
-      "original_price": "50.90",
-      "discount_pct": "45.00",
-      "image_url": "https://m.media-amazon.com/images/I/613ze9ScETL._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B0BD6755LC?linkCode=sl2&tag=desconto.bot-20&linkId=8016b98fac7eb646a46eb262f164a503&th=1",
-      "detail_url": "/oferta?slug=nivea-sun-protetor-solar-facial-toque-seco-antissinais-fps-70-40ml-com-muito-alta-protecao-contra-raios-uvauvb-control-3351",
-      "price_collected_at": "2026-12-19T11:24:16.881825+00:00"
-    },
-    {
       "id": 18949,
       "slug": "dove-mascara-capilar-10-em-1-bond-repair-peptideo-250g-18949",
       "marketplace": {
@@ -3046,23 +2961,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B0G45KPX15?linkCode=sl2&tag=desconto.bot-20&linkId=56c02dcabfd41940fdd52f9e928078ee&th=1",
       "detail_url": "/oferta?slug=elseve-collagen-lifter-mascara-de-tratamento-condicionante-efeito-teia-para-resgate-de-massa-com-peptideos-de-colageno-rec-3769",
       "price_collected_at": "2026-12-19T11:24:16.829127+00:00"
-    },
-    {
-      "id": 29,
-      "slug": "kit-cronograma-capilar-bem-dita-ghee-3-produtos-lola-cosmetics-29",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Kit Cronograma Capilar Lola Cosmetics Be(m) Dita Ghee, 3 Produtos | Resultados potencializados em conjunto",
-      "short_description": "",
-      "current_price": "43.97",
-      "original_price": "69.90",
-      "discount_pct": "37.00",
-      "image_url": "https://m.media-amazon.com/images/I/71K-GAoX50L._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B0DKVJ1HWB?linkCode=sl2&tag=desconto.bot-20&linkId=f7a02338b62c81b84a679e4f9a7e88a1&th=1",
-      "detail_url": "/oferta?slug=kit-cronograma-capilar-bem-dita-ghee-3-produtos-lola-cosmetics-29",
-      "price_collected_at": "2026-12-19T11:24:16.807101+00:00"
     },
     {
       "id": 2546,
@@ -3318,23 +3216,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B0FY6Y9WZT?linkCode=sl2&tag=desconto.bot-20&linkId=3b435e0cd2d896ba73e9d8ecb3cf0c46&th=1",
       "detail_url": "/oferta?slug=controle-sem-fio-playstation-dualsensetm-midnight-black-4910",
       "price_collected_at": "2026-12-19T11:24:16.698605+00:00"
-    },
-    {
-      "id": 8109,
-      "slug": "amazon-fire-tv-stick-hd-modelo-mais-recente-controle-remoto-por-voz-com-alexa-alimentado-pela-tv-com-configuracao-sim-8109",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Amazon Fire TV Stick HD (modelo mais recente), Controle Remoto por Voz com Alexa, alimentado pela TV, com configuração sim...",
-      "short_description": "",
-      "current_price": "242.10",
-      "original_price": "479.00",
-      "discount_pct": "49.00",
-      "image_url": "https://m.media-amazon.com/images/I/614YeT6MRAL._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B0DVK166SV?linkCode=sl2&tag=desconto.bot-20&linkId=b6f33db6529f0d7774c248f4a14b24cd&th=1",
-      "detail_url": "/oferta?slug=amazon-fire-tv-stick-hd-modelo-mais-recente-controle-remoto-por-voz-com-alexa-alimentado-pela-tv-com-configuracao-sim-8109",
-      "price_collected_at": "2026-12-19T11:24:16.691725+00:00"
     },
     {
       "id": 16184,
@@ -5851,23 +5732,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B0HM9DG7BG?linkCode=sl2&tag=desconto.bot-20&linkId=bc79efe3fa9d9a79f0231b1019829d20&th=1",
       "detail_url": "/oferta?slug=saco-de-lixo-reforcado-100-litros-75-x-105-cm-suporta-ate-20-kg-80-micras-alta-resistencia-e-espessura-reforcada-008-20445",
       "price_collected_at": "2026-12-19T11:24:15.192274+00:00"
-    },
-    {
-      "id": 19495,
-      "slug": "veja-gotas-de-perfume-quartzo-rosa-jasmim-limpador-perfumado-concentrado-100-ml-19495",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Veja Gotas de Perfume Quartzo Rosa Jasmim Limpador Perfumado Concentrado 100 ml",
-      "short_description": "",
-      "current_price": "9.99",
-      "original_price": "22.35",
-      "discount_pct": "55.00",
-      "image_url": "https://m.media-amazon.com/images/I/71vEDa6DqnL._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B0FJSCVHSK?linkCode=sl2&tag=desconto.bot-20&linkId=1da850eb2ca36d1780a9058121c76245&th=1",
-      "detail_url": "/oferta?slug=veja-gotas-de-perfume-quartzo-rosa-jasmim-limpador-perfumado-concentrado-100-ml-19495",
-      "price_collected_at": "2026-12-19T11:24:15.181407+00:00"
     },
     {
       "id": 24471,
@@ -9214,9 +9078,60 @@
       "original_price": "178.39",
       "discount_pct": "44.00",
       "image_url": "https://cf.shopee.com.br/file/br-11134207-820lf-mwkhrlic41dv44",
-      "affiliate_link": "https://s.shopee.com.br/8AYYMpSvDd",
+      "affiliate_link": "https://s.shopee.com.br/5frC9unNX1",
       "detail_url": "/oferta?slug=kit-whey-protein-one-refil-900g-creatina-monohidratada-pura-300g-refil-coqueteleira-fuse-700ml-dark-lab-28262",
       "price_collected_at": "2026-12-19T11:23:13.090854+00:00"
+    },
+    {
+      "id": 27746,
+      "slug": "drone-profissional-gt8-4k-ultra-hd-camera-dupla-fpv-controle-com-display-2-baterias-recarregaveis-gps-sensor-obstaculos-motor-brushless-dobravel-estavel-alta-distancia-27746",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Drone Profissional GT8 4K Ultra HD Câmera Dupla FPV Controle Com Display 2 Baterias Recarregáveis GPS Sensor Obstáculos Motor Brushless Dobrável Estável Alta Distância",
+      "short_description": "",
+      "current_price": "599.00",
+      "original_price": "2499.00",
+      "discount_pct": "75.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_652294-MLA116382175089_082026-O.webp",
+      "affiliate_link": "https://meli.la/1XDpnqP",
+      "detail_url": "/oferta?slug=drone-profissional-gt8-4k-ultra-hd-camera-dupla-fpv-controle-com-display-2-baterias-recarregaveis-gps-sensor-obstaculos-motor-brushless-dobravel-estavel-alta-distancia-27746",
+      "price_collected_at": "2026-12-19T11:23:04.152056+00:00"
+    },
+    {
+      "id": 27212,
+      "slug": "top-esportivo-alta-sustentacao-fitness-academia-koenig-27212",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Top Esportivo Alta Sustentação Fitness Academia Koenig",
+      "short_description": "",
+      "current_price": "29.00",
+      "original_price": "78.00",
+      "discount_pct": "62.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_631868-MLB116376874659_082026-V-top-esportivo-alta-sustentaco-fitness-academia-koenig.webp",
+      "affiliate_link": "https://meli.la/1NTMjKi",
+      "detail_url": "/oferta?slug=top-esportivo-alta-sustentacao-fitness-academia-koenig-27212",
+      "price_collected_at": "2026-12-19T11:22:04.639581+00:00"
+    },
+    {
+      "id": 20913,
+      "slug": "calca-masculina-social-bolso-faca-embutido-lycra-sarja-slim-20913",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Calça Masculina Social Bolso Faca Embutido Lycra Sarja Slim",
+      "short_description": "",
+      "current_price": "78.00",
+      "original_price": "129.00",
+      "discount_pct": "38.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_648695-MLB86118941158_062025-V-calca-masculina-social-bolso-faca-embutido-lycra-sarja-slim.webp",
+      "affiliate_link": "https://meli.la/14ouRTv",
+      "detail_url": "/oferta?slug=calca-masculina-social-bolso-faca-embutido-lycra-sarja-slim-20913",
+      "price_collected_at": "2026-12-19T11:17:06.294964+00:00"
     },
     {
       "id": 2548,
@@ -10353,7 +10268,7 @@
       "original_price": "2664.08",
       "discount_pct": "47.00",
       "image_url": "https://cf.shopee.com.br/file/br-11134207-820l6-mqby38vkei9sa2",
-      "affiliate_link": "https://s.shopee.com.br/30qSC1Wulb",
+      "affiliate_link": "https://s.shopee.com.br/2BHKQxGfKR",
       "detail_url": "/oferta?slug=smart-tv-philco-43-full-hd-roku-tv-p43cra-28390",
       "price_collected_at": "2026-12-19T11:04:17.048174+00:00"
     },
@@ -10407,6 +10322,40 @@
       "affiliate_link": "https://s.shopee.com.br/7VIrYFlRtw",
       "detail_url": "/oferta?slug=bike-ergometrica-8kg-fitness-treino-musculacao-academia-100kg-com-painel-digital-squeeze-28278",
       "price_collected_at": "2026-12-19T11:03:36.513055+00:00"
+    },
+    {
+      "id": 25080,
+      "slug": "britania-pipoqueira-poplite-inox-bpi01vi-vermelho-220v-62552004-plastico-e-metal-25080",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Britânia Pipoqueira, Poplite Inox Bpi01vi, Vermelho, 220V, 62552004 Plástico e Metal",
+      "short_description": "",
+      "current_price": "117.26",
+      "original_price": "199.90",
+      "discount_pct": "41.00",
+      "image_url": "https://m.media-amazon.com/images/I/41lxL7tqKnL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B076HZCFMY?linkCode=sl2&tag=desconto.bot-20&linkId=1aca96e38b3eb279244d841da71a9e4c&th=1",
+      "detail_url": "/oferta?slug=britania-pipoqueira-poplite-inox-bpi01vi-vermelho-220v-62552004-plastico-e-metal-25080",
+      "price_collected_at": "2026-12-19T11:03:35.769480+00:00"
+    },
+    {
+      "id": 3647,
+      "slug": "perfume-banderas-the-secret-absolu-eau-de-parfum-100-ml-3647",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Banderas The Secret Absolu Eau de Parfum 100 ml",
+      "short_description": "",
+      "current_price": "146.00",
+      "original_price": "272.00",
+      "discount_pct": "46.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_636125-MLA103227116340_012026-O.webp",
+      "affiliate_link": "https://produto.mercadolivre.com.br/MLB-4098641477",
+      "detail_url": "/oferta?slug=perfume-banderas-the-secret-absolu-eau-de-parfum-100-ml-3647",
+      "price_collected_at": "2026-12-19T11:03:27.604178+00:00"
     },
     {
       "id": 20935,
@@ -10613,6 +10562,23 @@
       "price_collected_at": "2026-12-19T01:37:13.441725+00:00"
     },
     {
+      "id": 2786,
+      "slug": "calca-legging-lupo-sport-feminina-fitness-academia-original-2786",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Calça Legging Trifil Lupo Feminina Fitness Academia Original",
+      "short_description": "",
+      "current_price": "75.00",
+      "original_price": "119.00",
+      "discount_pct": "36.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_981662-MLB120564782035_102026-V-calca-legging-trifil-lupo-feminina-fitness-academia-original.webp",
+      "affiliate_link": "https://meli.la/11neafA",
+      "detail_url": "/oferta?slug=calca-legging-lupo-sport-feminina-fitness-academia-original-2786",
+      "price_collected_at": "2026-12-19T01:37:08.651579+00:00"
+    },
+    {
       "id": 20019,
       "slug": "top-selene-alta-sustentacao-sem-costura-fitness-academia-20019",
       "marketplace": {
@@ -10628,23 +10594,6 @@
       "affiliate_link": "https://meli.la/2UyJeAX",
       "detail_url": "/oferta?slug=top-selene-alta-sustentacao-sem-costura-fitness-academia-20019",
       "price_collected_at": "2026-12-19T01:37:04.065008+00:00"
-    },
-    {
-      "id": 26743,
-      "slug": "copo-termico-stanley-everyday-tumbler-473-ml-na-cor-dried-pine-26743",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Copo Térmico Stanley Everyday Tumbler 473 mL na Cor Dried Pine",
-      "short_description": "",
-      "current_price": "96.00",
-      "original_price": "271.00",
-      "discount_pct": "64.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_993033-MLA114542713388_082026-O.webp",
-      "affiliate_link": "https://meli.la/1YQJQa4",
-      "detail_url": "/oferta?slug=copo-termico-stanley-everyday-tumbler-473-ml-na-cor-dried-pine-26743",
-      "price_collected_at": "2026-12-19T01:32:09.278563+00:00"
     },
     {
       "id": 4113,
@@ -10764,6 +10713,40 @@
       "affiliate_link": "https://meli.la/1RrVR9C",
       "detail_url": "/oferta?slug=kit-com-6-tacas-de-vidro-diamond-luxo-para-agua-e-vinho-330-ml-28276",
       "price_collected_at": "2026-12-19T01:17:03.680826+00:00"
+    },
+    {
+      "id": 10032,
+      "slug": "kit-10-potes-750ml-com-tampa-trava-plastico-transparente-para-mantimentos-e-alimentos-marmita-organizador-de-cozinha-geladeira-e-freezer-jogo-de-potes-para-organizacao-ponte-lar-utilidades-10032",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Kit 10 Potes 750ml Com Tampa Trava Plástico Transparente Para Mantimentos E Alimentos Marmita Organizador De Cozinha Geladeira E Freezer Jogo De Potes Para Organização Ponte Lar Utilidades",
+      "short_description": "",
+      "current_price": "31.00",
+      "original_price": "55.00",
+      "discount_pct": "42.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_770265-MLA117214172384_102026-O.webp",
+      "affiliate_link": "https://meli.la/32giL7d",
+      "detail_url": "/oferta?slug=kit-10-potes-750ml-com-tampa-trava-plastico-transparente-para-mantimentos-e-alimentos-marmita-organizador-de-cozinha-geladeira-e-freezer-jogo-de-potes-para-organizacao-ponte-lar-utilidades-10032",
+      "price_collected_at": "2026-12-19T01:12:04.204774+00:00"
+    },
+    {
+      "id": 7149,
+      "slug": "carregador-super-rapido-25w-para-samsung-galaxy-s24-s23-s22-s21-s20-fe-ultra-motorola-m22-m31-m32-m62-m63-m64-g15-xiaomi-redmi-note-12-13-14-15-lg-super-fast-cabo-blindado-tipo-usb-c-dtimp-preto-7149",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Carregador Super Rápido 25w Para Samsung Galaxy S24 S23 S22 S21 S20 Fe Ultra Motorola M22 M31 M32 M62 M63 M64 G15 Xiaomi Redmi Note 12 13 14 15 LG - Super Fast Cabo Blindado Tipo Usb C -Dtimp",
+      "short_description": "",
+      "current_price": "29.00",
+      "original_price": "78.00",
+      "discount_pct": "62.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_923598-MLA113044313715_062026-O.webp",
+      "affiliate_link": "https://meli.la/2FehXdg",
+      "detail_url": "/oferta?slug=carregador-super-rapido-25w-para-samsung-galaxy-s24-s23-s22-s21-s20-fe-ultra-motorola-m22-m31-m32-m62-m63-m64-g15-xiaomi-redmi-note-12-13-14-15-lg-super-fast-cabo-blindado-tipo-usb-c-dtimp-preto-7149",
+      "price_collected_at": "2026-12-19T01:07:14.693011+00:00"
     },
     {
       "id": 28419,
@@ -10917,6 +10900,23 @@
       "affiliate_link": "https://meli.la/2WitvQA",
       "detail_url": "/oferta?slug=fone-de-ouvido-eardbud-aiwa-aws-eb-05-b-bluetooth-ipx4-24-horas-de-bateria-preto-8493",
       "price_collected_at": "2026-12-19T00:52:19.524100+00:00"
+    },
+    {
+      "id": 144,
+      "slug": "calca-jeans-wide-leg-feminina-cintura-alta-sem-lycra-stillge-144",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Calça Jeans Wide Leg Feminina Pantalona Larga Cintura Alta",
+      "short_description": "",
+      "current_price": "47.00",
+      "original_price": "109.00",
+      "discount_pct": "56.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_715684-MLB121520504880_122026-V-calca-jeans-wide-leg-feminina-pantalona-larga-cintura-alta.webp",
+      "affiliate_link": "https://meli.la/2Z67dRN",
+      "detail_url": "/oferta?slug=calca-jeans-wide-leg-feminina-cintura-alta-sem-lycra-stillge-144",
+      "price_collected_at": "2026-12-19T00:52:14.025249+00:00"
     },
     {
       "id": 28232,
@@ -13554,23 +13554,6 @@
       "price_collected_at": "2026-12-19T00:37:00.862431+00:00"
     },
     {
-      "id": 3,
-      "slug": "apple-iphone-15-128-gb-azul-3",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Apple iPhone 15 (128 GB) — Azul",
-      "short_description": "",
-      "current_price": "3499.00",
-      "original_price": "5999.00",
-      "discount_pct": "42.00",
-      "image_url": "https://m.media-amazon.com/images/I/41+jLq6yJKL._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B0CP6CR795?linkCode=sl2&tag=desconto.bot-20&linkId=d72ccc8d0141482f1b9a82c99f737b48&th=1",
-      "detail_url": "/oferta?slug=apple-iphone-15-128-gb-azul-3",
-      "price_collected_at": "2026-12-19T00:32:48.285110+00:00"
-    },
-    {
       "id": 28216,
       "slug": "banderas-parfum-mist-addictive-bloom-pistachio-jasmine-body-mist-150-ml-28216",
       "marketplace": {
@@ -13775,6 +13758,23 @@
       "price_collected_at": "2026-12-19T00:12:23.069589+00:00"
     },
     {
+      "id": 24447,
+      "slug": "kit-camisetas-tommy-hilfiger-basica-2-unidades-original-24447",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Kit Camisetas Tommy Hilfiger Básica 2 Unidades Original",
+      "short_description": "",
+      "current_price": "263.00",
+      "original_price": "528.00",
+      "discount_pct": "50.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_819714-MLB122977179537_122026-V-kit-camisetas-tommy-hilfiger-basica-2-unidades-original.webp",
+      "affiliate_link": "https://meli.la/1N2aVfS",
+      "detail_url": "/oferta?slug=kit-camisetas-tommy-hilfiger-basica-2-unidades-original-24447",
+      "price_collected_at": "2026-12-19T00:12:18.232492+00:00"
+    },
+    {
       "id": 16240,
       "slug": "armani-beauty-perfume-masculino-stronger-with-you-parfum-100ml-16240",
       "marketplace": {
@@ -13977,23 +13977,6 @@
       "affiliate_link": "https://meli.la/2bGB4Dr",
       "detail_url": "/oferta?slug=kit-20-itens-esportivos-para-treino-em-casa-academia-fitness-funcional-com-elasticos-extensor-puxadores-massageador-faixas-elasticas-mini-band-p-exercicios-ginastica-fisioterapia-topsand-activewear-8977",
       "price_collected_at": "2026-12-18T23:52:03.309323+00:00"
-    },
-    {
-      "id": 28393,
-      "slug": "caixa-de-som-jbl-boombox-4-210w-bluetooth-ip68-bateria-34h-preto-28393",
-      "marketplace": {
-        "code": "shopee",
-        "name": "Shopee"
-      },
-      "title": "Caixa de Som JBL Boombox 4 210W Bluetooth IP68 Bateria 34h Preto",
-      "short_description": "",
-      "current_price": "2277.00",
-      "original_price": "2678.82",
-      "discount_pct": "15.00",
-      "image_url": "https://cf.shopee.com.br/file/sg-11134201-825a2-mty547h0ufwgb9",
-      "affiliate_link": "https://s.shopee.com.br/6VQJbx9aFK",
-      "detail_url": "/oferta?slug=caixa-de-som-jbl-boombox-4-210w-bluetooth-ip68-bateria-34h-preto-28393",
-      "price_collected_at": "2026-12-18T23:47:14.782067+00:00"
     },
     {
       "id": 21624,
@@ -15951,6 +15934,23 @@
       "price_collected_at": "2026-12-18T22:27:33.096932+00:00"
     },
     {
+      "id": 1557,
+      "slug": "principia-kit-primeira-rotina-c-gl-02-ah-2-ps-01-fps60-1557",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Principia Kit Primeira Rotina C/ Gl-02 + Ah-2 + Ps-01 Fps60",
+      "short_description": "",
+      "current_price": "85.00",
+      "original_price": "162.00",
+      "discount_pct": "47.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_805750-MLA101175903019_122025-O.webp",
+      "affiliate_link": "https://meli.la/2X54chw",
+      "detail_url": "/oferta?slug=principia-kit-primeira-rotina-c-gl-02-ah-2-ps-01-fps60-1557",
+      "price_collected_at": "2026-12-18T22:27:17.521845+00:00"
+    },
+    {
       "id": 25684,
       "slug": "colecao-bobbie-goods-do-dia-para-a-noite-dias-quentes-isso-e-aquilo-25684",
       "marketplace": {
@@ -16085,6 +16085,23 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B0BNWB8JRW?linkCode=sl2&tag=desconto.bot-20&linkId=2843df85a56c201d5eac48fe3d7a9ebe&th=1",
       "detail_url": "/oferta?slug=lancome-la-vie-est-belle-iris-absolu-edp-perfume-feminino-25679",
       "price_collected_at": "2026-12-18T22:12:23.987480+00:00"
+    },
+    {
+      "id": 18694,
+      "slug": "body-splash-masculino-vibration-200ml-primacial-perfume-bergamota-fresco-18694",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Body Splash Masculino Vibration 200ml - Primacial Perfume Bergamota Fresco",
+      "short_description": "",
+      "current_price": "38.00",
+      "original_price": "69.00",
+      "discount_pct": "45.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_617155-MLA118231595864_102026-O.webp",
+      "affiliate_link": "https://meli.la/1ubbfb8",
+      "detail_url": "/oferta?slug=body-splash-masculino-vibration-200ml-primacial-perfume-bergamota-fresco-18694",
+      "price_collected_at": "2026-12-18T22:12:17.182766+00:00"
     },
     {
       "id": 283,
@@ -16393,6 +16410,23 @@
       "price_collected_at": "2026-12-18T21:47:11.789874+00:00"
     },
     {
+      "id": 29,
+      "slug": "kit-cronograma-capilar-bem-dita-ghee-3-produtos-lola-cosmetics-29",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Kit Cronograma Capilar Lola Cosmetics Be(m) Dita Ghee, 3 Produtos | Resultados potencializados em conjunto",
+      "short_description": "",
+      "current_price": "43.97",
+      "original_price": "69.90",
+      "discount_pct": "37.00",
+      "image_url": "https://m.media-amazon.com/images/I/71K-GAoX50L._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0DKVJ1HWB?linkCode=sl2&tag=desconto.bot-20&linkId=f7a02338b62c81b84a679e4f9a7e88a1&th=1",
+      "detail_url": "/oferta?slug=kit-cronograma-capilar-bem-dita-ghee-3-produtos-lola-cosmetics-29",
+      "price_collected_at": "2026-12-18T21:42:19.845855+00:00"
+    },
+    {
       "id": 24364,
       "slug": "perfume-afnan-9pm-edp-masculino-24364",
       "marketplace": {
@@ -16459,6 +16493,23 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B08SFDBFF4?linkCode=sl2&tag=desconto.bot-20&linkId=db3ba0b312fe1df3311ded1649c627a7&th=1",
       "detail_url": "/oferta?slug=pato-desodorizador-sanitario-gel-adesivo-lavanda-com-aplicador-6-discos-25491",
       "price_collected_at": "2026-12-18T21:37:37.173998+00:00"
+    },
+    {
+      "id": 18956,
+      "slug": "power-bank-20000mah-carga-rapida-225w-para-iphone-e-samsung-com-cabos-embutidos-e-display-pretobranco-18956",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Power Bank 20000mAh Carga Rápida 22.5W para iPhone e Samsung, Com Cabos Embutidos e Display preto/branco",
+      "short_description": "",
+      "current_price": "97.00",
+      "original_price": "299.00",
+      "discount_pct": "67.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_777263-MLA119727893867_102026-O.webp",
+      "affiliate_link": "https://meli.la/2uHJkfP",
+      "detail_url": "/oferta?slug=power-bank-20000mah-carga-rapida-225w-para-iphone-e-samsung-com-cabos-embutidos-e-display-pretobranco-18956",
+      "price_collected_at": "2026-12-18T21:37:30.569959+00:00"
     },
     {
       "id": 25503,
@@ -19657,6 +19708,23 @@
       "price_collected_at": "2026-12-18T18:41:20.512583+00:00"
     },
     {
+      "id": 28305,
+      "slug": "presente-celebre-agora-feminino-o-boticario-28305",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Presente Celebre Agora Feminino - O Boticário",
+      "short_description": "",
+      "current_price": "105.00",
+      "original_price": "149.00",
+      "discount_pct": "29.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_999098-MLA94298226295_102025-O.webp",
+      "affiliate_link": "https://meli.la/1VsX1Z5",
+      "detail_url": "/oferta?slug=presente-celebre-agora-feminino-o-boticario-28305",
+      "price_collected_at": "2026-12-18T18:41:05.228213+00:00"
+    },
+    {
       "id": 17267,
       "slug": "kit-6-cuecas-boxer-sem-costura-polo-wear-microfibra-17267",
       "marketplace": {
@@ -20012,6 +20080,23 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B09329F4J6?linkCode=sl2&tag=desconto.bot-20&linkId=cfaaabcfa98bd052eb06e2a3c6afcf54&th=1",
       "detail_url": "/oferta?slug=micro-ondas-midea-mras21-700w-20-litros-branco-com-porta-preta-127v-28304",
       "price_collected_at": "2026-12-18T18:12:22.309239+00:00"
+    },
+    {
+      "id": 8109,
+      "slug": "amazon-fire-tv-stick-hd-modelo-mais-recente-controle-remoto-por-voz-com-alexa-alimentado-pela-tv-com-configuracao-sim-8109",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Amazon Fire TV Stick HD (modelo mais recente), Controle Remoto por Voz com Alexa, alimentado pela TV, com configuração sim...",
+      "short_description": "",
+      "current_price": "242.10",
+      "original_price": "479.00",
+      "discount_pct": "49.00",
+      "image_url": "https://m.media-amazon.com/images/I/614YeT6MRAL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0DVK166SV?linkCode=sl2&tag=desconto.bot-20&linkId=b6f33db6529f0d7774c248f4a14b24cd&th=1",
+      "detail_url": "/oferta?slug=amazon-fire-tv-stick-hd-modelo-mais-recente-controle-remoto-por-voz-com-alexa-alimentado-pela-tv-com-configuracao-sim-8109",
+      "price_collected_at": "2026-12-18T18:12:12.357967+00:00"
     },
     {
       "id": 7970,
@@ -20862,6 +20947,23 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B0BLSTVJVD?linkCode=sl2&tag=desconto.bot-20&linkId=1fa19d0d88dfdaa075cf047117592dd9&th=1",
       "detail_url": "/oferta?slug=sallve-hidratante-facial-40g-beta-glucan-phytoesqualano-25567",
       "price_collected_at": "2026-12-18T17:57:11.695127+00:00"
+    },
+    {
+      "id": 3351,
+      "slug": "nivea-sun-protetor-solar-facial-toque-seco-antissinais-fps-70-40ml-com-muito-alta-protecao-contra-raios-uvauvb-control-3351",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "NIVEA SUN Protetor Solar Facial Toque Seco Antissinais FPS 70 40ml - Com muito alta proteção contra raios UVA/UVB, control...",
+      "short_description": "",
+      "current_price": "27.99",
+      "original_price": "50.90",
+      "discount_pct": "45.00",
+      "image_url": "https://m.media-amazon.com/images/I/613ze9ScETL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0BD6755LC?linkCode=sl2&tag=desconto.bot-20&linkId=8016b98fac7eb646a46eb262f164a503&th=1",
+      "detail_url": "/oferta?slug=nivea-sun-protetor-solar-facial-toque-seco-antissinais-fps-70-40ml-com-muito-alta-protecao-contra-raios-uvauvb-control-3351",
+      "price_collected_at": "2026-12-18T17:53:11.470095+00:00"
     },
     {
       "id": 11894,
@@ -21935,6 +22037,23 @@
       "price_collected_at": "2026-12-18T16:57:13.889343+00:00"
     },
     {
+      "id": 3488,
+      "slug": "kit-3-calca-jeans-masculina-slim-fit-lycra-direto-da-fabrica-3488",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Kit 3 Calça Jeans Masculina Slim Fit Lycra Direto Da Fabrica",
+      "short_description": "",
+      "current_price": "119.00",
+      "original_price": "299.00",
+      "discount_pct": "60.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_961048-MLB75865109254_042024-V-kit-3-calca-jeans-masculina-slim-fit-lycra-direto-da-fabrica.webp",
+      "affiliate_link": "https://meli.la/1MzURf4",
+      "detail_url": "/oferta?slug=kit-3-calca-jeans-masculina-slim-fit-lycra-direto-da-fabrica-3488",
+      "price_collected_at": "2026-12-18T16:57:04.687263+00:00"
+    },
+    {
       "id": 22861,
       "slug": "refil-perfume-feminino-eau-de-parfum-fragrancia-floral-gourmand-inebriante-com-iris-nobre-e-baunilha-aroma-de-felicidade-e-feminilidade-la-vie-est-belle-lancome-frasco-com-100ml-22861",
       "marketplace": {
@@ -22273,6 +22392,23 @@
       "affiliate_link": "https://meli.la/1rQfmEJ",
       "detail_url": "/oferta?slug=calca-esportiva-fitness-masculina-slim-fit-com-elastano-st-25649",
       "price_collected_at": "2026-12-18T16:12:09.037770+00:00"
+    },
+    {
+      "id": 88,
+      "slug": "creatina-monohidratada-1kg-soldiers-nutrition-100-pura-importada-alta-performance-musculo-treino-sem-sabor-88",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Creatina Soldiers Nutrition em pó Sem sabor x 1kg",
+      "short_description": "",
+      "current_price": "68.00",
+      "original_price": "99.00",
+      "discount_pct": "31.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_688379-MLB118205018580_102026-O.webp",
+      "affiliate_link": "https://meli.la/2kicsTn",
+      "detail_url": "/oferta?slug=creatina-monohidratada-1kg-soldiers-nutrition-100-pura-importada-alta-performance-musculo-treino-sem-sabor-88",
+      "price_collected_at": "2026-12-18T16:07:13.352152+00:00"
     },
     {
       "id": 28235,
@@ -24706,23 +24842,6 @@
       "price_collected_at": "2026-12-18T13:57:25.931646+00:00"
     },
     {
-      "id": 1,
-      "slug": "apple-iphone-16e-de-128-gb-preto-1",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Apple iPhone 16e de 128 GB — Preto",
-      "short_description": "",
-      "current_price": "3035.08",
-      "original_price": "5799.00",
-      "discount_pct": "48.00",
-      "image_url": "https://m.media-amazon.com/images/I/412RWxKFt8L._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B0DXR7GNWJ?linkCode=sl2&tag=desconto.bot-20&linkId=87af6fe8220c4ebf19e111c59f998cb3&th=1",
-      "detail_url": "/oferta?slug=apple-iphone-16e-de-128-gb-preto-1",
-      "price_collected_at": "2026-12-18T13:57:21.664002+00:00"
-    },
-    {
       "id": 26932,
       "slug": "dolce-gusto-nescafe-latte-macchiato-10-capsulas-112-5g-26932",
       "marketplace": {
@@ -25299,6 +25418,23 @@
       "affiliate_link": "https://s.shopee.com.br/9AR45aiote",
       "detail_url": "/oferta?slug=soundbar-tcl-s55h-21-canais-bluetooth-com-subwoofer-sem-fio-120w-28200",
       "price_collected_at": "2026-12-18T13:17:16.216635+00:00"
+    },
+    {
+      "id": 19495,
+      "slug": "veja-gotas-de-perfume-quartzo-rosa-jasmim-limpador-perfumado-concentrado-100-ml-19495",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Veja Gotas de Perfume Quartzo Rosa Jasmim Limpador Perfumado Concentrado 100 ml",
+      "short_description": "",
+      "current_price": "9.99",
+      "original_price": "22.35",
+      "discount_pct": "55.00",
+      "image_url": "https://m.media-amazon.com/images/I/71vEDa6DqnL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0FJSCVHSK?linkCode=sl2&tag=desconto.bot-20&linkId=1da850eb2ca36d1780a9058121c76245&th=1",
+      "detail_url": "/oferta?slug=veja-gotas-de-perfume-quartzo-rosa-jasmim-limpador-perfumado-concentrado-100-ml-19495",
+      "price_collected_at": "2026-12-18T13:17:11.232027+00:00"
     },
     {
       "id": 28199,
@@ -30229,57 +30365,6 @@
       "affiliate_link": "https://meli.la/1ihweKz",
       "detail_url": "/oferta?slug=guarda-sol-praia-gigante-2-metros-articulavel-protecao-uv-piscina-camping-jardim-verao-cor-vermelho-28100",
       "price_collected_at": "2026-12-17T23:37:04.168230+00:00"
-    },
-    {
-      "id": 28104,
-      "slug": "corretivo-caneta-com-esponjinha-trata-e-corrige-guava-tom-tom-de-pele-05-28104",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Corretivo Caneta Com Esponjinha Trata E Corrige Guava Tom Tom De Pele 05",
-      "short_description": "",
-      "current_price": "69.00",
-      "original_price": "109.00",
-      "discount_pct": "36.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_608401-MLA110939810068_052026-O.webp",
-      "affiliate_link": "https://meli.la/21uYrNi",
-      "detail_url": "/oferta?slug=corretivo-caneta-com-esponjinha-trata-e-corrige-guava-tom-tom-de-pele-05-28104",
-      "price_collected_at": "2026-12-17T23:32:18.033646+00:00"
-    },
-    {
-      "id": 1596,
-      "slug": "chinelo-havaianas-masculino-top-max-comfort-anatomica-macia-1596",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Chinelo Havaianas Masculino Top Max Comfort Anatômica Macia",
-      "short_description": "",
-      "current_price": "59.00",
-      "original_price": "78.00",
-      "discount_pct": "24.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_959521-MLB85933493475_062025-V-chinelo-havaianas-masculino-top-max-comfort-anatmica-macia.webp",
-      "affiliate_link": "https://meli.la/2N6o5wC",
-      "detail_url": "/oferta?slug=chinelo-havaianas-masculino-top-max-comfort-anatomica-macia-1596",
-      "price_collected_at": "2026-12-17T23:32:05.106716+00:00"
-    },
-    {
-      "id": 28103,
-      "slug": "kit-4-cadeiras-secretaria-office-base-giratoria-em-tela-mesh-cor-preto-28103",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Kit 4 Cadeiras Secretária Office Base Giratória Em Tela Mesh Cor Preto",
-      "short_description": "",
-      "current_price": "478.00",
-      "original_price": "1231.00",
-      "discount_pct": "61.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_802998-MLA99369555286_112025-O.webp",
-      "affiliate_link": "https://meli.la/1hPi4Kn",
-      "detail_url": "/oferta?slug=kit-4-cadeiras-secretaria-office-base-giratoria-em-tela-mesh-cor-preto-28103",
-      "price_collected_at": "2026-12-17T23:27:16.910354+00:00"
     }
   ]
 }

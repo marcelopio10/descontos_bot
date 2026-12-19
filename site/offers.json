@@ -1,9 +1,196 @@
 {
   "version": "2.0",
-  "generated_at": "2026-12-19T14:58:38.685216+00:00",
+  "generated_at": "2026-12-19T15:08:29.524159+00:00",
   "site_base_url": "https://descontos-bot.vercel.app",
   "disclosure": "Como Associado da Amazon, ganho por compras qualificadas.",
   "offers": [
+    {
+      "id": 15849,
+      "slug": "kit-2-camisetas-new-fluid-masculina-dry-alpha-15849",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Kit 2 Camisetas New Fluid Masculina Dry Alpha",
+      "short_description": "",
+      "current_price": "57.00",
+      "original_price": "99.00",
+      "discount_pct": "42.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_685971-MLB101655969279_122025-V-kit-2-camisetas-new-fluid-masculina-dry-alpha.webp",
+      "affiliate_link": "https://meli.la/2BJ1TVB",
+      "detail_url": "/oferta?slug=kit-2-camisetas-new-fluid-masculina-dry-alpha-15849",
+      "price_collected_at": "2026-12-19T15:07:54.852871+00:00"
+    },
+    {
+      "id": 22511,
+      "slug": "kit-3-bermudas-masculina-tactel-lisa-22511",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Kit 3 Bermudas Masculina Tactel Lisa",
+      "short_description": "",
+      "current_price": "44.00",
+      "original_price": "59.00",
+      "discount_pct": "25.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_893855-MLB113679410494_072026-V-kit-3-bermudas-masculina-tactel-lisa.webp",
+      "affiliate_link": "https://meli.la/1AYbANf",
+      "detail_url": "/oferta?slug=kit-3-bermudas-masculina-tactel-lisa-22511",
+      "price_collected_at": "2026-12-19T15:07:50.618002+00:00"
+    },
+    {
+      "id": 6152,
+      "slug": "kit-3-meias-new-balance-cano-longo-39-ao-42-unissex-conforto-6152",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Kit 3 Meias New Balance Cano Longo 39 Ao 42 Unissex Conforto",
+      "short_description": "",
+      "current_price": "41.00",
+      "original_price": "69.00",
+      "discount_pct": "41.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_925008-MLB105495292600_012026-V-kit-3-meias-new-balance-cano-longo-39-ao-42-unissex-conforto.webp",
+      "affiliate_link": "https://meli.la/2ytWWBK",
+      "detail_url": "/oferta?slug=kit-3-meias-new-balance-cano-longo-39-ao-42-unissex-conforto-6152",
+      "price_collected_at": "2026-12-19T15:07:46.111333+00:00"
+    },
+    {
+      "id": 21731,
+      "slug": "armani-beauty-perfume-masculino-acqua-di-gio-profondo-parfum-200ml-21731",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Armani Beauty, Perfume Masculino, Acqua di Giò Profondo Parfum, 200ml",
+      "short_description": "",
+      "current_price": "792.00",
+      "original_price": "1299.00",
+      "discount_pct": "39.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_608282-MLA91146351737_082025-O.webp",
+      "affiliate_link": "https://meli.la/2TaJToM",
+      "detail_url": "/oferta?slug=armani-beauty-perfume-masculino-acqua-di-gio-profondo-parfum-200ml-21731",
+      "price_collected_at": "2026-12-19T15:07:41.410717+00:00"
+    },
+    {
+      "id": 7215,
+      "slug": "kit-3-pares-meia-antiderrapante-esportiva-futebol-treino-pro-7215",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Kit 3 Pares Meia Antiderrapante Esportiva Futebol Treino Pro",
+      "short_description": "",
+      "current_price": "29.00",
+      "original_price": "42.00",
+      "discount_pct": "29.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_817737-MLB119274870415_102026-V-kit-3-pares-meia-antiderrapante-esportiva-futebol-treino-pro.webp",
+      "affiliate_link": "https://meli.la/28d3J48",
+      "detail_url": "/oferta?slug=kit-3-pares-meia-antiderrapante-esportiva-futebol-treino-pro-7215",
+      "price_collected_at": "2026-12-19T15:07:35.486196+00:00"
+    },
+    {
+      "id": 26392,
+      "slug": "kit-tratamento-completo-elseve-bond-repair-loreal-paris-acido-citrico-pre-shampoo-shampoo-e-condicionador-reconstroi-26392",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Kit Tratamento Completo Elseve Bond Repair L'Oréal Paris Ácido Cítrico | Pré-shampoo, shampoo e condicionador, reconstrói ...",
+      "short_description": "",
+      "current_price": "91.32",
+      "original_price": "143.47",
+      "discount_pct": "36.00",
+      "image_url": "https://m.media-amazon.com/images/I/81IWo+HCL1L._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0F6NTL27W?linkCode=sl2&tag=desconto.bot-20&linkId=70e82e8bb0404412df0d32d45ffd5c1d&th=1",
+      "detail_url": "/oferta?slug=kit-tratamento-completo-elseve-bond-repair-loreal-paris-acido-citrico-pre-shampoo-shampoo-e-condicionador-reconstroi-26392",
+      "price_collected_at": "2026-12-19T15:07:11.976003+00:00"
+    },
+    {
+      "id": 22588,
+      "slug": "perfume-masculino-eau-de-parfum-ralph-lauren-polo-67-125-ml-22588",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Masculino Eau de Parfum - Ralph Lauren Polo 67 125 ml",
+      "short_description": "",
+      "current_price": "545.00",
+      "original_price": "1019.00",
+      "discount_pct": "46.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_932476-MLA117257878224_102026-O.webp",
+      "affiliate_link": "https://meli.la/19GGEUc",
+      "detail_url": "/oferta?slug=perfume-masculino-eau-de-parfum-ralph-lauren-polo-67-125-ml-22588",
+      "price_collected_at": "2026-12-19T15:07:04.255641+00:00"
+    },
+    {
+      "id": 25080,
+      "slug": "britania-pipoqueira-poplite-inox-bpi01vi-vermelho-220v-62552004-plastico-e-metal-25080",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Britânia Pipoqueira, Poplite Inox Bpi01vi, Vermelho, 220V, 62552004 Plástico e Metal",
+      "short_description": "",
+      "current_price": "117.26",
+      "original_price": "199.90",
+      "discount_pct": "41.00",
+      "image_url": "https://m.media-amazon.com/images/I/41lxL7tqKnL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B076HZCFMY?linkCode=sl2&tag=desconto.bot-20&linkId=1aca96e38b3eb279244d841da71a9e4c&th=1",
+      "detail_url": "/oferta?slug=britania-pipoqueira-poplite-inox-bpi01vi-vermelho-220v-62552004-plastico-e-metal-25080",
+      "price_collected_at": "2026-12-19T15:03:53.387456+00:00"
+    },
+    {
+      "id": 1763,
+      "slug": "perfume-masculino-emporio-armani-stronger-with-you-edt-100ml-1763",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Masculino Emporio Armani Stronger With You Edt 100ml",
+      "short_description": "",
+      "current_price": "421.00",
+      "original_price": "789.00",
+      "discount_pct": "46.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_733398-MLA114453273457_072026-O.webp",
+      "affiliate_link": "https://meli.la/1BLX5kC",
+      "detail_url": "/oferta?slug=perfume-masculino-emporio-armani-stronger-with-you-edt-100ml-1763",
+      "price_collected_at": "2026-12-19T15:02:58.945875+00:00"
+    },
+    {
+      "id": 28161,
+      "slug": "al-wataniah-durrat-al-aroos-love-eau-de-parfum-feminino-85ml-28161",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Al Wataniah Durrat Al Aroos Love Eau de Parfum Feminino 85ml",
+      "short_description": "",
+      "current_price": "159.00",
+      "original_price": "759.00",
+      "discount_pct": "78.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_801273-MLA107397065331_022026-O.webp",
+      "affiliate_link": "https://meli.la/1LrHdJg",
+      "detail_url": "/oferta?slug=al-wataniah-durrat-al-aroos-love-eau-de-parfum-feminino-85ml-28161",
+      "price_collected_at": "2026-12-19T15:02:44.267651+00:00"
+    },
+    {
+      "id": 5779,
+      "slug": "kit-10-pares-meia-lupo-original-masculina-cano-medio-algodao-5779",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Kit 10 Pares Meia Lupo Original Masculina Cano Médio Algodão",
+      "short_description": "",
+      "current_price": "76.00",
+      "original_price": "179.00",
+      "discount_pct": "57.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_764527-MLB72535399961_102023-V-kit-10-pares-meia-lupo-original-masculina-cano-medio-algodo.webp",
+      "affiliate_link": "https://meli.la/2LN5iAR",
+      "detail_url": "/oferta?slug=kit-10-pares-meia-lupo-original-masculina-cano-medio-algodao-5779",
+      "price_collected_at": "2026-12-19T15:02:25.130058+00:00"
+    },
     {
       "id": 28543,
       "slug": "nivea-mousse-de-limpeza-facial-refrescante-150ml-limpa-profundamente-remove-impurezas-pele-macia-uso-diario-28543",
@@ -37,23 +224,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B07CN97914?linkCode=sl2&tag=desconto.bot-20&linkId=44d7c48200b026624c4712d765b94ce8&th=1",
       "detail_url": "/oferta?slug=secret-desodorante-antitranspirante-em-gel-lavanda-45-g-24629",
       "price_collected_at": "2026-12-19T14:57:56.447288+00:00"
-    },
-    {
-      "id": 5779,
-      "slug": "kit-10-pares-meia-lupo-original-masculina-cano-medio-algodao-5779",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Kit 10 Pares Meia Lupo Original Masculina Cano Médio Algodão",
-      "short_description": "",
-      "current_price": "76.00",
-      "original_price": "179.00",
-      "discount_pct": "57.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_764527-MLB72535399961_102023-V-kit-10-pares-meia-lupo-original-masculina-cano-medio-algodo.webp",
-      "affiliate_link": "https://meli.la/2LN5iAR",
-      "detail_url": "/oferta?slug=kit-10-pares-meia-lupo-original-masculina-cano-medio-algodao-5779",
-      "price_collected_at": "2026-12-19T14:57:49.291357+00:00"
     },
     {
       "id": 2696,
@@ -226,23 +396,6 @@
       "price_collected_at": "2026-12-19T14:52:11.510835+00:00"
     },
     {
-      "id": 22588,
-      "slug": "perfume-masculino-eau-de-parfum-ralph-lauren-polo-67-125-ml-22588",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Perfume Masculino Eau de Parfum - Ralph Lauren Polo 67 125 ml",
-      "short_description": "",
-      "current_price": "545.00",
-      "original_price": "1019.00",
-      "discount_pct": "46.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_932476-MLA117257878224_102026-O.webp",
-      "affiliate_link": "https://meli.la/19GGEUc",
-      "detail_url": "/oferta?slug=perfume-masculino-eau-de-parfum-ralph-lauren-polo-67-125-ml-22588",
-      "price_collected_at": "2026-12-19T14:52:04.627652+00:00"
-    },
-    {
       "id": 27013,
       "slug": "perfume-woody-mambo-paris-elysees-masculino-intense-100ml-27013",
       "marketplace": {
@@ -258,23 +411,6 @@
       "affiliate_link": "https://meli.la/2maYmtK",
       "detail_url": "/oferta?slug=perfume-woody-mambo-paris-elysees-masculino-intense-100ml-27013",
       "price_collected_at": "2026-12-19T14:47:42.057533+00:00"
-    },
-    {
-      "id": 15849,
-      "slug": "kit-2-camisetas-new-fluid-masculina-dry-alpha-15849",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Kit 2 Camisetas New Fluid Masculina Dry Alpha",
-      "short_description": "",
-      "current_price": "57.00",
-      "original_price": "99.00",
-      "discount_pct": "42.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_685971-MLB101655969279_122025-V-kit-2-camisetas-new-fluid-masculina-dry-alpha.webp",
-      "affiliate_link": "https://meli.la/2BJ1TVB",
-      "detail_url": "/oferta?slug=kit-2-camisetas-new-fluid-masculina-dry-alpha-15849",
-      "price_collected_at": "2026-12-19T14:47:36.824303+00:00"
     },
     {
       "id": 28541,
@@ -345,23 +481,6 @@
       "price_collected_at": "2026-12-19T14:42:43.569427+00:00"
     },
     {
-      "id": 22511,
-      "slug": "kit-3-bermudas-masculina-tactel-lisa-22511",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Kit 3 Bermudas Masculina Tactel Lisa",
-      "short_description": "",
-      "current_price": "44.00",
-      "original_price": "59.00",
-      "discount_pct": "25.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_893855-MLB113679410494_072026-V-kit-3-bermudas-masculina-tactel-lisa.webp",
-      "affiliate_link": "https://meli.la/1AYbANf",
-      "detail_url": "/oferta?slug=kit-3-bermudas-masculina-tactel-lisa-22511",
-      "price_collected_at": "2026-12-19T14:42:39.913255+00:00"
-    },
-    {
       "id": 12744,
       "slug": "perfume-masculino-eau-de-parfum-azzaro-the-most-wanted-intense-100-ml-12744",
       "marketplace": {
@@ -377,23 +496,6 @@
       "affiliate_link": "https://meli.la/1RUQ6mx",
       "detail_url": "/oferta?slug=perfume-masculino-eau-de-parfum-azzaro-the-most-wanted-intense-100-ml-12744",
       "price_collected_at": "2026-12-19T14:42:35.585675+00:00"
-    },
-    {
-      "id": 28161,
-      "slug": "al-wataniah-durrat-al-aroos-love-eau-de-parfum-feminino-85ml-28161",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Al Wataniah Durrat Al Aroos Love Eau de Parfum Feminino 85ml",
-      "short_description": "",
-      "current_price": "159.00",
-      "original_price": "759.00",
-      "discount_pct": "78.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_801273-MLA107397065331_022026-O.webp",
-      "affiliate_link": "https://meli.la/1LrHdJg",
-      "detail_url": "/oferta?slug=al-wataniah-durrat-al-aroos-love-eau-de-parfum-feminino-85ml-28161",
-      "price_collected_at": "2026-12-19T14:42:26.031558+00:00"
     },
     {
       "id": 25513,
@@ -10766,23 +10868,6 @@
       "price_collected_at": "2026-12-19T13:32:10.913536+00:00"
     },
     {
-      "id": 1763,
-      "slug": "perfume-masculino-emporio-armani-stronger-with-you-edt-100ml-1763",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Perfume Masculino Emporio Armani Stronger With You Edt 100ml",
-      "short_description": "",
-      "current_price": "421.00",
-      "original_price": "789.00",
-      "discount_pct": "46.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_733398-MLA114453273457_072026-O.webp",
-      "affiliate_link": "https://meli.la/1BLX5kC",
-      "detail_url": "/oferta?slug=perfume-masculino-emporio-armani-stronger-with-you-edt-100ml-1763",
-      "price_collected_at": "2026-12-19T13:27:58.382663+00:00"
-    },
-    {
       "id": 4580,
       "slug": "perfume-feminino-212-vip-rose-ny-rodeo-carolina-herrera-eau-de-parfum-80ml-floral-frutado-edicao-limitada-4580",
       "marketplace": {
@@ -14725,23 +14810,6 @@
       "affiliate_link": "https://s.shopee.com.br/7VIrYFlRtw",
       "detail_url": "/oferta?slug=bike-ergometrica-8kg-fitness-treino-musculacao-academia-100kg-com-painel-digital-squeeze-28278",
       "price_collected_at": "2026-12-19T11:03:36.513055+00:00"
-    },
-    {
-      "id": 25080,
-      "slug": "britania-pipoqueira-poplite-inox-bpi01vi-vermelho-220v-62552004-plastico-e-metal-25080",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Britânia Pipoqueira, Poplite Inox Bpi01vi, Vermelho, 220V, 62552004 Plástico e Metal",
-      "short_description": "",
-      "current_price": "117.26",
-      "original_price": "199.90",
-      "discount_pct": "41.00",
-      "image_url": "https://m.media-amazon.com/images/I/41lxL7tqKnL._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B076HZCFMY?linkCode=sl2&tag=desconto.bot-20&linkId=1aca96e38b3eb279244d841da71a9e4c&th=1",
-      "detail_url": "/oferta?slug=britania-pipoqueira-poplite-inox-bpi01vi-vermelho-220v-62552004-plastico-e-metal-25080",
-      "price_collected_at": "2026-12-19T11:03:35.769480+00:00"
     },
     {
       "id": 3647,
@@ -22564,23 +22632,6 @@
       "price_collected_at": "2026-12-18T19:22:04.392124+00:00"
     },
     {
-      "id": 21731,
-      "slug": "armani-beauty-perfume-masculino-acqua-di-gio-profondo-parfum-200ml-21731",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Armani Beauty, Perfume Masculino, Acqua di Giò Profondo Parfum, 200ml",
-      "short_description": "",
-      "current_price": "792.00",
-      "original_price": "1299.00",
-      "discount_pct": "39.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_608282-MLA91146351737_082025-O.webp",
-      "affiliate_link": "https://meli.la/2TaJToM",
-      "detail_url": "/oferta?slug=armani-beauty-perfume-masculino-acqua-di-gio-profondo-parfum-200ml-21731",
-      "price_collected_at": "2026-12-18T19:17:54.447806+00:00"
-    },
-    {
       "id": 21704,
       "slug": "devotion-dolce-gabbana-edp-perfume-feminino-50ml-volume-da-unidade-50-ml-21704",
       "marketplace": {
@@ -23361,23 +23412,6 @@
       "affiliate_link": "https://meli.la/2c8Ev7h",
       "detail_url": "/oferta?slug=carregador-portatil-power-bank-i2go-10000mah-cor-preto-7970",
       "price_collected_at": "2026-12-18T18:12:04.348763+00:00"
-    },
-    {
-      "id": 7215,
-      "slug": "kit-3-pares-meia-antiderrapante-esportiva-futebol-treino-pro-7215",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Kit 3 Pares Meia Antiderrapante Esportiva Futebol Treino Pro",
-      "short_description": "",
-      "current_price": "29.00",
-      "original_price": "42.00",
-      "discount_pct": "29.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_817737-MLB119274870415_102026-V-kit-3-pares-meia-antiderrapante-esportiva-futebol-treino-pro.webp",
-      "affiliate_link": "https://meli.la/28d3J48",
-      "detail_url": "/oferta?slug=kit-3-pares-meia-antiderrapante-esportiva-futebol-treino-pro-7215",
-      "price_collected_at": "2026-12-18T18:07:49.019546+00:00"
     },
     {
       "id": 156,
@@ -30620,23 +30654,6 @@
       "affiliate_link": "https://meli.la/2N5kvR7",
       "detail_url": "/oferta?slug=versace-dylan-blue-pour-homme-edt-perfume-masculino-100ml-24591",
       "price_collected_at": "2026-12-18T10:47:44.303906+00:00"
-    },
-    {
-      "id": 563,
-      "slug": "creatina-monohidratada-pura-120-capsulas-dark-lab-sem-563",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Creatina Dark Lab Premium em cápsula Sem sabor de 120 un",
-      "short_description": "",
-      "current_price": "32.00",
-      "original_price": "69.00",
-      "discount_pct": "52.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_781740-MLA100071017091_122025-O.webp",
-      "affiliate_link": "https://meli.la/25ohdVm",
-      "detail_url": "/oferta?slug=creatina-monohidratada-pura-120-capsulas-dark-lab-sem-563",
-      "price_collected_at": "2026-12-18T03:01:45.968955+00:00"
     }
   ]
 }

@@ -1,25 +1,93 @@
 {
   "version": "2.0",
-  "generated_at": "2026-12-19T14:53:24.718237+00:00",
+  "generated_at": "2026-12-19T14:58:38.685216+00:00",
   "site_base_url": "https://descontos-bot.vercel.app",
   "disclosure": "Como Associado da Amazon, ganho por compras qualificadas.",
   "offers": [
     {
-      "id": 5415,
-      "slug": "ralphs-club-new-york-eau-de-parfum-110ml-5415",
+      "id": 28543,
+      "slug": "nivea-mousse-de-limpeza-facial-refrescante-150ml-limpa-profundamente-remove-impurezas-pele-macia-uso-diario-28543",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "NIVEA Mousse de Limpeza Facial Refrescante 150ml, Limpa Profundamente, Remove Impurezas, Pele Macia, Uso Diário",
+      "short_description": "",
+      "current_price": "41.90",
+      "original_price": "44.90",
+      "discount_pct": "7.00",
+      "image_url": "https://m.media-amazon.com/images/I/7199HRF8wQL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B07GBMDCRF?linkCode=sl2&tag=desconto.bot-20&linkId=e57a146751701c5cde829f1789ebc424&th=1",
+      "detail_url": "/oferta?slug=nivea-mousse-de-limpeza-facial-refrescante-150ml-limpa-profundamente-remove-impurezas-pele-macia-uso-diario-28543",
+      "price_collected_at": "2026-12-19T14:58:06.208076+00:00"
+    },
+    {
+      "id": 24629,
+      "slug": "secret-desodorante-antitranspirante-em-gel-lavanda-45-g-24629",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Secret Desodorante Antitranspirante em Gel Lavanda 45 g",
+      "short_description": "",
+      "current_price": "19.99",
+      "original_price": "27.29",
+      "discount_pct": "27.00",
+      "image_url": "https://m.media-amazon.com/images/I/61TzXneKIgL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B07CN97914?linkCode=sl2&tag=desconto.bot-20&linkId=44d7c48200b026624c4712d765b94ce8&th=1",
+      "detail_url": "/oferta?slug=secret-desodorante-antitranspirante-em-gel-lavanda-45-g-24629",
+      "price_collected_at": "2026-12-19T14:57:56.447288+00:00"
+    },
+    {
+      "id": 5779,
+      "slug": "kit-10-pares-meia-lupo-original-masculina-cano-medio-algodao-5779",
       "marketplace": {
         "code": "mercadolivre",
         "name": "Mercado Livre"
       },
-      "title": "Ralph's Club New York Eau De Parfum 110ml",
+      "title": "Kit 10 Pares Meia Lupo Original Masculina Cano Médio Algodão",
       "short_description": "",
-      "current_price": "537.00",
-      "original_price": "1009.00",
-      "discount_pct": "46.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_854620-MLA91562643946_092025-O.webp",
-      "affiliate_link": "https://meli.la/342ZoCR",
-      "detail_url": "/oferta?slug=ralphs-club-new-york-eau-de-parfum-110ml-5415",
-      "price_collected_at": "2026-12-19T14:52:46.091496+00:00"
+      "current_price": "76.00",
+      "original_price": "179.00",
+      "discount_pct": "57.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_764527-MLB72535399961_102023-V-kit-10-pares-meia-lupo-original-masculina-cano-medio-algodo.webp",
+      "affiliate_link": "https://meli.la/2LN5iAR",
+      "detail_url": "/oferta?slug=kit-10-pares-meia-lupo-original-masculina-cano-medio-algodao-5779",
+      "price_collected_at": "2026-12-19T14:57:49.291357+00:00"
+    },
+    {
+      "id": 2696,
+      "slug": "old-parr-whisky-12-anos-1l-2696",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Old Parr Whisky 12 Anos 1L",
+      "short_description": "",
+      "current_price": "109.90",
+      "original_price": "157.90",
+      "discount_pct": "30.00",
+      "image_url": "https://m.media-amazon.com/images/I/51zz0lzNtuL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B002BSJLE0?linkCode=sl2&tag=desconto.bot-20&linkId=53138a5489a123c15f68e1e7e2fe4a0a&th=1",
+      "detail_url": "/oferta?slug=old-parr-whisky-12-anos-1l-2696",
+      "price_collected_at": "2026-12-19T14:57:45.790718+00:00"
+    },
+    {
+      "id": 2678,
+      "slug": "buchanans-whisky-escoces-blended-deluxe-garrafa-750ml-2678",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Whisky Buchanan's Deluxe 12 anos 750ml",
+      "short_description": "",
+      "current_price": "115.19",
+      "original_price": "189.90",
+      "discount_pct": "39.00",
+      "image_url": "https://m.media-amazon.com/images/I/61pkETLYLaL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B001QZ5GUW?linkCode=sl2&tag=desconto.bot-20&linkId=d13d3b492ac26c87e5a6679d770987c2&th=1",
+      "detail_url": "/oferta?slug=buchanans-whisky-escoces-blended-deluxe-garrafa-750ml-2678",
+      "price_collected_at": "2026-12-19T14:57:33.504830+00:00"
     },
     {
       "id": 23318,
@@ -36,7 +104,58 @@
       "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_929476-MLB120359437831_102026-V-oculos-de-sol-steampunk-alok-quadrado-original-uv400-premium.webp",
       "affiliate_link": "https://meli.la/1RhF9UV",
       "detail_url": "/oferta?slug=oculos-de-sol-steampunk-alok-quadrado-original-uv400-premium-23318",
-      "price_collected_at": "2026-12-19T14:52:40.474725+00:00"
+      "price_collected_at": "2026-12-19T14:57:26.312116+00:00"
+    },
+    {
+      "id": 2668,
+      "slug": "whisky-chivas-regal-12-anos-blended-escoces-1-litro-2668",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Whisky Chivas Regal 12 anos Blended Escocês - 1 litro",
+      "short_description": "",
+      "current_price": "99.90",
+      "original_price": "178.90",
+      "discount_pct": "44.00",
+      "image_url": "https://m.media-amazon.com/images/I/51pLvcYPoYL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B075QHV5LD?linkCode=sl2&tag=desconto.bot-20&linkId=b94c363dc39fac2dc024aa702ce62b8e&th=1",
+      "detail_url": "/oferta?slug=whisky-chivas-regal-12-anos-blended-escoces-1-litro-2668",
+      "price_collected_at": "2026-12-19T14:57:22.720064+00:00"
+    },
+    {
+      "id": 2695,
+      "slug": "whisky-ballantines-finest-blended-escoces-1-litro-2695",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Whisky Ballantine's Finest Blended Escocês - 1 Litro",
+      "short_description": "",
+      "current_price": "64.90",
+      "original_price": "105.90",
+      "discount_pct": "39.00",
+      "image_url": "https://m.media-amazon.com/images/I/51fuirDimQL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B01ERTTV5O?linkCode=sl2&tag=desconto.bot-20&linkId=076dfc409b28bea2a49b72cb2f3f56eb&th=1",
+      "detail_url": "/oferta?slug=whisky-ballantines-finest-blended-escoces-1-litro-2695",
+      "price_collected_at": "2026-12-19T14:57:11.316922+00:00"
+    },
+    {
+      "id": 5415,
+      "slug": "ralphs-club-new-york-eau-de-parfum-110ml-5415",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Ralph's Club New York Eau De Parfum 110ml",
+      "short_description": "",
+      "current_price": "537.00",
+      "original_price": "1009.00",
+      "discount_pct": "46.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_854620-MLA91562643946_092025-O.webp",
+      "affiliate_link": "https://meli.la/342ZoCR",
+      "detail_url": "/oferta?slug=ralphs-club-new-york-eau-de-parfum-110ml-5415",
+      "price_collected_at": "2026-12-19T14:52:46.091496+00:00"
     },
     {
       "id": 128,
@@ -2366,23 +2485,6 @@
       "affiliate_link": "https://meli.la/1AhXDRt",
       "detail_url": "/oferta?slug=kit-2-bermudas-jeans-masculina-lycra-elastano-12872",
       "price_collected_at": "2026-12-19T14:28:11.525289+00:00"
-    },
-    {
-      "id": 5779,
-      "slug": "kit-10-pares-meia-lupo-original-masculina-cano-medio-algodao-5779",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Kit 10 Pares Meia Lupo Original Masculina Cano Médio Algodão",
-      "short_description": "",
-      "current_price": "76.00",
-      "original_price": "179.00",
-      "discount_pct": "57.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_764527-MLB72535399961_102023-AB-kit-10-pares-meia-lupo-original-masculina-cano-medio-algodo.webp",
-      "affiliate_link": "https://meli.la/2LN5iAR",
-      "detail_url": "/oferta?slug=kit-10-pares-meia-lupo-original-masculina-cano-medio-algodao-5779",
-      "price_collected_at": "2026-12-19T14:28:11.511815+00:00"
     },
     {
       "id": 28521,
@@ -19825,23 +19927,6 @@
       "affiliate_link": "https://meli.la/1UbUQxQ",
       "detail_url": "/oferta?slug=cadeira-de-escritorio-secretaria-giratoria-altura-ajustavel-cor-preto-28351",
       "price_collected_at": "2026-12-18T22:02:42.825431+00:00"
-    },
-    {
-      "id": 2696,
-      "slug": "old-parr-whisky-12-anos-1l-2696",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Old Parr Whisky 12 Anos 1L",
-      "short_description": "",
-      "current_price": "109.90",
-      "original_price": "157.90",
-      "discount_pct": "30.00",
-      "image_url": "https://m.media-amazon.com/images/I/51zz0lzNtuL._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B002BSJLE0?linkCode=sl2&tag=desconto.bot-20&linkId=53138a5489a123c15f68e1e7e2fe4a0a&th=1",
-      "detail_url": "/oferta?slug=old-parr-whisky-12-anos-1l-2696",
-      "price_collected_at": "2026-12-18T22:02:38.084113+00:00"
     },
     {
       "id": 25485,

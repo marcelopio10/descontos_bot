@@ -1,9 +1,94 @@
 {
   "version": "2.0",
-  "generated_at": "2026-12-19T20:07:44.950209+00:00",
+  "generated_at": "2026-12-19T20:18:01.640099+00:00",
   "site_base_url": "https://descontos-bot.vercel.app",
   "disclosure": "Como Associado da Amazon, ganho por compras qualificadas.",
   "offers": [
+    {
+      "id": 28608,
+      "slug": "grill-eletrico-multifuncional-mallory-asteria-compact-220-volts-luzes-indicadoras-de-funcionamento-alca-com-toque-fri-28608",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Grill Elétrico Multifuncional Mallory Asteria Compact, 220 volts | Luzes Indicadoras de Funcionamento, Alça com Toque-Fri...",
+      "short_description": "",
+      "current_price": "88.99",
+      "original_price": "188.99",
+      "discount_pct": "53.00",
+      "image_url": "https://m.media-amazon.com/images/I/41hu9I+i25L._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B08TRLBH7M?linkCode=sl2&tag=desconto.bot-20&linkId=680e115e990d308e52a71e3a911b9f57&th=1",
+      "detail_url": "/oferta?slug=grill-eletrico-multifuncional-mallory-asteria-compact-220-volts-luzes-indicadoras-de-funcionamento-alca-com-toque-fri-28608",
+      "price_collected_at": "2026-12-19T20:17:34.832177+00:00"
+    },
+    {
+      "id": 418,
+      "slug": "pipoqueira-pop-time-branco-127v-britania-418",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Britânia Pipoqueira, Pop Time, Branco, 127V, 62551001 Plástico e Metal",
+      "short_description": "",
+      "current_price": "120.79",
+      "original_price": "196.79",
+      "discount_pct": "39.00",
+      "image_url": "https://m.media-amazon.com/images/I/61lJjtLR5uL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B076BB2NCN?linkCode=sl2&tag=desconto.bot-20&linkId=2c7d74935af38f3a8384f66a44fa85b8&th=1",
+      "detail_url": "/oferta?slug=pipoqueira-pop-time-branco-127v-britania-418",
+      "price_collected_at": "2026-12-19T20:17:23.568413+00:00"
+    },
+    {
+      "id": 28609,
+      "slug": "perfume-supremacy-not-only-intense-afnan-edparfum-x-100ml-28609",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Supremacy Not Only Intense Afnan Edparfum X 100ml",
+      "short_description": "",
+      "current_price": "325.00",
+      "original_price": "459.00",
+      "discount_pct": "29.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_687875-MLU70499825024_072023-O.webp",
+      "affiliate_link": "https://meli.la/2Zm5aEA",
+      "detail_url": "/oferta?slug=perfume-supremacy-not-only-intense-afnan-edparfum-x-100ml-28609",
+      "price_collected_at": "2026-12-19T20:17:16.320128+00:00"
+    },
+    {
+      "id": 13710,
+      "slug": "tenis-moleca-feminino-moda-casual-basico-passeio-confortavel-13710",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Tênis Moleca Feminino Moda Casual Básico Passeio Confortável",
+      "short_description": "",
+      "current_price": "78.00",
+      "original_price": "209.00",
+      "discount_pct": "62.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_638514-MLB94261265123_102025-V-tnis-moleca-feminino-moda-casual-basico-passeio-confortavel.webp",
+      "affiliate_link": "https://meli.la/1Dhs31T",
+      "detail_url": "/oferta?slug=tenis-moleca-feminino-moda-casual-basico-passeio-confortavel-13710",
+      "price_collected_at": "2026-12-19T20:17:03.933527+00:00"
+    },
+    {
+      "id": 24651,
+      "slug": "bermuda-short-masculino-speedo-academia-futebol-corrida-24651",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Bermuda Short Masculino Speedo Academia Futebol Corrida",
+      "short_description": "",
+      "current_price": "37.00",
+      "original_price": "115.00",
+      "discount_pct": "66.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_937359-MLB118694688350_102026-V-bermuda-short-masculino-speedo-academia-futebol-corrida.webp",
+      "affiliate_link": "https://meli.la/2u4CMac",
+      "detail_url": "/oferta?slug=bermuda-short-masculino-speedo-academia-futebol-corrida-24651",
+      "price_collected_at": "2026-12-19T20:12:10.635989+00:00"
+    },
     {
       "id": 28607,
       "slug": "lavadora-de-alta-pressao-karcher-portatil-1500-psilibras-1400w-300-lh-com-aplicador-de-detergente-220v-28607",
@@ -9812,23 +9897,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B0FMFXH7RT?linkCode=sl2&tag=desconto.bot-20&linkId=a8e94e3f08a6a559136271d4a5d8005d&th=1",
       "detail_url": "/oferta?slug=faber-castell-lapis-de-cor-supersoft-com-24-cores-ecolapis-super-macio-com-cores-mais-vivas-excelente-cobertura-24730",
       "price_collected_at": "2026-12-19T17:37:13.261427+00:00"
-    },
-    {
-      "id": 24651,
-      "slug": "bermuda-short-masculino-speedo-academia-futebol-corrida-24651",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Bermuda Short Masculino Speedo Academia Futebol Corrida",
-      "short_description": "",
-      "current_price": "37.00",
-      "original_price": "115.00",
-      "discount_pct": "66.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_937359-MLB118694688350_102026-V-bermuda-short-masculino-speedo-academia-futebol-corrida.webp",
-      "affiliate_link": "https://meli.la/2u4CMac",
-      "detail_url": "/oferta?slug=bermuda-short-masculino-speedo-academia-futebol-corrida-24651",
-      "price_collected_at": "2026-12-19T17:37:04.435342+00:00"
     },
     {
       "id": 25087,
@@ -19776,23 +19844,6 @@
       "price_collected_at": "2026-12-19T00:57:55.295937+00:00"
     },
     {
-      "id": 16543,
-      "slug": "tenis-sandrini-axys-onyx-masculino-street-skate-16543",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Tênis Sandrini Axys Onyx Masculino Street Skate",
-      "short_description": "",
-      "current_price": "129.00",
-      "original_price": "202.00",
-      "discount_pct": "35.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_800867-MLB114378386969_072026-V-tnis-sandrini-axys-onyx-masculino-street-skate.webp",
-      "affiliate_link": "https://meli.la/2uziBLK",
-      "detail_url": "/oferta?slug=tenis-sandrini-axys-onyx-masculino-street-skate-16543",
-      "price_collected_at": "2026-12-19T00:57:52.581515+00:00"
-    },
-    {
       "id": 23219,
       "slug": "secador-de-cabelos-mondial-2000w-scn-01-23219",
       "marketplace": {
@@ -21967,23 +22018,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B07H6CF2P3?linkCode=sl2&tag=desconto.bot-20&linkId=bef950e5068a1d240c4d467ba267c4f9&th=1",
       "detail_url": "/oferta?slug=anuncio-patrocinado-whisky-johnnie-walker-18-anos-750ml-2663",
       "price_collected_at": "2026-12-18T23:42:10.502177+00:00"
-    },
-    {
-      "id": 13710,
-      "slug": "tenis-moleca-feminino-moda-casual-basico-passeio-confortavel-13710",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Tênis Moleca Feminino Moda Casual Básico Passeio Confortável",
-      "short_description": "",
-      "current_price": "78.00",
-      "original_price": "209.00",
-      "discount_pct": "62.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_638514-MLB94261265123_102025-V-tnis-moleca-feminino-moda-casual-basico-passeio-confortavel.webp",
-      "affiliate_link": "https://meli.la/1Dhs31T",
-      "detail_url": "/oferta?slug=tenis-moleca-feminino-moda-casual-basico-passeio-confortavel-13710",
-      "price_collected_at": "2026-12-18T23:42:03.702295+00:00"
     },
     {
       "id": 28391,
@@ -24857,6 +24891,23 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B07X22DGR2?linkCode=sl2&tag=desconto.bot-20&linkId=6e306cc574895d81c8d7a30f40178a76&th=1",
       "detail_url": "/oferta?slug=linea-adocante-liquido-sucralose-75ml-28339",
       "price_collected_at": "2026-12-18T20:17:32.067320+00:00"
+    },
+    {
+      "id": 16543,
+      "slug": "tenis-sandrini-axys-onyx-masculino-street-skate-16543",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Tênis Sandrini Axys Onyx Masculino Street Skate",
+      "short_description": "",
+      "current_price": "129.00",
+      "original_price": "202.00",
+      "discount_pct": "35.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_800867-MLB114378386969_072026-V-tnis-sandrini-axys-onyx-masculino-street-skate.webp",
+      "affiliate_link": "https://meli.la/2uziBLK",
+      "detail_url": "/oferta?slug=tenis-sandrini-axys-onyx-masculino-street-skate-16543",
+      "price_collected_at": "2026-12-18T20:17:25.013119+00:00"
     },
     {
       "id": 28340,

@@ -1,9 +1,230 @@
 {
   "version": "2.0",
-  "generated_at": "2026-12-20T17:42:48.393186+00:00",
+  "generated_at": "2026-12-20T17:57:47.620318+00:00",
   "site_base_url": "https://descontos-bot.vercel.app",
   "disclosure": "Como Associado da Amazon, ganho por compras qualificadas.",
   "offers": [
+    {
+      "id": 28161,
+      "slug": "al-wataniah-durrat-al-aroos-love-eau-de-parfum-feminino-85ml-28161",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Al Wataniah Durrat Al Aroos Love Eau de Parfum Feminino 85ml",
+      "short_description": "",
+      "current_price": "159.00",
+      "original_price": "759.00",
+      "discount_pct": "78.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_801273-MLA107397065331_022026-O.webp",
+      "affiliate_link": "https://meli.la/1LrHdJg",
+      "detail_url": "/oferta?slug=al-wataniah-durrat-al-aroos-love-eau-de-parfum-feminino-85ml-28161",
+      "price_collected_at": "2026-12-20T17:57:27.710892+00:00"
+    },
+    {
+      "id": 25233,
+      "slug": "kit-10-spot-luminaria-7w-qd-rd-frio-6500k-quente-3000k-25233",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Kit 10 Spot Luminária 7w Qd Rd Frio 6500k Quente 3000k",
+      "short_description": "",
+      "current_price": "48.00",
+      "original_price": "66.00",
+      "discount_pct": "26.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_861345-MLB83608621344_042025-V-kit-10-spot-luminaria-7w-qd-rd-frio-6500k-quente-3000k.webp",
+      "affiliate_link": "https://meli.la/1hqZ3kE",
+      "detail_url": "/oferta?slug=kit-10-spot-luminaria-7w-qd-rd-frio-6500k-quente-3000k-25233",
+      "price_collected_at": "2026-12-20T17:57:24.239556+00:00"
+    },
+    {
+      "id": 4659,
+      "slug": "coqueteleira-shaker-academia-700ml-dark-lab-preto-4659",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "COQUETELEIRA / SHAKER Academia BPA Free - 600ml",
+      "short_description": "",
+      "current_price": "19.00",
+      "original_price": "39.00",
+      "discount_pct": "50.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_784857-MLA99625616614_122025-O.webp",
+      "affiliate_link": "https://meli.la/2vt1d3c",
+      "detail_url": "/oferta?slug=coqueteleira-shaker-academia-700ml-dark-lab-preto-4659",
+      "price_collected_at": "2026-12-20T17:57:18.807096+00:00"
+    },
+    {
+      "id": 26166,
+      "slug": "agua-micelar-demaquilante-neutrogena-purified-skin-200ml-dermatologicamente-testada-26166",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Água Micelar Demaquilante Neutrogena Purified Skin, 200ml | Dermatologicamente Testada",
+      "short_description": "",
+      "current_price": "33.15",
+      "original_price": "46.99",
+      "discount_pct": "29.00",
+      "image_url": "https://m.media-amazon.com/images/I/41JuGM0sC2L._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B07GM296XJ?linkCode=sl2&tag=desconto.bot-20&linkId=6837f267a08c7aa070912e707db1ebb9&th=1",
+      "detail_url": "/oferta?slug=agua-micelar-demaquilante-neutrogena-purified-skin-200ml-dermatologicamente-testada-26166",
+      "price_collected_at": "2026-12-20T17:57:12.805982+00:00"
+    },
+    {
+      "id": 88,
+      "slug": "creatina-monohidratada-1kg-soldiers-nutrition-100-pura-importada-alta-performance-musculo-treino-sem-sabor-88",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Creatina Soldiers Nutrition em pó Sem sabor x 1kg",
+      "short_description": "",
+      "current_price": "68.00",
+      "original_price": "99.00",
+      "discount_pct": "31.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_688379-MLB118205018580_102026-O.webp",
+      "affiliate_link": "https://meli.la/2kicsTn",
+      "detail_url": "/oferta?slug=creatina-monohidratada-1kg-soldiers-nutrition-100-pura-importada-alta-performance-musculo-treino-sem-sabor-88",
+      "price_collected_at": "2026-12-20T17:57:04.229926+00:00"
+    },
+    {
+      "id": 15446,
+      "slug": "anuncio-patrocinado-vichy-dercos-energy-shampoo-antiqueda-estimulante-refil-200g-15446",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Shampoo Antiqueda Vichy Dercos Energy+ Refil Aminexil 1,5% 200g",
+      "short_description": "",
+      "current_price": "62.99",
+      "original_price": "84.90",
+      "discount_pct": "26.00",
+      "image_url": "https://m.media-amazon.com/images/I/510kJxbATiL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0C3SM52XX?linkCode=sl2&tag=desconto.bot-20&linkId=9649ae70138f585130617ab9a8864622&th=1",
+      "detail_url": "/oferta?slug=anuncio-patrocinado-vichy-dercos-energy-shampoo-antiqueda-estimulante-refil-200g-15446",
+      "price_collected_at": "2026-12-20T17:53:33.686606+00:00"
+    },
+    {
+      "id": 25846,
+      "slug": "barilla-molho-de-tomate-basilico-400g-manjericao-25846",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Barilla Molho de Tomate Basilico 400g Manjericão",
+      "short_description": "",
+      "current_price": "15.90",
+      "original_price": "23.49",
+      "discount_pct": "32.00",
+      "image_url": "https://m.media-amazon.com/images/I/71mY2HGvLWL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B004S76N7K?linkCode=sl2&tag=desconto.bot-20&linkId=dd942b2a00aeef5f72e53931628ada2b&th=1",
+      "detail_url": "/oferta?slug=barilla-molho-de-tomate-basilico-400g-manjericao-25846",
+      "price_collected_at": "2026-12-20T17:53:23.624826+00:00"
+    },
+    {
+      "id": 20448,
+      "slug": "roku-streaming-stick-hd-2025-dispositivo-de-streaming-para-tv-hdfhd-com-controle-remoto-por-comando-de-voz-compativel-com-alexa-siri-e-google40-offofertar-23990r23990der-39990r-39990-20448",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Roku Streaming Stick HD 2025 | Dispositivo de streaming para TV HD/FHD com controle remoto por comando de voz compatível c...",
+      "short_description": "",
+      "current_price": "210.04",
+      "original_price": "399.90",
+      "discount_pct": "47.00",
+      "image_url": "https://m.media-amazon.com/images/I/71NIAAVDxML._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0FH7LY3R4?linkCode=sl2&tag=desconto.bot-20&linkId=c9ec8c9d21890c3fa4267b7da0f44b37&th=1",
+      "detail_url": "/oferta?slug=roku-streaming-stick-hd-2025-dispositivo-de-streaming-para-tv-hdfhd-com-controle-remoto-por-comando-de-voz-compativel-com-alexa-siri-e-google40-offofertar-23990r23990der-39990r-39990-20448",
+      "price_collected_at": "2026-12-20T17:53:09.580175+00:00"
+    },
+    {
+      "id": 28093,
+      "slug": "lattafa-asad-eau-de-parfum-bourbon-masculino-28093",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Lattafa Asad Eau De Parfum Bourbon Masculino",
+      "short_description": "",
+      "current_price": "159.00",
+      "original_price": "159.00",
+      "discount_pct": "0.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_678395-MLA91142701836_092025-O.webp",
+      "affiliate_link": "https://meli.la/21j6mL1",
+      "detail_url": "/oferta?slug=lattafa-asad-eau-de-parfum-bourbon-masculino-28093",
+      "price_collected_at": "2026-12-20T17:52:24.149756+00:00"
+    },
+    {
+      "id": 26162,
+      "slug": "notebook-dell-inspiron-i15-i1300-a30p-156-full-hd-13a-gen-intel-core-i5-8gb-512gb-ssd-win-11-preto-carbono-26162",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Notebook Dell Inspiron I15-I1300-A30P 15.6\" Full HD 13ª Gen Intel Core i5 8GB 512GB SSD Win 11 Preto Carbono",
+      "short_description": "",
+      "current_price": "3799.00",
+      "original_price": "4500.00",
+      "discount_pct": "16.00",
+      "image_url": "https://m.media-amazon.com/images/I/51LAU1+ACrL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0FHCHBRGF?linkCode=sl2&tag=desconto.bot-20&linkId=de50a520e2e6daded5057198e4098334&th=1",
+      "detail_url": "/oferta?slug=notebook-dell-inspiron-i15-i1300-a30p-156-full-hd-13a-gen-intel-core-i5-8gb-512gb-ssd-win-11-preto-carbono-26162",
+      "price_collected_at": "2026-12-20T17:52:18.800225+00:00"
+    },
+    {
+      "id": 28791,
+      "slug": "lava-e-seca-11kg-branca-midea-master-clean-conectada-mfm01d110wbwkbr04-127v-28791",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Lava e Seca 11kg Branca Midea Master Clean Conectada MFM01D110WB/WKBR04-127v",
+      "short_description": "",
+      "current_price": "3376.72",
+      "original_price": "3554.44",
+      "discount_pct": "5.00",
+      "image_url": "https://m.media-amazon.com/images/I/4173Vd+txfL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0D5DMJT5Y?linkCode=sl2&tag=desconto.bot-20&linkId=dae2f2d1a9f77b54244ad5b580ad3b77&th=1",
+      "detail_url": "/oferta?slug=lava-e-seca-11kg-branca-midea-master-clean-conectada-mfm01d110wbwkbr04-127v-28791",
+      "price_collected_at": "2026-12-20T17:52:07.260392+00:00"
+    },
+    {
+      "id": 28789,
+      "slug": "deo-parfum-feminino-una-elegance-28789",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Deo Parfum Feminino Una Elegance",
+      "short_description": "",
+      "current_price": "177.00",
+      "original_price": "177.00",
+      "discount_pct": "0.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_609829-MLA121462147530_122026-O.webp",
+      "affiliate_link": "https://meli.la/1JdSDFU",
+      "detail_url": "/oferta?slug=deo-parfum-feminino-una-elegance-28789",
+      "price_collected_at": "2026-12-20T17:47:22.168204+00:00"
+    },
+    {
+      "id": 28790,
+      "slug": "smart-balanca-xiaomi-mi-body-composition-scale-2-bluetooth-28790",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Smart Balança Xiaomi Mi Body Composition Scale 2 Bluetooth",
+      "short_description": "",
+      "current_price": "246.90",
+      "original_price": "259.90",
+      "discount_pct": "5.00",
+      "image_url": "https://m.media-amazon.com/images/I/21lLig9nZ6L._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B084KJ1PBP?linkCode=sl2&tag=desconto.bot-20&linkId=24a0882977f094f0212ae05d886f5a1f&th=1",
+      "detail_url": "/oferta?slug=smart-balanca-xiaomi-mi-body-composition-scale-2-bluetooth-28790",
+      "price_collected_at": "2026-12-20T17:47:13.049455+00:00"
+    },
     {
       "id": 25902,
       "slug": "truss-illuminate-oil-oleo-capilar-finalizador-para-controle-de-frizz-e-brilho-60ml-25902",
@@ -445,23 +666,6 @@
       "affiliate_link": "https://s.shopee.com.br/2gDdnYDfZL",
       "detail_url": "/oferta?slug=jaqueta-bomber-suede-masculina-com-ziper-frontal-e-bolso-28787",
       "price_collected_at": "2026-12-20T17:12:03.398188+00:00"
-    },
-    {
-      "id": 4659,
-      "slug": "coqueteleira-shaker-academia-700ml-dark-lab-preto-4659",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "COQUETELEIRA / SHAKER Academia BPA Free - 600ml",
-      "short_description": "",
-      "current_price": "19.00",
-      "original_price": "39.00",
-      "discount_pct": "50.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_784857-MLA99625616614_122025-O.webp",
-      "affiliate_link": "https://meli.la/2vt1d3c",
-      "detail_url": "/oferta?slug=coqueteleira-shaker-academia-700ml-dark-lab-preto-4659",
-      "price_collected_at": "2026-12-20T17:11:04.007508+00:00"
     },
     {
       "id": 28767,
@@ -938,23 +1142,6 @@
       "affiliate_link": "https://meli.la/19Z8Brx",
       "detail_url": "/oferta?slug=bicicleta-ergonomica-spinning-20kg-roda-inercia-wct-fitness-preto-10416",
       "price_collected_at": "2026-12-20T17:09:10.432352+00:00"
-    },
-    {
-      "id": 88,
-      "slug": "creatina-monohidratada-1kg-soldiers-nutrition-100-pura-importada-alta-performance-musculo-treino-sem-sabor-88",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Creatina Soldiers Nutrition em pó Sem sabor x 1kg",
-      "short_description": "",
-      "current_price": "68.00",
-      "original_price": "99.00",
-      "discount_pct": "31.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_688379-MLB118205018580_102026-AB.webp",
-      "affiliate_link": "https://meli.la/2kicsTn",
-      "detail_url": "/oferta?slug=creatina-monohidratada-1kg-soldiers-nutrition-100-pura-importada-alta-performance-musculo-treino-sem-sabor-88",
-      "price_collected_at": "2026-12-20T17:09:10.424760+00:00"
     },
     {
       "id": 16216,
@@ -13197,23 +13384,6 @@
       "price_collected_at": "2026-12-20T13:27:21.585537+00:00"
     },
     {
-      "id": 20448,
-      "slug": "roku-streaming-stick-hd-2025-dispositivo-de-streaming-para-tv-hdfhd-com-controle-remoto-por-comando-de-voz-compativel-com-alexa-siri-e-google40-offofertar-23990r23990der-39990r-39990-20448",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Roku Streaming Stick HD 2025 | Dispositivo de streaming para TV HD/FHD com controle remoto por comando de voz compatível c...",
-      "short_description": "",
-      "current_price": "210.04",
-      "original_price": "399.90",
-      "discount_pct": "47.00",
-      "image_url": "https://m.media-amazon.com/images/I/71NIAAVDxML._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B0FH7LY3R4?linkCode=sl2&tag=desconto.bot-20&linkId=c9ec8c9d21890c3fa4267b7da0f44b37&th=1",
-      "detail_url": "/oferta?slug=roku-streaming-stick-hd-2025-dispositivo-de-streaming-para-tv-hdfhd-com-controle-remoto-por-comando-de-voz-compativel-com-alexa-siri-e-google40-offofertar-23990r23990der-39990r-39990-20448",
-      "price_collected_at": "2026-12-20T13:27:08.580161+00:00"
-    },
-    {
       "id": 26309,
       "slug": "o-boticario-the-blend-bourbon-eau-de-parfum-100ml-26309",
       "marketplace": {
@@ -14164,23 +14334,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B0FL4VDVCV?linkCode=sl2&tag=desconto.bot-20&linkId=9f4432defa7e47bc5bd5a556f7a9c47d&th=1",
       "detail_url": "/oferta?slug=hisense-smart-tv-uhd-4k-hi-qled-65-polegadas-65q6qv-processador-ai-hdr10-hlg-filmmaker-mode-dolby-gaming-dolby-at-28694",
       "price_collected_at": "2026-12-20T13:07:34.362631+00:00"
-    },
-    {
-      "id": 28093,
-      "slug": "lattafa-asad-eau-de-parfum-bourbon-masculino-28093",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Lattafa Asad Eau De Parfum Bourbon Masculino",
-      "short_description": "",
-      "current_price": "159.00",
-      "original_price": "159.00",
-      "discount_pct": "0.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_678395-MLA91142701836_092025-O.webp",
-      "affiliate_link": "https://meli.la/21j6mL1",
-      "detail_url": "/oferta?slug=lattafa-asad-eau-de-parfum-bourbon-masculino-28093",
-      "price_collected_at": "2026-12-20T13:07:17.197760+00:00"
     },
     {
       "id": 1514,
@@ -15951,23 +16104,6 @@
       "price_collected_at": "2026-12-20T11:52:13.894762+00:00"
     },
     {
-      "id": 25846,
-      "slug": "barilla-molho-de-tomate-basilico-400g-manjericao-25846",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Barilla Molho de Tomate Basilico 400g Manjericão",
-      "short_description": "",
-      "current_price": "15.90",
-      "original_price": "23.49",
-      "discount_pct": "32.00",
-      "image_url": "https://m.media-amazon.com/images/I/71mY2HGvLWL._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B004S76N7K?linkCode=sl2&tag=desconto.bot-20&linkId=dd942b2a00aeef5f72e53931628ada2b&th=1",
-      "detail_url": "/oferta?slug=barilla-molho-de-tomate-basilico-400g-manjericao-25846",
-      "price_collected_at": "2026-12-20T11:42:05.846174+00:00"
-    },
-    {
       "id": 27608,
       "slug": "copo-termico-sense-560-ml-verde-electrolux-tampa-hermetica-camada-dupla-bebidas-geladas-e-quentes-copo-viagem-copo-p-27608",
       "marketplace": {
@@ -16153,23 +16289,6 @@
       "affiliate_link": "https://meli.la/31athaW",
       "detail_url": "/oferta?slug=perfume-feminino-eau-de-parfum-fragrancia-floral-gourmand-inebriante-com-iris-nobre-e-baunilha-aroma-de-felicidade-e-feminilidade-la-vie-est-belle-lancome-frasco-com-30ml-8057",
       "price_collected_at": "2026-12-20T11:32:49.245405+00:00"
-    },
-    {
-      "id": 15446,
-      "slug": "anuncio-patrocinado-vichy-dercos-energy-shampoo-antiqueda-estimulante-refil-200g-15446",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Shampoo Antiqueda Vichy Dercos Energy+ Refil Aminexil 1,5% 200g",
-      "short_description": "",
-      "current_price": "62.99",
-      "original_price": "84.90",
-      "discount_pct": "26.00",
-      "image_url": "https://m.media-amazon.com/images/I/510kJxbATiL._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B0C3SM52XX?linkCode=sl2&tag=desconto.bot-20&linkId=9649ae70138f585130617ab9a8864622&th=1",
-      "detail_url": "/oferta?slug=anuncio-patrocinado-vichy-dercos-energy-shampoo-antiqueda-estimulante-refil-200g-15446",
-      "price_collected_at": "2026-12-20T11:32:43.357017+00:00"
     },
     {
       "id": 26479,
@@ -23259,23 +23378,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B098F5PJRV?linkCode=sl2&tag=desconto.bot-20&linkId=7c1f863b81f0e76a8c82fb80f7b70544&th=1",
       "detail_url": "/oferta?slug=nike-court-vision-lo-tenis-masculino-20936",
       "price_collected_at": "2026-12-19T19:17:05.319759+00:00"
-    },
-    {
-      "id": 28161,
-      "slug": "al-wataniah-durrat-al-aroos-love-eau-de-parfum-feminino-85ml-28161",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Al Wataniah Durrat Al Aroos Love Eau de Parfum Feminino 85ml",
-      "short_description": "",
-      "current_price": "159.00",
-      "original_price": "759.00",
-      "discount_pct": "78.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_801273-MLA107397065331_022026-O.webp",
-      "affiliate_link": "https://meli.la/1LrHdJg",
-      "detail_url": "/oferta?slug=al-wataniah-durrat-al-aroos-love-eau-de-parfum-feminino-85ml-28161",
-      "price_collected_at": "2026-12-19T19:17:03.089402+00:00"
     },
     {
       "id": 4097,

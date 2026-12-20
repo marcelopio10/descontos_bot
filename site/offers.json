@@ -1,9 +1,60 @@
 {
   "version": "2.0",
-  "generated_at": "2026-12-20T16:42:51.318768+00:00",
+  "generated_at": "2026-12-20T16:48:37.587836+00:00",
   "site_base_url": "https://descontos-bot.vercel.app",
   "disclosure": "Como Associado da Amazon, ganho por compras qualificadas.",
   "offers": [
+    {
+      "id": 3995,
+      "slug": "absolut-vodka-citron-sueca-750ml-absolut-sabor-vodka-750-ml-3995",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Vodka Absolut Citron - 750 ml",
+      "short_description": "",
+      "current_price": "69.90",
+      "original_price": "117.90",
+      "discount_pct": "41.00",
+      "image_url": "https://m.media-amazon.com/images/I/61fMXb-cggL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B003WIG5J2?linkCode=sl2&tag=desconto.bot-20&linkId=83f137fe7cb85a529cbe00b090027184&th=1",
+      "detail_url": "/oferta?slug=absolut-vodka-citron-sueca-750ml-absolut-sabor-vodka-750-ml-3995",
+      "price_collected_at": "2026-12-20T16:48:21.774264+00:00"
+    },
+    {
+      "id": 28774,
+      "slug": "lancome-la-vie-est-belle-edp-perfume-feminino-28774",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Lancôme, La Vie est Belle EDP, Perfume Feminino",
+      "short_description": "",
+      "current_price": "463.31",
+      "original_price": "809.00",
+      "discount_pct": "43.00",
+      "image_url": "https://m.media-amazon.com/images/I/71EoeGFUpHL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B008SBKTLI?linkCode=sl2&tag=desconto.bot-20&linkId=0c9dc0bf062c185ef2313408b16c5f46&th=1",
+      "detail_url": "/oferta?slug=lancome-la-vie-est-belle-edp-perfume-feminino-28774",
+      "price_collected_at": "2026-12-20T16:47:08.733736+00:00"
+    },
+    {
+      "id": 16598,
+      "slug": "perfume-night-caviar-paris-elysees-masculino-intense-100ml-16598",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Night Caviar Paris Elysees Masculino Intense 100ml",
+      "short_description": "",
+      "current_price": "78.00",
+      "original_price": "136.00",
+      "discount_pct": "42.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_910650-MLA121793602750_122026-O.webp",
+      "affiliate_link": "https://meli.la/2LXHqdw",
+      "detail_url": "/oferta?slug=perfume-night-caviar-paris-elysees-masculino-intense-100ml-16598",
+      "price_collected_at": "2026-12-20T16:46:36.554773+00:00"
+    },
     {
       "id": 28772,
       "slug": "effervescent-perfume-lab-8-niche-100ml-28772",
@@ -14198,23 +14249,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B076N2S8FV?linkCode=sl2&tag=desconto.bot-20&linkId=40ef62d154d36ceffb2c24b8990c1525&th=1",
       "detail_url": "/oferta?slug=sparta-maleta-de-ferramentas-kit-com-129-pecas-19550",
       "price_collected_at": "2026-12-20T11:37:28.504697+00:00"
-    },
-    {
-      "id": 3995,
-      "slug": "absolut-vodka-citron-sueca-750ml-absolut-sabor-vodka-750-ml-3995",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Vodka Absolut Citron - 750 ml",
-      "short_description": "",
-      "current_price": "69.90",
-      "original_price": "117.90",
-      "discount_pct": "41.00",
-      "image_url": "https://m.media-amazon.com/images/I/61fMXb-cggL._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B003WIG5J2?linkCode=sl2&tag=desconto.bot-20&linkId=83f137fe7cb85a529cbe00b090027184&th=1",
-      "detail_url": "/oferta?slug=absolut-vodka-citron-sueca-750ml-absolut-sabor-vodka-750-ml-3995",
-      "price_collected_at": "2026-12-20T11:37:22.320363+00:00"
     },
     {
       "id": 2704,

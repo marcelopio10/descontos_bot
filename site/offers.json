@@ -1,9 +1,94 @@
 {
   "version": "2.0",
-  "generated_at": "2026-12-20T16:32:47.900605+00:00",
+  "generated_at": "2026-12-20T16:38:06.427168+00:00",
   "site_base_url": "https://descontos-bot.vercel.app",
   "disclosure": "Como Associado da Amazon, ganho por compras qualificadas.",
   "offers": [
+    {
+      "id": 1177,
+      "slug": "relogio-casio-g-shock-masculino-digital-dw-5600uhr-1dr-pretovermelho-preto-1177",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Relógio Casio G-shock Masculino Digital Dw-5600uhr-1dr",
+      "short_description": "",
+      "current_price": "330.00",
+      "original_price": "709.00",
+      "discount_pct": "53.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_904874-MLA112812959417_062026-O.webp",
+      "affiliate_link": "https://meli.la/1UxrGy8",
+      "detail_url": "/oferta?slug=relogio-casio-g-shock-masculino-digital-dw-5600uhr-1dr-pretovermelho-preto-1177",
+      "price_collected_at": "2026-12-20T16:37:39.334441+00:00"
+    },
+    {
+      "id": 26140,
+      "slug": "panela-de-pressao-rochedo-inox-trendy-6-litros-fechamento-externo-com-cesta-de-vapor-26140",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Panela De Pressão Rochedo Inox Trendy 6 litros Fechamento Externo Com Cesta De Vapor",
+      "short_description": "",
+      "current_price": "369.00",
+      "original_price": "649.99",
+      "discount_pct": "43.00",
+      "image_url": "https://m.media-amazon.com/images/I/41+r+BFzj-L._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0CS6WYN66?linkCode=sl2&tag=desconto.bot-20&linkId=e2cf11bc3a4af92ffca7c4d187e5599e&th=1",
+      "detail_url": "/oferta?slug=panela-de-pressao-rochedo-inox-trendy-6-litros-fechamento-externo-com-cesta-de-vapor-26140",
+      "price_collected_at": "2026-12-20T16:37:34.625172+00:00"
+    },
+    {
+      "id": 12326,
+      "slug": "oculos-esportivo-pace-premium-protecao-uv400-baixa-ciclismo-12326",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Óculos Esportivo Pace Premium Proteção Uv400 Baixa Ciclismo",
+      "short_description": "",
+      "current_price": "99.00",
+      "original_price": "199.00",
+      "discount_pct": "50.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_625966-MLB121577793296_122026-V-oculos-esportivo-pace-premium-proteco-uv400-baixa-ciclismo.webp",
+      "affiliate_link": "https://meli.la/1aYgkDj",
+      "detail_url": "/oferta?slug=oculos-esportivo-pace-premium-protecao-uv400-baixa-ciclismo-12326",
+      "price_collected_at": "2026-12-20T16:37:27.058294+00:00"
+    },
+    {
+      "id": 28770,
+      "slug": "chilano-vinho-chileno-tinto-carmenere-750ml-28770",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Chilano Vinho Chileno Tinto Carmenere 750Ml",
+      "short_description": "",
+      "current_price": "28.33",
+      "original_price": "43.99",
+      "discount_pct": "36.00",
+      "image_url": "https://m.media-amazon.com/images/I/51LfLrouKAL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B07YMHVYZ2?linkCode=sl2&tag=desconto.bot-20&linkId=e5d0f6baa953521a777d874460af302c&th=1",
+      "detail_url": "/oferta?slug=chilano-vinho-chileno-tinto-carmenere-750ml-28770",
+      "price_collected_at": "2026-12-20T16:37:22.497696+00:00"
+    },
+    {
+      "id": 28771,
+      "slug": "sauvage-masculino-de-christian-dior-eau-de-toilette-100ml-28771",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Sauvage Masculino de Christian Dior Eau de Toilette 100ml",
+      "short_description": "",
+      "current_price": "588.05",
+      "original_price": "697.77",
+      "discount_pct": "16.00",
+      "image_url": "https://m.media-amazon.com/images/I/614jbSckeaL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B07MSFKCDX?linkCode=sl2&tag=desconto.bot-20&linkId=812d98e7bfb02a1b28fd094906af46d3&th=1",
+      "detail_url": "/oferta?slug=sauvage-masculino-de-christian-dior-eau-de-toilette-100ml-28771",
+      "price_collected_at": "2026-12-20T16:37:13.087012+00:00"
+    },
     {
       "id": 1879,
       "slug": "tenis-jada-feminino-puma-1879",
@@ -209,23 +294,6 @@
       "price_collected_at": "2026-12-20T16:17:28.833653+00:00"
     },
     {
-      "id": 12326,
-      "slug": "oculos-esportivo-pace-premium-protecao-uv400-baixa-ciclismo-12326",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Óculos Esportivo Pace Premium Proteção Uv400 Baixa Ciclismo",
-      "short_description": "",
-      "current_price": "99.00",
-      "original_price": "199.00",
-      "discount_pct": "50.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_625966-MLB121577793296_122026-V-oculos-esportivo-pace-premium-proteco-uv400-baixa-ciclismo.webp",
-      "affiliate_link": "https://meli.la/1aYgkDj",
-      "detail_url": "/oferta?slug=oculos-esportivo-pace-premium-protecao-uv400-baixa-ciclismo-12326",
-      "price_collected_at": "2026-12-20T16:17:20.199252+00:00"
-    },
-    {
       "id": 1881,
       "slug": "polo-masculina-lacoste-slim-fit-original-1881",
       "marketplace": {
@@ -428,23 +496,6 @@
       "affiliate_link": "https://meli.la/18DQmSH",
       "detail_url": "/oferta?slug=clash-100ml-o-boticario-6057",
       "price_collected_at": "2026-12-20T15:57:16.267420+00:00"
-    },
-    {
-      "id": 1177,
-      "slug": "relogio-casio-g-shock-masculino-digital-dw-5600uhr-1dr-pretovermelho-preto-1177",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Relógio Casio G-shock Masculino Digital Dw-5600uhr-1dr",
-      "short_description": "",
-      "current_price": "330.00",
-      "original_price": "709.00",
-      "discount_pct": "53.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_904874-MLA112812959417_062026-O.webp",
-      "affiliate_link": "https://meli.la/1UxrGy8",
-      "detail_url": "/oferta?slug=relogio-casio-g-shock-masculino-digital-dw-5600uhr-1dr-pretovermelho-preto-1177",
-      "price_collected_at": "2026-12-20T15:52:24.989959+00:00"
     },
     {
       "id": 26088,

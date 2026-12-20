@@ -1,9 +1,94 @@
 {
   "version": "2.0",
-  "generated_at": "2026-12-20T12:02:40.573673+00:00",
+  "generated_at": "2026-12-20T12:13:13.570693+00:00",
   "site_base_url": "https://descontos-bot.vercel.app",
   "disclosure": "Como Associado da Amazon, ganho por compras qualificadas.",
   "offers": [
+    {
+      "id": 28503,
+      "slug": "perfume-nina-ricci-nina-illusion-eau-de-parfum-80-ml-feminino-28503",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Nina Ricci Nina Illusion Eau de Parfum 80 ml Feminino",
+      "short_description": "",
+      "current_price": "405.00",
+      "original_price": "699.00",
+      "discount_pct": "42.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_783103-MLA93481403979_092025-O.webp",
+      "affiliate_link": "https://meli.la/2TfK3C9",
+      "detail_url": "/oferta?slug=perfume-nina-ricci-nina-illusion-eau-de-parfum-80-ml-feminino-28503",
+      "price_collected_at": "2026-12-20T12:13:01.176144+00:00"
+    },
+    {
+      "id": 16664,
+      "slug": "perfume-jean-paul-gaultier-le-beau-paradise-garden-eau-de-parfum-75-ml-masculino-16664",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Jean Paul Gaultier “Le Beau” Paradise Garden Eau de Parfum 75 ml Masculino",
+      "short_description": "",
+      "current_price": "510.00",
+      "original_price": "728.00",
+      "discount_pct": "30.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_952625-MLA98253048481_112025-O.webp",
+      "affiliate_link": "https://meli.la/2ZjSBhu",
+      "detail_url": "/oferta?slug=perfume-jean-paul-gaultier-le-beau-paradise-garden-eau-de-parfum-75-ml-masculino-16664",
+      "price_collected_at": "2026-12-20T12:12:38.566842+00:00"
+    },
+    {
+      "id": 26696,
+      "slug": "signature-absolue-montblanc-perfume-feminino-eau-de-parfum-50ml-26696",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Signature Absolue Montblanc - Perfume Feminino - Eau de Parfum 50ml",
+      "short_description": "",
+      "current_price": "293.80",
+      "original_price": "595.56",
+      "discount_pct": "51.00",
+      "image_url": "https://m.media-amazon.com/images/I/71jQmKc3AUL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0BXH21DB1?linkCode=sl2&tag=desconto.bot-20&linkId=ca62471ee4b7edad640091a322079535&th=1",
+      "detail_url": "/oferta?slug=signature-absolue-montblanc-perfume-feminino-eau-de-parfum-50ml-26696",
+      "price_collected_at": "2026-12-20T12:12:09.884087+00:00"
+    },
+    {
+      "id": 25608,
+      "slug": "garoto-baton-creme-tablete-de-chocolate-ao-leite-recheado-90g-25608",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Garoto Baton Creme Tablete de Chocolate ao Leite Recheado 90g",
+      "short_description": "",
+      "current_price": "7.99",
+      "original_price": "10.59",
+      "discount_pct": "25.00",
+      "image_url": "https://m.media-amazon.com/images/I/71oc+Oqo3jL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0GSGWFGKF?linkCode=sl2&tag=desconto.bot-20&linkId=09021c32290e38a797ac6ba9e131b9fa&th=1",
+      "detail_url": "/oferta?slug=garoto-baton-creme-tablete-de-chocolate-ao-leite-recheado-90g-25608",
+      "price_collected_at": "2026-12-20T12:07:22.925661+00:00"
+    },
+    {
+      "id": 2776,
+      "slug": "guarana-antarctica-diet-lata-12-unidades-de-350ml-2776",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Refrigerante Zero Guaraná Antarctica, Lata 350ml, Pack com 12 unidades",
+      "short_description": "",
+      "current_price": "30.99",
+      "original_price": "41.88",
+      "discount_pct": "26.00",
+      "image_url": "https://m.media-amazon.com/images/I/51N3-t9gPyL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B07XPK2DMQ?linkCode=sl2&tag=desconto.bot-20&linkId=8c2432d85eccbb7451ea5085f02f0e7d&th=1",
+      "detail_url": "/oferta?slug=guarana-antarctica-diet-lata-12-unidades-de-350ml-2776",
+      "price_collected_at": "2026-12-20T12:07:11.668334+00:00"
+    },
     {
       "id": 25168,
       "slug": "parafusadeira-com-2-baterias-e-maleta-de-acessorios-mackie-sem-fio-recarregavel-com-luz-de-led-uso-domestico-25168",
@@ -22088,40 +22173,6 @@
       "price_collected_at": "2026-12-19T13:47:45.843795+00:00"
     },
     {
-      "id": 16664,
-      "slug": "perfume-jean-paul-gaultier-le-beau-paradise-garden-eau-de-parfum-75-ml-masculino-16664",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Perfume Jean Paul Gaultier “Le Beau” Paradise Garden Eau de Parfum 75 ml Masculino",
-      "short_description": "",
-      "current_price": "459.00",
-      "original_price": "729.00",
-      "discount_pct": "37.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_952625-MLA98253048481_112025-O.webp",
-      "affiliate_link": "https://meli.la/2ZjSBhu",
-      "detail_url": "/oferta?slug=perfume-jean-paul-gaultier-le-beau-paradise-garden-eau-de-parfum-75-ml-masculino-16664",
-      "price_collected_at": "2026-12-19T13:47:40.669139+00:00"
-    },
-    {
-      "id": 28503,
-      "slug": "perfume-nina-ricci-nina-illusion-eau-de-parfum-80-ml-feminino-28503",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Perfume Nina Ricci Nina Illusion Eau de Parfum 80 ml Feminino",
-      "short_description": "",
-      "current_price": "405.00",
-      "original_price": "699.00",
-      "discount_pct": "42.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_783103-MLA93481403979_092025-O.webp",
-      "affiliate_link": "https://meli.la/2TfK3C9",
-      "detail_url": "/oferta?slug=perfume-nina-ricci-nina-illusion-eau-de-parfum-80-ml-feminino-28503",
-      "price_collected_at": "2026-12-19T13:47:29.660832+00:00"
-    },
-    {
       "id": 15416,
       "slug": "legend-montblanc-perfume-masculino-edp-100ml-15416",
       "marketplace": {
@@ -26455,91 +26506,6 @@
       "affiliate_link": "https://meli.la/2NQJxw5",
       "detail_url": "/oferta?slug=positivo-vision-tab10-t3010-4gb-ram-128gb-ssd-com-capa-teclado-octa-core-5-13mp-bateria-6000mah-tela-101-hd-wifi-ac-e-4g-full-lamination-preto-639",
       "price_collected_at": "2026-12-19T00:17:15.791234+00:00"
-    },
-    {
-      "id": 28395,
-      "slug": "natura-una-brilho-deo-parfum-feminino-75ml-28395",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Natura Una Brilho Deo Parfum Feminino 75ml",
-      "short_description": "",
-      "current_price": "191.00",
-      "original_price": "191.00",
-      "discount_pct": "0.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_790484-MLA84854434257_052025-O.webp",
-      "affiliate_link": "https://meli.la/19tQbBe",
-      "detail_url": "/oferta?slug=natura-una-brilho-deo-parfum-feminino-75ml-28395",
-      "price_collected_at": "2026-12-19T00:12:23.069589+00:00"
-    },
-    {
-      "id": 24447,
-      "slug": "kit-camisetas-tommy-hilfiger-basica-2-unidades-original-24447",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Kit Camisetas Tommy Hilfiger Básica 2 Unidades Original",
-      "short_description": "",
-      "current_price": "263.00",
-      "original_price": "528.00",
-      "discount_pct": "50.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_819714-MLB122977179537_122026-V-kit-camisetas-tommy-hilfiger-basica-2-unidades-original.webp",
-      "affiliate_link": "https://meli.la/1N2aVfS",
-      "detail_url": "/oferta?slug=kit-camisetas-tommy-hilfiger-basica-2-unidades-original-24447",
-      "price_collected_at": "2026-12-19T00:12:18.232492+00:00"
-    },
-    {
-      "id": 24111,
-      "slug": "hipercalorico-max-titanium-mass-titanium-leite-condensado-14kg-24111",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Hipercalórico Max Titanium Mass Titanium Leite Condensado 1.4kg",
-      "short_description": "",
-      "current_price": "75.00",
-      "original_price": "75.00",
-      "discount_pct": "0.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_860521-MLA114219568213_072026-O.webp",
-      "affiliate_link": "https://meli.la/15T8Lwr",
-      "detail_url": "/oferta?slug=hipercalorico-max-titanium-mass-titanium-leite-condensado-14kg-24111",
-      "price_collected_at": "2026-12-19T00:12:04.345283+00:00"
-    },
-    {
-      "id": 6048,
-      "slug": "integralmedica-creatina-em-capsulas-hardcore-100-pura-e-monohidratada-60-capsulas-6048",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Integralmedica Creatina Hardcore 60 Cápsulas Pura Monohidratada | Auxilia no ganho de força",
-      "short_description": "",
-      "current_price": "18.79",
-      "original_price": "29.89",
-      "discount_pct": "37.00",
-      "image_url": "https://m.media-amazon.com/images/I/71fLf6T5cNL._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B07L5T3X9S?linkCode=sl2&tag=desconto.bot-20&linkId=bb98fe93116cc4f71c55f36f615f3b12&th=1",
-      "detail_url": "/oferta?slug=integralmedica-creatina-em-capsulas-hardcore-100-pura-e-monohidratada-60-capsulas-6048",
-      "price_collected_at": "2026-12-19T00:07:11.180805+00:00"
-    },
-    {
-      "id": 12716,
-      "slug": "kit-6-pares-meia-soquete-mash-sapatilha-cano-baixo-12716",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Kit 6 Pares Meia Soquete Mash Sapatilha Cano Baixo",
-      "short_description": "",
-      "current_price": "32.00",
-      "original_price": "72.00",
-      "discount_pct": "55.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_875248-MLB122565530209_112026-V-kit-6-pares-meia-soquete-mash-sapatilha-cano-baixo.webp",
-      "affiliate_link": "https://meli.la/2sQE9EX",
-      "detail_url": "/oferta?slug=kit-6-pares-meia-soquete-mash-sapatilha-cano-baixo-12716",
-      "price_collected_at": "2026-12-19T00:07:04.177027+00:00"
     }
   ]
 }

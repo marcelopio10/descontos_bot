@@ -1,9 +1,43 @@
 {
   "version": "2.0",
-  "generated_at": "2026-12-20T11:37:59.021619+00:00",
+  "generated_at": "2026-12-20T11:42:37.091834+00:00",
   "site_base_url": "https://descontos-bot.vercel.app",
   "disclosure": "Como Associado da Amazon, ganho por compras qualificadas.",
   "offers": [
+    {
+      "id": 27566,
+      "slug": "pilhas-alcalinas-aa-elgin-tubo-com-24-unidades-27566",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Pilhas Alcalinas AA Elgin - Tubo com 24 unidades",
+      "short_description": "",
+      "current_price": "22.42",
+      "original_price": "59.00",
+      "discount_pct": "62.00",
+      "image_url": "https://m.media-amazon.com/images/I/51615j5xXoL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B09ZG7Y9BL?linkCode=sl2&tag=desconto.bot-20&linkId=25adc0b70f11426f4fb2d60487c507ea&th=1",
+      "detail_url": "/oferta?slug=pilhas-alcalinas-aa-elgin-tubo-com-24-unidades-27566",
+      "price_collected_at": "2026-12-20T11:42:14.595876+00:00"
+    },
+    {
+      "id": 25846,
+      "slug": "barilla-molho-de-tomate-basilico-400g-manjericao-25846",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Barilla Molho de Tomate Basilico 400g Manjericão",
+      "short_description": "",
+      "current_price": "15.90",
+      "original_price": "23.49",
+      "discount_pct": "32.00",
+      "image_url": "https://m.media-amazon.com/images/I/71mY2HGvLWL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B004S76N7K?linkCode=sl2&tag=desconto.bot-20&linkId=dd942b2a00aeef5f72e53931628ada2b&th=1",
+      "detail_url": "/oferta?slug=barilla-molho-de-tomate-basilico-400g-manjericao-25846",
+      "price_collected_at": "2026-12-20T11:42:05.846174+00:00"
+    },
     {
       "id": 27608,
       "slug": "copo-termico-sense-560-ml-verde-electrolux-tampa-hermetica-camada-dupla-bebidas-geladas-e-quentes-copo-viagem-copo-p-27608",
@@ -26574,40 +26608,6 @@
       "affiliate_link": "https://meli.la/2bGB4Dr",
       "detail_url": "/oferta?slug=kit-20-itens-esportivos-para-treino-em-casa-academia-fitness-funcional-com-elasticos-extensor-puxadores-massageador-faixas-elasticas-mini-band-p-exercicios-ginastica-fisioterapia-topsand-activewear-8977",
       "price_collected_at": "2026-12-18T23:52:03.309323+00:00"
-    },
-    {
-      "id": 21624,
-      "slug": "perfume-masculino-rasasi-hawas-kobra-edp-spray-100ml-21624",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Perfume Masculino Rasasi Hawas Kobra Edp Spray 100ml",
-      "short_description": "",
-      "current_price": "254.00",
-      "original_price": "254.00",
-      "discount_pct": "0.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_749870-MLA92967415611_092025-O.webp",
-      "affiliate_link": "https://meli.la/1DtRfNa",
-      "detail_url": "/oferta?slug=perfume-masculino-rasasi-hawas-kobra-edp-spray-100ml-21624",
-      "price_collected_at": "2026-12-18T23:42:15.922617+00:00"
-    },
-    {
-      "id": 2663,
-      "slug": "anuncio-patrocinado-whisky-johnnie-walker-18-anos-750ml-2663",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Whisky Johnnie Walker 18 Anos - 750ml",
-      "short_description": "",
-      "current_price": "455.99",
-      "original_price": "637.90",
-      "discount_pct": "29.00",
-      "image_url": "https://m.media-amazon.com/images/I/51XOnmR-LAL._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B07H6CF2P3?linkCode=sl2&tag=desconto.bot-20&linkId=bef950e5068a1d240c4d467ba267c4f9&th=1",
-      "detail_url": "/oferta?slug=anuncio-patrocinado-whisky-johnnie-walker-18-anos-750ml-2663",
-      "price_collected_at": "2026-12-18T23:42:10.502177+00:00"
     }
   ]
 }

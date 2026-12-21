@@ -1,9 +1,451 @@
 {
   "version": "2.0",
-  "generated_at": "2026-12-21T21:58:29.749752+00:00",
+  "generated_at": "2026-12-21T22:15:24.744336+00:00",
   "site_base_url": "https://descontos-bot.vercel.app",
   "disclosure": "Como Associado da Amazon, ganho por compras qualificadas.",
   "offers": [
+    {
+      "id": 434,
+      "slug": "perfume-nautica-voyage-eau-de-toilette-masculino-100ml-434",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Nautica Voyage Eau De Toilette Masculino 100ml",
+      "short_description": "",
+      "current_price": "99.00",
+      "original_price": "249.00",
+      "discount_pct": "59.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_856898-MLA87999531628_072025-O.webp",
+      "affiliate_link": "https://meli.la/2WKPJe1",
+      "detail_url": "/oferta?slug=perfume-nautica-voyage-eau-de-toilette-masculino-100ml-434",
+      "price_collected_at": "2026-12-21T22:14:32.773127+00:00"
+    },
+    {
+      "id": 27400,
+      "slug": "kit-cadiveu-professionnel-hair-remedy-sh-e-cond-e-mascara-27400",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Kit Cadiveu Professionnel Hair Remedy - Sh E Cond E Máscara",
+      "short_description": "",
+      "current_price": "89.00",
+      "original_price": "89.00",
+      "discount_pct": "0.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_738132-MLA99904040115_112025-O.webp",
+      "affiliate_link": "https://produto.mercadolivre.com.br/MLB-5551180849",
+      "detail_url": "/oferta?slug=kit-cadiveu-professionnel-hair-remedy-sh-e-cond-e-mascara-27400",
+      "price_collected_at": "2026-12-21T22:14:31.361693+00:00"
+    },
+    {
+      "id": 28919,
+      "slug": "camiseta-john-john-regular-logo-shadow-branca-28919",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Camiseta John John Regular Logo Shadow Branca",
+      "short_description": "",
+      "current_price": "96.00",
+      "original_price": "219.00",
+      "discount_pct": "55.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_765678-MLB96171841473_102025-V-camiseta-john-john-regular-logo-shadow-branca.webp",
+      "affiliate_link": "https://produto.mercadolivre.com.br/MLB-5847586880-camiseta-john-john-regular-logo-shadow-branca-_JM",
+      "detail_url": "/oferta?slug=camiseta-john-john-regular-logo-shadow-branca-28919",
+      "price_collected_at": "2026-12-21T22:14:20.312727+00:00"
+    },
+    {
+      "id": 24444,
+      "slug": "cadeira-escritorio-ergonomica-ergos-presidente-nr-17-preta-rishon-tela-mesh-respiravel-encosto-reclinavel-em-ate-145-apoio-para-os-pes-lombar-ajustavel-em-4-niveis-apoio-de-cabeca-regulavel-24444",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Cadeira Escritorio Ergonomica Ergos Presidente NR-17 Preta Rishon Tela Mesh Respiravel Encosto Reclinavel em até 145° Apoio Para Os Pés Lombar Ajustavel Em 4 Niveis Apoio de Cabeça Regulavel",
+      "short_description": "",
+      "current_price": "819.00",
+      "original_price": "1799.00",
+      "discount_pct": "54.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_864311-MLA121827891421_112026-O.webp",
+      "affiliate_link": "https://produto.mercadolivre.com.br/MLB-4999845633",
+      "detail_url": "/oferta?slug=cadeira-escritorio-ergonomica-ergos-presidente-nr-17-preta-rishon-tela-mesh-respiravel-encosto-reclinavel-em-ate-145-apoio-para-os-pes-lombar-ajustavel-em-4-niveis-apoio-de-cabeca-regulavel-24444",
+      "price_collected_at": "2026-12-21T22:14:19.293020+00:00"
+    },
+    {
+      "id": 28961,
+      "slug": "tenis-dc-shoes-anvil-la-black-white-28961",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Tênis Dc Shoes Anvil La Black White",
+      "short_description": "",
+      "current_price": "113.00",
+      "original_price": "379.00",
+      "discount_pct": "70.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_949448-MLB51821913485_102022-V-tnis-dc-shoes-anvil-la-black-white.webp",
+      "affiliate_link": "https://produto.mercadolivre.com.br/MLB-2834342690-tnis-dc-shoes-anvil-la-black-white-_JM",
+      "detail_url": "/oferta?slug=tenis-dc-shoes-anvil-la-black-white-28961",
+      "price_collected_at": "2026-12-21T22:14:08.380598+00:00"
+    },
+    {
+      "id": 7167,
+      "slug": "calca-balao-jeans-masculina-marmorizada-streetwear-larga-bag-7167",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Calça Balão Jeans Masculina Marmorizada Streetwear Larga Bag",
+      "short_description": "",
+      "current_price": "63.00",
+      "original_price": "109.00",
+      "discount_pct": "41.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_601986-MLB123164216499_122026-V-calca-balo-jeans-masculina-marmorizada-streetwear-larga-bag.webp",
+      "affiliate_link": "https://produto.mercadolivre.com.br/MLB-5721390972-calca-balo-jeans-masculina-marmorizada-streetwear-larga-bag-_JM",
+      "detail_url": "/oferta?slug=calca-balao-jeans-masculina-marmorizada-streetwear-larga-bag-7167",
+      "price_collected_at": "2026-12-21T22:13:57.072008+00:00"
+    },
+    {
+      "id": 14058,
+      "slug": "panela-de-pressao-vitrex-ceramic-42-l-cinza-com-inducao-e-antiaderente-14058",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Panela de Pressão Vitrex Ceramic 4.2 L Cinza, com Indução e Antiaderente",
+      "short_description": "",
+      "current_price": "157.00",
+      "original_price": "499.00",
+      "discount_pct": "68.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_609755-MLA113975645286_072026-O.webp",
+      "affiliate_link": "https://produto.mercadolivre.com.br/MLB-7283746544",
+      "detail_url": "/oferta?slug=panela-de-pressao-vitrex-ceramic-42-l-cinza-com-inducao-e-antiaderente-14058",
+      "price_collected_at": "2026-12-21T22:13:33.144278+00:00"
+    },
+    {
+      "id": 28979,
+      "slug": "bastao-de-led-jbl-partylight-stick-bluetooth-28979",
+      "marketplace": {
+        "code": "shopee",
+        "name": "Shopee"
+      },
+      "title": "Bastão de LED JBL PartyLight Stick Bluetooth",
+      "short_description": "",
+      "current_price": "99.00",
+      "original_price": "108.79",
+      "discount_pct": "9.00",
+      "image_url": "https://cf.shopee.com.br/file/sg-11134201-825a0-mtqpsmop6eisa9",
+      "affiliate_link": "https://s.shopee.com.br/2BHP8BzeOF",
+      "detail_url": "/oferta?slug=bastao-de-led-jbl-partylight-stick-bluetooth-28979",
+      "price_collected_at": "2026-12-21T22:13:02.286668+00:00"
+    },
+    {
+      "id": 15402,
+      "slug": "david-beckham-perfume-true-instinct-eau-de-parfum-masculino-50ml-15402",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "David Beckham Perfume True Instinct Eau de Parfum Masculino 50ml",
+      "short_description": "",
+      "current_price": "71.00",
+      "original_price": "179.00",
+      "discount_pct": "60.00",
+      "image_url": "https://m.media-amazon.com/images/I/611yKguYnhL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0C9YRRKKY?linkCode=sl2&tag=desconto.bot-20&linkId=5d5ec24e37cb0de914ffe2da1c996f7a&th=1",
+      "detail_url": "/oferta?slug=david-beckham-perfume-true-instinct-eau-de-parfum-masculino-50ml-15402",
+      "price_collected_at": "2026-12-21T22:12:57.377985+00:00"
+    },
+    {
+      "id": 28980,
+      "slug": "ar-condicionado-split-hisense-12000-btus-inverter-wi-fi-frio-branco-as-12tw2rld-220v-28980",
+      "marketplace": {
+        "code": "shopee",
+        "name": "Shopee"
+      },
+      "title": "Ar Condicionado Split Hisense 12.000 Btus Inverter Wi-fi Frio Branco As-12tw2rld 220v",
+      "short_description": "",
+      "current_price": "1922.83",
+      "original_price": "3496.05",
+      "discount_pct": "45.00",
+      "image_url": "https://cf.shopee.com.br/file/sg-11134201-82585-mutolvd8vkzk3b",
+      "affiliate_link": "https://s.shopee.com.br/2BHP8Amzdy",
+      "detail_url": "/oferta?slug=ar-condicionado-split-hisense-12000-btus-inverter-wi-fi-frio-branco-as-12tw2rld-220v-28980",
+      "price_collected_at": "2026-12-21T22:12:45.875349+00:00"
+    },
+    {
+      "id": 15395,
+      "slug": "david-beckham-perfume-instinct-eau-de-parfum-masculino-50ml-15395",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "David Beckham Perfume Instinct Eau de Parfum Masculino 50ml",
+      "short_description": "",
+      "current_price": "110.29",
+      "original_price": "179.00",
+      "discount_pct": "38.00",
+      "image_url": "https://m.media-amazon.com/images/I/61KWoiAR56L._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0C9YT2MR4?linkCode=sl2&tag=desconto.bot-20&linkId=b19dae977a352cce8dabfaefd54e2100&th=1",
+      "detail_url": "/oferta?slug=david-beckham-perfume-instinct-eau-de-parfum-masculino-50ml-15395",
+      "price_collected_at": "2026-12-21T22:12:41.537005+00:00"
+    },
+    {
+      "id": 28981,
+      "slug": "vestido-midi-feminino-suede-casual-elegante-soltinho-basico-assimetrico-28981",
+      "marketplace": {
+        "code": "shopee",
+        "name": "Shopee"
+      },
+      "title": "Vestido Midi Feminino Suede Casual Elegante Soltinho Básico Assimétrico",
+      "short_description": "",
+      "current_price": "78.64",
+      "original_price": "90.39",
+      "discount_pct": "13.00",
+      "image_url": "https://cf.shopee.com.br/file/br-11134207-820mg-mpgmky1h96v7ff",
+      "affiliate_link": "https://s.shopee.com.br/2LapKSmh3e",
+      "detail_url": "/oferta?slug=vestido-midi-feminino-suede-casual-elegante-soltinho-basico-assimetrico-28981",
+      "price_collected_at": "2026-12-21T22:12:31.651443+00:00"
+    },
+    {
+      "id": 28982,
+      "slug": "marvels-spider-man-2-ps5-28982",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Marvel's Spider-Man 2 PS5",
+      "short_description": "",
+      "current_price": "133.50",
+      "original_price": "399.90",
+      "discount_pct": "67.00",
+      "image_url": "https://m.media-amazon.com/images/I/81RfcW3Ml-L._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0CHZ18WJW?linkCode=sl2&tag=desconto.bot-20&linkId=67f9310dcd05c9fe86e26f386f4d2fa3&th=1",
+      "detail_url": "/oferta?slug=marvels-spider-man-2-ps5-28982",
+      "price_collected_at": "2026-12-21T22:12:27.833228+00:00"
+    },
+    {
+      "id": 28983,
+      "slug": "pillow-top-1100gr-manta-premium-ultra-macio-fibras-siliconada-antialergico-bf-colchoes-solteiro-casal-queen-e-king-28983",
+      "marketplace": {
+        "code": "shopee",
+        "name": "Shopee"
+      },
+      "title": "Pillow Top 1100Gr Manta Premium Ultra Macio Fibras Siliconada Antialérgico BF Colchões - Solteiro, Casal, Queen e King",
+      "short_description": "",
+      "current_price": "246.31",
+      "original_price": "403.79",
+      "discount_pct": "39.00",
+      "image_url": "https://cf.shopee.com.br/file/br-11134207-7r98o-mcgax5liyoldc2",
+      "affiliate_link": "https://s.shopee.com.br/8poJ4OOHeD",
+      "detail_url": "/oferta?slug=pillow-top-1100gr-manta-premium-ultra-macio-fibras-siliconada-antialergico-bf-colchoes-solteiro-casal-queen-e-king-28983",
+      "price_collected_at": "2026-12-21T22:12:17.204113+00:00"
+    },
+    {
+      "id": 28976,
+      "slug": "capsulas-de-cafe-especial-coffee-mais-chapada-de-minas-10-unidades-compativel-com-nespresso-28976",
+      "marketplace": {
+        "code": "shopee",
+        "name": "Shopee"
+      },
+      "title": "Cápsulas de Café Especial Coffee Mais Chapada de Minas 10 unidades Compatível com Nespresso",
+      "short_description": "",
+      "current_price": "14.50",
+      "original_price": "50.00",
+      "discount_pct": "71.00",
+      "image_url": "https://cf.shopee.com.br/file/br-11134207-820lz-mvz03i56jw8z5b",
+      "affiliate_link": "https://s.shopee.com.br/1W1iKcX4eQ",
+      "detail_url": "/oferta?slug=capsulas-de-cafe-especial-coffee-mais-chapada-de-minas-10-unidades-compativel-com-nespresso-28976",
+      "price_collected_at": "2026-12-21T22:07:59.226935+00:00"
+    },
+    {
+      "id": 27350,
+      "slug": "calcao-umbro-legacy-futebol-academia-shorts-esportivo-27350",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Calção Umbro Legacy Futebol Academia Shorts Esportivo",
+      "short_description": "",
+      "current_price": "56.00",
+      "original_price": "66.00",
+      "discount_pct": "14.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_981950-MLB95616488454_102025-V-calco-umbro-legacy-futebol-academia-shorts-esportivo.webp",
+      "affiliate_link": "https://meli.la/2xcZ2pd",
+      "detail_url": "/oferta?slug=calcao-umbro-legacy-futebol-academia-shorts-esportivo-27350",
+      "price_collected_at": "2026-12-21T22:07:48.746633+00:00"
+    },
+    {
+      "id": 28977,
+      "slug": "cozinha-completa-modulada-audi-280cm-luxo-com-aereo-e-balcao-28977",
+      "marketplace": {
+        "code": "shopee",
+        "name": "Shopee"
+      },
+      "title": "Cozinha Completa Modulada Audi 280cm Luxo com Aéreo e Balcão",
+      "short_description": "",
+      "current_price": "1786.00",
+      "original_price": "1900.00",
+      "discount_pct": "6.00",
+      "image_url": "https://cf.shopee.com.br/file/br-11134207-820le-mpi5qmm8z4zm55",
+      "affiliate_link": "https://s.shopee.com.br/50baV2B0i0",
+      "detail_url": "/oferta?slug=cozinha-completa-modulada-audi-280cm-luxo-com-aereo-e-balcao-28977",
+      "price_collected_at": "2026-12-21T22:07:43.563156+00:00"
+    },
+    {
+      "id": 28978,
+      "slug": "energetico-baly-champanhe-250ml-pack-6-latas-28978",
+      "marketplace": {
+        "code": "shopee",
+        "name": "Shopee"
+      },
+      "title": "Energético Baly Champanhe 250ml Pack 6 Latas",
+      "short_description": "",
+      "current_price": "29.99",
+      "original_price": "41.65",
+      "discount_pct": "28.00",
+      "image_url": "https://cf.shopee.com.br/file/br-11134207-820lo-muns4e8bbdhd75",
+      "affiliate_link": "https://s.shopee.com.br/20xyvVNB9S",
+      "detail_url": "/oferta?slug=energetico-baly-champanhe-250ml-pack-6-latas-28978",
+      "price_collected_at": "2026-12-21T22:07:29.525653+00:00"
+    },
+    {
+      "id": 28736,
+      "slug": "kit-4-shorts-de-linho-bermuda-verao-mascuulino-28736",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Kit 4 Shorts De Linho Bermuda Verão Mascuulino",
+      "short_description": "",
+      "current_price": "93.00",
+      "original_price": "199.00",
+      "discount_pct": "53.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_956330-MLB117733917678_102026-V-kit-4-shorts-de-linho-bermuda-vero-mascuulino.webp",
+      "affiliate_link": "https://meli.la/2V5gbw4",
+      "detail_url": "/oferta?slug=kit-4-shorts-de-linho-bermuda-verao-mascuulino-28736",
+      "price_collected_at": "2026-12-21T22:07:20.546185+00:00"
+    },
+    {
+      "id": 26651,
+      "slug": "smart-tv-toshiba-50-qled-full-hd-60hz-vidaa-com-wi-fi-dual-band-e-bluetooth-50v45ss-bivolt-26651",
+      "marketplace": {
+        "code": "shopee",
+        "name": "Shopee"
+      },
+      "title": "Smart Tv Toshiba 50\" Qled Full Hd 60hz Vidaa com Wi-fi Dual Band e Bluetooth 50V45SS Bivolt",
+      "short_description": "",
+      "current_price": "1944.57",
+      "original_price": "3411.53",
+      "discount_pct": "43.00",
+      "image_url": "https://cf.shopee.com.br/file/br-11134207-820m1-mui0shs68qv788",
+      "affiliate_link": "https://s.shopee.com.br/5qAhUX8e6w",
+      "detail_url": "/oferta?slug=smart-tv-toshiba-50-qled-full-hd-60hz-vidaa-com-wi-fi-dual-band-e-bluetooth-50v45ss-bivolt-26651",
+      "price_collected_at": "2026-12-21T22:07:15.701007+00:00"
+    },
+    {
+      "id": 28969,
+      "slug": "oculos-de-sol-quadrado-doxa-bambu-com-protecao-uv-cinza-escuro-28969",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Óculos De Sol Quadrado Doxa Bambu com Proteção UV Cinza-escuro",
+      "short_description": "",
+      "current_price": "19.00",
+      "original_price": "19.00",
+      "discount_pct": "0.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_979678-MLA100127370615_122025-O.webp",
+      "affiliate_link": "https://produto.mercadolivre.com.br/MLB-5142041244",
+      "detail_url": "/oferta?slug=oculos-de-sol-quadrado-doxa-bambu-com-protecao-uv-cinza-escuro-28969",
+      "price_collected_at": "2026-12-21T22:07:03.945586+00:00"
+    },
+    {
+      "id": 28973,
+      "slug": "ar-condicionado-consul-triple-inverter-split-frio-12000-btus-bivolt-28973",
+      "marketplace": {
+        "code": "shopee",
+        "name": "Shopee"
+      },
+      "title": "Ar Condicionado Consul Triple Inverter Split Frio 12000 BTUS Bivolt",
+      "short_description": "",
+      "current_price": "2110.00",
+      "original_price": "2110.00",
+      "discount_pct": "0.00",
+      "image_url": "https://cf.shopee.com.br/file/sg-11134201-825af-ms62773anbic87",
+      "affiliate_link": "https://s.shopee.com.br/7KzVGzfoyT",
+      "detail_url": "/oferta?slug=ar-condicionado-consul-triple-inverter-split-frio-12000-btus-bivolt-28973",
+      "price_collected_at": "2026-12-21T22:02:56.602190+00:00"
+    },
+    {
+      "id": 28974,
+      "slug": "lava-loucas-8-servicos-brastemp-cinza-blf08bs-28974",
+      "marketplace": {
+        "code": "shopee",
+        "name": "Shopee"
+      },
+      "title": "Lava Louças 8 Serviços Brastemp Cinza - BLF08BS",
+      "short_description": "",
+      "current_price": "1899.00",
+      "original_price": "1899.00",
+      "discount_pct": "0.00",
+      "image_url": "https://cf.shopee.com.br/file/sg-11134201-825a4-muxm910r57gh65",
+      "affiliate_link": "https://s.shopee.com.br/4LLthSvyc6",
+      "detail_url": "/oferta?slug=lava-loucas-8-servicos-brastemp-cinza-blf08bs-28974",
+      "price_collected_at": "2026-12-21T22:02:43.216068+00:00"
+    },
+    {
+      "id": 28975,
+      "slug": "conjunto-academia-feminino-short-e-top-cos-cruzado-bicolor-zero-transparencia-28975",
+      "marketplace": {
+        "code": "shopee",
+        "name": "Shopee"
+      },
+      "title": "Conjunto Academia Feminino Short e Top Cós Cruzado Bicolor Zero Transparência",
+      "short_description": "",
+      "current_price": "49.90",
+      "original_price": "68.36",
+      "discount_pct": "27.00",
+      "image_url": "https://cf.shopee.com.br/file/sg-11134201-825bc-mvdfhov2jw9176",
+      "affiliate_link": "https://s.shopee.com.br/W9B8PFRV7",
+      "detail_url": "/oferta?slug=conjunto-academia-feminino-short-e-top-cos-cruzado-bicolor-zero-transparencia-28975",
+      "price_collected_at": "2026-12-21T22:02:30.718549+00:00"
+    },
+    {
+      "id": 7283,
+      "slug": "calca-legging-fitness-zero-transparencia-cintura-alta-koenig-7283",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Calça Legging Fitness Zero Transparência Cintura Alta Koenig",
+      "short_description": "",
+      "current_price": "29.00",
+      "original_price": "59.00",
+      "discount_pct": "50.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_694011-MLB95881582766_102025-V-calca-legging-fitness-zero-transparncia-cintura-alta-koenig.webp",
+      "affiliate_link": "https://meli.la/2Uxq4mP",
+      "detail_url": "/oferta?slug=calca-legging-fitness-zero-transparencia-cintura-alta-koenig-7283",
+      "price_collected_at": "2026-12-21T22:02:19.588802+00:00"
+    },
+    {
+      "id": 26823,
+      "slug": "smart-tv-aoc-50-dled-4k-uhd-roku-tv-50u706678g-26823",
+      "marketplace": {
+        "code": "shopee",
+        "name": "Shopee"
+      },
+      "title": "Smart TV AOC 50\" DLED 4K UHD Roku TV - 50U7066/78G",
+      "short_description": "",
+      "current_price": "1897.90",
+      "original_price": "3012.54",
+      "discount_pct": "37.00",
+      "image_url": "https://cf.shopee.com.br/file/br-11134207-820m5-msqfvsc4vbidf1",
+      "affiliate_link": "https://s.shopee.com.br/9AR9SJivCf",
+      "detail_url": "/oferta?slug=smart-tv-aoc-50-dled-4k-uhd-roku-tv-50u706678g-26823",
+      "price_collected_at": "2026-12-21T22:02:16.296514+00:00"
+    },
     {
       "id": 28967,
       "slug": "bata-feminina-cropped-capa-boho-chic-com-top-faixa-blusa-bata-multiformas-elegante-blusa-feminina-soltinha-verao-28967",
@@ -71,23 +513,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B0GYFWZN53?linkCode=sl2&tag=desconto.bot-20&linkId=652f2fafd54485d1b9e4b5fcdd5f4e97&th=1",
       "detail_url": "/oferta?slug=saco-para-lavar-tenis-na-maquina-de-lavar-com-ziper-protetor-reutilizavel-para-lavagem-de-calcados-bolsa-protetora-para-28968",
       "price_collected_at": "2026-12-21T21:57:37.148142+00:00"
-    },
-    {
-      "id": 28969,
-      "slug": "oculos-de-sol-quadrado-doxa-bambu-com-protecao-uv-cinza-escuro-28969",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Óculos De Sol Quadrado Doxa Bambu com Proteção UV Cinza-escuro",
-      "short_description": "",
-      "current_price": "19.00",
-      "original_price": "19.00",
-      "discount_pct": "0.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_979678-MLA100127370615_122025-O.webp",
-      "affiliate_link": "https://produto.mercadolivre.com.br/MLB-5142041244",
-      "detail_url": "/oferta?slug=oculos-de-sol-quadrado-doxa-bambu-com-protecao-uv-cinza-escuro-28969",
-      "price_collected_at": "2026-12-21T21:57:25.584786+00:00"
     },
     {
       "id": 25385,
@@ -173,23 +598,6 @@
       "affiliate_link": "https://meli.la/2qjBHLD",
       "detail_url": "/oferta?slug=perfume-lattafa-asdaaf-ameerat-al-arab-eau-de-parfum-100-ml-9104",
       "price_collected_at": "2026-12-21T21:54:37.220612+00:00"
-    },
-    {
-      "id": 27350,
-      "slug": "calcao-umbro-legacy-futebol-academia-shorts-esportivo-27350",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Calção Umbro Legacy Futebol Academia Shorts Esportivo",
-      "short_description": "",
-      "current_price": "56.00",
-      "original_price": "66.00",
-      "discount_pct": "14.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_655232-MLB95932911952_102025-V-calco-umbro-legacy-futebol-academia-shorts-esportivo.webp",
-      "affiliate_link": "https://meli.la/2xcZ2pd",
-      "detail_url": "/oferta?slug=calcao-umbro-legacy-futebol-academia-shorts-esportivo-27350",
-      "price_collected_at": "2026-12-21T21:54:24.526487+00:00"
     },
     {
       "id": 28972,
@@ -8675,23 +9083,6 @@
       "price_collected_at": "2026-12-21T17:24:29.056958+00:00"
     },
     {
-      "id": 28919,
-      "slug": "camiseta-john-john-regular-logo-shadow-branca-28919",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Camiseta John John Regular Logo Shadow Branca",
-      "short_description": "",
-      "current_price": "96.00",
-      "original_price": "219.00",
-      "discount_pct": "55.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_765678-MLB96171841473_102025-V-camiseta-john-john-regular-logo-shadow-branca.webp",
-      "affiliate_link": "https://produto.mercadolivre.com.br/MLB-5847586880-camiseta-john-john-regular-logo-shadow-branca-_JM",
-      "detail_url": "/oferta?slug=camiseta-john-john-regular-logo-shadow-branca-28919",
-      "price_collected_at": "2026-12-21T17:24:24.752485+00:00"
-    },
-    {
       "id": 19435,
       "slug": "kit-2-chinelos-estampados-polo-wear-19435",
       "marketplace": {
@@ -9763,40 +10154,6 @@
       "price_collected_at": "2026-12-21T17:01:40.427258+00:00"
     },
     {
-      "id": 24444,
-      "slug": "cadeira-escritorio-ergonomica-ergos-presidente-nr-17-preta-rishon-tela-mesh-respiravel-encosto-reclinavel-em-ate-145-apoio-para-os-pes-lombar-ajustavel-em-4-niveis-apoio-de-cabeca-regulavel-24444",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Cadeira Escritorio Ergonomica Ergos Presidente NR-17 Preta Rishon Tela Mesh Respiravel Encosto Reclinavel em até 145° Apoio Para Os Pés Lombar Ajustavel Em 4 Niveis Apoio de Cabeça Regulavel",
-      "short_description": "",
-      "current_price": "679.00",
-      "original_price": "1799.00",
-      "discount_pct": "62.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_864311-MLA121827891421_112026-O.webp",
-      "affiliate_link": "https://produto.mercadolivre.com.br/MLB-4999845633",
-      "detail_url": "/oferta?slug=cadeira-escritorio-ergonomica-ergos-presidente-nr-17-preta-rishon-tela-mesh-respiravel-encosto-reclinavel-em-ate-145-apoio-para-os-pes-lombar-ajustavel-em-4-niveis-apoio-de-cabeca-regulavel-24444",
-      "price_collected_at": "2026-12-21T17:01:29.327783+00:00"
-    },
-    {
-      "id": 27400,
-      "slug": "kit-cadiveu-professionnel-hair-remedy-sh-e-cond-e-mascara-27400",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Kit Cadiveu Professionnel Hair Remedy - Sh E Cond E Máscara",
-      "short_description": "",
-      "current_price": "80.00",
-      "original_price": "209.00",
-      "discount_pct": "61.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_738132-MLA99904040115_112025-O.webp",
-      "affiliate_link": "https://produto.mercadolivre.com.br/MLB-5551180849",
-      "detail_url": "/oferta?slug=kit-cadiveu-professionnel-hair-remedy-sh-e-cond-e-mascara-27400",
-      "price_collected_at": "2026-12-21T17:01:20.698017+00:00"
-    },
-    {
       "id": 25114,
       "slug": "perfume-arabe-khadlaj-island-dreams-100-ml-25114",
       "marketplace": {
@@ -9829,23 +10186,6 @@
       "affiliate_link": "https://produto.mercadolivre.com.br/MLB-7820026756",
       "detail_url": "/oferta?slug=carro-eletrico-jipe-max-kids-6v-cinza-bang-toys-28954",
       "price_collected_at": "2026-12-21T16:40:52.040310+00:00"
-    },
-    {
-      "id": 7167,
-      "slug": "calca-balao-jeans-masculina-marmorizada-streetwear-larga-bag-7167",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Calça Balão Jeans Masculina Marmorizada Streetwear Larga Bag",
-      "short_description": "",
-      "current_price": "63.00",
-      "original_price": "109.00",
-      "discount_pct": "41.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_601986-MLB123164216499_122026-V-calca-balo-jeans-masculina-marmorizada-streetwear-larga-bag.webp",
-      "affiliate_link": "https://produto.mercadolivre.com.br/MLB-5721390972-calca-balo-jeans-masculina-marmorizada-streetwear-larga-bag-_JM",
-      "detail_url": "/oferta?slug=calca-balao-jeans-masculina-marmorizada-streetwear-larga-bag-7167",
-      "price_collected_at": "2026-12-21T16:40:31.486655+00:00"
     },
     {
       "id": 28918,
@@ -11582,23 +11922,6 @@
       "price_collected_at": "2026-12-21T14:03:43.696698+00:00"
     },
     {
-      "id": 14058,
-      "slug": "panela-de-pressao-vitrex-ceramic-42-l-cinza-com-inducao-e-antiaderente-14058",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Panela de Pressão Vitrex Ceramic 4.2 L Cinza, com Indução e Antiaderente",
-      "short_description": "",
-      "current_price": "157.00",
-      "original_price": "499.00",
-      "discount_pct": "68.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_609755-MLA113975645286_072026-O.webp",
-      "affiliate_link": "https://produto.mercadolivre.com.br/MLB-7283746544",
-      "detail_url": "/oferta?slug=panela-de-pressao-vitrex-ceramic-42-l-cinza-com-inducao-e-antiaderente-14058",
-      "price_collected_at": "2026-12-21T14:03:29.574392+00:00"
-    },
-    {
       "id": 3997,
       "slug": "tenis-lacoste-t-base-lancamento-3997",
       "marketplace": {
@@ -11750,23 +12073,6 @@
       "affiliate_link": "https://meli.la/2NDCuEz",
       "detail_url": "/oferta?slug=perfume-masculino-armani-code-eau-de-toilette-refilavel-125ml-16222",
       "price_collected_at": "2026-12-21T13:39:57.709330+00:00"
-    },
-    {
-      "id": 28961,
-      "slug": "tenis-dc-shoes-anvil-la-black-white-28961",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Tênis Dc Shoes Anvil La Black White",
-      "short_description": "",
-      "current_price": "113.00",
-      "original_price": "379.00",
-      "discount_pct": "70.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_949448-MLB51821913485_102022-V-tnis-dc-shoes-anvil-la-black-white.webp",
-      "affiliate_link": "https://produto.mercadolivre.com.br/MLB-2834342690-tnis-dc-shoes-anvil-la-black-white-_JM",
-      "detail_url": "/oferta?slug=tenis-dc-shoes-anvil-la-black-white-28961",
-      "price_collected_at": "2026-12-21T13:39:43.782328+00:00"
     },
     {
       "id": 20224,
@@ -14895,40 +15201,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B0DM5CGZ4Y?linkCode=sl2&tag=desconto.bot-20&linkId=d2492e87301b483a55edd3f1c28de0e3&th=1",
       "detail_url": "/oferta?slug=anuncio-patrocinado-alargador-g-de-madeira-para-calcados-tenis-e-sapatos-tamanhos-42-a-46-estica-05-a-1-cm-inclui-19096",
       "price_collected_at": "2026-12-21T12:58:57.497692+00:00"
-    },
-    {
-      "id": 434,
-      "slug": "perfume-nautica-voyage-eau-de-toilette-masculino-100ml-434",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Perfume Nautica Voyage Eau De Toilette Masculino 100ml",
-      "short_description": "",
-      "current_price": "99.00",
-      "original_price": "249.00",
-      "discount_pct": "59.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_856898-MLA87999531628_072025-O.webp",
-      "affiliate_link": "https://meli.la/2WKPJe1",
-      "detail_url": "/oferta?slug=perfume-nautica-voyage-eau-de-toilette-masculino-100ml-434",
-      "price_collected_at": "2026-12-21T12:57:13.408365+00:00"
-    },
-    {
-      "id": 7283,
-      "slug": "calca-legging-fitness-zero-transparencia-cintura-alta-koenig-7283",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Calça Legging Fitness Zero Transparência Cintura Alta Koenig",
-      "short_description": "",
-      "current_price": "29.00",
-      "original_price": "59.00",
-      "discount_pct": "50.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_694011-MLB95881582766_102025-V-calca-legging-fitness-zero-transparncia-cintura-alta-koenig.webp",
-      "affiliate_link": "https://meli.la/2Uxq4mP",
-      "detail_url": "/oferta?slug=calca-legging-fitness-zero-transparencia-cintura-alta-koenig-7283",
-      "price_collected_at": "2026-12-21T12:57:08.200512+00:00"
     },
     {
       "id": 25330,
@@ -23633,23 +23905,6 @@
       "affiliate_link": "https://meli.la/2tkfdbx",
       "detail_url": "/oferta?slug=mini-moto-infantil-bang-toys-verde-6v-ate-5-anos-30kg-5kmh-28743",
       "price_collected_at": "2026-12-20T15:14:02.349156+00:00"
-    },
-    {
-      "id": 28736,
-      "slug": "kit-4-shorts-de-linho-bermuda-verao-mascuulino-28736",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Kit 4 Shorts De Linho Bermuda Verão Mascuulino",
-      "short_description": "",
-      "current_price": "93.00",
-      "original_price": "199.00",
-      "discount_pct": "53.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_956330-MLB117733917678_102026-V-kit-4-shorts-de-linho-bermuda-vero-mascuulino.webp",
-      "affiliate_link": "https://meli.la/2V5gbw4",
-      "detail_url": "/oferta?slug=kit-4-shorts-de-linho-bermuda-verao-mascuulino-28736",
-      "price_collected_at": "2026-12-20T15:14:02.308216+00:00"
     },
     {
       "id": 28762,

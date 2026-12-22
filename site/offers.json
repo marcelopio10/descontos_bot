@@ -1,25 +1,110 @@
 {
   "version": "2.0",
-  "generated_at": "2026-12-22T21:23:37.773049+00:00",
+  "generated_at": "2026-12-22T21:36:43.107727+00:00",
   "site_base_url": "https://descontos-bot.vercel.app",
   "disclosure": "Como Associado da Amazon, ganho por compras qualificadas.",
   "offers": [
     {
-      "id": 22615,
-      "slug": "natura-essencial-exclusivo-eau-de-parfum-masculino-100-ml-22615",
+      "id": 27149,
+      "slug": "perfume-nautica-voyage-eau-de-toilette-masculino-100ml-27149",
       "marketplace": {
         "code": "mercadolivre",
         "name": "Mercado Livre"
       },
-      "title": "Natura Essencial Exclusivo Eau De Parfum Masculino 100 Ml",
+      "title": "Perfume Nautica Voyage Eau De Toilette Masculino 100ml",
       "short_description": "",
-      "current_price": "154.00",
-      "original_price": "154.00",
-      "discount_pct": "0.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_935311-MLU77183763780_072024-O.webp",
-      "affiliate_link": "https://meli.la/22UQc2r",
-      "detail_url": "/oferta?slug=natura-essencial-exclusivo-eau-de-parfum-masculino-100-ml-22615",
-      "price_collected_at": "2026-12-22T21:22:35.173957+00:00"
+      "current_price": "106.00",
+      "original_price": "199.00",
+      "discount_pct": "46.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_917458-MLA121114630255_112026-O.webp",
+      "affiliate_link": "https://meli.la/28iYABS",
+      "detail_url": "/oferta?slug=perfume-nautica-voyage-eau-de-toilette-masculino-100ml-27149",
+      "price_collected_at": "2026-12-22T21:33:17.775590+00:00"
+    },
+    {
+      "id": 27086,
+      "slug": "3-coracoes-capsula-cha-noites-tranquilas-tres-10-unidades-27086",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "3 Corações Cápsula Chá Noites Tranquilas TRES - 10 unidades",
+      "short_description": "",
+      "current_price": "16.15",
+      "original_price": "24.99",
+      "discount_pct": "35.00",
+      "image_url": "https://m.media-amazon.com/images/I/61S4pgVUVbL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0CM9WVFL3?linkCode=sl2&tag=desconto.bot-20&linkId=77416cf3309c8ade5e53354d5a6b47c9&th=1",
+      "detail_url": "/oferta?slug=3-coracoes-capsula-cha-noites-tranquilas-tres-10-unidades-27086",
+      "price_collected_at": "2026-12-22T21:33:06.163908+00:00"
+    },
+    {
+      "id": 29379,
+      "slug": "creme-anti-atrito-algoo-slick-skin-60g-29379",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Creme Anti Atrito Algoo Slick Skin 60g",
+      "short_description": "",
+      "current_price": "26.00",
+      "original_price": "42.00",
+      "discount_pct": "39.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_897995-MLA113933195206_072026-O.webp",
+      "affiliate_link": "https://meli.la/33UCb5n",
+      "detail_url": "/oferta?slug=creme-anti-atrito-algoo-slick-skin-60g-29379",
+      "price_collected_at": "2026-12-22T21:32:57.196339+00:00"
+    },
+    {
+      "id": 27384,
+      "slug": "marvel-tokon-fighting-souls-ps5-27384",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "MARVEL Tōkon: Fighting Souls - PS5",
+      "short_description": "",
+      "current_price": "176.35",
+      "original_price": "339.90",
+      "discount_pct": "48.00",
+      "image_url": "https://m.media-amazon.com/images/I/91jcz8M6lBL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0GP8M96YY?linkCode=sl2&tag=desconto.bot-20&linkId=7ef1e0ce42b120ddd50bcd5cf9ccc679&th=1",
+      "detail_url": "/oferta?slug=marvel-tokon-fighting-souls-ps5-27384",
+      "price_collected_at": "2026-12-22T21:32:50.947454+00:00"
+    },
+    {
+      "id": 26861,
+      "slug": "perfume-banderas-blue-seduction-eau-de-toilette-200-ml-masculino-26861",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Banderas Blue Seduction Eau de Toilette 200 ml Masculino",
+      "short_description": "",
+      "current_price": "170.00",
+      "original_price": "288.00",
+      "discount_pct": "41.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_618941-MLA87726824011_072025-O.webp",
+      "affiliate_link": "https://meli.la/2QNu8hQ",
+      "detail_url": "/oferta?slug=perfume-banderas-blue-seduction-eau-de-toilette-200-ml-masculino-26861",
+      "price_collected_at": "2026-12-22T21:32:42.940132+00:00"
+    },
+    {
+      "id": 29380,
+      "slug": "notebook-lenovo-ideapad-slim-3-ryzen-7-8840hs-8gb-256gb-ssd-153-linux-83tys01300-29380",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Notebook Lenovo IdeaPad Slim 3 Ryzen 7 8840HS 8GB 256GB SSD 15,3\" Linux 83TYS01300",
+      "short_description": "",
+      "current_price": "3599.00",
+      "original_price": "4499.00",
+      "discount_pct": "20.00",
+      "image_url": "https://m.media-amazon.com/images/I/81M5idLJt3L._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0HJ477D13?linkCode=sl2&tag=desconto.bot-20&linkId=1a456d523d9f5beb1d2277d39e9f0599&th=1",
+      "detail_url": "/oferta?slug=notebook-lenovo-ideapad-slim-3-ryzen-7-8840hs-8gb-256gb-ssd-153-linux-83tys01300-29380",
+      "price_collected_at": "2026-12-22T21:32:37.884198+00:00"
     },
     {
       "id": 29377,
@@ -36,7 +121,92 @@
       "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_895524-MLB106665459319_022026-V-babuche-sandalia-ortopedica-confortavel-antiderrapante-leve.webp",
       "affiliate_link": "https://meli.la/2sQ198q",
       "detail_url": "/oferta?slug=babuche-sandalia-ortopedica-confortavel-antiderrapante-leve-29377",
-      "price_collected_at": "2026-12-22T21:22:21.559077+00:00"
+      "price_collected_at": "2026-12-22T21:32:30.875743+00:00"
+    },
+    {
+      "id": 4051,
+      "slug": "anuncio-patrocinado-vodka-grey-goose-original-750ml-4051",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Vodka Grey Goose Original 750ml",
+      "short_description": "",
+      "current_price": "117.99",
+      "original_price": "174.90",
+      "discount_pct": "33.00",
+      "image_url": "https://m.media-amazon.com/images/I/51gbgFf-Z5L._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B006ILMIGE?linkCode=sl2&tag=desconto.bot-20&linkId=1dc741c2b8c1fdb3228ecedb164c9767&th=1",
+      "detail_url": "/oferta?slug=anuncio-patrocinado-vodka-grey-goose-original-750ml-4051",
+      "price_collected_at": "2026-12-22T21:32:26.897998+00:00"
+    },
+    {
+      "id": 24675,
+      "slug": "perfume-montblanc-explorer-100-ml-24675",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Montblanc Explorer 100 ml",
+      "short_description": "",
+      "current_price": "397.00",
+      "original_price": "484.00",
+      "discount_pct": "17.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_881523-MLA45925425214_052021-AB.webp",
+      "affiliate_link": "https://meli.la/1Z2r151",
+      "detail_url": "/oferta?slug=perfume-montblanc-explorer-100-ml-24675",
+      "price_collected_at": "2026-12-22T21:27:25.600670+00:00"
+    },
+    {
+      "id": 9483,
+      "slug": "protetor-solar-em-bastao-com-cor-fps-9530-9483",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Anúncio patrocinado – Protetor solar em bastão com cor FPS 95#30",
+      "short_description": "",
+      "current_price": "125.00",
+      "original_price": "139.00",
+      "discount_pct": "10.00",
+      "image_url": "https://m.media-amazon.com/images/I/41hwe0xYzRL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B09MW8PG6B?linkCode=sl2&tag=desconto.bot-20&linkId=0461c3db62073b7ce2525b05e5cdaf29&th=1",
+      "detail_url": "/oferta?slug=protetor-solar-em-bastao-com-cor-fps-9530-9483",
+      "price_collected_at": "2026-12-22T21:27:18.045463+00:00"
+    },
+    {
+      "id": 25330,
+      "slug": "kaiak-k-max-natura-masculino-agua-de-colonia-25330",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Kaiak K Max Natura Masculino Água de colônia",
+      "short_description": "",
+      "current_price": "166.00",
+      "original_price": "166.00",
+      "discount_pct": "0.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_844938-MLA84176500750_052025-O.webp",
+      "affiliate_link": "https://meli.la/2DagvMX",
+      "detail_url": "/oferta?slug=kaiak-k-max-natura-masculino-agua-de-colonia-25330",
+      "price_collected_at": "2026-12-22T21:27:10.715697+00:00"
+    },
+    {
+      "id": 22615,
+      "slug": "natura-essencial-exclusivo-eau-de-parfum-masculino-100-ml-22615",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Natura Essencial Exclusivo Eau De Parfum Masculino 100 Ml",
+      "short_description": "",
+      "current_price": "154.00",
+      "original_price": "154.00",
+      "discount_pct": "0.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_935311-MLU77183763780_072024-O.webp",
+      "affiliate_link": "https://meli.la/22UQc2r",
+      "detail_url": "/oferta?slug=natura-essencial-exclusivo-eau-de-parfum-masculino-100-ml-22615",
+      "price_collected_at": "2026-12-22T21:22:35.173957+00:00"
     },
     {
       "id": 26016,
@@ -292,23 +462,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B0C1NLYSW9?linkCode=sl2&tag=desconto.bot-20&linkId=8fdbac2434976f9940990b63f5757195&th=1",
       "detail_url": "/oferta?slug=montblanc-explorer-platinum-edp-60ml-29374",
       "price_collected_at": "2026-12-22T21:02:45.791999+00:00"
-    },
-    {
-      "id": 26861,
-      "slug": "perfume-banderas-blue-seduction-eau-de-toilette-200-ml-masculino-26861",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Perfume Banderas Blue Seduction Eau de Toilette 200 ml Masculino",
-      "short_description": "",
-      "current_price": "170.00",
-      "original_price": "288.00",
-      "discount_pct": "41.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_618941-MLA87726824011_072025-O.webp",
-      "affiliate_link": "https://meli.la/2QNu8hQ",
-      "detail_url": "/oferta?slug=perfume-banderas-blue-seduction-eau-de-toilette-200-ml-masculino-26861",
-      "price_collected_at": "2026-12-22T21:02:39.290033+00:00"
     },
     {
       "id": 29371,
@@ -1380,23 +1533,6 @@
       "affiliate_link": "https://meli.la/2DgA3Gd",
       "detail_url": "/oferta?slug=kit-2-body-splash-masculino-zahad-nuit-absolue-citrico-amadeirado-especiado-21449",
       "price_collected_at": "2026-12-22T20:01:19.275104+00:00"
-    },
-    {
-      "id": 27149,
-      "slug": "perfume-nautica-voyage-eau-de-toilette-masculino-100ml-27149",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Perfume Nautica Voyage Eau De Toilette Masculino 100ml",
-      "short_description": "",
-      "current_price": "106.00",
-      "original_price": "199.00",
-      "discount_pct": "46.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_917458-MLA121114630255_112026-O.webp",
-      "affiliate_link": "https://meli.la/28iYABS",
-      "detail_url": "/oferta?slug=perfume-nautica-voyage-eau-de-toilette-masculino-100ml-27149",
-      "price_collected_at": "2026-12-22T20:01:12.043337+00:00"
     },
     {
       "id": 6304,
@@ -27069,23 +27205,6 @@
       "price_collected_at": "2026-12-21T23:03:05.670258+00:00"
     },
     {
-      "id": 24675,
-      "slug": "perfume-montblanc-explorer-100-ml-24675",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Perfume Montblanc Explorer 100 ml",
-      "short_description": "",
-      "current_price": "397.00",
-      "original_price": "397.00",
-      "discount_pct": "0.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_881523-MLA45925425214_052021-AB.webp",
-      "affiliate_link": "https://meli.la/1Z2r151",
-      "detail_url": "/oferta?slug=perfume-montblanc-explorer-100-ml-24675",
-      "price_collected_at": "2026-12-21T23:02:57.450592+00:00"
-    },
-    {
       "id": 24983,
       "slug": "kit-300-parafusos-chipboard-philips-buchas-e-maleta-24983",
       "marketplace": {
@@ -33918,23 +34037,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B0CB1TW4TY?linkCode=sl2&tag=desconto.bot-20&linkId=1bb3122387b2ebdce93f66a32a400295&th=1",
       "detail_url": "/oferta?slug=tenis-de-corrida-masculino-mizuno-wave-falcon-5-20399",
       "price_collected_at": "2026-12-21T12:58:57.587206+00:00"
-    },
-    {
-      "id": 25330,
-      "slug": "kaiak-k-max-natura-masculino-agua-de-colonia-25330",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Kaiak K Max Natura Masculino Água de colônia",
-      "short_description": "",
-      "current_price": "166.00",
-      "original_price": "166.00",
-      "discount_pct": "0.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_844938-MLA84176500750_052025-O.webp",
-      "affiliate_link": "https://meli.la/2DagvMX",
-      "detail_url": "/oferta?slug=kaiak-k-max-natura-masculino-agua-de-colonia-25330",
-      "price_collected_at": "2026-12-21T12:56:49.784348+00:00"
     },
     {
       "id": 28897,

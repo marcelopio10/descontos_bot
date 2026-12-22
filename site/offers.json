@@ -1,9 +1,247 @@
 {
   "version": "2.0",
-  "generated_at": "2026-12-22T11:50:34.499885+00:00",
+  "generated_at": "2026-12-22T11:58:41.521132+00:00",
   "site_base_url": "https://descontos-bot.vercel.app",
   "disclosure": "Como Associado da Amazon, ganho por compras qualificadas.",
   "offers": [
+    {
+      "id": 29129,
+      "slug": "jack-daniels-tennessee-blackberry-1l-29129",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Jack Daniel's Tennessee Blackberry 1L",
+      "short_description": "",
+      "current_price": "109.99",
+      "original_price": "174.90",
+      "discount_pct": "37.00",
+      "image_url": "https://m.media-amazon.com/images/I/71WPmt-F25L._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0GWRPB2J9?linkCode=sl2&tag=desconto.bot-20&linkId=d849cbf9559fcfed0028e182dbf60137&th=1",
+      "detail_url": "/oferta?slug=jack-daniels-tennessee-blackberry-1l-29129",
+      "price_collected_at": "2026-12-22T11:58:09.631610+00:00"
+    },
+    {
+      "id": 2695,
+      "slug": "whisky-ballantines-finest-blended-escoces-1-litro-2695",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Whisky Ballantine's Finest Blended Escocês - 1 Litro",
+      "short_description": "",
+      "current_price": "64.90",
+      "original_price": "105.90",
+      "discount_pct": "39.00",
+      "image_url": "https://m.media-amazon.com/images/I/51fuirDimQL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B01ERTTV5O?linkCode=sl2&tag=desconto.bot-20&linkId=076dfc409b28bea2a49b72cb2f3f56eb&th=1",
+      "detail_url": "/oferta?slug=whisky-ballantines-finest-blended-escoces-1-litro-2695",
+      "price_collected_at": "2026-12-22T11:58:04.613152+00:00"
+    },
+    {
+      "id": 2668,
+      "slug": "whisky-chivas-regal-12-anos-blended-escoces-1-litro-2668",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Whisky Chivas Regal 12 anos Blended Escocês - 1 litro",
+      "short_description": "",
+      "current_price": "98.89",
+      "original_price": "178.90",
+      "discount_pct": "45.00",
+      "image_url": "https://m.media-amazon.com/images/I/51pLvcYPoYL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B075QHV5LD?linkCode=sl2&tag=desconto.bot-20&linkId=b94c363dc39fac2dc024aa702ce62b8e&th=1",
+      "detail_url": "/oferta?slug=whisky-chivas-regal-12-anos-blended-escoces-1-litro-2668",
+      "price_collected_at": "2026-12-22T11:57:57.971841+00:00"
+    },
+    {
+      "id": 17399,
+      "slug": "omo-lava-roupas-liquido-ultra-power-frasco-18l-17399",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "OMO Lava-Roupas Líquido Ultra Power Frasco 1,8L",
+      "short_description": "",
+      "current_price": "23.99",
+      "original_price": "32.99",
+      "discount_pct": "27.00",
+      "image_url": "https://m.media-amazon.com/images/I/71y1o6ee9IL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0CBCRP3BS?linkCode=sl2&tag=desconto.bot-20&linkId=90c24f9bd33aabc7140e142140df0070&th=1",
+      "detail_url": "/oferta?slug=omo-lava-roupas-liquido-ultra-power-frasco-18l-17399",
+      "price_collected_at": "2026-12-22T11:57:51.852950+00:00"
+    },
+    {
+      "id": 2688,
+      "slug": "gin-tanqueray-london-dry-750ml-2688",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Gin Tanqueray London Dry, 750ml",
+      "short_description": "",
+      "current_price": "80.97",
+      "original_price": "142.90",
+      "discount_pct": "43.00",
+      "image_url": "https://m.media-amazon.com/images/I/71IsSlovFZL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B006I1M8ZU?linkCode=sl2&tag=desconto.bot-20&linkId=904947c26889539bfb43cc39b03df457&th=1",
+      "detail_url": "/oferta?slug=gin-tanqueray-london-dry-750ml-2688",
+      "price_collected_at": "2026-12-22T11:57:45.653402+00:00"
+    },
+    {
+      "id": 2666,
+      "slug": "aperitivo-bitter-campari-748ml-2666",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Aperitivo Bitter Campari 748ml",
+      "short_description": "",
+      "current_price": "45.24",
+      "original_price": "59.90",
+      "discount_pct": "24.00",
+      "image_url": "https://m.media-amazon.com/images/I/71a8-9BtUVL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0CPFJMNZB?linkCode=sl2&tag=desconto.bot-20&linkId=a1af103158e772e67fe50491a983a412&th=1",
+      "detail_url": "/oferta?slug=aperitivo-bitter-campari-748ml-2666",
+      "price_collected_at": "2026-12-22T11:57:39.245671+00:00"
+    },
+    {
+      "id": 2674,
+      "slug": "whisky-johnnie-walker-blonde-750ml-2674",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Whisky Johnnie Walker Blonde 750ml",
+      "short_description": "",
+      "current_price": "44.90",
+      "original_price": "115.90",
+      "discount_pct": "61.00",
+      "image_url": "https://m.media-amazon.com/images/I/51JsUkgA+KL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B08VBXJY7P?linkCode=sl2&tag=desconto.bot-20&linkId=79e4f78f77b95d2b3f4caea12da9a2fa&th=1",
+      "detail_url": "/oferta?slug=whisky-johnnie-walker-blonde-750ml-2674",
+      "price_collected_at": "2026-12-22T11:57:31.246943+00:00"
+    },
+    {
+      "id": 2697,
+      "slug": "buffalo-trace-whisky-ame-sabor-na-750-ml-2697",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Buffalo Trace Whisky Ame Sabor Na 750 Ml | Buffalo Trace Kentucky Straight Bourbon Whiskey, 750ml, 40% Vol, Premiado Blend...",
+      "short_description": "",
+      "current_price": "135.75",
+      "original_price": "179.90",
+      "discount_pct": "25.00",
+      "image_url": "https://m.media-amazon.com/images/I/61hCa34CkOL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B001P4SEXA?linkCode=sl2&tag=desconto.bot-20&linkId=ad0ff6f49ea6fd85da310dd899df961b&th=1",
+      "detail_url": "/oferta?slug=buffalo-trace-whisky-ame-sabor-na-750-ml-2697",
+      "price_collected_at": "2026-12-22T11:57:24.284877+00:00"
+    },
+    {
+      "id": 358,
+      "slug": "whisky-bourbon-makers-mark-750ml-358",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Whisky Bourbon Maker's Mark Kentucky Straight 750 ml",
+      "short_description": "",
+      "current_price": "135.90",
+      "original_price": "135.90",
+      "discount_pct": "0.00",
+      "image_url": "https://m.media-amazon.com/images/I/7199P9zzMGL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B000WLN7AM?linkCode=sl2&tag=desconto.bot-20&linkId=b4fa2a6def42cb0b60ae4c5d89fe6fd9&th=1",
+      "detail_url": "/oferta?slug=whisky-bourbon-makers-mark-750ml-358",
+      "price_collected_at": "2026-12-22T11:57:18.451577+00:00"
+    },
+    {
+      "id": 3637,
+      "slug": "anuncio-patrocinado-jim-beam-whisky-honey-bourbon-1l-3637",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Jim Beam Whisky Honey Bourbon 1L",
+      "short_description": "",
+      "current_price": "74.75",
+      "original_price": "86.59",
+      "discount_pct": "14.00",
+      "image_url": "https://m.media-amazon.com/images/I/71DP7pMQG8L._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B00C80O8AS?linkCode=sl2&tag=desconto.bot-20&linkId=a511732f3a2864055913846a688614ed&th=1",
+      "detail_url": "/oferta?slug=anuncio-patrocinado-jim-beam-whisky-honey-bourbon-1l-3637",
+      "price_collected_at": "2026-12-22T11:57:12.150769+00:00"
+    },
+    {
+      "id": 3181,
+      "slug": "heineken-cerveja-sleek-lata-350ml-pack-12-unidades-3181",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Anúncio patrocinado – Heineken Cerveja Sleek Lata 350ml Pack 12 Unidades",
+      "short_description": "",
+      "current_price": "56.28",
+      "original_price": "67.08",
+      "discount_pct": "16.00",
+      "image_url": "https://m.media-amazon.com/images/I/61FrZocY0CL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0CMXW6ZYB?linkCode=sl2&tag=desconto.bot-20&linkId=270034abef9f33bc288bb217ca26007f&th=1",
+      "detail_url": "/oferta?slug=heineken-cerveja-sleek-lata-350ml-pack-12-unidades-3181",
+      "price_collected_at": "2026-12-22T11:57:05.084111+00:00"
+    },
+    {
+      "id": 7898,
+      "slug": "creme-corporal-hidratante-cetaphil-453-g-pele-sensivel-seca-a-muito-seca-hidratacao-de-48-horas-niacinamida-e-pantenol-provitamina-b5-neutra-7898",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Cetaphil Creme Hidratante Corporal para Pele Seca e Sensível 453g - Hidratação 48h",
+      "short_description": "",
+      "current_price": "67.00",
+      "original_price": "134.00",
+      "discount_pct": "50.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_614856-MLA120686087680_112026-O.webp",
+      "affiliate_link": "https://meli.la/2VP2CT8",
+      "detail_url": "/oferta?slug=creme-corporal-hidratante-cetaphil-453-g-pele-sensivel-seca-a-muito-seca-hidratacao-de-48-horas-niacinamida-e-pantenol-provitamina-b5-neutra-7898",
+      "price_collected_at": "2026-12-22T11:56:21.544224+00:00"
+    },
+    {
+      "id": 17267,
+      "slug": "kit-6-cuecas-boxer-sem-costura-polo-wear-microfibra-17267",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Kit 6 Cuecas Boxer Sem Costura Polo Wear Microfibra",
+      "short_description": "",
+      "current_price": "58.00",
+      "original_price": "99.00",
+      "discount_pct": "41.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_811713-MLB111942331663_052026-V-kit-6-cuecas-boxer-sem-costura-polo-wear-microfibra.webp",
+      "affiliate_link": "https://meli.la/1RtJ58x",
+      "detail_url": "/oferta?slug=kit-6-cuecas-boxer-sem-costura-polo-wear-microfibra-17267",
+      "price_collected_at": "2026-12-22T11:56:17.362898+00:00"
+    },
+    {
+      "id": 24867,
+      "slug": "repelente-eletrico-liquido-sbp-45-noites-35ml-aparelho-novo-com-refil-cheiro-suave-24867",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Repelente Elétrico Líquido SBP, 45 Noites, 35ml | Aparelho novo com refil, Cheiro Suave",
+      "short_description": "",
+      "current_price": "13.99",
+      "original_price": "22.19",
+      "discount_pct": "37.00",
+      "image_url": "https://m.media-amazon.com/images/I/61SC9-vnQzL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B07VLJCJSW?linkCode=sl2&tag=desconto.bot-20&linkId=e7bdae9d717018aae4459d3dba401e89&th=1",
+      "detail_url": "/oferta?slug=repelente-eletrico-liquido-sbp-45-noites-35ml-aparelho-novo-com-refil-cheiro-suave-24867",
+      "price_collected_at": "2026-12-22T11:52:11.110421+00:00"
+    },
     {
       "id": 28988,
       "slug": "vestido-yara-argola-longo-com-fenda-aberto-amarracao-nas-costas-com-bojo-e-forro-28988",
@@ -50,7 +288,7 @@
       "current_price": "29.00",
       "original_price": "54.00",
       "discount_pct": "47.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_763059-MLB86479683899_062025-V-camisas-masculinas-polo-de-alta-qualidade-seven-line.webp",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_627323-MLB86480025873_062025-V-camisas-masculinas-polo-de-alta-qualidade-seven-line.webp",
       "affiliate_link": "https://produto.mercadolivre.com.br/MLB-3888131291-camisas-masculinas-polo-de-alta-qualidade-seven-line-_JM",
       "detail_url": "/oferta?slug=camisas-masculinas-polo-de-alta-qualidade-seven-line-14795",
       "price_collected_at": "2026-12-22T11:49:13.768973+00:00"
@@ -7893,23 +8131,6 @@
       "price_collected_at": "2026-12-22T01:43:00.848868+00:00"
     },
     {
-      "id": 17399,
-      "slug": "omo-lava-roupas-liquido-ultra-power-frasco-18l-17399",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "OMO Lava-Roupas Líquido Ultra Power Frasco 1,8L",
-      "short_description": "",
-      "current_price": "23.99",
-      "original_price": "32.99",
-      "discount_pct": "27.00",
-      "image_url": "https://m.media-amazon.com/images/I/71y1o6ee9IL._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B0CBCRP3BS?linkCode=sl2&tag=desconto.bot-20&linkId=90c24f9bd33aabc7140e142140df0070&th=1",
-      "detail_url": "/oferta?slug=omo-lava-roupas-liquido-ultra-power-frasco-18l-17399",
-      "price_collected_at": "2026-12-22T01:42:56.166985+00:00"
-    },
-    {
       "id": 29084,
       "slug": "jogo-de-panela-aluminio-fundido-batido-grosso-preto-5-pecas-29084",
       "marketplace": {
@@ -8877,23 +9098,6 @@
       "affiliate_link": "https://meli.la/2ttkAZa",
       "detail_url": "/oferta?slug=acerola-e-vai-o-boticario-28099",
       "price_collected_at": "2026-12-22T01:12:39.635292+00:00"
-    },
-    {
-      "id": 2695,
-      "slug": "whisky-ballantines-finest-blended-escoces-1-litro-2695",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Whisky Ballantine's Finest Blended Escocês - 1 Litro",
-      "short_description": "",
-      "current_price": "64.90",
-      "original_price": "105.90",
-      "discount_pct": "39.00",
-      "image_url": "https://m.media-amazon.com/images/I/51fuirDimQL._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B01ERTTV5O?linkCode=sl2&tag=desconto.bot-20&linkId=076dfc409b28bea2a49b72cb2f3f56eb&th=1",
-      "detail_url": "/oferta?slug=whisky-ballantines-finest-blended-escoces-1-litro-2695",
-      "price_collected_at": "2026-12-22T01:12:25.476570+00:00"
     },
     {
       "id": 20450,
@@ -11920,23 +12124,6 @@
       "affiliate_link": "https://produto.mercadolivre.com.br/MLB-3855138191-camisa-de-linho-masculina-manga-curta-para-vero-moda-praia-_JM",
       "detail_url": "/oferta?slug=camisa-de-linho-masculina-manga-curta-para-verao-moda-praia-25385",
       "price_collected_at": "2026-12-21T23:52:38.358733+00:00"
-    },
-    {
-      "id": 3181,
-      "slug": "heineken-cerveja-sleek-lata-350ml-pack-12-unidades-3181",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Heineken Cerveja Sleek Lata 350ml Pack 12 Unidades",
-      "short_description": "",
-      "current_price": "56.28",
-      "original_price": "67.08",
-      "discount_pct": "16.00",
-      "image_url": "https://m.media-amazon.com/images/I/61FrZocY0CL._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B0CMXW6ZYB?linkCode=sl2&tag=desconto.bot-20&linkId=270034abef9f33bc288bb217ca26007f&th=1",
-      "detail_url": "/oferta?slug=heineken-cerveja-sleek-lata-350ml-pack-12-unidades-3181",
-      "price_collected_at": "2026-12-21T23:52:34.447872+00:00"
     },
     {
       "id": 2681,
@@ -25877,23 +26064,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B0D6NLHV8N?linkCode=sl2&tag=desconto.bot-20&linkId=5008edfa396e85c81595a01fc6798db9&th=1",
       "detail_url": "/oferta?slug=jbl-fone-de-ouvido-com-fio-quantum-100m2-headset-gamer-over-ear-microfone-removivel-preto-11613",
       "price_collected_at": "2026-12-21T01:12:10.346667+00:00"
-    },
-    {
-      "id": 17267,
-      "slug": "kit-6-cuecas-boxer-sem-costura-polo-wear-microfibra-17267",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Kit 6 Cuecas Boxer Sem Costura Polo Wear Microfibra",
-      "short_description": "",
-      "current_price": "58.00",
-      "original_price": "99.00",
-      "discount_pct": "41.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_811713-MLB111942331663_052026-V-kit-6-cuecas-boxer-sem-costura-polo-wear-microfibra.webp",
-      "affiliate_link": "https://meli.la/1RtJ58x",
-      "detail_url": "/oferta?slug=kit-6-cuecas-boxer-sem-costura-polo-wear-microfibra-17267",
-      "price_collected_at": "2026-12-21T01:12:03.473944+00:00"
     },
     {
       "id": 28845,

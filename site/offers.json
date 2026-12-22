@@ -1,9 +1,536 @@
 {
   "version": "2.0",
-  "generated_at": "2026-12-22T23:46:29.237786+00:00",
+  "generated_at": "2026-12-22T23:59:27.330793+00:00",
   "site_base_url": "https://descontos-bot.vercel.app",
   "disclosure": "Como Associado da Amazon, ganho por compras qualificadas.",
   "offers": [
+    {
+      "id": 27115,
+      "slug": "ricca-escova-raquete-flex-pink-desembaraca-sem-quebrar-para-todos-os-tipos-de-cabelo-1-unidade-27115",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Ricca Escova Raquete Flex Pink, Desembaraça sem quebrar, para todos os tipos de cabelo, 1 unidade",
+      "short_description": "",
+      "current_price": "24.99",
+      "original_price": "32.10",
+      "discount_pct": "22.00",
+      "image_url": "https://m.media-amazon.com/images/I/51GLf23KitL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B09VC4DCCF?linkCode=sl2&tag=desconto.bot-20&linkId=c20516b1ac6b2a5e38c9420881347673&th=1",
+      "detail_url": "/oferta?slug=ricca-escova-raquete-flex-pink-desembaraca-sem-quebrar-para-todos-os-tipos-de-cabelo-1-unidade-27115",
+      "price_collected_at": "2026-12-22T23:58:22.021448+00:00"
+    },
+    {
+      "id": 29410,
+      "slug": "perfume-arabe-bidaya-parfums-sex-on-the-rocks-unissex-eau-de-parfum-100ml-oriental-amadeirado-gourmand-29410",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Arabe Bidaya Parfums Sex On The Rocks Unissex Eau de Parfum (100ml) Oriental Amadeirado Gourmand",
+      "short_description": "",
+      "current_price": "230.00",
+      "original_price": "438.00",
+      "discount_pct": "47.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_655171-MLA117541893863_092026-O.webp",
+      "affiliate_link": "https://meli.la/2EqfkTd",
+      "detail_url": "/oferta?slug=perfume-arabe-bidaya-parfums-sex-on-the-rocks-unissex-eau-de-parfum-100ml-oriental-amadeirado-gourmand-29410",
+      "price_collected_at": "2026-12-22T23:58:15.824104+00:00"
+    },
+    {
+      "id": 27118,
+      "slug": "lava-loucas-brastemp-8-servicos-preta-blf08ae-220v-27118",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Lava Louças Brastemp 8 Serviços Preta - BLF08AE 220v",
+      "short_description": "",
+      "current_price": "1899.90",
+      "original_price": "1999.90",
+      "discount_pct": "5.00",
+      "image_url": "https://m.media-amazon.com/images/I/41tKY4i3RqL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0CKCQJWSD?linkCode=sl2&tag=desconto.bot-20&linkId=d764435f23cef5709df51373bce57637&th=1",
+      "detail_url": "/oferta?slug=lava-loucas-brastemp-8-servicos-preta-blf08ae-220v-27118",
+      "price_collected_at": "2026-12-22T23:58:11.074086+00:00"
+    },
+    {
+      "id": 16223,
+      "slug": "protetor-solar-bastao-fps90-com-cor-3-15g-sallve-16223",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Protetor Solar Bastão Fps90 Com Cor 3 15g Sallve",
+      "short_description": "",
+      "current_price": "63.00",
+      "original_price": "79.00",
+      "discount_pct": "20.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_724050-MLA99924815905_112025-O.webp",
+      "affiliate_link": "https://meli.la/1aGK44P",
+      "detail_url": "/oferta?slug=protetor-solar-bastao-fps90-com-cor-3-15g-sallve-16223",
+      "price_collected_at": "2026-12-22T23:58:03.873823+00:00"
+    },
+    {
+      "id": 29411,
+      "slug": "fitoshampoo-hidratante-de-aloe-vera-cuidado-capilar-natural-e-sustentavel-250ml-29411",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Fitoshampoo Hidratante de Aloe Vera | Cuidado Capilar Natural e Sustentável | 250ml",
+      "short_description": "",
+      "current_price": "74.44",
+      "original_price": "87.90",
+      "discount_pct": "15.00",
+      "image_url": "https://m.media-amazon.com/images/I/41HCthG4Y1L._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0D3JLNC79?linkCode=sl2&tag=desconto.bot-20&linkId=f52077d99620d555e6832dc49e25da5c&th=1",
+      "detail_url": "/oferta?slug=fitoshampoo-hidratante-de-aloe-vera-cuidado-capilar-natural-e-sustentavel-250ml-29411",
+      "price_collected_at": "2026-12-22T23:57:58.175421+00:00"
+    },
+    {
+      "id": 17267,
+      "slug": "kit-6-cuecas-boxer-sem-costura-polo-wear-microfibra-17267",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Kit 6 Cuecas Boxer Sem Costura Polo Wear Microfibra",
+      "short_description": "",
+      "current_price": "58.00",
+      "original_price": "99.00",
+      "discount_pct": "41.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_811713-MLB111942331663_052026-V-kit-6-cuecas-boxer-sem-costura-polo-wear-microfibra.webp",
+      "affiliate_link": "https://meli.la/1RtJ58x",
+      "detail_url": "/oferta?slug=kit-6-cuecas-boxer-sem-costura-polo-wear-microfibra-17267",
+      "price_collected_at": "2026-12-22T23:57:50.063237+00:00"
+    },
+    {
+      "id": 28580,
+      "slug": "nivea-men-creme-4-em-1-30g-hidratacao-intensa-evita-ressecamento-corporal-facial-maos-pos-barba-pele-normal-e-extra-28580",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "NIVEA MEN Creme 4 em 1 30g, Hidratação Intensa, Evita Ressecamento, Corporal, Facial, Mãos, Pós Barba, Pele Normal e Extra...",
+      "short_description": "",
+      "current_price": "12.91",
+      "original_price": "12.91",
+      "discount_pct": "0.00",
+      "image_url": "https://m.media-amazon.com/images/I/51N4FtiyYWL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B07Y29XTVQ?linkCode=sl2&tag=desconto.bot-20&linkId=7972ada7c2d3505f52e5ef6ce4d74eb7&th=1",
+      "detail_url": "/oferta?slug=nivea-men-creme-4-em-1-30g-hidratacao-intensa-evita-ressecamento-corporal-facial-maos-pos-barba-pele-normal-e-extra-28580",
+      "price_collected_at": "2026-12-22T23:57:43.765230+00:00"
+    },
+    {
+      "id": 692,
+      "slug": "blusa-regata-feminino-decote-quadrado-alca-grossa-casual-692",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Blusa Regata Feminino Decote Quadrado Alça Grossa Casual",
+      "short_description": "",
+      "current_price": "29.00",
+      "original_price": "49.00",
+      "discount_pct": "40.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_872646-MLB85358320852_062025-V-blusa-regata-feminino-decote-quadrado-alca-grossa-casual.webp",
+      "affiliate_link": "https://meli.la/2Dmf4FK",
+      "detail_url": "/oferta?slug=blusa-regata-feminino-decote-quadrado-alca-grossa-casual-692",
+      "price_collected_at": "2026-12-22T23:57:34.953534+00:00"
+    },
+    {
+      "id": 4843,
+      "slug": "laminas-de-reposicao-originais-philips-oneblade-qp22051-aco-inoxidavel-raspa-apara-e-contorna-pacote-com-2-compative-4843",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Philips OneBlade QP220/51 Lâminas de Reposição Masculinas em Aço Inoxidável – Pacote com 2 Unidades",
+      "short_description": "",
+      "current_price": "94.91",
+      "original_price": "159.90",
+      "discount_pct": "41.00",
+      "image_url": "https://m.media-amazon.com/images/I/61Nh-2olwUL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B00T5AVD0C?linkCode=sl2&tag=desconto.bot-20&linkId=4dad17692ff8e4ac10ca2fb6f42c9752&th=1",
+      "detail_url": "/oferta?slug=laminas-de-reposicao-originais-philips-oneblade-qp22051-aco-inoxidavel-raspa-apara-e-contorna-pacote-com-2-compative-4843",
+      "price_collected_at": "2026-12-22T23:57:28.965660+00:00"
+    },
+    {
+      "id": 17455,
+      "slug": "fone-de-ouvido-bluetooth-jbl-wave-buds-2-fit-preto-17455",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Fone De Ouvido Bluetooth JBL Wave Buds 2 Fit Preto",
+      "short_description": "",
+      "current_price": "265.00",
+      "original_price": "450.00",
+      "discount_pct": "41.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_705864-MLA99523953334_122025-O.webp",
+      "affiliate_link": "https://meli.la/2VHbm1H",
+      "detail_url": "/oferta?slug=fone-de-ouvido-bluetooth-jbl-wave-buds-2-fit-preto-17455",
+      "price_collected_at": "2026-12-22T23:57:19.414969+00:00"
+    },
+    {
+      "id": 29412,
+      "slug": "lava-e-seca-hisense-3s-128-kg-inverter-wi-fi-e-funcao-steam-branca-127v-wd3s1243bw1-29412",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Lava e Seca Hisense 3S 12/8 kg Inverter Wi-Fi e Função Steam Branca 127V - WD3S1243BW1",
+      "short_description": "",
+      "current_price": "2507.79",
+      "original_price": "3499.00",
+      "discount_pct": "28.00",
+      "image_url": "https://m.media-amazon.com/images/I/712olyhIoBL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B08DMTXH29?linkCode=sl2&tag=desconto.bot-20&linkId=5431933d8429b902c4000519ca67eb65&th=1",
+      "detail_url": "/oferta?slug=lava-e-seca-hisense-3s-128-kg-inverter-wi-fi-e-funcao-steam-branca-127v-wd3s1243bw1-29412",
+      "price_collected_at": "2026-12-22T23:57:14.727535+00:00"
+    },
+    {
+      "id": 25063,
+      "slug": "smart-tv-samsung-50-crystal-uhd-4k-crystal-processor-4k-hdr10-bluetooth-wi-fi-lh50behhvggxzd-25063",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Smart TV Samsung 50\" Crystal UHD 4K Tizen, Crystal Processor 4K, HDR10+, Bluetooth, Wi-Fi - LH50BEHHVGGXZD",
+      "short_description": "",
+      "current_price": "2429.00",
+      "original_price": "3499.00",
+      "discount_pct": "30.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_953440-MLA121996670122_122026-O.webp",
+      "affiliate_link": "https://meli.la/1rJvx8C",
+      "detail_url": "/oferta?slug=smart-tv-samsung-50-crystal-uhd-4k-crystal-processor-4k-hdr10-bluetooth-wi-fi-lh50behhvggxzd-25063",
+      "price_collected_at": "2026-12-22T23:57:07.932358+00:00"
+    },
+    {
+      "id": 13336,
+      "slug": "oculos-de-sol-saint-germain-dourado-harbor-aviador-uv400-lente-preto-desenho-espelho-13336",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Óculos De Sol Saint Germain Dourado Harbor Aviador Uv400 Lente Preto Desenho Espelho",
+      "short_description": "",
+      "current_price": "59.00",
+      "original_price": "183.00",
+      "discount_pct": "67.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_922132-MLA99949515241_112025-O.webp",
+      "affiliate_link": "https://meli.la/1V5LBkE",
+      "detail_url": "/oferta?slug=oculos-de-sol-saint-germain-dourado-harbor-aviador-uv400-lente-preto-desenho-espelho-13336",
+      "price_collected_at": "2026-12-22T23:54:39.549273+00:00"
+    },
+    {
+      "id": 26916,
+      "slug": "tablet-samsung-galaxy-tab-a11-samsung-galaxy-buds-core-fone-de-ouvido-sem-fio-cancelamento-de-ruido-interprete-inteli-26916",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Tablet Samsung Galaxy TAB A11 +Samsung Galaxy Buds Core, Fone de Ouvido, sem fio, cancelamento de ruído, interprete inteli...",
+      "short_description": "",
+      "current_price": "1367.00",
+      "original_price": "1367.00",
+      "discount_pct": "0.00",
+      "image_url": "https://m.media-amazon.com/images/I/51M71JHWbmL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0G1TVJWRR?linkCode=sl2&tag=desconto.bot-20&linkId=7da3ec080687c32556ef1764fc48e85e&th=1",
+      "detail_url": "/oferta?slug=tablet-samsung-galaxy-tab-a11-samsung-galaxy-buds-core-fone-de-ouvido-sem-fio-cancelamento-de-ruido-interprete-inteli-26916",
+      "price_collected_at": "2026-12-22T23:53:05.764169+00:00"
+    },
+    {
+      "id": 4086,
+      "slug": "jogo-de-toalhas-4-pecas-toquio-banho-altenburg-branco-e-azul-deep-liso-4086",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Jogo De Toalhas 4 peças Tóquio Banho Altenburg",
+      "short_description": "",
+      "current_price": "74.00",
+      "original_price": "139.00",
+      "discount_pct": "46.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_949458-MLA96155420883_102025-O.webp",
+      "affiliate_link": "https://meli.la/2AEGjgS",
+      "detail_url": "/oferta?slug=jogo-de-toalhas-4-pecas-toquio-banho-altenburg-branco-e-azul-deep-liso-4086",
+      "price_collected_at": "2026-12-22T23:52:58.890887+00:00"
+    },
+    {
+      "id": 3943,
+      "slug": "licor-amarula-cream-17-de-teor-alcoolico-garrafa-750ml-amarula-original-3943",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Licor Amarula Cream, 17% de Teor Alcoólico, Garrafa 750ml, Amarula Original",
+      "short_description": "",
+      "current_price": "94.06",
+      "original_price": "141.84",
+      "discount_pct": "34.00",
+      "image_url": "https://m.media-amazon.com/images/I/41KC3kUqilL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B008V6PVBS?linkCode=sl2&tag=desconto.bot-20&linkId=4063687987b0fc2d9cd704d38d66554d&th=1",
+      "detail_url": "/oferta?slug=licor-amarula-cream-17-de-teor-alcoolico-garrafa-750ml-amarula-original-3943",
+      "price_collected_at": "2026-12-22T23:52:53.601023+00:00"
+    },
+    {
+      "id": 7243,
+      "slug": "natura-biografia-assinatura-edt-100ml-para-masculino-7243",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Natura Biografia Assinatura Tradicional EDT 100ml para masculino",
+      "short_description": "",
+      "current_price": "118.00",
+      "original_price": "118.00",
+      "discount_pct": "0.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_995496-MLA84844965165_052025-O.webp",
+      "affiliate_link": "https://meli.la/1kesksw",
+      "detail_url": "/oferta?slug=natura-biografia-assinatura-edt-100ml-para-masculino-7243",
+      "price_collected_at": "2026-12-22T23:52:46.009893+00:00"
+    },
+    {
+      "id": 29407,
+      "slug": "smart-tv-tcl-55p8ls-4k-qled-google-tv-55-polegadas-tela-hva-controle-preciso-de-iluminacao-29407",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Smart TV TCL 55P8LS, 4K QLED, Google TV, 55 Polegadas | Tela HVA, Controle Preciso de Iluminação",
+      "short_description": "",
+      "current_price": "2699.99",
+      "original_price": "3099.00",
+      "discount_pct": "13.00",
+      "image_url": "https://m.media-amazon.com/images/I/918oKJXHGML._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0HGBZH7DM?linkCode=sl2&tag=desconto.bot-20&linkId=a02d33a2bb9f220a2409ca9dd79a0909&th=1",
+      "detail_url": "/oferta?slug=smart-tv-tcl-55p8ls-4k-qled-google-tv-55-polegadas-tela-hva-controle-preciso-de-iluminacao-29407",
+      "price_collected_at": "2026-12-22T23:52:41.938852+00:00"
+    },
+    {
+      "id": 10770,
+      "slug": "jogo-de-toalhas-altenburg-toquio-banho-4-10770",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Jogo De Toalhas Altenburg Tóquio Banho 4",
+      "short_description": "",
+      "current_price": "85.00",
+      "original_price": "139.00",
+      "discount_pct": "38.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_883239-MLA96147236813_102025-O.webp",
+      "affiliate_link": "https://meli.la/2sKfU2z",
+      "detail_url": "/oferta?slug=jogo-de-toalhas-altenburg-toquio-banho-4-10770",
+      "price_collected_at": "2026-12-22T23:52:36.287642+00:00"
+    },
+    {
+      "id": 11629,
+      "slug": "samsung-galaxy-buds-core-fone-de-ouvido-sem-fio-cancelamento-de-ruido-interprete-inteligente-11629",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Samsung Galaxy Buds Core, Fone de Ouvido, sem fio, cancelamento de ruído, interprete inteligente",
+      "short_description": "",
+      "current_price": "173.39",
+      "original_price": "399.00",
+      "discount_pct": "57.00",
+      "image_url": "https://m.media-amazon.com/images/I/31GMcveipGL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0FP8KDP36?linkCode=sl2&tag=desconto.bot-20&linkId=2cd25f1ddfa1a2bfaca23dcab4b1c80b&th=1",
+      "detail_url": "/oferta?slug=samsung-galaxy-buds-core-fone-de-ouvido-sem-fio-cancelamento-de-ruido-interprete-inteligente-11629",
+      "price_collected_at": "2026-12-22T23:52:32.531148+00:00"
+    },
+    {
+      "id": 27129,
+      "slug": "isdin-oleo-de-banho-ureadin-calm-oleogel-400ml-27129",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "ISDIN Óleo de Banho Ureadin Calm OleoGel - 400ml",
+      "short_description": "",
+      "current_price": "107.89",
+      "original_price": "131.90",
+      "discount_pct": "18.00",
+      "image_url": "https://m.media-amazon.com/images/I/61n++Kb6fsL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0D3J37TLY?linkCode=sl2&tag=desconto.bot-20&linkId=f41ac6e99bb18a0e0d8ea0e5bfe6a5a4&th=1",
+      "detail_url": "/oferta?slug=isdin-oleo-de-banho-ureadin-calm-oleogel-400ml-27129",
+      "price_collected_at": "2026-12-22T23:52:19.978293+00:00"
+    },
+    {
+      "id": 29408,
+      "slug": "lattafa-al-nashama-caprice-edp-100ml-29408",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Lattafa Al Nashama Caprice Edp 100ml",
+      "short_description": "",
+      "current_price": "189.00",
+      "original_price": "189.00",
+      "discount_pct": "0.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_644579-MLA100361366344_122025-V-lattafa-al-nashama-caprice-edp-100ml.webp",
+      "affiliate_link": "https://produto.mercadolivre.com.br/MLB-4448169793-lattafa-al-nashama-caprice-edp-100ml-_JM",
+      "detail_url": "/oferta?slug=lattafa-al-nashama-caprice-edp-100ml-29408",
+      "price_collected_at": "2026-12-22T23:52:13.210891+00:00"
+    },
+    {
+      "id": 29409,
+      "slug": "oleo-capilar-koleston-poderoso-9-em-1-100ml-nove-beneficios-em-um-oleo-29409",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Óleo Capilar Koleston Poderoso 9 em 1-100ml | Nove benefícios em um óleo",
+      "short_description": "",
+      "current_price": "29.99",
+      "original_price": "29.99",
+      "discount_pct": "0.00",
+      "image_url": "https://m.media-amazon.com/images/I/61wkBV50I0L._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0FWKQ6RGY?linkCode=sl2&tag=desconto.bot-20&linkId=bb5fb6b0c020675d0df443cce8c9bb39&th=1",
+      "detail_url": "/oferta?slug=oleo-capilar-koleston-poderoso-9-em-1-100ml-nove-beneficios-em-um-oleo-29409",
+      "price_collected_at": "2026-12-22T23:52:07.844336+00:00"
+    },
+    {
+      "id": 16471,
+      "slug": "armani-beauty-perfume-masculino-stronger-with-you-eau-de-toilette-50ml-16471",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Armani Beauty Perfume Masculino Stronger With You Eau de Toilette 50ml",
+      "short_description": "",
+      "current_price": "329.00",
+      "original_price": "629.00",
+      "discount_pct": "47.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_700968-MLA100853776915_122025-O.webp",
+      "affiliate_link": "https://meli.la/14YzrVC",
+      "detail_url": "/oferta?slug=armani-beauty-perfume-masculino-stronger-with-you-eau-de-toilette-50ml-16471",
+      "price_collected_at": "2026-12-22T23:51:53.879339+00:00"
+    },
+    {
+      "id": 26195,
+      "slug": "iphone-air-512-gb-dourado-claro-somente-esim-distribuidor-autorizado-26195",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "iPhone Air 512 GB - Dourado-claro - somente eSIM - Distribuidor Autorizado",
+      "short_description": "",
+      "current_price": "5669.00",
+      "original_price": "11999.00",
+      "discount_pct": "52.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_880392-MLA95398509144_102025-O.webp",
+      "affiliate_link": "https://meli.la/1EX8gLA",
+      "detail_url": "/oferta?slug=iphone-air-512-gb-dourado-claro-somente-esim-distribuidor-autorizado-26195",
+      "price_collected_at": "2026-12-22T23:51:43.757408+00:00"
+    },
+    {
+      "id": 477,
+      "slug": "kit-4-shorts-2-em-1-duplo-dryfit-masculino-compressao-termic-477",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Kit 4 Shorts 2 Em 1 Duplo Dryfit Masculino Compressão Térmic",
+      "short_description": "",
+      "current_price": "96.00",
+      "original_price": "142.00",
+      "discount_pct": "31.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_878492-MLB108664426620_032026-V-kit-4-shorts-2-em-1-duplo-dryfit-masculino-compresso-termic.webp",
+      "affiliate_link": "https://meli.la/2kiNGV8",
+      "detail_url": "/oferta?slug=kit-4-shorts-2-em-1-duplo-dryfit-masculino-compressao-termic-477",
+      "price_collected_at": "2026-12-22T23:51:33.272906+00:00"
+    },
+    {
+      "id": 16708,
+      "slug": "oculos-de-sol-saint-germain-siena-oval-tartaruga-para-mulher-com-lente-marrom-e-protecao-uv400-16708",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Óculos De Sol Siena Oval Tartaruga Para Mulher Com Lente Marrom",
+      "short_description": "",
+      "current_price": "78.00",
+      "original_price": "183.00",
+      "discount_pct": "56.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_745662-MLA118593980280_102026-O.webp",
+      "affiliate_link": "https://meli.la/2BwLH8Y",
+      "detail_url": "/oferta?slug=oculos-de-sol-saint-germain-siena-oval-tartaruga-para-mulher-com-lente-marrom-e-protecao-uv400-16708",
+      "price_collected_at": "2026-12-22T23:51:25.774960+00:00"
+    },
+    {
+      "id": 88,
+      "slug": "creatina-monohidratada-1kg-soldiers-nutrition-100-pura-importada-alta-performance-musculo-treino-sem-sabor-88",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Creatina Soldiers Nutrition em pó Sem sabor x 1kg",
+      "short_description": "",
+      "current_price": "68.00",
+      "original_price": "99.00",
+      "discount_pct": "31.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_688379-MLB118205018580_102026-O.webp",
+      "affiliate_link": "https://meli.la/2kicsTn",
+      "detail_url": "/oferta?slug=creatina-monohidratada-1kg-soldiers-nutrition-100-pura-importada-alta-performance-musculo-treino-sem-sabor-88",
+      "price_collected_at": "2026-12-22T23:51:20.993460+00:00"
+    },
+    {
+      "id": 17143,
+      "slug": "relogio-orient-masculino-mbss1004a-prata-analogico-aco-inoxidavel-17143",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Relógio Orient Masculino MBSS1004A Prata Analógico Aço Inoxidável",
+      "short_description": "",
+      "current_price": "253.00",
+      "original_price": "397.00",
+      "discount_pct": "36.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_717779-MLA113357821479_062026-O.webp",
+      "affiliate_link": "https://meli.la/2xeu4nC",
+      "detail_url": "/oferta?slug=relogio-orient-masculino-mbss1004a-prata-analogico-aco-inoxidavel-17143",
+      "price_collected_at": "2026-12-22T23:47:48.568777+00:00"
+    },
+    {
+      "id": 24365,
+      "slug": "perfume-arabe-fragrancia-lattafa-pride-pisa-edp-100ml-original-24365",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Árabe Fragrância Lattafa Pride Pisa Edp 100ml Original",
+      "short_description": "",
+      "current_price": "339.00",
+      "original_price": "339.00",
+      "discount_pct": "0.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_735346-MLU78661619854_092024-O.webp",
+      "affiliate_link": "https://meli.la/1SKDAzu",
+      "detail_url": "/oferta?slug=perfume-arabe-fragrancia-lattafa-pride-pisa-edp-100ml-original-24365",
+      "price_collected_at": "2026-12-22T23:47:36.404399+00:00"
+    },
+    {
+      "id": 29406,
+      "slug": "kit-cobre-leito-colcha-queen-3-pecas-boutis-lisas-dupla-face-porta-travesseiro-aba-americana-off-white-29406",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Kit Cobre Leito Colcha Queen 3 Peças Boutis Lisas Dupla Face Porta Travesseiro Aba Americana Off White",
+      "short_description": "",
+      "current_price": "78.00",
+      "original_price": "189.00",
+      "discount_pct": "58.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_785383-MLA118259616153_092026-O.webp",
+      "affiliate_link": "https://produto.mercadolivre.com.br/MLB-5291339841",
+      "detail_url": "/oferta?slug=kit-cobre-leito-colcha-queen-3-pecas-boutis-lisas-dupla-face-porta-travesseiro-aba-americana-off-white-29406",
+      "price_collected_at": "2026-12-22T23:47:24.980658+00:00"
+    },
     {
       "id": 29403,
       "slug": "gopro-lit-hero-camera-de-acao-compacta-4k60-ultra-hd-com-luz-integrada-29403",
@@ -90,23 +617,6 @@
       "price_collected_at": "2026-12-22T23:42:47.023179+00:00"
     },
     {
-      "id": 26195,
-      "slug": "iphone-air-512-gb-dourado-claro-somente-esim-distribuidor-autorizado-26195",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "iPhone Air 512 GB - Dourado-claro - somente eSIM - Distribuidor Autorizado",
-      "short_description": "",
-      "current_price": "5669.00",
-      "original_price": "11999.00",
-      "discount_pct": "52.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_880392-MLA95398509144_102025-O.webp",
-      "affiliate_link": "https://meli.la/1EX8gLA",
-      "detail_url": "/oferta?slug=iphone-air-512-gb-dourado-claro-somente-esim-distribuidor-autorizado-26195",
-      "price_collected_at": "2026-12-22T23:42:24.434038+00:00"
-    },
-    {
       "id": 27116,
       "slug": "jogo-de-panelas-aco-inox-jasmin-4-pecas-fundo-triplo-com-inducao-brinox-27116",
       "marketplace": {
@@ -122,23 +632,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B0CNSBGC4T?linkCode=sl2&tag=desconto.bot-20&linkId=ef92ebe4ba2c44625959f10ae03be5ea&th=1",
       "detail_url": "/oferta?slug=jogo-de-panelas-aco-inox-jasmin-4-pecas-fundo-triplo-com-inducao-brinox-27116",
       "price_collected_at": "2026-12-22T23:42:19.082745+00:00"
-    },
-    {
-      "id": 88,
-      "slug": "creatina-monohidratada-1kg-soldiers-nutrition-100-pura-importada-alta-performance-musculo-treino-sem-sabor-88",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Creatina Soldiers Nutrition em pó Sem sabor x 1kg",
-      "short_description": "",
-      "current_price": "68.00",
-      "original_price": "99.00",
-      "discount_pct": "31.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_688379-MLB118205018580_102026-O.webp",
-      "affiliate_link": "https://meli.la/2kicsTn",
-      "detail_url": "/oferta?slug=creatina-monohidratada-1kg-soldiers-nutrition-100-pura-importada-alta-performance-musculo-treino-sem-sabor-88",
-      "price_collected_at": "2026-12-22T23:42:11.634853+00:00"
     },
     {
       "id": 29398,
@@ -411,23 +904,6 @@
       "affiliate_link": "https://meli.la/28HTtPA",
       "detail_url": "/oferta?slug=beta-alanina-200g-formula-avancada-100-pura-com-117-doses-3vs-nutrition-12506",
       "price_collected_at": "2026-12-22T23:22:21.849466+00:00"
-    },
-    {
-      "id": 11629,
-      "slug": "samsung-galaxy-buds-core-fone-de-ouvido-sem-fio-cancelamento-de-ruido-interprete-inteligente-11629",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Samsung Galaxy Buds Core, Fone de Ouvido, sem fio, cancelamento de ruído, interprete inteligente",
-      "short_description": "",
-      "current_price": "173.39",
-      "original_price": "399.00",
-      "discount_pct": "57.00",
-      "image_url": "https://m.media-amazon.com/images/I/31GMcveipGL._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B0FP8KDP36?linkCode=sl2&tag=desconto.bot-20&linkId=2cd25f1ddfa1a2bfaca23dcab4b1c80b&th=1",
-      "detail_url": "/oferta?slug=samsung-galaxy-buds-core-fone-de-ouvido-sem-fio-cancelamento-de-ruido-interprete-inteligente-11629",
-      "price_collected_at": "2026-12-22T23:18:02.603071+00:00"
     },
     {
       "id": 16240,
@@ -4136,23 +4612,6 @@
       "price_collected_at": "2026-12-22T20:47:10.254666+00:00"
     },
     {
-      "id": 13336,
-      "slug": "oculos-de-sol-saint-germain-dourado-harbor-aviador-uv400-lente-preto-desenho-espelho-13336",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Óculos De Sol Saint Germain Dourado Harbor Aviador Uv400 Lente Preto Desenho Espelho",
-      "short_description": "",
-      "current_price": "59.00",
-      "original_price": "183.00",
-      "discount_pct": "67.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_922132-MLA99949515241_112025-O.webp",
-      "affiliate_link": "https://meli.la/1V5LBkE",
-      "detail_url": "/oferta?slug=oculos-de-sol-saint-germain-dourado-harbor-aviador-uv400-lente-preto-desenho-espelho-13336",
-      "price_collected_at": "2026-12-22T20:39:04.431607+00:00"
-    },
-    {
       "id": 16814,
       "slug": "maquininha-3-em-1-kemei-km-1910-aparador-pelo-corpo-agua-resistente-16814",
       "marketplace": {
@@ -4253,23 +4712,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B0BWPG9333?linkCode=sl2&tag=desconto.bot-20&linkId=290d635208b4b54e1930256ae90f8ef9&th=1",
       "detail_url": "/oferta?slug=frigideira-tefal-jamie-oliver-20cm-inox-com-fundo-de-inducao-revestimento-titanium-e-thermo-sinal-29369",
       "price_collected_at": "2026-12-22T20:37:18.169534+00:00"
-    },
-    {
-      "id": 16471,
-      "slug": "armani-beauty-perfume-masculino-stronger-with-you-eau-de-toilette-50ml-16471",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Armani Beauty Perfume Masculino Stronger With You Eau de Toilette 50ml",
-      "short_description": "",
-      "current_price": "329.00",
-      "original_price": "629.00",
-      "discount_pct": "47.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_700968-MLA100853776915_122025-O.webp",
-      "affiliate_link": "https://meli.la/14YzrVC",
-      "detail_url": "/oferta?slug=armani-beauty-perfume-masculino-stronger-with-you-eau-de-toilette-50ml-16471",
-      "price_collected_at": "2026-12-22T20:32:43.924113+00:00"
     },
     {
       "id": 29367,
@@ -4559,23 +5001,6 @@
       "affiliate_link": "https://meli.la/1KLusfb",
       "detail_url": "/oferta?slug=bicicleta-aro-29-gts-dexter-24-marchas-freio-a-disco-cor-preto-com-pinkazul-tamanho-do-quadro-19-29260",
       "price_collected_at": "2026-12-22T20:14:04.520295+00:00"
-    },
-    {
-      "id": 16708,
-      "slug": "oculos-de-sol-saint-germain-siena-oval-tartaruga-para-mulher-com-lente-marrom-e-protecao-uv400-16708",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Óculos De Sol Siena Oval Tartaruga Para Mulher Com Lente Marrom E Proteção Uv400",
-      "short_description": "",
-      "current_price": "63.00",
-      "original_price": "70.00",
-      "discount_pct": "9.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_745662-MLA118593980280_102026-O.webp",
-      "affiliate_link": "https://produto.mercadolivre.com.br/MLB-5738431164",
-      "detail_url": "/oferta?slug=oculos-de-sol-saint-germain-siena-oval-tartaruga-para-mulher-com-lente-marrom-e-protecao-uv400-16708",
-      "price_collected_at": "2026-12-22T20:13:49.488910+00:00"
     },
     {
       "id": 29359,
@@ -16257,23 +16682,6 @@
       "price_collected_at": "2026-12-22T15:32:22.465915+00:00"
     },
     {
-      "id": 477,
-      "slug": "kit-4-shorts-2-em-1-duplo-dryfit-masculino-compressao-termic-477",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Kit 4 Shorts 2 Em 1 Duplo Dryfit Masculino Compressão Térmic",
-      "short_description": "",
-      "current_price": "96.00",
-      "original_price": "142.00",
-      "discount_pct": "31.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_878492-MLB108664426620_032026-V-kit-4-shorts-2-em-1-duplo-dryfit-masculino-compresso-termic.webp",
-      "affiliate_link": "https://meli.la/2kiNGV8",
-      "detail_url": "/oferta?slug=kit-4-shorts-2-em-1-duplo-dryfit-masculino-compressao-termic-477",
-      "price_collected_at": "2026-12-22T15:32:15.631968+00:00"
-    },
-    {
       "id": 4399,
       "slug": "tenis-nike-sb-force-58-masculino-4399",
       "marketplace": {
@@ -17462,23 +17870,6 @@
       "affiliate_link": "https://meli.la/32cb6Ci",
       "detail_url": "/oferta?slug=creme-anti-idade-ycz-para-olhos-e-pescoco-com-massageador-vibratorio-50g-25413",
       "price_collected_at": "2026-12-22T14:30:45.704635+00:00"
-    },
-    {
-      "id": 16223,
-      "slug": "protetor-solar-bastao-fps90-com-cor-3-15g-sallve-16223",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Protetor Solar Bastão Fps90 Com Cor 3 15g Sallve",
-      "short_description": "",
-      "current_price": "52.00",
-      "original_price": "79.00",
-      "discount_pct": "34.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_724050-MLA99924815905_112025-AB.webp",
-      "affiliate_link": "https://meli.la/1aGK44P",
-      "detail_url": "/oferta?slug=protetor-solar-bastao-fps90-com-cor-3-15g-sallve-16223",
-      "price_collected_at": "2026-12-22T14:30:45.667608+00:00"
     },
     {
       "id": 8446,
@@ -22649,23 +23040,6 @@
       "price_collected_at": "2026-12-22T11:56:21.544224+00:00"
     },
     {
-      "id": 17267,
-      "slug": "kit-6-cuecas-boxer-sem-costura-polo-wear-microfibra-17267",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Kit 6 Cuecas Boxer Sem Costura Polo Wear Microfibra",
-      "short_description": "",
-      "current_price": "58.00",
-      "original_price": "99.00",
-      "discount_pct": "41.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_811713-MLB111942331663_052026-V-kit-6-cuecas-boxer-sem-costura-polo-wear-microfibra.webp",
-      "affiliate_link": "https://meli.la/1RtJ58x",
-      "detail_url": "/oferta?slug=kit-6-cuecas-boxer-sem-costura-polo-wear-microfibra-17267",
-      "price_collected_at": "2026-12-22T11:56:17.362898+00:00"
-    },
-    {
       "id": 24867,
       "slug": "repelente-eletrico-liquido-sbp-45-noites-35ml-aparelho-novo-com-refil-cheiro-suave-24867",
       "marketplace": {
@@ -24910,23 +25284,6 @@
       "price_collected_at": "2026-12-22T01:27:24.008397+00:00"
     },
     {
-      "id": 3943,
-      "slug": "licor-amarula-cream-17-de-teor-alcoolico-garrafa-750ml-amarula-original-3943",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Licor Amarula Cream, 17% de Teor Alcoólico, Garrafa 750ml, Amarula Original",
-      "short_description": "",
-      "current_price": "93.90",
-      "original_price": "141.84",
-      "discount_pct": "34.00",
-      "image_url": "https://m.media-amazon.com/images/I/41KC3kUqilL._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B008V6PVBS?linkCode=sl2&tag=desconto.bot-20&linkId=4063687987b0fc2d9cd704d38d66554d&th=1",
-      "detail_url": "/oferta?slug=licor-amarula-cream-17-de-teor-alcoolico-garrafa-750ml-amarula-original-3943",
-      "price_collected_at": "2026-12-22T01:27:11.971492+00:00"
-    },
-    {
       "id": 12713,
       "slug": "maquina-acabamento-degrade-pezinho-cortar-cabelo-barba-e-pelos-corpo-kemei-032-12713",
       "marketplace": {
@@ -25146,23 +25503,6 @@
       "affiliate_link": "https://meli.la/1Mo3vJz",
       "detail_url": "/oferta?slug=elixir-de-blush-feminino-carolina-herrera-good-girl-edp-30-ml-20946",
       "price_collected_at": "2026-12-22T01:17:34.548402+00:00"
-    },
-    {
-      "id": 4843,
-      "slug": "laminas-de-reposicao-originais-philips-oneblade-qp22051-aco-inoxidavel-raspa-apara-e-contorna-pacote-com-2-compative-4843",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Philips OneBlade QP220/51 Lâminas de Reposição Masculinas em Aço Inoxidável – Pacote com 2 Unidades",
-      "short_description": "",
-      "current_price": "94.91",
-      "original_price": "159.90",
-      "discount_pct": "41.00",
-      "image_url": "https://m.media-amazon.com/images/I/61Nh-2olwUL._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B00T5AVD0C?linkCode=sl2&tag=desconto.bot-20&linkId=4dad17692ff8e4ac10ca2fb6f42c9752&th=1",
-      "detail_url": "/oferta?slug=laminas-de-reposicao-originais-philips-oneblade-qp22051-aco-inoxidavel-raspa-apara-e-contorna-pacote-com-2-compative-4843",
-      "price_collected_at": "2026-12-22T01:17:31.261061+00:00"
     },
     {
       "id": 29074,

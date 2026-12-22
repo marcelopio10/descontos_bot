@@ -1,9 +1,196 @@
 {
   "version": "2.0",
-  "generated_at": "2026-12-22T00:38:36.303006+00:00",
+  "generated_at": "2026-12-22T00:44:59.616601+00:00",
   "site_base_url": "https://descontos-bot.vercel.app",
   "disclosure": "Como Associado da Amazon, ganho por compras qualificadas.",
   "offers": [
+    {
+      "id": 23044,
+      "slug": "perfume-masculino-natura-essencial-sentir-100ml-23044",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume masculino Natura Essencial Sentir 100ml",
+      "short_description": "",
+      "current_price": "174.00",
+      "original_price": "279.00",
+      "discount_pct": "37.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_889153-MLA87753766312_072025-O.webp",
+      "affiliate_link": "https://meli.la/2FZ1azV",
+      "detail_url": "/oferta?slug=perfume-masculino-natura-essencial-sentir-100ml-23044",
+      "price_collected_at": "2026-12-22T00:43:08.870263+00:00"
+    },
+    {
+      "id": 26623,
+      "slug": "kit-2-moedores-de-temperos-sal-grosso-pimenta-do-reino-vidro-com-tampa-preto-koalaecom-26623",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Anúncio patrocinado – Kit 2 Moedores De Temperos Sal Grosso Pimenta Do Reino Vidro Com Tampa Preto KOALAECOM®",
+      "short_description": "",
+      "current_price": "27.80",
+      "original_price": "27.80",
+      "discount_pct": "0.00",
+      "image_url": "https://m.media-amazon.com/images/I/61OU9zhQbvL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0F3VJJS1W?linkCode=sl2&tag=desconto.bot-20&linkId=a4bd265a9bbb34e2911b21b4a3dc2cee&th=1",
+      "detail_url": "/oferta?slug=kit-2-moedores-de-temperos-sal-grosso-pimenta-do-reino-vidro-com-tampa-preto-koalaecom-26623",
+      "price_collected_at": "2026-12-22T00:43:04.540092+00:00"
+    },
+    {
+      "id": 22808,
+      "slug": "perfume-vodka-man-paris-elysees-masculino-intense-100ml-22808",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Vodka Man Paris Elysees Masculino Intense 100ml",
+      "short_description": "",
+      "current_price": "69.00",
+      "original_price": "69.00",
+      "discount_pct": "0.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_734920-MLA107812342530_032026-O.webp",
+      "affiliate_link": "https://meli.la/1FHi4XC",
+      "detail_url": "/oferta?slug=perfume-vodka-man-paris-elysees-masculino-intense-100ml-22808",
+      "price_collected_at": "2026-12-22T00:42:56.387863+00:00"
+    },
+    {
+      "id": 1227,
+      "slug": "cerave-locao-hidratante-corporal-com-textura-fluida-e-acido-hialuronico-1227",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "CeraVe, Loção Hidratante Corporal, com textura Fluida e Ácido Hialurônico",
+      "short_description": "",
+      "current_price": "47.99",
+      "original_price": "84.90",
+      "discount_pct": "43.00",
+      "image_url": "https://m.media-amazon.com/images/I/51gNBxSK22L._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0CYVJYTDL?linkCode=sl2&tag=desconto.bot-20&linkId=5118270853b2590cccc66c33583d4e8b&th=1",
+      "detail_url": "/oferta?slug=cerave-locao-hidratante-corporal-com-textura-fluida-e-acido-hialuronico-1227",
+      "price_collected_at": "2026-12-22T00:42:51.367401+00:00"
+    },
+    {
+      "id": 27710,
+      "slug": "sandalia-slide-nuvem-confortavel-chinelo-unissex-27710",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Sandália Slide Nuvem Confortável Chinelo Unissex",
+      "short_description": "",
+      "current_price": "37.00",
+      "original_price": "68.00",
+      "discount_pct": "45.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_723564-MLB108418452636_032026-V-sandalia-slide-nuvem-confortavel-chinelo-unissex.webp",
+      "affiliate_link": "https://meli.la/2Rc8peS",
+      "detail_url": "/oferta?slug=sandalia-slide-nuvem-confortavel-chinelo-unissex-27710",
+      "price_collected_at": "2026-12-22T00:42:45.136340+00:00"
+    },
+    {
+      "id": 26431,
+      "slug": "loreal-paris-glycolic-bright-kit-creme-facial-anti-marcas-com-acido-glicolico-e-niacinamida-com-dia-fps-30-gel-creme-n-26431",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "L'Oréal Paris Glycolic Bright Kit Creme Facial Anti-Marcas com Ácido Glicólico e Niacinamida, Com Dia FPS 30 + Gel-Creme N...",
+      "short_description": "",
+      "current_price": "105.00",
+      "original_price": "213.07",
+      "discount_pct": "51.00",
+      "image_url": "https://m.media-amazon.com/images/I/71MgYEeAxYL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B09H8NPVMG?linkCode=sl2&tag=desconto.bot-20&linkId=65c85a0e0e758e7f623601a48cee77ab&th=1",
+      "detail_url": "/oferta?slug=loreal-paris-glycolic-bright-kit-creme-facial-anti-marcas-com-acido-glicolico-e-niacinamida-com-dia-fps-30-gel-creme-n-26431",
+      "price_collected_at": "2026-12-22T00:42:40.224272+00:00"
+    },
+    {
+      "id": 25381,
+      "slug": "perfume-arabe-khamrah-qahwa-edp-100ml-unissex-25381",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Árabe Khamrah Qahwa Edp 100ml Unissex",
+      "short_description": "",
+      "current_price": "178.00",
+      "original_price": "258.00",
+      "discount_pct": "30.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_669509-MLA122477217413_112026-O.webp",
+      "affiliate_link": "https://meli.la/2sCBRHr",
+      "detail_url": "/oferta?slug=perfume-arabe-khamrah-qahwa-edp-100ml-unissex-25381",
+      "price_collected_at": "2026-12-22T00:42:33.353871+00:00"
+    },
+    {
+      "id": 28487,
+      "slug": "relogio-masculino-invicta-s1-rally-20109-de-quartzo-53-mm-28487",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Relógio masculino Invicta S1 Rally 20109 de quartzo - 53 mm",
+      "short_description": "",
+      "current_price": "504.68",
+      "original_price": "504.68",
+      "discount_pct": "0.00",
+      "image_url": "https://m.media-amazon.com/images/I/616KPCUp0XL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B011MKQQJA?linkCode=sl2&tag=desconto.bot-20&linkId=7a86de4d37fd97080462b6a17ef25595&th=1",
+      "detail_url": "/oferta?slug=relogio-masculino-invicta-s1-rally-20109-de-quartzo-53-mm-28487",
+      "price_collected_at": "2026-12-22T00:42:28.263838+00:00"
+    },
+    {
+      "id": 28488,
+      "slug": "invicta-speedway-relogio-masculino-de-quartzo-de-aco-inoxidavel-42-mm-28488",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Invicta Speedway Relógio masculino de quartzo de aço inoxidável - 42 mm",
+      "short_description": "",
+      "current_price": "343.55",
+      "original_price": "343.55",
+      "discount_pct": "0.00",
+      "image_url": "https://m.media-amazon.com/images/I/61u0K1vLf8L._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0CK2KSHQT?linkCode=sl2&tag=desconto.bot-20&linkId=602dd8f6a844acd7cb1a9bfec6413ca3&th=1",
+      "detail_url": "/oferta?slug=invicta-speedway-relogio-masculino-de-quartzo-de-aco-inoxidavel-42-mm-28488",
+      "price_collected_at": "2026-12-22T00:42:17.110634+00:00"
+    },
+    {
+      "id": 4264,
+      "slug": "parafusadeira-e-furadeira-sem-fio-bateria-38-10mm-com-maleta-e-acessorios-the-black-tools-amarelopreto-127220v-50hz-60hz-4264",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Parafusadeira E Furadeira Sem Fio Bateria 3/8 10mm Com Maleta E Acessorios The Black Tools",
+      "short_description": "",
+      "current_price": "109.00",
+      "original_price": "209.00",
+      "discount_pct": "47.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_649121-MLA108633953017_032026-O.webp",
+      "affiliate_link": "https://meli.la/33fR2hq",
+      "detail_url": "/oferta?slug=parafusadeira-e-furadeira-sem-fio-bateria-38-10mm-com-maleta-e-acessorios-the-black-tools-amarelopreto-127220v-50hz-60hz-4264",
+      "price_collected_at": "2026-12-22T00:42:10.342522+00:00"
+    },
+    {
+      "id": 25262,
+      "slug": "ck-one-essence-parfum-intense-unissex-100ml-25262",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "CK One Essence Parfum Intense Unissex 100ml",
+      "short_description": "",
+      "current_price": "305.30",
+      "original_price": "599.00",
+      "discount_pct": "49.00",
+      "image_url": "https://m.media-amazon.com/images/I/61WYGcTCdnL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0D8J3GFBS?linkCode=sl2&tag=desconto.bot-20&linkId=842c5d6c0b9155bac939ebdc798b9ec3&th=1",
+      "detail_url": "/oferta?slug=ck-one-essence-parfum-intense-unissex-100ml-25262",
+      "price_collected_at": "2026-12-22T00:42:05.756090+00:00"
+    },
     {
       "id": 22615,
       "slug": "natura-essencial-exclusivo-eau-de-parfum-masculino-100-ml-22615",
@@ -90,23 +277,6 @@
       "price_collected_at": "2026-12-22T00:37:38.809109+00:00"
     },
     {
-      "id": 27710,
-      "slug": "sandalia-slide-nuvem-confortavel-chinelo-unissex-27710",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Sandália Slide Nuvem Confortável Chinelo Unissex",
-      "short_description": "",
-      "current_price": "37.00",
-      "original_price": "68.00",
-      "discount_pct": "45.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_723564-MLB108418452636_032026-V-sandalia-slide-nuvem-confortavel-chinelo-unissex.webp",
-      "affiliate_link": "https://meli.la/2Rc8peS",
-      "detail_url": "/oferta?slug=sandalia-slide-nuvem-confortavel-chinelo-unissex-27710",
-      "price_collected_at": "2026-12-22T00:37:33.041607+00:00"
-    },
-    {
       "id": 27462,
       "slug": "kit-lavagem-automotiva-completa-vonixx-cera-automotiva-carnauba-tok-final-v-floc-revitalizador-de-plasticos-intense-sintra-27462",
       "marketplace": {
@@ -139,23 +309,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B0FTGDTNZM?linkCode=sl2&tag=desconto.bot-20&linkId=784674e998bb7c31dd36171582465e76&th=1",
       "detail_url": "/oferta?slug=heinz-pack-maionese-tradicional-400g-2-unidades-4821",
       "price_collected_at": "2026-12-22T00:37:18.727340+00:00"
-    },
-    {
-      "id": 25262,
-      "slug": "ck-one-essence-parfum-intense-unissex-100ml-25262",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "CK One Essence Parfum Intense Unissex 100ml",
-      "short_description": "",
-      "current_price": "305.30",
-      "original_price": "599.00",
-      "discount_pct": "49.00",
-      "image_url": "https://m.media-amazon.com/images/I/61WYGcTCdnL._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B0D8J3GFBS?linkCode=sl2&tag=desconto.bot-20&linkId=842c5d6c0b9155bac939ebdc798b9ec3&th=1",
-      "detail_url": "/oferta?slug=ck-one-essence-parfum-intense-unissex-100ml-25262",
-      "price_collected_at": "2026-12-22T00:37:06.531900+00:00"
     },
     {
       "id": 27922,
@@ -27222,23 +27375,6 @@
       "price_collected_at": "2026-12-20T16:02:06.820017+00:00"
     },
     {
-      "id": 22808,
-      "slug": "perfume-vodka-man-paris-elysees-masculino-intense-100ml-22808",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Perfume Vodka Man Paris Elysees Masculino Intense 100ml",
-      "short_description": "",
-      "current_price": "68.00",
-      "original_price": "74.00",
-      "discount_pct": "8.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_734920-MLA107812342530_032026-O.webp",
-      "affiliate_link": "https://meli.la/1FHi4XC",
-      "detail_url": "/oferta?slug=perfume-vodka-man-paris-elysees-masculino-intense-100ml-22808",
-      "price_collected_at": "2026-12-20T15:57:25.766697+00:00"
-    },
-    {
       "id": 26088,
       "slug": "leave-in-kerastase-nutritive-protetor-termico-nutricao-cabelos-secos-150ml-26088",
       "marketplace": {
@@ -30620,40 +30756,6 @@
       "affiliate_link": "https://meli.la/2GbuxZj",
       "detail_url": "/oferta?slug=conjunto-feminino-fitness-compact-top-e-short-arm-11894",
       "price_collected_at": "2026-12-20T12:47:26.032318+00:00"
-    },
-    {
-      "id": 16365,
-      "slug": "kit-relogio-feminino-dourado-dumont-com-semijoia-dourado-16365",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Kit de Relógio Feminino Dumont Dourado com Semijoia para Mulheres",
-      "short_description": "",
-      "current_price": "179.00",
-      "original_price": "299.00",
-      "discount_pct": "39.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_702191-MLA117061536620_102026-O.webp",
-      "affiliate_link": "https://meli.la/1TJJUaa",
-      "detail_url": "/oferta?slug=kit-relogio-feminino-dourado-dumont-com-semijoia-dourado-16365",
-      "price_collected_at": "2026-12-20T12:42:43.783934+00:00"
-    },
-    {
-      "id": 6875,
-      "slug": "integralmedica-barra-de-proteina-whey-protein-crisp-bar-ovomaltine-snack-proteico-pre-e-pos-treino-12-unidades-45g-6875",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Integralmedica Whey Protein Crisp Bar Ovomaltine 12 Unidades | Praticidade no consumo",
-      "short_description": "",
-      "current_price": "78.90",
-      "original_price": "145.44",
-      "discount_pct": "46.00",
-      "image_url": "https://m.media-amazon.com/images/I/81E4+oFd3YL._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B0F2GMT6T3?linkCode=sl2&tag=desconto.bot-20&linkId=b651ebf2f2b7e3143f29542d8fa18c34&th=1",
-      "detail_url": "/oferta?slug=integralmedica-barra-de-proteina-whey-protein-crisp-bar-ovomaltine-snack-proteico-pre-e-pos-treino-12-unidades-45g-6875",
-      "price_collected_at": "2026-12-20T12:42:10.547247+00:00"
     }
   ]
 }

@@ -1,9 +1,383 @@
 {
   "version": "2.0",
-  "generated_at": "2026-12-22T11:13:40.833157+00:00",
+  "generated_at": "2026-12-22T11:23:42.778132+00:00",
   "site_base_url": "https://descontos-bot.vercel.app",
   "disclosure": "Como Associado da Amazon, ganho por compras qualificadas.",
   "offers": [
+    {
+      "id": 15395,
+      "slug": "david-beckham-perfume-instinct-eau-de-parfum-masculino-50ml-15395",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "David Beckham Perfume Instinct Eau de Parfum Masculino 50ml",
+      "short_description": "",
+      "current_price": "110.29",
+      "original_price": "179.00",
+      "discount_pct": "38.00",
+      "image_url": "https://m.media-amazon.com/images/I/61KWoiAR56L._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0C9YT2MR4?linkCode=sl2&tag=desconto.bot-20&linkId=b19dae977a352cce8dabfaefd54e2100&th=1",
+      "detail_url": "/oferta?slug=david-beckham-perfume-instinct-eau-de-parfum-masculino-50ml-15395",
+      "price_collected_at": "2026-12-22T11:23:08.846309+00:00"
+    },
+    {
+      "id": 12058,
+      "slug": "perfume-jean-paul-gaultier-le-male-elixir-parfum-75-ml-masculino-12058",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Jean Paul Gaultier Le Male Elixir Parfum 75 ml Masculino",
+      "short_description": "",
+      "current_price": "409.00",
+      "original_price": "738.00",
+      "discount_pct": "44.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_794567-MLA84558392742_052025-O.webp",
+      "affiliate_link": "https://meli.la/1RhisCe",
+      "detail_url": "/oferta?slug=perfume-jean-paul-gaultier-le-male-elixir-parfum-75-ml-masculino-12058",
+      "price_collected_at": "2026-12-22T11:23:03.227532+00:00"
+    },
+    {
+      "id": 29122,
+      "slug": "boss-pacote-com-3-camisetas-masculinas-de-algodao-e-gola-redonda-29122",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "BOSS Pacote com 3 camisetas masculinas de algodão e gola redonda",
+      "short_description": "",
+      "current_price": "256.76",
+      "original_price": "431.73",
+      "discount_pct": "41.00",
+      "image_url": "https://m.media-amazon.com/images/I/71dUCRFzvDL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0BFG6BR9V?linkCode=sl2&tag=desconto.bot-20&linkId=0f24e680e77bc53862c9db8dfdb2839b&th=1",
+      "detail_url": "/oferta?slug=boss-pacote-com-3-camisetas-masculinas-de-algodao-e-gola-redonda-29122",
+      "price_collected_at": "2026-12-22T11:22:58.293126+00:00"
+    },
+    {
+      "id": 28412,
+      "slug": "kit-3-bermuda-masculina-esportiva-secagem-rapida-ziper-bolso-28412",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Kit 3 Bermuda Masculina Esportiva Secagem Rápida Ziper Bolso",
+      "short_description": "",
+      "current_price": "87.00",
+      "original_price": "179.00",
+      "discount_pct": "51.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_638331-MLB109264240720_042026-V-kit-3-bermuda-masculina-esportiva-secagem-rapida-ziper-bolso.webp",
+      "affiliate_link": "https://meli.la/1EcMs2R",
+      "detail_url": "/oferta?slug=kit-3-bermuda-masculina-esportiva-secagem-rapida-ziper-bolso-28412",
+      "price_collected_at": "2026-12-22T11:22:51.233792+00:00"
+    },
+    {
+      "id": 24965,
+      "slug": "amaciante-de-roupa-concentrado-comfort-10-segredos-1l-24965",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Amaciante de Roupa Concentrado Comfort 10 Segredos, 1L",
+      "short_description": "",
+      "current_price": "17.99",
+      "original_price": "23.90",
+      "discount_pct": "25.00",
+      "image_url": "https://m.media-amazon.com/images/I/61ef6ntEHKL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0D98M1694?linkCode=sl2&tag=desconto.bot-20&linkId=7f38a43ed350112078eb89792176c0c9&th=1",
+      "detail_url": "/oferta?slug=amaciante-de-roupa-concentrado-comfort-10-segredos-1l-24965",
+      "price_collected_at": "2026-12-22T11:22:46.046369+00:00"
+    },
+    {
+      "id": 25048,
+      "slug": "smartphone-samsung-galaxy-a36-5g-128gb-6gb-ram-camera-tripla-de-ate-50mp-selfie-de-12mp-ip67-super-amoled-67-nfc-recursos-ai-android-e-seguranca-snapdragon-preto-25048",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Smartphone Samsung Galaxy A36 5g 128gb 6gb Ram Câmera Tripla De Até 50mp Selfie De 12mp Ip67 Super Amoled 6.7'' Nfc Recursos Ai Android E Segurança Snapdragon - Preto",
+      "short_description": "",
+      "current_price": "1399.00",
+      "original_price": "2538.00",
+      "discount_pct": "44.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_944288-MLA116511342948_092026-O.webp",
+      "affiliate_link": "https://meli.la/2U71hN9",
+      "detail_url": "/oferta?slug=smartphone-samsung-galaxy-a36-5g-128gb-6gb-ram-camera-tripla-de-ate-50mp-selfie-de-12mp-ip67-super-amoled-67-nfc-recursos-ai-android-e-seguranca-snapdragon-preto-25048",
+      "price_collected_at": "2026-12-22T11:22:38.404135+00:00"
+    },
+    {
+      "id": 2851,
+      "slug": "3-coracoes-tres-cafeteira-espresso-e-multibebida-passione-vermelha-127v-2851",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "3 Corações TRES Cafeteira Espresso e Multibebida Passione Vermelha - 127V",
+      "short_description": "",
+      "current_price": "395.12",
+      "original_price": "449.00",
+      "discount_pct": "12.00",
+      "image_url": "https://m.media-amazon.com/images/I/71G+EmLI2VL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B08S29F8SZ?linkCode=sl2&tag=desconto.bot-20&linkId=03f5fb38ea86ca68db9b7dbd95d847b6&th=1",
+      "detail_url": "/oferta?slug=3-coracoes-tres-cafeteira-espresso-e-multibebida-passione-vermelha-127v-2851",
+      "price_collected_at": "2026-12-22T11:22:35.180740+00:00"
+    },
+    {
+      "id": 12660,
+      "slug": "rabanne-lady-million-edp-80ml-para-feminino-12660",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Rabanne Lady Million EDP 80ml para feminino",
+      "short_description": "",
+      "current_price": "529.00",
+      "original_price": "868.00",
+      "discount_pct": "39.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_659963-MLA47584294838_092021-O.webp",
+      "affiliate_link": "https://meli.la/2gLgJgt",
+      "detail_url": "/oferta?slug=rabanne-lady-million-edp-80ml-para-feminino-12660",
+      "price_collected_at": "2026-12-22T11:22:28.001656+00:00"
+    },
+    {
+      "id": 27577,
+      "slug": "samsung-lavadora-de-roupas-digital-inverter-porta-black-ww11t-branca-11kg-127v-27577",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Samsung Lavadora de Roupas Digital Inverter Porta Black WW11T Branca 11kg 127V",
+      "short_description": "",
+      "current_price": "2478.65",
+      "original_price": "3577.89",
+      "discount_pct": "31.00",
+      "image_url": "https://m.media-amazon.com/images/I/51Hw5cBatiL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0D9YQNT3Y?linkCode=sl2&tag=desconto.bot-20&linkId=5867ca2cdd92fa27f1543cf481bf2075&th=1",
+      "detail_url": "/oferta?slug=samsung-lavadora-de-roupas-digital-inverter-porta-black-ww11t-branca-11kg-127v-27577",
+      "price_collected_at": "2026-12-22T11:22:24.058046+00:00"
+    },
+    {
+      "id": 27371,
+      "slug": "alfajor-dr-peanut-cookies-cream-kit-com-12-unidades-de-35g-27371",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Alfajor Dr. Peanut Cookies & Cream Kit Com 12 Unidades De 35g",
+      "short_description": "",
+      "current_price": "78.00",
+      "original_price": "140.00",
+      "discount_pct": "43.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_940099-MLA106731868450_022026-O.webp",
+      "affiliate_link": "https://meli.la/2y6jE23",
+      "detail_url": "/oferta?slug=alfajor-dr-peanut-cookies-cream-kit-com-12-unidades-de-35g-27371",
+      "price_collected_at": "2026-12-22T11:22:16.615315+00:00"
+    },
+    {
+      "id": 29123,
+      "slug": "dove-shampoo-reconstrucao-aminoacido-600ml-pump-29123",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Dove Shampoo Reconstrução + Aminoácido 600ml Pump",
+      "short_description": "",
+      "current_price": "26.90",
+      "original_price": "50.91",
+      "discount_pct": "47.00",
+      "image_url": "https://m.media-amazon.com/images/I/61lce9rTH7L._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0FG1QYL12?linkCode=sl2&tag=desconto.bot-20&linkId=5f028dddede26983364891c546067f48&th=1",
+      "detail_url": "/oferta?slug=dove-shampoo-reconstrucao-aminoacido-600ml-pump-29123",
+      "price_collected_at": "2026-12-22T11:22:12.734581+00:00"
+    },
+    {
+      "id": 29124,
+      "slug": "camiseta-masculina-oversized-basica-academia-street-koenig-29124",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Camiseta Masculina Oversized Básica Academia Street Koenig",
+      "short_description": "",
+      "current_price": "34.00",
+      "original_price": "69.00",
+      "discount_pct": "50.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_695972-MLB109256995448_042026-V-camiseta-masculina-oversized-basica-academia-street-koenig.webp",
+      "affiliate_link": "https://produto.mercadolivre.com.br/MLB-5192891678-camiseta-masculina-oversized-basica-academia-street-koenig-_JM",
+      "detail_url": "/oferta?slug=camiseta-masculina-oversized-basica-academia-street-koenig-29124",
+      "price_collected_at": "2026-12-22T11:22:04.096127+00:00"
+    },
+    {
+      "id": 25662,
+      "slug": "anuncio-patrocinado-i2go-caixa-de-som-bluetooth-3-angle-sound-12w-rms-resistente-a-agua-preto-25662",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Anúncio patrocinado – I2GO, Caixa De Som Bluetooth 3 Angle Sound. 12W RMS, Resistente à Água, Preto",
+      "short_description": "",
+      "current_price": "109.35",
+      "original_price": "199.90",
+      "discount_pct": "45.00",
+      "image_url": "https://m.media-amazon.com/images/I/71lvkyEvmxL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0CKJZLPT9?linkCode=sl2&tag=desconto.bot-20&linkId=a8f476699a6643bdde25a619c7eca8eb&th=1",
+      "detail_url": "/oferta?slug=anuncio-patrocinado-i2go-caixa-de-som-bluetooth-3-angle-sound-12w-rms-resistente-a-agua-preto-25662",
+      "price_collected_at": "2026-12-22T11:17:59.369121+00:00"
+    },
+    {
+      "id": 743,
+      "slug": "kit-6-cuecas-boxer-lupo-poliamida-sem-costura-box-original-743",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Kit 6 Cuecas Boxer Lupo Poliamida Sem Costura Box Microfibra",
+      "short_description": "",
+      "current_price": "146.00",
+      "original_price": "299.00",
+      "discount_pct": "51.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_797944-MLB82978249605_032025-V-kit-6-cuecas-boxer-lupo-poliamida-sem-costura-box-microfibra.webp",
+      "affiliate_link": "https://meli.la/1e2Bgk9",
+      "detail_url": "/oferta?slug=kit-6-cuecas-boxer-lupo-poliamida-sem-costura-box-original-743",
+      "price_collected_at": "2026-12-22T11:17:53.833212+00:00"
+    },
+    {
+      "id": 29067,
+      "slug": "cafe-soluvel-nescafe-original-100g-29067",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Café Solúvel Nescafé Original, 100g",
+      "short_description": "",
+      "current_price": "19.99",
+      "original_price": "26.99",
+      "discount_pct": "26.00",
+      "image_url": "https://m.media-amazon.com/images/I/81cajhAnHqL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B000OJ451W?linkCode=sl2&tag=desconto.bot-20&linkId=65d21c7af6872f903ad95b34ecc55276&th=1",
+      "detail_url": "/oferta?slug=cafe-soluvel-nescafe-original-100g-29067",
+      "price_collected_at": "2026-12-22T11:17:49.869603+00:00"
+    },
+    {
+      "id": 16871,
+      "slug": "perfume-rabanne-pure-xs-eau-de-parfum-50-ml-feminino-16871",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Rabanne Pure XS Eau de Parfum 50 ml feminino",
+      "short_description": "",
+      "current_price": "534.00",
+      "original_price": "628.00",
+      "discount_pct": "15.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_968535-MLA94548490888_102025-O.webp",
+      "affiliate_link": "https://produto.mercadolivre.com.br/MLB-3584443641",
+      "detail_url": "/oferta?slug=perfume-rabanne-pure-xs-eau-de-parfum-50-ml-feminino-16871",
+      "price_collected_at": "2026-12-22T11:17:42.483109+00:00"
+    },
+    {
+      "id": 13885,
+      "slug": "tenis-de-corrida-new-balance-fuelcell-rebel-v5-masculino-13885",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Tênis De Corrida New Balance Fuelcell Rebel V5 Masculino",
+      "short_description": "",
+      "current_price": "682.00",
+      "original_price": "1099.00",
+      "discount_pct": "37.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_947013-MLB122133314198_122026-V-tnis-de-corrida-new-balance-fuelcell-rebel-v5-masculino.webp",
+      "affiliate_link": "https://meli.la/1paGNkY",
+      "detail_url": "/oferta?slug=tenis-de-corrida-new-balance-fuelcell-rebel-v5-masculino-13885",
+      "price_collected_at": "2026-12-22T11:17:32.049427+00:00"
+    },
+    {
+      "id": 29120,
+      "slug": "frigobar-philco-76l-pfg95b-branco-220v-29120",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Frigobar Philco 76L PFG95B Branco 220V",
+      "short_description": "",
+      "current_price": "769.40",
+      "original_price": "1151.30",
+      "discount_pct": "33.00",
+      "image_url": "https://m.media-amazon.com/images/I/31g3G2Vk1qL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B09H3F2HRB?linkCode=sl2&tag=desconto.bot-20&linkId=4eecd920679ad2fefa5c53d67b533cfe&th=1",
+      "detail_url": "/oferta?slug=frigobar-philco-76l-pfg95b-branco-220v-29120",
+      "price_collected_at": "2026-12-22T11:17:28.510030+00:00"
+    },
+    {
+      "id": 24801,
+      "slug": "perfume-vulcan-sable-french-avenue-eau-de-parfum-100ml-24801",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Vulcan Sable - French Avenue - Eau De Parfum 100ml",
+      "short_description": "",
+      "current_price": "241.00",
+      "original_price": "241.00",
+      "discount_pct": "0.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_997330-MLA108419810411_032026-O.webp",
+      "affiliate_link": "https://meli.la/15JjPMS",
+      "detail_url": "/oferta?slug=perfume-vulcan-sable-french-avenue-eau-de-parfum-100ml-24801",
+      "price_collected_at": "2026-12-22T11:17:21.030354+00:00"
+    },
+    {
+      "id": 27006,
+      "slug": "finish-quantum-all-in-1-detergente-para-lava-loucas-em-tabletes-10-unidades-tabletes-detergentes-para-maquina-de-lavar-l-27006",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Finish Quantum All in 1 Detergente para Lava Louças em Tabletes 10 unidades | Tabletes detergentes para Máquina de Lavar L...",
+      "short_description": "",
+      "current_price": "24.25",
+      "original_price": "46.38",
+      "discount_pct": "48.00",
+      "image_url": "https://m.media-amazon.com/images/I/71cWSujhWZL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0817FKSRK?linkCode=sl2&tag=desconto.bot-20&linkId=316300443893aa127910840f9e6650d3&th=1",
+      "detail_url": "/oferta?slug=finish-quantum-all-in-1-detergente-para-lava-loucas-em-tabletes-10-unidades-tabletes-detergentes-para-maquina-de-lavar-l-27006",
+      "price_collected_at": "2026-12-22T11:17:15.497943+00:00"
+    },
+    {
+      "id": 29121,
+      "slug": "kit-2-shorts-bermuda-feminina-fitness-academia-bolso-lateral-29121",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Kit 2 Shorts Bermuda Feminina Fitness Academia Bolso Lateral",
+      "short_description": "",
+      "current_price": "44.00",
+      "original_price": "78.00",
+      "discount_pct": "43.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_695125-MLB93835907614_102025-V-kit-2-shorts-bermuda-feminina-fitness-academia-bolso-lateral.webp",
+      "affiliate_link": "https://produto.mercadolivre.com.br/MLB-5770058076-kit-2-shorts-bermuda-feminina-fitness-academia-bolso-lateral-_JM",
+      "detail_url": "/oferta?slug=kit-2-shorts-bermuda-feminina-fitness-academia-bolso-lateral-29121",
+      "price_collected_at": "2026-12-22T11:17:09.078185+00:00"
+    },
+    {
+      "id": 2677,
+      "slug": "whisky-johnnie-walker-red-label-1l-2677",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Whisky Johnnie Walker Red Label, 1L",
+      "short_description": "",
+      "current_price": "74.20",
+      "original_price": "115.90",
+      "discount_pct": "36.00",
+      "image_url": "https://m.media-amazon.com/images/I/51zNcnEgdFL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B004Q47N5G?linkCode=sl2&tag=desconto.bot-20&linkId=867f7f3620178a877a09053cf8ca19d3&th=1",
+      "detail_url": "/oferta?slug=whisky-johnnie-walker-red-label-1l-2677",
+      "price_collected_at": "2026-12-22T11:17:05.121739+00:00"
+    },
     {
       "id": 21131,
       "slug": "short-gkd-sem-costura-na-frente-zero-transparencia-original-21131",
@@ -37,23 +411,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B07DHSCLPR?linkCode=sl2&tag=desconto.bot-20&linkId=236eeb9e436f7f9a0e5704141d99303a&th=1",
       "detail_url": "/oferta?slug=johnsons-baby-shampoo-glicerina-para-bebe-750ml-25",
       "price_collected_at": "2026-12-22T11:13:04.860469+00:00"
-    },
-    {
-      "id": 12058,
-      "slug": "perfume-jean-paul-gaultier-le-male-elixir-parfum-75-ml-masculino-12058",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Perfume Jean Paul Gaultier Le Male Elixir Parfum 75 ml Masculino",
-      "short_description": "",
-      "current_price": "409.00",
-      "original_price": "738.00",
-      "discount_pct": "44.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_794567-MLA84558392742_052025-O.webp",
-      "affiliate_link": "https://meli.la/1RhisCe",
-      "detail_url": "/oferta?slug=perfume-jean-paul-gaultier-le-male-elixir-parfum-75-ml-masculino-12058",
-      "price_collected_at": "2026-12-22T11:12:59.921186+00:00"
     },
     {
       "id": 9263,
@@ -275,23 +632,6 @@
       "affiliate_link": "https://s.shopee.com.br/2LaqBrmjpW",
       "detail_url": "/oferta?slug=mesa-de-escritorio-computador-regulavel-manual-madeira-macica-antitombamento-base-aco-estrutura-triangulada-28986",
       "price_collected_at": "2026-12-22T11:09:56.720562+00:00"
-    },
-    {
-      "id": 15395,
-      "slug": "david-beckham-perfume-instinct-eau-de-parfum-masculino-50ml-15395",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "David Beckham Perfume Instinct Eau de Parfum Masculino 50ml",
-      "short_description": "",
-      "current_price": "110.29",
-      "original_price": "179.00",
-      "discount_pct": "38.00",
-      "image_url": "https://m.media-amazon.com/images/I/61KWoiAR56L._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B0C9YT2MR4?linkCode=sl2&tag=desconto.bot-20&linkId=b19dae977a352cce8dabfaefd54e2100&th=1",
-      "detail_url": "/oferta?slug=david-beckham-perfume-instinct-eau-de-parfum-masculino-50ml-15395",
-      "price_collected_at": "2026-12-22T11:09:56.064990+00:00"
     },
     {
       "id": 17341,
@@ -7842,23 +8182,6 @@
       "price_collected_at": "2026-12-22T01:23:09.923422+00:00"
     },
     {
-      "id": 2677,
-      "slug": "whisky-johnnie-walker-red-label-1l-2677",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Whisky Johnnie Walker Red Label, 1L",
-      "short_description": "",
-      "current_price": "74.20",
-      "original_price": "115.90",
-      "discount_pct": "36.00",
-      "image_url": "https://m.media-amazon.com/images/I/51zNcnEgdFL._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B004Q47N5G?linkCode=sl2&tag=desconto.bot-20&linkId=867f7f3620178a877a09053cf8ca19d3&th=1",
-      "detail_url": "/oferta?slug=whisky-johnnie-walker-red-label-1l-2677",
-      "price_collected_at": "2026-12-22T01:22:59.499515+00:00"
-    },
-    {
       "id": 14680,
       "slug": "serum-de-noite-magica-nutritivo-kerastase-nutritive-8h-serum-de-nutricao-para-cabelo-seco-90ml-14680",
       "marketplace": {
@@ -8401,23 +8724,6 @@
       "affiliate_link": "https://meli.la/2ffRHDG",
       "detail_url": "/oferta?slug=carregador-super-rapido-25w-para-samsung-galaxy-s24-s23-s22-s21-s20-fe-ultra-motorola-m22-m31-m32-m62-m63-m64-g15-xiaomi-redmi-note-12-13-14-15-lg-super-fast-cabo-blindado-tipo-usb-c-fast-plug-19338",
       "price_collected_at": "2026-12-22T00:57:59.311803+00:00"
-    },
-    {
-      "id": 29067,
-      "slug": "cafe-soluvel-nescafe-original-100g-29067",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Café Solúvel Nescafé Original, 100g",
-      "short_description": "",
-      "current_price": "19.99",
-      "original_price": "26.99",
-      "discount_pct": "26.00",
-      "image_url": "https://m.media-amazon.com/images/I/81cajhAnHqL._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B000OJ451W?linkCode=sl2&tag=desconto.bot-20&linkId=65d21c7af6872f903ad95b34ecc55276&th=1",
-      "detail_url": "/oferta?slug=cafe-soluvel-nescafe-original-100g-29067",
-      "price_collected_at": "2026-12-22T00:57:31.382490+00:00"
     },
     {
       "id": 7814,
@@ -21425,23 +21731,6 @@
       "price_collected_at": "2026-12-21T13:01:26.418109+00:00"
     },
     {
-      "id": 28412,
-      "slug": "kit-3-bermuda-masculina-esportiva-secagem-rapida-ziper-bolso-28412",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Kit 3 Bermuda Masculina Esportiva Secagem Rápida Ziper Bolso",
-      "short_description": "",
-      "current_price": "87.00",
-      "original_price": "179.00",
-      "discount_pct": "51.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_638331-MLB109264240720_042026-AB-kit-3-bermuda-masculina-esportiva-secagem-rapida-ziper-bolso.webp",
-      "affiliate_link": "https://meli.la/1EcMs2R",
-      "detail_url": "/oferta?slug=kit-3-bermuda-masculina-esportiva-secagem-rapida-ziper-bolso-28412",
-      "price_collected_at": "2026-12-21T13:01:26.410173+00:00"
-    },
-    {
       "id": 14283,
       "slug": "kit-10-cueca-boxer-lupo-algodao-cotton-conforto-original-box-14283",
       "marketplace": {
@@ -22358,23 +22647,6 @@
       "affiliate_link": "https://meli.la/13z5PZd",
       "detail_url": "/oferta?slug=serum-facial-super-niacinamida-20-30ml-sallve-28897",
       "price_collected_at": "2026-12-21T12:56:40.049695+00:00"
-    },
-    {
-      "id": 13885,
-      "slug": "tenis-de-corrida-new-balance-fuelcell-rebel-v5-masculino-13885",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Tênis De Corrida New Balance Fuelcell Rebel V5 Masculino",
-      "short_description": "",
-      "current_price": "682.00",
-      "original_price": "1099.00",
-      "discount_pct": "37.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_947013-MLB122133314198_122026-V-tnis-de-corrida-new-balance-fuelcell-rebel-v5-masculino.webp",
-      "affiliate_link": "https://meli.la/1paGNkY",
-      "detail_url": "/oferta?slug=tenis-de-corrida-new-balance-fuelcell-rebel-v5-masculino-13885",
-      "price_collected_at": "2026-12-21T12:56:31.442256+00:00"
     },
     {
       "id": 16387,
@@ -26268,23 +26540,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B0D68KMM3B?linkCode=sl2&tag=desconto.bot-20&linkId=80675d580aa2abfe00ca45c4cf9633f4&th=1",
       "detail_url": "/oferta?slug=blush-liquido-soft-cream-3-em-1-sunny-bauny-5g-3-em-1-use-como-blush-batom-ou-sombra-com-textura-ultrafina-25891",
       "price_collected_at": "2026-12-20T23:27:16.229287+00:00"
-    },
-    {
-      "id": 563,
-      "slug": "creatina-monohidratada-pura-120-capsulas-dark-lab-sem-563",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Creatina Dark Lab Premium em cápsula Sem sabor de 120 un",
-      "short_description": "",
-      "current_price": "32.00",
-      "original_price": "69.00",
-      "discount_pct": "52.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_781740-MLA100071017091_122025-O.webp",
-      "affiliate_link": "https://meli.la/25ohdVm",
-      "detail_url": "/oferta?slug=creatina-monohidratada-pura-120-capsulas-dark-lab-sem-563",
-      "price_collected_at": "2026-12-20T23:17:06.984988+00:00"
     }
   ]
 }

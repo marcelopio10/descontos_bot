@@ -1,9 +1,179 @@
 {
   "version": "2.0",
-  "generated_at": "2026-12-24T11:18:47.999414+00:00",
+  "generated_at": "2026-12-24T11:23:52.251006+00:00",
   "site_base_url": "https://descontos-bot.vercel.app",
   "disclosure": "Como Associado da Amazon, ganho por compras qualificadas.",
   "offers": [
+    {
+      "id": 3549,
+      "slug": "anuncio-patrocinado-whisky-chivas-regal-18-anos-escoces-750-ml-3549",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Whisky Chivas Regal 18 anos Escocês - 750 ml",
+      "short_description": "",
+      "current_price": "345.00",
+      "original_price": "664.90",
+      "discount_pct": "48.00",
+      "image_url": "https://m.media-amazon.com/images/I/513znrzg3AL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B001P4WGGQ?linkCode=sl2&tag=desconto.bot-20&linkId=790d108d49ad5837f3607a61f2a2fa63&th=1",
+      "detail_url": "/oferta?slug=anuncio-patrocinado-whisky-chivas-regal-18-anos-escoces-750-ml-3549",
+      "price_collected_at": "2026-12-24T11:23:19.698534+00:00"
+    },
+    {
+      "id": 2688,
+      "slug": "gin-tanqueray-london-dry-750ml-2688",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Gin Tanqueray London Dry, 750ml",
+      "short_description": "",
+      "current_price": "80.97",
+      "original_price": "142.90",
+      "discount_pct": "43.00",
+      "image_url": "https://m.media-amazon.com/images/I/71IsSlovFZL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B006I1M8ZU?linkCode=sl2&tag=desconto.bot-20&linkId=904947c26889539bfb43cc39b03df457&th=1",
+      "detail_url": "/oferta?slug=gin-tanqueray-london-dry-750ml-2688",
+      "price_collected_at": "2026-12-24T11:23:12.970192+00:00"
+    },
+    {
+      "id": 5188,
+      "slug": "anuncio-patrocinado-jim-beam-whisky-bourbon-americano-apple-1l-5188",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Jim Beam Whisky Bourbon Americano Apple 1L",
+      "short_description": "",
+      "current_price": "77.00",
+      "original_price": "106.18",
+      "discount_pct": "27.00",
+      "image_url": "https://m.media-amazon.com/images/I/71KJt5RCqhL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0B7283484?linkCode=sl2&tag=desconto.bot-20&linkId=2b19f051e76aa6b3be587db0642a8de2&th=1",
+      "detail_url": "/oferta?slug=anuncio-patrocinado-jim-beam-whisky-bourbon-americano-apple-1l-5188",
+      "price_collected_at": "2026-12-24T11:23:04.875353+00:00"
+    },
+    {
+      "id": 27454,
+      "slug": "cerveja-spaten-puro-malte-lata-350ml-pack-com-12-unidades-27454",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Cerveja Spaten, Puro Malte, Lata 350ml, Pack com 12 unidades",
+      "short_description": "",
+      "current_price": "49.78",
+      "original_price": "53.88",
+      "discount_pct": "8.00",
+      "image_url": "https://m.media-amazon.com/images/I/51Trhd2hgkL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0CN9NGTXK?linkCode=sl2&tag=desconto.bot-20&linkId=7bd03ef6b84941df0b995960699d6fc6&th=1",
+      "detail_url": "/oferta?slug=cerveja-spaten-puro-malte-lata-350ml-pack-com-12-unidades-27454",
+      "price_collected_at": "2026-12-24T11:22:58.074160+00:00"
+    },
+    {
+      "id": 25691,
+      "slug": "stanley-copo-de-cerveja-isolado-copo-empilhavel-stay-chill-de-473-ml-para-bebidas-quentes-ou-frias-25691",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Stanley - Copo de cerveja isolado, copo empilhável Stay Chill de 473 ml, para bebidas quentes ou frias",
+      "short_description": "",
+      "current_price": "99.19",
+      "original_price": "165.00",
+      "discount_pct": "40.00",
+      "image_url": "https://m.media-amazon.com/images/I/418Jl3VqBPL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B079Y8XFNN?linkCode=sl2&tag=desconto.bot-20&linkId=306d495ac697c66bf8704e0c828efca0&th=1",
+      "detail_url": "/oferta?slug=stanley-copo-de-cerveja-isolado-copo-empilhavel-stay-chill-de-473-ml-para-bebidas-quentes-ou-frias-25691",
+      "price_collected_at": "2026-12-24T11:22:50.713070+00:00"
+    },
+    {
+      "id": 2707,
+      "slug": "toneletce-vinho-tinto-frances-750ml-2707",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Tonéletce Vinho Tinto Francês 750Ml",
+      "short_description": "",
+      "current_price": "44.27",
+      "original_price": "59.90",
+      "discount_pct": "26.00",
+      "image_url": "https://m.media-amazon.com/images/I/61jHZmDXnzL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0BL1V55VM?linkCode=sl2&tag=desconto.bot-20&linkId=2c96fea704bd15d939be2027d75a518b&th=1",
+      "detail_url": "/oferta?slug=toneletce-vinho-tinto-frances-750ml-2707",
+      "price_collected_at": "2026-12-24T11:22:44.365640+00:00"
+    },
+    {
+      "id": 24861,
+      "slug": "fralda-turma-da-monica-baby-jumbo-m-28-unidades-protecao-e-conforto-o-dia-todo-baby-jumbo-unidades-24861",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Fralda Turma da Mônica Baby Jumbo M 28 Unidades | Proteção e conforto o dia todo – Baby Jumbo Unidades",
+      "short_description": "",
+      "current_price": "17.81",
+      "original_price": "28.68",
+      "discount_pct": "38.00",
+      "image_url": "https://m.media-amazon.com/images/I/71gXkKF1aPL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B099KXW911?linkCode=sl2&tag=desconto.bot-20&linkId=bf887325a01b4be48f54dfcafed982a8&th=1",
+      "detail_url": "/oferta?slug=fralda-turma-da-monica-baby-jumbo-m-28-unidades-protecao-e-conforto-o-dia-todo-baby-jumbo-unidades-24861",
+      "price_collected_at": "2026-12-24T11:22:30.663736+00:00"
+    },
+    {
+      "id": 29772,
+      "slug": "vinho-fino-tinto-chileno-sol-de-chile-reserva-carmenere-750ml-29772",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Vinho Fino Tinto Chileno Sol de Chile Reserva Carmenere 750ml",
+      "short_description": "",
+      "current_price": "39.00",
+      "original_price": "39.00",
+      "discount_pct": "0.00",
+      "image_url": "https://m.media-amazon.com/images/I/41da2qEutnL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B00QAJQJ32?linkCode=sl2&tag=desconto.bot-20&linkId=8858b962601d90a6a6b1cc9ccf6a5b28&th=1",
+      "detail_url": "/oferta?slug=vinho-fino-tinto-chileno-sol-de-chile-reserva-carmenere-750ml-29772",
+      "price_collected_at": "2026-12-24T11:22:23.904728+00:00"
+    },
+    {
+      "id": 29773,
+      "slug": "samsung-vision-ai-smart-tv-55-micro-rgb-r85h-4k-2027-262027-29773",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Samsung Vision AI Smart TV 55\" Micro RGB R85H 4K 2027 | 26/2027",
+      "short_description": "",
+      "current_price": "5813.03",
+      "original_price": "6118.98",
+      "discount_pct": "5.00",
+      "image_url": "https://m.media-amazon.com/images/I/61REq6Y4reL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0HJFCWFJM?linkCode=sl2&tag=desconto.bot-20&linkId=980a1155cd6c614d16565b299d438da9&th=1",
+      "detail_url": "/oferta?slug=samsung-vision-ai-smart-tv-55-micro-rgb-r85h-4k-2027-262027-29773",
+      "price_collected_at": "2026-12-24T11:22:17.630045+00:00"
+    },
+    {
+      "id": 16197,
+      "slug": "camiseta-masculina-dry-fit-academia-treino-antiodor-koenig-16197",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Camiseta Masculina Dry Fit Academia Treino Antiodor Koenig",
+      "short_description": "",
+      "current_price": "26.00",
+      "original_price": "49.00",
+      "discount_pct": "45.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_939612-MLB97228277767_112025-V-camiseta-masculina-dry-fit-academia-treino-antiodor-koenig.webp",
+      "affiliate_link": "https://meli.la/2qSTZ3Y",
+      "detail_url": "/oferta?slug=camiseta-masculina-dry-fit-academia-treino-antiodor-koenig-16197",
+      "price_collected_at": "2026-12-24T11:22:04.072355+00:00"
+    },
     {
       "id": 2695,
       "slug": "whisky-ballantines-finest-blended-escoces-1-litro-2695",
@@ -9642,23 +9812,6 @@
       "affiliate_link": "https://meli.la/23u7DUj",
       "detail_url": "/oferta?slug=kit-4-bermudas-masculinas-bolsos-funcionais-treino-academia-17341",
       "price_collected_at": "2026-12-24T04:26:21.766817+00:00"
-    },
-    {
-      "id": 16197,
-      "slug": "camiseta-masculina-dry-fit-academia-treino-antiodor-koenig-16197",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Camiseta Masculina Dry Fit Academia Treino Antiodor Koenig",
-      "short_description": "",
-      "current_price": "26.00",
-      "original_price": "49.00",
-      "discount_pct": "45.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_939612-MLB97228277767_112025-V-camiseta-masculina-dry-fit-academia-treino-antiodor-koenig.webp",
-      "affiliate_link": "https://meli.la/2qSTZ3Y",
-      "detail_url": "/oferta?slug=camiseta-masculina-dry-fit-academia-treino-antiodor-koenig-16197",
-      "price_collected_at": "2026-12-24T04:26:16.440484+00:00"
     },
     {
       "id": 24584,

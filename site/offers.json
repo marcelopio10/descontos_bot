@@ -1,9 +1,77 @@
 {
   "version": "2.0",
-  "generated_at": "2026-12-24T11:53:25.826554+00:00",
+  "generated_at": "2026-12-24T11:58:05.182765+00:00",
   "site_base_url": "https://descontos-bot.vercel.app",
   "disclosure": "Como Associado da Amazon, ganho por compras qualificadas.",
   "offers": [
+    {
+      "id": 20017,
+      "slug": "gloss-fran-by-franciny-ehlke-liphoney-20017",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "GLOSS FRAN BY FRANCINY EHLKE LIPHONEY",
+      "short_description": "",
+      "current_price": "18.90",
+      "original_price": "69.90",
+      "discount_pct": "73.00",
+      "image_url": "https://m.media-amazon.com/images/I/61Af-jcFkJL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0DS692QJR?linkCode=sl2&tag=desconto.bot-20&linkId=346880ff7345c5416ffffcac1c65ef95&th=1",
+      "detail_url": "/oferta?slug=gloss-fran-by-franciny-ehlke-liphoney-20017",
+      "price_collected_at": "2026-12-24T11:57:29.898312+00:00"
+    },
+    {
+      "id": 27965,
+      "slug": "whey-protein-concentrado-450g-growth-supplements-chocolate-27965",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Whey Protein Concentrado 450g Growth Supplements Chocolate",
+      "short_description": "",
+      "current_price": "67.00",
+      "original_price": "169.00",
+      "discount_pct": "60.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_887326-MLA118950132035_102026-O.webp",
+      "affiliate_link": "https://meli.la/22WqtcF",
+      "detail_url": "/oferta?slug=whey-protein-concentrado-450g-growth-supplements-chocolate-27965",
+      "price_collected_at": "2026-12-24T11:57:23.253262+00:00"
+    },
+    {
+      "id": 29781,
+      "slug": "lor-cafe-torrado-e-moido-equilibrado-torras-100-arabica-lor-sache-250-g-29781",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "L'OR Café Torrado E Moído Equilibrado Torras 100% Arábica L'Or Sachê 250 G",
+      "short_description": "",
+      "current_price": "18.99",
+      "original_price": "36.99",
+      "discount_pct": "49.00",
+      "image_url": "https://m.media-amazon.com/images/I/51jK3I7YTuL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0C6BLQD7G?linkCode=sl2&tag=desconto.bot-20&linkId=70125b090145a1b1c33a12dc1010cc77&th=1",
+      "detail_url": "/oferta?slug=lor-cafe-torrado-e-moido-equilibrado-torras-100-arabica-lor-sache-250-g-29781",
+      "price_collected_at": "2026-12-24T11:57:18.892080+00:00"
+    },
+    {
+      "id": 1,
+      "slug": "apple-iphone-16e-de-128-gb-preto-1",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Apple iPhone 16e de 128 GB — Preto",
+      "short_description": "",
+      "current_price": "3035.08",
+      "original_price": "5799.00",
+      "discount_pct": "48.00",
+      "image_url": "https://m.media-amazon.com/images/I/412RWxKFt8L._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0DXR7GNWJ?linkCode=sl2&tag=desconto.bot-20&linkId=87af6fe8220c4ebf19e111c59f998cb3&th=1",
+      "detail_url": "/oferta?slug=apple-iphone-16e-de-128-gb-preto-1",
+      "price_collected_at": "2026-12-24T11:57:06.442728+00:00"
+    },
     {
       "id": 29778,
       "slug": "freezer-horizontal-electrolux-95l-inverter-bivolt-uma-porta-preto-hb10b-29778",
@@ -1363,23 +1431,6 @@
       "affiliate_link": "https://meli.la/2smqfXr",
       "detail_url": "/oferta?slug=bicicleta-aro-26-freeride-x-rew-freios-a-disco-coroa-unica-28281",
       "price_collected_at": "2026-12-24T11:05:09.949375+00:00"
-    },
-    {
-      "id": 27965,
-      "slug": "whey-protein-concentrado-450g-growth-supplements-chocolate-27965",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Whey Protein Concentrado 450g Growth Supplements Chocolate",
-      "short_description": "",
-      "current_price": "67.00",
-      "original_price": "169.00",
-      "discount_pct": "60.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_887326-MLA118950132035_102026-AB.webp",
-      "affiliate_link": "https://meli.la/22WqtcF",
-      "detail_url": "/oferta?slug=whey-protein-concentrado-450g-growth-supplements-chocolate-27965",
-      "price_collected_at": "2026-12-24T11:05:09.942430+00:00"
     },
     {
       "id": 29747,
@@ -13588,23 +13639,6 @@
       "price_collected_at": "2026-12-24T00:32:45.750642+00:00"
     },
     {
-      "id": 1,
-      "slug": "apple-iphone-16e-de-128-gb-preto-1",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Apple iPhone 16e de 128 GB — Preto",
-      "short_description": "",
-      "current_price": "3035.08",
-      "original_price": "5799.00",
-      "discount_pct": "48.00",
-      "image_url": "https://m.media-amazon.com/images/I/412RWxKFt8L._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B0DXR7GNWJ?linkCode=sl2&tag=desconto.bot-20&linkId=87af6fe8220c4ebf19e111c59f998cb3&th=1",
-      "detail_url": "/oferta?slug=apple-iphone-16e-de-128-gb-preto-1",
-      "price_collected_at": "2026-12-24T00:32:32.854491+00:00"
-    },
-    {
       "id": 29359,
       "slug": "kit-wella-fusion-shampoo-250ml-condicionador-200ml-29359",
       "marketplace": {
@@ -14538,23 +14572,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B077C25Q8H?linkCode=sl2&tag=desconto.bot-20&linkId=f441d7e965c8239663f3c40125d2da64&th=1",
       "detail_url": "/oferta?slug=bem-dita-ghee-mascara-capilar-nutricao-abacaxi-350g-lola-from-rio-uso-pratico-acao-reparadora-27440",
       "price_collected_at": "2026-12-24T00:28:05.614558+00:00"
-    },
-    {
-      "id": 20017,
-      "slug": "gloss-fran-by-franciny-ehlke-liphoney-20017",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "GLOSS FRAN BY FRANCINY EHLKE LIPHONEY",
-      "short_description": "",
-      "current_price": "18.90",
-      "original_price": "69.90",
-      "discount_pct": "73.00",
-      "image_url": "https://m.media-amazon.com/images/I/61Af-jcFkJL._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B0DS692QJR?linkCode=sl2&tag=desconto.bot-20&linkId=346880ff7345c5416ffffcac1c65ef95&th=1",
-      "detail_url": "/oferta?slug=gloss-fran-by-franciny-ehlke-liphoney-20017",
-      "price_collected_at": "2026-12-24T00:27:53.037296+00:00"
     },
     {
       "id": 29660,
@@ -30212,74 +30229,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B0CKCQJWSD?linkCode=sl2&tag=desconto.bot-20&linkId=d764435f23cef5709df51373bce57637&th=1",
       "detail_url": "/oferta?slug=lava-loucas-brastemp-8-servicos-preta-blf08ae-220v-27118",
       "price_collected_at": "2026-12-22T23:58:11.074086+00:00"
-    },
-    {
-      "id": 29411,
-      "slug": "fitoshampoo-hidratante-de-aloe-vera-cuidado-capilar-natural-e-sustentavel-250ml-29411",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Fitoshampoo Hidratante de Aloe Vera | Cuidado Capilar Natural e Sustentável | 250ml",
-      "short_description": "",
-      "current_price": "74.44",
-      "original_price": "87.90",
-      "discount_pct": "15.00",
-      "image_url": "https://m.media-amazon.com/images/I/41HCthG4Y1L._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B0D3JLNC79?linkCode=sl2&tag=desconto.bot-20&linkId=f52077d99620d555e6832dc49e25da5c&th=1",
-      "detail_url": "/oferta?slug=fitoshampoo-hidratante-de-aloe-vera-cuidado-capilar-natural-e-sustentavel-250ml-29411",
-      "price_collected_at": "2026-12-22T23:57:58.175421+00:00"
-    },
-    {
-      "id": 28580,
-      "slug": "nivea-men-creme-4-em-1-30g-hidratacao-intensa-evita-ressecamento-corporal-facial-maos-pos-barba-pele-normal-e-extra-28580",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "NIVEA MEN Creme 4 em 1 30g, Hidratação Intensa, Evita Ressecamento, Corporal, Facial, Mãos, Pós Barba, Pele Normal e Extra...",
-      "short_description": "",
-      "current_price": "12.91",
-      "original_price": "12.91",
-      "discount_pct": "0.00",
-      "image_url": "https://m.media-amazon.com/images/I/51N4FtiyYWL._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B07Y29XTVQ?linkCode=sl2&tag=desconto.bot-20&linkId=7972ada7c2d3505f52e5ef6ce4d74eb7&th=1",
-      "detail_url": "/oferta?slug=nivea-men-creme-4-em-1-30g-hidratacao-intensa-evita-ressecamento-corporal-facial-maos-pos-barba-pele-normal-e-extra-28580",
-      "price_collected_at": "2026-12-22T23:57:43.765230+00:00"
-    },
-    {
-      "id": 692,
-      "slug": "blusa-regata-feminino-decote-quadrado-alca-grossa-casual-692",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Blusa Regata Feminino Decote Quadrado Alça Grossa Casual",
-      "short_description": "",
-      "current_price": "29.00",
-      "original_price": "49.00",
-      "discount_pct": "40.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_872646-MLB85358320852_062025-V-blusa-regata-feminino-decote-quadrado-alca-grossa-casual.webp",
-      "affiliate_link": "https://meli.la/2Dmf4FK",
-      "detail_url": "/oferta?slug=blusa-regata-feminino-decote-quadrado-alca-grossa-casual-692",
-      "price_collected_at": "2026-12-22T23:57:34.953534+00:00"
-    },
-    {
-      "id": 4843,
-      "slug": "laminas-de-reposicao-originais-philips-oneblade-qp22051-aco-inoxidavel-raspa-apara-e-contorna-pacote-com-2-compative-4843",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Philips OneBlade QP220/51 Lâminas de Reposição Masculinas em Aço Inoxidável – Pacote com 2 Unidades",
-      "short_description": "",
-      "current_price": "94.91",
-      "original_price": "159.90",
-      "discount_pct": "41.00",
-      "image_url": "https://m.media-amazon.com/images/I/61Nh-2olwUL._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B00T5AVD0C?linkCode=sl2&tag=desconto.bot-20&linkId=4dad17692ff8e4ac10ca2fb6f42c9752&th=1",
-      "detail_url": "/oferta?slug=laminas-de-reposicao-originais-philips-oneblade-qp22051-aco-inoxidavel-raspa-apara-e-contorna-pacote-com-2-compative-4843",
-      "price_collected_at": "2026-12-22T23:57:28.965660+00:00"
     }
   ]
 }

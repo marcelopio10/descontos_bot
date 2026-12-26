@@ -1,9 +1,230 @@
 {
   "version": "2.0",
-  "generated_at": "2026-12-26T13:34:34.375620+00:00",
+  "generated_at": "2026-12-26T13:43:32.173173+00:00",
   "site_base_url": "https://descontos-bot.vercel.app",
   "disclosure": "Como Associado da Amazon, ganho por compras qualificadas.",
   "offers": [
+    {
+      "id": 29304,
+      "slug": "geladeira-brastemp-frost-free-415-litros-duplex-branca-brm52mb-29304",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Geladeira Brastemp Frost Free 415 Litros Duplex Branca - BRM52MB",
+      "short_description": "",
+      "current_price": "2899.00",
+      "original_price": "3349.00",
+      "discount_pct": "13.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_960830-MLA106047689844_022026-O.webp",
+      "affiliate_link": "https://meli.la/12fFzRK",
+      "detail_url": "/oferta?slug=geladeira-brastemp-frost-free-415-litros-duplex-branca-brm52mb-29304",
+      "price_collected_at": "2026-12-26T13:42:57.424877+00:00"
+    },
+    {
+      "id": 26195,
+      "slug": "iphone-air-512-gb-dourado-claro-somente-esim-distribuidor-autorizado-26195",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "iPhone Air 512 GB - Dourado-claro - somente eSIM - Distribuidor Autorizado",
+      "short_description": "",
+      "current_price": "5669.00",
+      "original_price": "11999.00",
+      "discount_pct": "52.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_880392-MLA95398509144_102025-O.webp",
+      "affiliate_link": "https://meli.la/1EX8gLA",
+      "detail_url": "/oferta?slug=iphone-air-512-gb-dourado-claro-somente-esim-distribuidor-autorizado-26195",
+      "price_collected_at": "2026-12-26T13:42:48.781912+00:00"
+    },
+    {
+      "id": 19435,
+      "slug": "kit-2-chinelos-estampados-polo-wear-19435",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Kit 2 Chinelos Estampados Polo Wear",
+      "short_description": "",
+      "current_price": "59.00",
+      "original_price": "99.00",
+      "discount_pct": "40.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_695648-MLB118262083275_092026-V-kit-2-chinelos-estampados-polo-wear.webp",
+      "affiliate_link": "https://meli.la/2YmMQdU",
+      "detail_url": "/oferta?slug=kit-2-chinelos-estampados-polo-wear-19435",
+      "price_collected_at": "2026-12-26T13:42:44.796456+00:00"
+    },
+    {
+      "id": 11629,
+      "slug": "samsung-galaxy-buds-core-fone-de-ouvido-sem-fio-cancelamento-de-ruido-interprete-inteligente-11629",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Samsung Galaxy Buds Core, Fone de Ouvido, sem fio, cancelamento de ruído, interprete inteligente",
+      "short_description": "",
+      "current_price": "173.40",
+      "original_price": "399.00",
+      "discount_pct": "57.00",
+      "image_url": "https://m.media-amazon.com/images/I/31GMcveipGL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0FP8KDP36?linkCode=sl2&tag=desconto.bot-20&linkId=2cd25f1ddfa1a2bfaca23dcab4b1c80b&th=1",
+      "detail_url": "/oferta?slug=samsung-galaxy-buds-core-fone-de-ouvido-sem-fio-cancelamento-de-ruido-interprete-inteligente-11629",
+      "price_collected_at": "2026-12-26T13:42:39.294970+00:00"
+    },
+    {
+      "id": 30086,
+      "slug": "toshiba-smart-tv-qled-hd-32-polegadas-32v45ss-com-processador-hg-inteligencia-toshiba-ai-e-audio-potente-multicanal-30086",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Toshiba Smart TV QLED HD 32\" Polegadas 32V45SS com Processador HG Inteligência Toshiba AI e Áudio Potente multicanal",
+      "short_description": "",
+      "current_price": "949.90",
+      "original_price": "1299.00",
+      "discount_pct": "27.00",
+      "image_url": "https://m.media-amazon.com/images/I/81hXIPr7RiL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0HDG8H72C?linkCode=sl2&tag=desconto.bot-20&linkId=ff258fac81058dae5d65d93995e79997&th=1",
+      "detail_url": "/oferta?slug=toshiba-smart-tv-qled-hd-32-polegadas-32v45ss-com-processador-hg-inteligencia-toshiba-ai-e-audio-potente-multicanal-30086",
+      "price_collected_at": "2026-12-26T13:42:28.790284+00:00"
+    },
+    {
+      "id": 30138,
+      "slug": "smartphone-samsung-galaxy-s25-ultra-5g-256gb-titanio-cinza-30138",
+      "marketplace": {
+        "code": "shopee",
+        "name": "Shopee"
+      },
+      "title": "Smartphone Samsung Galaxy S25 Ultra 5G 256GB - Titânio Cinza",
+      "short_description": "",
+      "current_price": "5836.90",
+      "original_price": "8220.99",
+      "discount_pct": "29.00",
+      "image_url": "https://cf.shopee.com.br/file/br-11134207-820lk-muv3u370f8chad",
+      "affiliate_link": "https://s.shopee.com.br/8AYjgazJIk",
+      "detail_url": "/oferta?slug=smartphone-samsung-galaxy-s25-ultra-5g-256gb-titanio-cinza-30138",
+      "price_collected_at": "2026-12-26T13:42:16.431855+00:00"
+    },
+    {
+      "id": 29151,
+      "slug": "samsung-galaxy-watch8-smartwatch-40mm-bt-galaxy-ai-grafite-29151",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Samsung Galaxy Watch8 Smartwatch 40mm BT, Galaxy AI - Grafite",
+      "short_description": "",
+      "current_price": "995.86",
+      "original_price": "2399.00",
+      "discount_pct": "58.00",
+      "image_url": "https://m.media-amazon.com/images/I/61zc3QnQvcL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0FDX5NC1G?linkCode=sl2&tag=desconto.bot-20&linkId=cb8b5b4fe6cd74e451fb0b1ed45238e8&th=1",
+      "detail_url": "/oferta?slug=samsung-galaxy-watch8-smartwatch-40mm-bt-galaxy-ai-grafite-29151",
+      "price_collected_at": "2026-12-26T13:42:10.800529+00:00"
+    },
+    {
+      "id": 6285,
+      "slug": "the-secret-edt-200ml-para-masculino-distribuidor-autorizado-6285",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Masculino Banderas The Secret EDT 200 ml",
+      "short_description": "",
+      "current_price": "157.00",
+      "original_price": "329.00",
+      "discount_pct": "52.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_662524-MLA80089375935_102024-O.webp",
+      "affiliate_link": "https://meli.la/18PdJBa",
+      "detail_url": "/oferta?slug=the-secret-edt-200ml-para-masculino-distribuidor-autorizado-6285",
+      "price_collected_at": "2026-12-26T13:42:03.263265+00:00"
+    },
+    {
+      "id": 16508,
+      "slug": "carregador-portatil-power-bank-20000mah-turbo-celular-carga-rapida-225w-premium-display-visor-grande-universal-usb-c-viagens-festa-para-los-e-android-iphone-samsung-motorola-xiaomi-preto-nixzen-16508",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Carregador Portátil Power Bank 20.000mah Turbo Celular Carga Rápida 22.5w Premium Display Visor Grande Universal Usb-c Viagens los E Android Compatível Com IPhone Samsung Motorola Xiaomi Preto Nixzen",
+      "short_description": "",
+      "current_price": "78.00",
+      "original_price": "129.00",
+      "discount_pct": "39.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_957533-MLA124063118235_122026-O.webp",
+      "affiliate_link": "https://meli.la/2MHjyp9",
+      "detail_url": "/oferta?slug=carregador-portatil-power-bank-20000mah-turbo-celular-carga-rapida-225w-premium-display-visor-grande-universal-usb-c-viagens-festa-para-los-e-android-iphone-samsung-motorola-xiaomi-preto-nixzen-16508",
+      "price_collected_at": "2026-12-26T13:37:59.357893+00:00"
+    },
+    {
+      "id": 29696,
+      "slug": "perfume-arabe-vulcan-feu-french-avenue-edp-100ml-masculino-feminino-com-nf-29696",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Arabe Vulcan Feu French Avenue EDP 100ML Masculino Feminino com NF",
+      "short_description": "",
+      "current_price": "314.00",
+      "original_price": "599.00",
+      "discount_pct": "47.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_712935-MLA123973835051_122026-O.webp",
+      "affiliate_link": "https://meli.la/1nw23Ku",
+      "detail_url": "/oferta?slug=perfume-arabe-vulcan-feu-french-avenue-edp-100ml-masculino-feminino-com-nf-29696",
+      "price_collected_at": "2026-12-26T13:37:44.653885+00:00"
+    },
+    {
+      "id": 22489,
+      "slug": "khadlaj-shiyaaka-blue-perfumes-masculino-eau-de-parfum-100ml-22489",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Khadlaj Shiyaaka Blue Perfumes Masculino Eau de Parfum 100ml",
+      "short_description": "",
+      "current_price": "216.00",
+      "original_price": "216.00",
+      "discount_pct": "0.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_614391-MLA103275068681_122025-O.webp",
+      "affiliate_link": "https://meli.la/1bq49mu",
+      "detail_url": "/oferta?slug=khadlaj-shiyaaka-blue-perfumes-masculino-eau-de-parfum-100ml-22489",
+      "price_collected_at": "2026-12-26T13:37:37.024543+00:00"
+    },
+    {
+      "id": 25254,
+      "slug": "mochila-masculina-reforcada-para-notebook-17-polegadas-preta-escolar-viagem-executiva-impermeavel-expansivel-ate-38-litros-25254",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Mochila Masculina Reforçada Para Notebook 17 Polegadas Preta Escolar Viagem Executiva Impermeável Expansível Até 38 Litros",
+      "short_description": "",
+      "current_price": "65.00",
+      "original_price": "121.00",
+      "discount_pct": "45.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_879080-MLA123233788651_122026-O.webp",
+      "affiliate_link": "https://meli.la/1iysgSq",
+      "detail_url": "/oferta?slug=mochila-masculina-reforcada-para-notebook-17-polegadas-preta-escolar-viagem-executiva-impermeavel-expansivel-ate-38-litros-25254",
+      "price_collected_at": "2026-12-26T13:37:16.971978+00:00"
+    },
+    {
+      "id": 3629,
+      "slug": "whisky-jack-daniels-apple-tennessee-whiskey-1l-3629",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Jack Daniel's Tennessee Apple 1L",
+      "short_description": "",
+      "current_price": "173.24",
+      "original_price": "173.24",
+      "discount_pct": "0.00",
+      "image_url": "https://m.media-amazon.com/images/I/71QCmtF35BL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B085P94ML6?linkCode=sl2&tag=desconto.bot-20&linkId=e460340293601a7b0aa9b7ca0b59c9f0&th=1",
+      "detail_url": "/oferta?slug=whisky-jack-daniels-apple-tennessee-whiskey-1l-3629",
+      "price_collected_at": "2026-12-26T13:37:11.383474+00:00"
+    },
     {
       "id": 25931,
       "slug": "dior-homme-100-ml-edt-100ml-para-masculino-25931",
@@ -54,23 +275,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B0H34RKBWQ?linkCode=sl2&tag=desconto.bot-20&linkId=6c9aa1e134889858242f8438f6968c78&th=1",
       "detail_url": "/oferta?slug=mixer-multifuncional-3-em-1-oster-black-omix500-127v-27410",
       "price_collected_at": "2026-12-26T13:32:19.440727+00:00"
-    },
-    {
-      "id": 25254,
-      "slug": "mochila-masculina-reforcada-para-notebook-17-polegadas-preta-escolar-viagem-executiva-impermeavel-expansivel-ate-38-litros-25254",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Mochila Masculina Reforçada Para Notebook 17 Polegadas Preta Escolar Viagem Executiva Impermeável Expansível Até 38 Litros",
-      "short_description": "",
-      "current_price": "65.00",
-      "original_price": "121.00",
-      "discount_pct": "45.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_879080-MLA123233788651_122026-O.webp",
-      "affiliate_link": "https://meli.la/1iysgSq",
-      "detail_url": "/oferta?slug=mochila-masculina-reforcada-para-notebook-17-polegadas-preta-escolar-viagem-executiva-impermeavel-expansivel-ate-38-litros-25254",
-      "price_collected_at": "2026-12-26T13:32:13.728243+00:00"
     },
     {
       "id": 30137,
@@ -362,23 +566,6 @@
       "price_collected_at": "2026-12-26T13:17:26.014098+00:00"
     },
     {
-      "id": 6285,
-      "slug": "the-secret-edt-200ml-para-masculino-distribuidor-autorizado-6285",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Perfume Masculino Banderas The Secret EDT 200 ml",
-      "short_description": "",
-      "current_price": "157.00",
-      "original_price": "329.00",
-      "discount_pct": "52.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_662524-MLA80089375935_102024-O.webp",
-      "affiliate_link": "https://meli.la/18PdJBa",
-      "detail_url": "/oferta?slug=the-secret-edt-200ml-para-masculino-distribuidor-autorizado-6285",
-      "price_collected_at": "2026-12-26T13:17:19.607549+00:00"
-    },
-    {
       "id": 30131,
       "slug": "hot-wheels-action-pista-de-acrobacia-classica-mattel-modelos-sortidos-fth79-30131",
       "marketplace": {
@@ -479,23 +666,6 @@
       "affiliate_link": "https://meli.la/1ZdxArJ",
       "detail_url": "/oferta?slug=deo-colonia-masculina-eudora-h-tradicional-100ml-30129",
       "price_collected_at": "2026-12-26T13:12:24.338147+00:00"
-    },
-    {
-      "id": 26195,
-      "slug": "iphone-air-512-gb-dourado-claro-somente-esim-distribuidor-autorizado-26195",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "iPhone Air 512 GB - Dourado-claro - somente eSIM - Distribuidor Autorizado",
-      "short_description": "",
-      "current_price": "5669.00",
-      "original_price": "11999.00",
-      "discount_pct": "52.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_880392-MLA95398509144_102025-O.webp",
-      "affiliate_link": "https://meli.la/1EX8gLA",
-      "detail_url": "/oferta?slug=iphone-air-512-gb-dourado-claro-somente-esim-distribuidor-autorizado-26195",
-      "price_collected_at": "2026-12-26T13:12:20.216320+00:00"
     },
     {
       "id": 21422,
@@ -2332,23 +2502,6 @@
       "affiliate_link": "https://meli.la/2Fr9ate",
       "detail_url": "/oferta?slug=fone-de-ouvido-bluetooth-54-tws-com-ear-clip-e-gancho-som-hifi-graves-potentes-e-3d-50h-bateria-e-carga-rapida-enc-cancelamento-de-ruido-ipx6-a-prova-dagua-ideal-para-academia-e-corrida-basike-12618",
       "price_collected_at": "2026-12-26T12:48:15.589622+00:00"
-    },
-    {
-      "id": 16508,
-      "slug": "carregador-portatil-power-bank-20000mah-turbo-celular-carga-rapida-225w-premium-display-visor-grande-universal-usb-c-viagens-festa-para-los-e-android-iphone-samsung-motorola-xiaomi-preto-nixzen-16508",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Carregador Portátil Power Bank 20.000mah Turbo Celular Carga Rápida 22.5w Premium Display Visor Grande Universal Usb-c Viagens los E Android Compatível Com IPhone Samsung Motorola Xiaomi Preto Nixzen",
-      "short_description": "",
-      "current_price": "78.00",
-      "original_price": "129.00",
-      "discount_pct": "39.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_957533-MLA124063118235_122026-AB.webp",
-      "affiliate_link": "https://meli.la/2MHjyp9",
-      "detail_url": "/oferta?slug=carregador-portatil-power-bank-20000mah-turbo-celular-carga-rapida-225w-premium-display-visor-grande-universal-usb-c-viagens-festa-para-los-e-android-iphone-samsung-motorola-xiaomi-preto-nixzen-16508",
-      "price_collected_at": "2026-12-26T12:48:15.587112+00:00"
     },
     {
       "id": 28675,
@@ -9897,23 +10050,6 @@
       "affiliate_link": "https://s.shopee.com.br/AKdEB519DN",
       "detail_url": "/oferta?slug=playstation-5-slim-disk-1tb-1-controle-branco-sony-26355",
       "price_collected_at": "2026-12-26T12:22:13.654926+00:00"
-    },
-    {
-      "id": 30086,
-      "slug": "toshiba-smart-tv-qled-hd-32-polegadas-32v45ss-com-processador-hg-inteligencia-toshiba-ai-e-audio-potente-multicanal-30086",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Toshiba Smart TV QLED HD 32\" Polegadas 32V45SS com Processador HG Inteligência Toshiba AI e Áudio Potente multicanal",
-      "short_description": "",
-      "current_price": "949.90",
-      "original_price": "1299.00",
-      "discount_pct": "27.00",
-      "image_url": "https://m.media-amazon.com/images/I/81hXIPr7RiL._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B0HDG8H72C?linkCode=sl2&tag=desconto.bot-20&linkId=ff258fac81058dae5d65d93995e79997&th=1",
-      "detail_url": "/oferta?slug=toshiba-smart-tv-qled-hd-32-polegadas-32v45ss-com-processador-hg-inteligencia-toshiba-ai-e-audio-potente-multicanal-30086",
-      "price_collected_at": "2026-12-26T12:22:08.490651+00:00"
     },
     {
       "id": 27887,

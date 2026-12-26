@@ -1,9 +1,553 @@
 {
   "version": "2.0",
-  "generated_at": "2026-12-26T18:37:45.760571+00:00",
+  "generated_at": "2026-12-26T19:32:48.073745+00:00",
   "site_base_url": "https://descontos-bot.vercel.app",
   "disclosure": "Como Associado da Amazon, ganho por compras qualificadas.",
   "offers": [
+    {
+      "id": 30237,
+      "slug": "mala-de-viagem-unissex-argos-em-abs-pequena-polo-king-branco-lisa-30237",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Mala De Viagem Unissex Argos Em Abs Pequena Polo King Branco Lisa",
+      "short_description": "",
+      "current_price": "249.00",
+      "original_price": "659.00",
+      "discount_pct": "62.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_754962-MLA110624812877_042026-O.webp",
+      "affiliate_link": "https://meli.la/1Ep9XEU",
+      "detail_url": "/oferta?slug=mala-de-viagem-unissex-argos-em-abs-pequena-polo-king-branco-lisa-30237",
+      "price_collected_at": "2026-12-26T19:32:29.286261+00:00"
+    },
+    {
+      "id": 30238,
+      "slug": "sandalia-rasteirinha-vizzano-feminina-brilho-original-6371-30238",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Sandália Rasteirinha Vizzano Feminina Brilho Original 6371",
+      "short_description": "",
+      "current_price": "53.00",
+      "original_price": "78.00",
+      "discount_pct": "32.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_909943-MLB105243659399_012026-V-sandalia-rasteirinha-vizzano-feminina-brilho-original-6371.webp",
+      "affiliate_link": "https://meli.la/28bHTFY",
+      "detail_url": "/oferta?slug=sandalia-rasteirinha-vizzano-feminina-brilho-original-6371-30238",
+      "price_collected_at": "2026-12-26T19:32:23.567863+00:00"
+    },
+    {
+      "id": 26788,
+      "slug": "perfume-masculino-eau-de-toilette-ralph-lauren-polo-green-125-ml-26788",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Masculino Eau de Toilette Ralph Lauren Polo Green 125 ml",
+      "short_description": "",
+      "current_price": "456.00",
+      "original_price": "919.00",
+      "discount_pct": "50.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_925249-MLA106199792825_012026-O.webp",
+      "affiliate_link": "https://meli.la/1nfmduN",
+      "detail_url": "/oferta?slug=perfume-masculino-eau-de-toilette-ralph-lauren-polo-green-125-ml-26788",
+      "price_collected_at": "2026-12-26T19:32:15.494338+00:00"
+    },
+    {
+      "id": 27085,
+      "slug": "oikos-jogo-5-panelas-antiaderente-ceramico-em-aluminio-bege-terrara-tampa-de-vidro-aluminio-fogao-a-gas-eletrico-v-27085",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Oikos - Jogo 5 Panelas Antiaderente Cerâmico em Alumínio Bege Terrara | Tampa de vidro, alumínio, fogão a gás, elétrico, v...",
+      "short_description": "",
+      "current_price": "252.19",
+      "original_price": "429.90",
+      "discount_pct": "41.00",
+      "image_url": "https://m.media-amazon.com/images/I/51ZSHsqrR8L._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0DLY6NT8K?linkCode=sl2&tag=desconto.bot-20&linkId=afb0ebaec2305c5be601550ca83adb83&th=1",
+      "detail_url": "/oferta?slug=oikos-jogo-5-panelas-antiaderente-ceramico-em-aluminio-bege-terrara-tampa-de-vidro-aluminio-fogao-a-gas-eletrico-v-27085",
+      "price_collected_at": "2026-12-26T19:32:09.954524+00:00"
+    },
+    {
+      "id": 483,
+      "slug": "chinelo-sandalia-top-praia-verao-cores-original-havaianas-483",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Chinelo Sandália Top Praia Verão Cores Original Havaianas",
+      "short_description": "",
+      "current_price": "35.00",
+      "original_price": "69.00",
+      "discount_pct": "48.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_816018-MLB95278560048_102025-V-chinelo-sandalia-top-praia-vero-cores-original-havaianas.webp",
+      "affiliate_link": "https://meli.la/1YcuvbV",
+      "detail_url": "/oferta?slug=chinelo-sandalia-top-praia-verao-cores-original-havaianas-483",
+      "price_collected_at": "2026-12-26T19:32:03.487364+00:00"
+    },
+    {
+      "id": 6152,
+      "slug": "kit-3-meias-new-balance-cano-longo-39-ao-42-unissex-conforto-6152",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Kit 3 Meias New Balance Cano Longo 39 Ao 42 Unissex Conforto",
+      "short_description": "",
+      "current_price": "48.00",
+      "original_price": "69.00",
+      "discount_pct": "30.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_925008-MLB105495292600_012026-V-kit-3-meias-new-balance-cano-longo-39-ao-42-unissex-conforto.webp",
+      "affiliate_link": "https://meli.la/2ytWWBK",
+      "detail_url": "/oferta?slug=kit-3-meias-new-balance-cano-longo-39-ao-42-unissex-conforto-6152",
+      "price_collected_at": "2026-12-26T19:27:14.382944+00:00"
+    },
+    {
+      "id": 22124,
+      "slug": "perfume-feminino-lancome-la-vie-est-belle-lelixir-eau-de-parfum-100ml-22124",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Feminino Lancôme La Vie Est Belle L'Elixir Eau de Parfum 100ml",
+      "short_description": "",
+      "current_price": "635.00",
+      "original_price": "1439.00",
+      "discount_pct": "55.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_748879-MLA121089437956_122026-O.webp",
+      "affiliate_link": "https://meli.la/2XwJQaB",
+      "detail_url": "/oferta?slug=perfume-feminino-lancome-la-vie-est-belle-lelixir-eau-de-parfum-100ml-22124",
+      "price_collected_at": "2026-12-26T19:27:04.004496+00:00"
+    },
+    {
+      "id": 2690,
+      "slug": "vodka-absolut-1-litro-2690",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Vodka Absolut - 1 Litro",
+      "short_description": "",
+      "current_price": "82.40",
+      "original_price": "136.90",
+      "discount_pct": "40.00",
+      "image_url": "https://m.media-amazon.com/images/I/613sQ8zlsuL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B004V54ZVK?linkCode=sl2&tag=desconto.bot-20&linkId=1e2d64826e069b97fcd4b7324a44a101&th=1",
+      "detail_url": "/oferta?slug=vodka-absolut-1-litro-2690",
+      "price_collected_at": "2026-12-26T19:22:12.559138+00:00"
+    },
+    {
+      "id": 1763,
+      "slug": "perfume-masculino-emporio-armani-stronger-with-you-edt-100ml-1763",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Masculino Emporio Armani Stronger With You Edt 100ml",
+      "short_description": "",
+      "current_price": "438.00",
+      "original_price": "789.00",
+      "discount_pct": "44.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_733398-MLA114453273457_072026-O.webp",
+      "affiliate_link": "https://meli.la/1BLX5kC",
+      "detail_url": "/oferta?slug=perfume-masculino-emporio-armani-stronger-with-you-edt-100ml-1763",
+      "price_collected_at": "2026-12-26T19:22:04.535699+00:00"
+    },
+    {
+      "id": 35,
+      "slug": "loreal-professionnel-oleo-10-em-1-absolut-repair-multi-beneficios-para-cabelos-secos-e-danificados-repara-e-promove-br-35",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "L'Oréal Professionnel Óleo 10 em 1 Absolut Repair | Multi-benefícios para cabelos secos e danificados | Repara e Promove B...",
+      "short_description": "",
+      "current_price": "138.60",
+      "original_price": "247.90",
+      "discount_pct": "44.00",
+      "image_url": "https://m.media-amazon.com/images/I/61wfwHNv-NL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0918FHY6P?linkCode=sl2&tag=desconto.bot-20&linkId=a016dc14dcb7055c13333a0b0235e79d&th=1",
+      "detail_url": "/oferta?slug=loreal-professionnel-oleo-10-em-1-absolut-repair-multi-beneficios-para-cabelos-secos-e-danificados-repara-e-promove-br-35",
+      "price_collected_at": "2026-12-26T19:17:55.221932+00:00"
+    },
+    {
+      "id": 28214,
+      "slug": "shampoo-elseve-bond-repair-loreal-paris-acido-citrico-sem-sulfato-250ml-reparacao-molecular-limpeza-suave-reconstroi-28214",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Shampoo Elseve Bond Repair L'Oréal Paris Ácido Cítrico Sem Sulfato 250ml | Reparação molecular, limpeza suave, reconstrói ...",
+      "short_description": "",
+      "current_price": "28.25",
+      "original_price": "50.09",
+      "discount_pct": "44.00",
+      "image_url": "https://m.media-amazon.com/images/I/61IW0QAFYfL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0F4LHGTDY?linkCode=sl2&tag=desconto.bot-20&linkId=f311625d8e459696903da7f0775e2131&th=1",
+      "detail_url": "/oferta?slug=shampoo-elseve-bond-repair-loreal-paris-acido-citrico-sem-sulfato-250ml-reparacao-molecular-limpeza-suave-reconstroi-28214",
+      "price_collected_at": "2026-12-26T19:17:50.615996+00:00"
+    },
+    {
+      "id": 30147,
+      "slug": "notebook-acer-aspire-go-15-core-i7-8gb-256gb-ssd-linux-ag15-71p-753g-tela-de-156-full-hd-processador-intel-core-i7-13-30147",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Anúncio patrocinado – Notebook Acer Aspire Go 15 Core i7 8GB 256GB SSD Linux AG15-71P-753G | Tela de 15.6\" Full HD, proces...",
+      "short_description": "",
+      "current_price": "4027.05",
+      "original_price": "4899.00",
+      "discount_pct": "18.00",
+      "image_url": "https://m.media-amazon.com/images/I/712nW-3hYBL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0GVPBY2HM?linkCode=sl2&tag=desconto.bot-20&linkId=56863cbe13c2b8aa59b01c88900c3438&th=1",
+      "detail_url": "/oferta?slug=notebook-acer-aspire-go-15-core-i7-8gb-256gb-ssd-linux-ag15-71p-753g-tela-de-156-full-hd-processador-intel-core-i7-13-30147",
+      "price_collected_at": "2026-12-26T19:17:47.965928+00:00"
+    },
+    {
+      "id": 15416,
+      "slug": "legend-montblanc-perfume-masculino-edp-100ml-15416",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Legend Montblanc Perfume Masculino EDP 100ml",
+      "short_description": "",
+      "current_price": "449.91",
+      "original_price": "873.95",
+      "discount_pct": "49.00",
+      "image_url": "https://m.media-amazon.com/images/I/61B4b350vrL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B08KZ1BVZC?linkCode=sl2&tag=desconto.bot-20&linkId=8769b70dfc9af4db5029cbee97607b99&th=1",
+      "detail_url": "/oferta?slug=legend-montblanc-perfume-masculino-edp-100ml-15416",
+      "price_collected_at": "2026-12-26T19:17:11.613779+00:00"
+    },
+    {
+      "id": 30235,
+      "slug": "mouse-pad-gamer-profissional-90x40-varias-estampas-qualidade-30235",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Mouse Pad Gamer Profissional 90x40 Varias Estampas Qualidade",
+      "short_description": "",
+      "current_price": "31.00",
+      "original_price": "39.00",
+      "discount_pct": "20.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_899815-MLB94676075101_102025-V-mouse-pad-gamer-profissional-90x40-varias-estampas-qualidade.webp",
+      "affiliate_link": "https://meli.la/1snYSnU",
+      "detail_url": "/oferta?slug=mouse-pad-gamer-profissional-90x40-varias-estampas-qualidade-30235",
+      "price_collected_at": "2026-12-26T19:12:25.245384+00:00"
+    },
+    {
+      "id": 30236,
+      "slug": "aspirador-de-po-e-liquido-automotivo-12v-60w-vermelho-30236",
+      "marketplace": {
+        "code": "shopee",
+        "name": "Shopee"
+      },
+      "title": "Aspirador De Pó E Líquido Automotivo 12V 60W Vermelho",
+      "short_description": "",
+      "current_price": "54.90",
+      "original_price": "99.82",
+      "discount_pct": "45.00",
+      "image_url": "https://cf.shopee.com.br/file/br-11134207-81z1k-meefa9d0zzsx83",
+      "affiliate_link": "https://s.shopee.com.br/A00OEco184",
+      "detail_url": "/oferta?slug=aspirador-de-po-e-liquido-automotivo-12v-60w-vermelho-30236",
+      "price_collected_at": "2026-12-26T19:12:14.312934+00:00"
+    },
+    {
+      "id": 10174,
+      "slug": "neve-papel-higienico-supreme-folha-tripla-20m-leve-24-pague-21-rolos-10174",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Papel Higiênico Neve Folha Tripla Leve 24 Pague 21 20 Metros",
+      "short_description": "",
+      "current_price": "41.90",
+      "original_price": "54.99",
+      "discount_pct": "24.00",
+      "image_url": "https://m.media-amazon.com/images/I/711CVZnpmiL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B07FNFPSWL?linkCode=sl2&tag=desconto.bot-20&linkId=86eedc24d537dd420ac189f012c7c35c&th=1",
+      "detail_url": "/oferta?slug=neve-papel-higienico-supreme-folha-tripla-20m-leve-24-pague-21-rolos-10174",
+      "price_collected_at": "2026-12-26T19:12:06.017528+00:00"
+    },
+    {
+      "id": 7243,
+      "slug": "natura-biografia-assinatura-edt-100ml-para-masculino-7243",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Natura Biografia Assinatura Tradicional EDT 100ml para masculino",
+      "short_description": "",
+      "current_price": "127.00",
+      "original_price": "189.00",
+      "discount_pct": "33.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_995496-MLA84844965165_052025-O.webp",
+      "affiliate_link": "https://meli.la/13BL57U",
+      "detail_url": "/oferta?slug=natura-biografia-assinatura-edt-100ml-para-masculino-7243",
+      "price_collected_at": "2026-12-26T19:07:17.877534+00:00"
+    },
+    {
+      "id": 5037,
+      "slug": "tenis-kappa-pulse-supra-masculino-feminino-5037",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Tênis Kappa Pulse Supra Unissex De Corrida Conforto",
+      "short_description": "",
+      "current_price": "129.00",
+      "original_price": "259.00",
+      "discount_pct": "50.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_802382-MLB117165413363_092026-V-tnis-kappa-pulse-supra-unissex-de-corrida-conforto.webp",
+      "affiliate_link": "https://meli.la/1BmALCr",
+      "detail_url": "/oferta?slug=tenis-kappa-pulse-supra-masculino-feminino-5037",
+      "price_collected_at": "2026-12-26T19:07:04.900544+00:00"
+    },
+    {
+      "id": 30234,
+      "slug": "hipercalorico-masstodon-massa-3kg-black-skull-sabor-chocolate-30234",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Hipercalórico Masstodon Massa 3kg Black Skull Sabor Chocolate",
+      "short_description": "",
+      "current_price": "78.00",
+      "original_price": "135.00",
+      "discount_pct": "41.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_697410-MLA96504008105_102025-O.webp",
+      "affiliate_link": "https://meli.la/2o6mQaE",
+      "detail_url": "/oferta?slug=hipercalorico-masstodon-massa-3kg-black-skull-sabor-chocolate-30234",
+      "price_collected_at": "2026-12-26T19:02:17.532995+00:00"
+    },
+    {
+      "id": 8654,
+      "slug": "cesto-de-roupa-suja-de-bambu-com-tampa-e-alcas-50-litros-kontuz-8654",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Cesto De Roupa Suja De Bambu Com Tampa E Alças 50 Litros Kontuz",
+      "short_description": "",
+      "current_price": "39.00",
+      "original_price": "119.00",
+      "discount_pct": "66.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_992029-MLA121717760348_122026-O.webp",
+      "affiliate_link": "https://meli.la/1zRsVMw",
+      "detail_url": "/oferta?slug=cesto-de-roupa-suja-de-bambu-com-tampa-e-alcas-50-litros-kontuz-8654",
+      "price_collected_at": "2026-12-26T19:02:08.002500+00:00"
+    },
+    {
+      "id": 7970,
+      "slug": "carregador-portatil-power-bank-i2go-10000mah-cor-preto-7970",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Carregador Portatil (power Bank) I2go 10000mah 2 Saidas USB Preto - I2go Plus Preto",
+      "short_description": "",
+      "current_price": "69.00",
+      "original_price": "149.00",
+      "discount_pct": "53.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_974034-MLA118564893844_102026-O.webp",
+      "affiliate_link": "https://meli.la/2c8Ev7h",
+      "detail_url": "/oferta?slug=carregador-portatil-power-bank-i2go-10000mah-cor-preto-7970",
+      "price_collected_at": "2026-12-26T19:01:58.180490+00:00"
+    },
+    {
+      "id": 23858,
+      "slug": "perfume-versace-eros-energy-edp-masculino-200ml-citrico-frutado-23858",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Versace Eros Energy EDP Masculino 200ml Cítrico Frutado",
+      "short_description": "",
+      "current_price": "568.00",
+      "original_price": "568.00",
+      "discount_pct": "0.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_673980-MLA80684827352_112024-O.webp",
+      "affiliate_link": "https://meli.la/1X3tRmH",
+      "detail_url": "/oferta?slug=perfume-versace-eros-energy-edp-masculino-200ml-citrico-frutado-23858",
+      "price_collected_at": "2026-12-26T18:57:28.888786+00:00"
+    },
+    {
+      "id": 27860,
+      "slug": "samsung-smart-tv-50-mini-led-4k-m75h-262027-27860",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Samsung Smart TV 50\" Mini LED 4K M75H 26/2027",
+      "short_description": "",
+      "current_price": "2510.00",
+      "original_price": "3799.00",
+      "discount_pct": "33.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_829406-MLA116062248430_092026-O.webp",
+      "affiliate_link": "https://meli.la/2Y212dQ",
+      "detail_url": "/oferta?slug=samsung-smart-tv-50-mini-led-4k-m75h-262027-27860",
+      "price_collected_at": "2026-12-26T18:57:24.424628+00:00"
+    },
+    {
+      "id": 30232,
+      "slug": "perfume-arabe-al-layl-edp-100ml-al-wataniah-para-masculino-30232",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Arabe Al Layl Edp 100ml Al Wataniah Para Masculino",
+      "short_description": "",
+      "current_price": "75.00",
+      "original_price": "155.00",
+      "discount_pct": "51.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_799881-MLA112735777936_062026-O.webp",
+      "affiliate_link": "https://meli.la/2xEWWjr",
+      "detail_url": "/oferta?slug=perfume-arabe-al-layl-edp-100ml-al-wataniah-para-masculino-30232",
+      "price_collected_at": "2026-12-26T18:57:20.515569+00:00"
+    },
+    {
+      "id": 25508,
+      "slug": "panettone-kopenhagen-trufado-chocolate-660g-25508",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Panettone Kopenhagen Trufado Chocolate 660G",
+      "short_description": "",
+      "current_price": "83.24",
+      "original_price": "97.90",
+      "discount_pct": "15.00",
+      "image_url": "https://m.media-amazon.com/images/I/71yt8HMvzdL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0H7T4NDWY?linkCode=sl2&tag=desconto.bot-20&linkId=f250931f775824923ca8bd6fc4658a46&th=1",
+      "detail_url": "/oferta?slug=panettone-kopenhagen-trufado-chocolate-660g-25508",
+      "price_collected_at": "2026-12-26T18:57:09.646073+00:00"
+    },
+    {
+      "id": 30231,
+      "slug": "armaf-odyssey-go-mango-edp-eau-de-parfum-30231",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Armaf Odyssey Go Mango EDP Eau de parfum",
+      "short_description": "",
+      "current_price": "167.00",
+      "original_price": "299.00",
+      "discount_pct": "44.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_730518-MLA123988800811_122026-O.webp",
+      "affiliate_link": "https://meli.la/2GD2qPo",
+      "detail_url": "/oferta?slug=armaf-odyssey-go-mango-edp-eau-de-parfum-30231",
+      "price_collected_at": "2026-12-26T18:52:08.667877+00:00"
+    },
+    {
+      "id": 27992,
+      "slug": "pincel-duo-02-bubo-2-em-1-profissional-multifuncional-super-premium-para-contorno-blush-e-iluminador-ponta-dupla-com-27992",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Pincel Duo 02 Bu.bo 2 em 1 Profissional Multifuncional Super Premium para Contorno, Blush e Iluminador, Ponta Dupla com",
+      "short_description": "",
+      "current_price": "38.00",
+      "original_price": "99.00",
+      "discount_pct": "61.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_610306-MLA122390924959_112026-O.webp",
+      "affiliate_link": "https://meli.la/1ePnaj3",
+      "detail_url": "/oferta?slug=pincel-duo-02-bubo-2-em-1-profissional-multifuncional-super-premium-para-contorno-blush-e-iluminador-ponta-dupla-com-27992",
+      "price_collected_at": "2026-12-26T18:52:03.013737+00:00"
+    },
+    {
+      "id": 28951,
+      "slug": "parafusadeira-furadeira-de-impacto-12v-sem-fio-epsilon-eps-8579-com-bateria-carregador-28951",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Parafusadeira Furadeira De Impacto 12V Sem Fio Epsilon EPS-8579 com Bateria Carregador",
+      "short_description": "",
+      "current_price": "59.00",
+      "original_price": "149.00",
+      "discount_pct": "60.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_890835-MLA118391945759_092026-O.webp",
+      "affiliate_link": "https://meli.la/2QQJFdM",
+      "detail_url": "/oferta?slug=parafusadeira-furadeira-de-impacto-12v-sem-fio-epsilon-eps-8579-com-bateria-carregador-28951",
+      "price_collected_at": "2026-12-26T18:47:07.110876+00:00"
+    },
+    {
+      "id": 17267,
+      "slug": "kit-6-cuecas-boxer-sem-costura-polo-wear-microfibra-17267",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Kit 6 Cuecas Boxer Sem Costura Polo Wear Microfibra",
+      "short_description": "",
+      "current_price": "58.00",
+      "original_price": "99.00",
+      "discount_pct": "41.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_811713-MLB111942331663_052026-V-kit-6-cuecas-boxer-sem-costura-polo-wear-microfibra.webp",
+      "affiliate_link": "https://meli.la/1RtJ58x",
+      "detail_url": "/oferta?slug=kit-6-cuecas-boxer-sem-costura-polo-wear-microfibra-17267",
+      "price_collected_at": "2026-12-26T18:47:02.813725+00:00"
+    },
+    {
+      "id": 639,
+      "slug": "positivo-vision-tab10-t3010-4gb-ram-128gb-ssd-com-capa-teclado-octa-core-5-13mp-bateria-6000mah-tela-101-hd-wifi-ac-e-4g-full-lamination-preto-639",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Positivo Vision Tab 10 com Capa Teclado 4GB RAM 128GB Armazenamento, Octa-Core, 5+ 13MP, Bateria 6000mAh, Tela 10.1“ HD, Wifi AC e 4G, Full Lamination - Preto",
+      "short_description": "",
+      "current_price": "873.00",
+      "original_price": "1475.00",
+      "discount_pct": "40.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_748310-MLA119940540003_102026-O.webp",
+      "affiliate_link": "https://meli.la/2NQJxw5",
+      "detail_url": "/oferta?slug=positivo-vision-tab10-t3010-4gb-ram-128gb-ssd-com-capa-teclado-octa-core-5-13mp-bateria-6000mah-tela-101-hd-wifi-ac-e-4g-full-lamination-preto-639",
+      "price_collected_at": "2026-12-26T18:42:21.291559+00:00"
+    },
+    {
+      "id": 2949,
+      "slug": "relogio-luxo-poedagar-masculino-pulseira-em-couro-funcional-2949",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Relógio Luxo Poedagar Masculino Pulseira Em Couro Funcional",
+      "short_description": "",
+      "current_price": "134.00",
+      "original_price": "320.00",
+      "discount_pct": "57.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_897052-MLB106580140355_022026-V-relogio-luxo-poedagar-masculino-pulseira-em-couro-funcional.webp",
+      "affiliate_link": "https://meli.la/1N7CsEi",
+      "detail_url": "/oferta?slug=relogio-luxo-poedagar-masculino-pulseira-em-couro-funcional-2949",
+      "price_collected_at": "2026-12-26T18:42:15.559520+00:00"
+    },
+    {
+      "id": 30230,
+      "slug": "relogio-digital-feminino-masculino-smartwatch-inteligente-bluetooth-full-touch-a-prova-d-agua-ip68-com-120-modos-de-exe-30230",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Relógio Digital Feminino Masculino Smartwatch Inteligente Bluetooth, Full Touch a Prova d 'água IP68 com 120+ Modos de Exe...",
+      "short_description": "",
+      "current_price": "97.43",
+      "original_price": "119.99",
+      "discount_pct": "19.00",
+      "image_url": "https://m.media-amazon.com/images/I/61zMwoxwnKL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0F5WNHDYR?linkCode=sl2&tag=desconto.bot-20&linkId=b3fc71213e80e3b0c3b2c65821b64c95&th=1",
+      "detail_url": "/oferta?slug=relogio-digital-feminino-masculino-smartwatch-inteligente-bluetooth-full-touch-a-prova-d-agua-ip68-com-120-modos-de-exe-30230",
+      "price_collected_at": "2026-12-26T18:42:10.888946+00:00"
+    },
     {
       "id": 4641,
       "slug": "lavadora-de-alta-pressao-karcher-k5-motor-a-inducao-2100-psilibras-360-lh-1900-w-com-lanca-turbo-e-lanca-leque-127v-preto-60-hz-4641",
@@ -394,23 +938,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B07XZGH2SH?linkCode=sl2&tag=desconto.bot-20&linkId=5d163a203c918f51c090fa7c1c66bc5b&th=1",
       "detail_url": "/oferta?slug=oral-b-refil-para-escova-de-dente-eletrica-pro-series-sensitive-2-unidades-30224",
       "price_collected_at": "2026-12-26T18:12:10.331355+00:00"
-    },
-    {
-      "id": 28951,
-      "slug": "parafusadeira-furadeira-de-impacto-12v-sem-fio-epsilon-eps-8579-com-bateria-carregador-28951",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Parafusadeira Furadeira De Impacto 12V Sem Fio Epsilon EPS-8579 com Bateria Carregador",
-      "short_description": "",
-      "current_price": "59.00",
-      "original_price": "149.00",
-      "discount_pct": "60.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_890835-MLA118391945759_092026-O.webp",
-      "affiliate_link": "https://meli.la/2QQJFdM",
-      "detail_url": "/oferta?slug=parafusadeira-furadeira-de-impacto-12v-sem-fio-epsilon-eps-8579-com-bateria-carregador-28951",
-      "price_collected_at": "2026-12-26T18:12:03.244327+00:00"
     },
     {
       "id": 26247,
@@ -8709,23 +9236,6 @@
       "price_collected_at": "2026-12-26T17:42:18.153803+00:00"
     },
     {
-      "id": 7970,
-      "slug": "carregador-portatil-power-bank-i2go-10000mah-cor-preto-7970",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Carregador Portatil (power Bank) I2go 10000mah 2 Saidas USB Preto - I2go Plus Preto",
-      "short_description": "",
-      "current_price": "69.00",
-      "original_price": "149.00",
-      "discount_pct": "53.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_974034-MLA118564893844_102026-O.webp",
-      "affiliate_link": "https://meli.la/2c8Ev7h",
-      "detail_url": "/oferta?slug=carregador-portatil-power-bank-i2go-10000mah-cor-preto-7970",
-      "price_collected_at": "2026-12-26T17:37:02.990141+00:00"
-    },
-    {
       "id": 30152,
       "slug": "mochila-converse-ma5679-square-sem-genero-30152",
       "marketplace": {
@@ -8809,23 +9319,6 @@
       "affiliate_link": "https://meli.la/31athaW",
       "detail_url": "/oferta?slug=perfume-feminino-eau-de-parfum-fragrancia-floral-gourmand-inebriante-com-iris-nobre-e-baunilha-aroma-de-felicidade-e-feminilidade-la-vie-est-belle-lancome-frasco-com-30ml-8057",
       "price_collected_at": "2026-12-26T17:22:25.266102+00:00"
-    },
-    {
-      "id": 5037,
-      "slug": "tenis-kappa-pulse-supra-masculino-feminino-5037",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Tênis Kappa Pulse Supra Unissex De Corrida Conforto",
-      "short_description": "",
-      "current_price": "129.00",
-      "original_price": "259.00",
-      "discount_pct": "50.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_802382-MLB117165413363_092026-V-tnis-kappa-pulse-supra-unissex-de-corrida-conforto.webp",
-      "affiliate_link": "https://meli.la/1BmALCr",
-      "detail_url": "/oferta?slug=tenis-kappa-pulse-supra-masculino-feminino-5037",
-      "price_collected_at": "2026-12-26T17:22:20.761604+00:00"
     },
     {
       "id": 26932,
@@ -9593,23 +10086,6 @@
       "price_collected_at": "2026-12-26T15:52:17.135447+00:00"
     },
     {
-      "id": 28214,
-      "slug": "shampoo-elseve-bond-repair-loreal-paris-acido-citrico-sem-sulfato-250ml-reparacao-molecular-limpeza-suave-reconstroi-28214",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Shampoo Elseve Bond Repair L'Oréal Paris Ácido Cítrico Sem Sulfato 250ml | Reparação molecular, limpeza suave, reconstrói ...",
-      "short_description": "",
-      "current_price": "28.25",
-      "original_price": "50.09",
-      "discount_pct": "44.00",
-      "image_url": "https://m.media-amazon.com/images/I/61IW0QAFYfL._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B0F4LHGTDY?linkCode=sl2&tag=desconto.bot-20&linkId=f311625d8e459696903da7f0775e2131&th=1",
-      "detail_url": "/oferta?slug=shampoo-elseve-bond-repair-loreal-paris-acido-citrico-sem-sulfato-250ml-reparacao-molecular-limpeza-suave-reconstroi-28214",
-      "price_collected_at": "2026-12-26T15:52:10.902457+00:00"
-    },
-    {
       "id": 25254,
       "slug": "mochila-masculina-reforcada-para-notebook-17-polegadas-preta-escolar-viagem-executiva-impermeavel-expansivel-ate-38-litros-25254",
       "marketplace": {
@@ -9625,23 +10101,6 @@
       "affiliate_link": "https://meli.la/1iysgSq",
       "detail_url": "/oferta?slug=mochila-masculina-reforcada-para-notebook-17-polegadas-preta-escolar-viagem-executiva-impermeavel-expansivel-ate-38-litros-25254",
       "price_collected_at": "2026-12-26T15:52:02.867131+00:00"
-    },
-    {
-      "id": 35,
-      "slug": "loreal-professionnel-oleo-10-em-1-absolut-repair-multi-beneficios-para-cabelos-secos-e-danificados-repara-e-promove-br-35",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "L'Oréal Professionnel Óleo 10 em 1 Absolut Repair | Multi-benefícios para cabelos secos e danificados | Repara e Promove B...",
-      "short_description": "",
-      "current_price": "138.60",
-      "original_price": "247.90",
-      "discount_pct": "44.00",
-      "image_url": "https://m.media-amazon.com/images/I/61wfwHNv-NL._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B0918FHY6P?linkCode=sl2&tag=desconto.bot-20&linkId=a016dc14dcb7055c13333a0b0235e79d&th=1",
-      "detail_url": "/oferta?slug=loreal-professionnel-oleo-10-em-1-absolut-repair-multi-beneficios-para-cabelos-secos-e-danificados-repara-e-promove-br-35",
-      "price_collected_at": "2026-12-26T15:42:21.736680+00:00"
     },
     {
       "id": 25439,
@@ -12857,23 +13316,6 @@
       "price_collected_at": "2026-12-26T15:02:20.387996+00:00"
     },
     {
-      "id": 22124,
-      "slug": "perfume-feminino-lancome-la-vie-est-belle-lelixir-eau-de-parfum-100ml-22124",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Perfume Feminino Lancôme La Vie Est Belle L'Elixir Eau de Parfum 100ml",
-      "short_description": "",
-      "current_price": "635.00",
-      "original_price": "1439.00",
-      "discount_pct": "55.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_748879-MLA121089437956_122026-O.webp",
-      "affiliate_link": "https://meli.la/2XwJQaB",
-      "detail_url": "/oferta?slug=perfume-feminino-lancome-la-vie-est-belle-lelixir-eau-de-parfum-100ml-22124",
-      "price_collected_at": "2026-12-26T15:02:03.005487+00:00"
-    },
-    {
       "id": 14959,
       "slug": "perfume-arabe-rayhaan-pacific-aura-eau-de-parfum-100-ml-14959",
       "marketplace": {
@@ -13416,23 +13858,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B0FP8KDP36?linkCode=sl2&tag=desconto.bot-20&linkId=2cd25f1ddfa1a2bfaca23dcab4b1c80b&th=1",
       "detail_url": "/oferta?slug=samsung-galaxy-buds-core-fone-de-ouvido-sem-fio-cancelamento-de-ruido-interprete-inteligente-11629",
       "price_collected_at": "2026-12-26T14:22:22.207707+00:00"
-    },
-    {
-      "id": 30147,
-      "slug": "notebook-acer-aspire-go-15-core-i7-8gb-256gb-ssd-linux-ag15-71p-753g-tela-de-156-full-hd-processador-intel-core-i7-13-30147",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Notebook Acer Aspire Go 15 Core i7 8GB 256GB SSD Linux AG15-71P-753G | Tela de 15.6\" Full HD, processador Intel Core i7 13...",
-      "short_description": "",
-      "current_price": "3291.65",
-      "original_price": "4899.00",
-      "discount_pct": "33.00",
-      "image_url": "https://m.media-amazon.com/images/I/712nW-3hYBL._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B0GVPBY2HM?linkCode=sl2&tag=desconto.bot-20&linkId=56863cbe13c2b8aa59b01c88900c3438&th=1",
-      "detail_url": "/oferta?slug=notebook-acer-aspire-go-15-core-i7-8gb-256gb-ssd-linux-ag15-71p-753g-tela-de-156-full-hd-processador-intel-core-i7-13-30147",
-      "price_collected_at": "2026-12-26T14:22:10.138330+00:00"
     },
     {
       "id": 19435,
@@ -14200,23 +14625,6 @@
       "price_collected_at": "2026-12-26T13:27:10.934012+00:00"
     },
     {
-      "id": 14925,
-      "slug": "kit-12-pares-meia-soquete-cano-curto-algodao-anti-chule-14925",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Kit 12 Pares Meia Soquete Cano Curto Algodão Anti Chulé",
-      "short_description": "",
-      "current_price": "23.00",
-      "original_price": "30.00",
-      "discount_pct": "21.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_627422-MLB113777937812_072026-V-kit-12-pares-meia-soquete-cano-curto-algodo-anti-chule.webp",
-      "affiliate_link": "https://meli.la/1pnLtpX",
-      "detail_url": "/oferta?slug=kit-12-pares-meia-soquete-cano-curto-algodao-anti-chule-14925",
-      "price_collected_at": "2026-12-26T13:22:44.657568+00:00"
-    },
-    {
       "id": 24215,
       "slug": "perfume-carolina-herrera-bad-boy-cobalt-eau-de-parfum-electrique-150ml-masculino-24215",
       "marketplace": {
@@ -14691,23 +15099,6 @@
       "affiliate_link": "https://meli.la/2YzzFkj",
       "detail_url": "/oferta?slug=espelho-redondo-led-60cm-iluminacao-moldura-led-frio-6000k-ornamo-decor-30087",
       "price_collected_at": "2026-12-26T12:56:17.665924+00:00"
-    },
-    {
-      "id": 17267,
-      "slug": "kit-6-cuecas-boxer-sem-costura-polo-wear-microfibra-17267",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Kit 6 Cuecas Boxer Sem Costura Polo Wear Microfibra",
-      "short_description": "",
-      "current_price": "58.00",
-      "original_price": "99.00",
-      "discount_pct": "41.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_811713-MLB111942331663_052026-V-kit-6-cuecas-boxer-sem-costura-polo-wear-microfibra.webp",
-      "affiliate_link": "https://meli.la/1RtJ58x",
-      "detail_url": "/oferta?slug=kit-6-cuecas-boxer-sem-costura-polo-wear-microfibra-17267",
-      "price_collected_at": "2026-12-26T12:55:54.925640+00:00"
     },
     {
       "id": 25200,
@@ -17719,23 +18110,6 @@
       "price_collected_at": "2026-12-26T11:32:11.062945+00:00"
     },
     {
-      "id": 2949,
-      "slug": "relogio-luxo-poedagar-masculino-pulseira-em-couro-funcional-2949",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Relógio Luxo Poedagar Masculino Pulseira Em Couro Funcional",
-      "short_description": "",
-      "current_price": "134.00",
-      "original_price": "320.00",
-      "discount_pct": "57.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_897052-MLB106580140355_022026-V-relogio-luxo-poedagar-masculino-pulseira-em-couro-funcional.webp",
-      "affiliate_link": "https://meli.la/1N7CsEi",
-      "detail_url": "/oferta?slug=relogio-luxo-poedagar-masculino-pulseira-em-couro-funcional-2949",
-      "price_collected_at": "2026-12-26T11:28:12.720435+00:00"
-    },
-    {
       "id": 10321,
       "slug": "eps-3903-cesto-roupa-bambu-retangular-dobravel-com-tampa-alcas-60l-10321",
       "marketplace": {
@@ -17957,6 +18331,23 @@
       "price_collected_at": "2026-12-26T11:18:04.426672+00:00"
     },
     {
+      "id": 14925,
+      "slug": "kit-12-pares-meia-soquete-cano-curto-algodao-anti-chule-14925",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Kit 12 Pares Meia Soquete Cano Curto Algodão Anti Chulé",
+      "short_description": "",
+      "current_price": "21.00",
+      "original_price": "30.00",
+      "discount_pct": "27.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_627422-MLB113777937812_072026-V-kit-12-pares-meia-soquete-cano-curto-algodo-anti-chule.webp",
+      "affiliate_link": "https://meli.la/1pnLtpX",
+      "detail_url": "/oferta?slug=kit-12-pares-meia-soquete-cano-curto-algodao-anti-chule-14925",
+      "price_collected_at": "2026-12-26T11:17:56.338921+00:00"
+    },
+    {
       "id": 10478,
       "slug": "anuncio-patrocinado-eucerin-3d-serum-facial-anti-idade-firmador-30ml-elasticity-pele-madura-hyaluron-filler-acido-hi-10478",
       "marketplace": {
@@ -18039,7 +18430,7 @@
       "image_url": "https://m.media-amazon.com/images/I/513Ld8uf1FL._AC_SL1000_.jpg",
       "affiliate_link": "https://www.amazon.com.br/dp/B0B92VQXY8?linkCode=sl2&tag=desconto.bot-20&linkId=6a535162a03b257d3922e4de5eeb9aaf&th=1",
       "detail_url": "/oferta?slug=hidratante-corporal-neutrogena-norwegian-intensivo-com-fragrancia-400ml-pele-macia-versao-norw-28047",
-      "price_collected_at": "2026-12-26T11:17:19.251553+00:00"
+      "price_collected_at": "2026-12-26T11:17:04.911530+00:00"
     },
     {
       "id": 25386,
@@ -18875,23 +19266,6 @@
       "price_collected_at": "2026-12-26T11:02:56.317827+00:00"
     },
     {
-      "id": 26788,
-      "slug": "perfume-masculino-eau-de-toilette-ralph-lauren-polo-green-125-ml-26788",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Perfume Masculino Eau de Toilette Ralph Lauren Polo Green 125 ml",
-      "short_description": "",
-      "current_price": "456.00",
-      "original_price": "919.00",
-      "discount_pct": "50.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_925249-MLA106199792825_012026-O.webp",
-      "affiliate_link": "https://meli.la/1nfmduN",
-      "detail_url": "/oferta?slug=perfume-masculino-eau-de-toilette-ralph-lauren-polo-green-125-ml-26788",
-      "price_collected_at": "2026-12-26T11:02:36.348189+00:00"
-    },
-    {
       "id": 19237,
       "slug": "os-imortais-19237",
       "marketplace": {
@@ -19247,23 +19621,6 @@
       "affiliate_link": "https://meli.la/2WE83NY",
       "detail_url": "/oferta?slug=tenis-kappa-pulse-rx-unissex-corrida-conforto-3470",
       "price_collected_at": "2026-12-26T09:31:09.315871+00:00"
-    },
-    {
-      "id": 1763,
-      "slug": "perfume-masculino-emporio-armani-stronger-with-you-edt-100ml-1763",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Perfume Masculino Emporio Armani Stronger With You Edt 100ml",
-      "short_description": "",
-      "current_price": "438.00",
-      "original_price": "789.00",
-      "discount_pct": "44.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_733398-MLA114453273457_072026-O.webp",
-      "affiliate_link": "https://meli.la/1BLX5kC",
-      "detail_url": "/oferta?slug=perfume-masculino-emporio-armani-stronger-with-you-edt-100ml-1763",
-      "price_collected_at": "2026-12-26T09:31:01.014975+00:00"
     },
     {
       "id": 12237,

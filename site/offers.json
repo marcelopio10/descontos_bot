@@ -1,9 +1,434 @@
 {
   "version": "2.0",
-  "generated_at": "2026-12-26T14:03:21.162122+00:00",
+  "generated_at": "2026-12-26T14:23:27.370663+00:00",
   "site_base_url": "https://descontos-bot.vercel.app",
   "disclosure": "Como Associado da Amazon, ganho por compras qualificadas.",
   "offers": [
+    {
+      "id": 26577,
+      "slug": "brilhante-sabao-liquido-perfume-e-cuidado-extraordinario-3l-26577",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Brilhante Sabão Líquido Perfume e Cuidado Extraordinário 3L",
+      "short_description": "",
+      "current_price": "22.76",
+      "original_price": "34.99",
+      "discount_pct": "35.00",
+      "image_url": "https://m.media-amazon.com/images/I/61Qy81pNuDL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0FNQ2TPDZ?linkCode=sl2&tag=desconto.bot-20&linkId=de3f206c8ba2ef7b9e0d01adcb4b7ca7&th=1",
+      "detail_url": "/oferta?slug=brilhante-sabao-liquido-perfume-e-cuidado-extraordinario-3l-26577",
+      "price_collected_at": "2026-12-26T14:23:04.767997+00:00"
+    },
+    {
+      "id": 12396,
+      "slug": "camisa-termica-voker-academia-protecao-solar-uv-dry-fit-12396",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Camisa Térmica Voker Academia Proteção Solar Uv Dry Fit",
+      "short_description": "",
+      "current_price": "33.00",
+      "original_price": "49.00",
+      "discount_pct": "33.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_882335-MLB118638885463_102026-V-camisa-termica-voker-academia-proteco-solar-uv-dry-fit.webp",
+      "affiliate_link": "https://meli.la/1N7VeZT",
+      "detail_url": "/oferta?slug=camisa-termica-voker-academia-protecao-solar-uv-dry-fit-12396",
+      "price_collected_at": "2026-12-26T14:22:47.278676+00:00"
+    },
+    {
+      "id": 30150,
+      "slug": "capsula-de-cafe-espresso-coffee-mais-variedades-chapada-de-minas-geisha-30150",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Capsula De Café Espresso Coffee Mais Variedades (CHAPADA DE MINAS + GEISHA)",
+      "short_description": "",
+      "current_price": "32.11",
+      "original_price": "69.90",
+      "discount_pct": "54.00",
+      "image_url": "https://m.media-amazon.com/images/I/51d2c4Rg-gL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0C547PMS5?linkCode=sl2&tag=desconto.bot-20&linkId=a0b3d7cd7b26065cf522ecd6183352e4&th=1",
+      "detail_url": "/oferta?slug=capsula-de-cafe-espresso-coffee-mais-variedades-chapada-de-minas-geisha-30150",
+      "price_collected_at": "2026-12-26T14:22:42.838989+00:00"
+    },
+    {
+      "id": 25385,
+      "slug": "camisa-de-linho-masculina-manga-curta-para-verao-moda-praia-25385",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Camisa De Linho Masculina Manga Curta Para Verão Moda Praia",
+      "short_description": "",
+      "current_price": "54.00",
+      "original_price": "99.00",
+      "discount_pct": "45.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_842510-MLB81986410202_022025-V-camisa-de-linho-masculina-manga-curta-para-vero-moda-praia.webp",
+      "affiliate_link": "https://meli.la/1FUkfp4",
+      "detail_url": "/oferta?slug=camisa-de-linho-masculina-manga-curta-para-verao-moda-praia-25385",
+      "price_collected_at": "2026-12-26T14:22:37.125391+00:00"
+    },
+    {
+      "id": 2678,
+      "slug": "buchanans-whisky-escoces-blended-deluxe-garrafa-750ml-2678",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Whisky Buchanan's Deluxe 12 anos 750ml",
+      "short_description": "",
+      "current_price": "105.99",
+      "original_price": "189.90",
+      "discount_pct": "44.00",
+      "image_url": "https://m.media-amazon.com/images/I/61pkETLYLaL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B001QZ5GUW?linkCode=sl2&tag=desconto.bot-20&linkId=d13d3b492ac26c87e5a6679d770987c2&th=1",
+      "detail_url": "/oferta?slug=buchanans-whisky-escoces-blended-deluxe-garrafa-750ml-2678",
+      "price_collected_at": "2026-12-26T14:22:32.928595+00:00"
+    },
+    {
+      "id": 999,
+      "slug": "kit-2-calcas-jogger-tactel-com-elastano-impulse-999",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Kit 2 Calças Jogger Tactel Com Elastano Impulse",
+      "short_description": "",
+      "current_price": "60.00",
+      "original_price": "112.00",
+      "discount_pct": "46.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_664658-MLB96932532195_112025-V-kit-2-calcas-jogger-tactel-com-elastano-impulse.webp",
+      "affiliate_link": "https://meli.la/2pJJ1HJ",
+      "detail_url": "/oferta?slug=kit-2-calcas-jogger-tactel-com-elastano-impulse-999",
+      "price_collected_at": "2026-12-26T14:22:27.366977+00:00"
+    },
+    {
+      "id": 11629,
+      "slug": "samsung-galaxy-buds-core-fone-de-ouvido-sem-fio-cancelamento-de-ruido-interprete-inteligente-11629",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Samsung Galaxy Buds Core, Fone de Ouvido, sem fio, cancelamento de ruído, interprete inteligente",
+      "short_description": "",
+      "current_price": "173.40",
+      "original_price": "399.00",
+      "discount_pct": "57.00",
+      "image_url": "https://m.media-amazon.com/images/I/31GMcveipGL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0FP8KDP36?linkCode=sl2&tag=desconto.bot-20&linkId=2cd25f1ddfa1a2bfaca23dcab4b1c80b&th=1",
+      "detail_url": "/oferta?slug=samsung-galaxy-buds-core-fone-de-ouvido-sem-fio-cancelamento-de-ruido-interprete-inteligente-11629",
+      "price_collected_at": "2026-12-26T14:22:22.207707+00:00"
+    },
+    {
+      "id": 22124,
+      "slug": "perfume-feminino-lancome-la-vie-est-belle-lelixir-eau-de-parfum-100ml-22124",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Feminino Lancôme La Vie Est Belle L'Elixir Eau de Parfum 100ml",
+      "short_description": "",
+      "current_price": "635.00",
+      "original_price": "1439.00",
+      "discount_pct": "55.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_748879-MLA121089437956_122026-O.webp",
+      "affiliate_link": "https://meli.la/2XwJQaB",
+      "detail_url": "/oferta?slug=perfume-feminino-lancome-la-vie-est-belle-lelixir-eau-de-parfum-100ml-22124",
+      "price_collected_at": "2026-12-26T14:22:15.884066+00:00"
+    },
+    {
+      "id": 30147,
+      "slug": "notebook-acer-aspire-go-15-core-i7-8gb-256gb-ssd-linux-ag15-71p-753g-tela-de-156-full-hd-processador-intel-core-i7-13-30147",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Notebook Acer Aspire Go 15 Core i7 8GB 256GB SSD Linux AG15-71P-753G | Tela de 15.6\" Full HD, processador Intel Core i7 13...",
+      "short_description": "",
+      "current_price": "3291.65",
+      "original_price": "4899.00",
+      "discount_pct": "33.00",
+      "image_url": "https://m.media-amazon.com/images/I/712nW-3hYBL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0GVPBY2HM?linkCode=sl2&tag=desconto.bot-20&linkId=56863cbe13c2b8aa59b01c88900c3438&th=1",
+      "detail_url": "/oferta?slug=notebook-acer-aspire-go-15-core-i7-8gb-256gb-ssd-linux-ag15-71p-753g-tela-de-156-full-hd-processador-intel-core-i7-13-30147",
+      "price_collected_at": "2026-12-26T14:22:10.138330+00:00"
+    },
+    {
+      "id": 19435,
+      "slug": "kit-2-chinelos-estampados-polo-wear-19435",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Kit 2 Chinelos Estampados Polo Wear",
+      "short_description": "",
+      "current_price": "59.00",
+      "original_price": "99.00",
+      "discount_pct": "40.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_695648-MLB118262083275_092026-V-kit-2-chinelos-estampados-polo-wear.webp",
+      "affiliate_link": "https://meli.la/2YmMQdU",
+      "detail_url": "/oferta?slug=kit-2-chinelos-estampados-polo-wear-19435",
+      "price_collected_at": "2026-12-26T14:22:02.998917+00:00"
+    },
+    {
+      "id": 7829,
+      "slug": "melatonina-fini-gomas-para-com-sabor-morango-veganas-e-sem-gluten-120-unidades-7829",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Melatonina Fini: Gomas Para Com Sabor Morango, Veganas e Sem Glúten - 120 Unidades",
+      "short_description": "",
+      "current_price": "78.00",
+      "original_price": "78.00",
+      "discount_pct": "0.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_899987-MLA105699383573_012026-AB.webp",
+      "affiliate_link": "https://meli.la/18YgikF",
+      "detail_url": "/oferta?slug=melatonina-fini-gomas-para-com-sabor-morango-veganas-e-sem-gluten-120-unidades-7829",
+      "price_collected_at": "2026-12-26T14:17:49.569160+00:00"
+    },
+    {
+      "id": 12121,
+      "slug": "perfume-banderas-king-of-seduction-absolute-eau-de-toilette-100-ml-12121",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Banderas King of Seduction Absolute Eau de Toilette 100 ml",
+      "short_description": "",
+      "current_price": "151.00",
+      "original_price": "239.00",
+      "discount_pct": "36.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_855844-MLA79832614472_102024-O.webp",
+      "affiliate_link": "https://meli.la/1pMwMqW",
+      "detail_url": "/oferta?slug=perfume-banderas-king-of-seduction-absolute-eau-de-toilette-100-ml-12121",
+      "price_collected_at": "2026-12-26T14:17:44.758875+00:00"
+    },
+    {
+      "id": 3913,
+      "slug": "perfume-lattafa-khamrah-eau-de-parfum-100-ml-3913",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Lattafa Khamrah eau de parfum 100 ml",
+      "short_description": "",
+      "current_price": "169.00",
+      "original_price": "169.00",
+      "discount_pct": "0.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_642534-MLA80884762131_112024-O.webp",
+      "affiliate_link": "https://meli.la/1BULPKe",
+      "detail_url": "/oferta?slug=perfume-lattafa-khamrah-eau-de-parfum-100-ml-3913",
+      "price_collected_at": "2026-12-26T14:17:35.181005+00:00"
+    },
+    {
+      "id": 25004,
+      "slug": "fone-de-ouvido-ear-cuff-sem-fio-philips-bluetooth-preto-taq2000bk-25004",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Fone De Ouvido Ear Cuff Sem Fio Philips Bluetooth Preto Taq2000bk",
+      "short_description": "",
+      "current_price": "132.00",
+      "original_price": "239.00",
+      "discount_pct": "44.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_913703-MLA98303780032_112025-O.webp",
+      "affiliate_link": "https://meli.la/18BikUQ",
+      "detail_url": "/oferta?slug=fone-de-ouvido-ear-cuff-sem-fio-philips-bluetooth-preto-taq2000bk-25004",
+      "price_collected_at": "2026-12-26T14:17:20.392191+00:00"
+    },
+    {
+      "id": 29393,
+      "slug": "cozedor-de-ovos-eletrico-micgeek-a-vapor-para-7-ovos-com-desligamento-automatico-29393",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Cozedor de Ovos Elétrico Micgeek a Vapor para 7 Ovos com Desligamento Automático",
+      "short_description": "",
+      "current_price": "39.00",
+      "original_price": "51.00",
+      "discount_pct": "22.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_873330-MLA115104920512_082026-O.webp",
+      "affiliate_link": "https://meli.la/15DDsvB",
+      "detail_url": "/oferta?slug=cozedor-de-ovos-eletrico-micgeek-a-vapor-para-7-ovos-com-desligamento-automatico-29393",
+      "price_collected_at": "2026-12-26T14:17:15.395201+00:00"
+    },
+    {
+      "id": 9055,
+      "slug": "nivea-hidratante-labial-ultra-hialuronico-52g-hidratacao-profunda-24h-labios-macios-acido-hialuronico-efeito-volume-i-9055",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Hidratante Labial NIVEA Ultra Hialurônico, 5,2g | Hidratação Profunda 24h, Lábios Macios, Efeito Volume Imediato",
+      "short_description": "",
+      "current_price": "22.76",
+      "original_price": "34.90",
+      "discount_pct": "35.00",
+      "image_url": "https://m.media-amazon.com/images/I/71v0n9+LJNL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0C3MNJBZX?linkCode=sl2&tag=desconto.bot-20&linkId=cb7962af3cf44efe15dd95a1b570f692&th=1",
+      "detail_url": "/oferta?slug=nivea-hidratante-labial-ultra-hialuronico-52g-hidratacao-profunda-24h-labios-macios-acido-hialuronico-efeito-volume-i-9055",
+      "price_collected_at": "2026-12-26T14:17:09.852765+00:00"
+    },
+    {
+      "id": 213,
+      "slug": "creatina-monohidratada-em-pote-300g-100-pura-dark-lab-213",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Creatina Dark Lab Premium Pure em pó Sem sabor x 300g",
+      "short_description": "",
+      "current_price": "39.00",
+      "original_price": "78.00",
+      "discount_pct": "49.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_830138-MLA116668021755_082026-O.webp",
+      "affiliate_link": "https://meli.la/2ZspNrC",
+      "detail_url": "/oferta?slug=creatina-monohidratada-em-pote-300g-100-pura-dark-lab-213",
+      "price_collected_at": "2026-12-26T14:17:03.267037+00:00"
+    },
+    {
+      "id": 30148,
+      "slug": "relogio-de-pulso-orinet-premium-xii1159-com-corria-de-aco-inoxidavel-cor-prateado-fondo-branco-30148",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Relógio de pulso Orinet PREMIUM XII1159 com corria de aço inoxidável cor prateado - fondo branco",
+      "short_description": "",
+      "current_price": "39.00",
+      "original_price": "120.00",
+      "discount_pct": "67.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_869400-MLA116666406269_082026-O.webp",
+      "affiliate_link": "https://meli.la/2vLRXZJ",
+      "detail_url": "/oferta?slug=relogio-de-pulso-orinet-premium-xii1159-com-corria-de-aco-inoxidavel-cor-prateado-fondo-branco-30148",
+      "price_collected_at": "2026-12-26T14:12:55.873783+00:00"
+    },
+    {
+      "id": 23040,
+      "slug": "rayhaan-nocturno-eau-de-parfum-100ml-original-23040",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Rayhaan Nocturno Eau de Parfum 100ml | Original",
+      "short_description": "",
+      "current_price": "343.00",
+      "original_price": "343.00",
+      "discount_pct": "0.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_855908-MLA99209248177_112025-O.webp",
+      "affiliate_link": "https://meli.la/2X4HXyM",
+      "detail_url": "/oferta?slug=rayhaan-nocturno-eau-de-parfum-100ml-original-23040",
+      "price_collected_at": "2026-12-26T14:12:46.921064+00:00"
+    },
+    {
+      "id": 10222,
+      "slug": "perfume-arabe-mawwal-najma-100ml-eau-de-parfum-unissex-original-10222",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Árabe Mawwal Najma 100ml Eau De Parfum Unissex Original",
+      "short_description": "",
+      "current_price": "193.00",
+      "original_price": "454.00",
+      "discount_pct": "57.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_876397-MLA106704704516_022026-O.webp",
+      "affiliate_link": "https://meli.la/27xwD6L",
+      "detail_url": "/oferta?slug=perfume-arabe-mawwal-najma-100ml-eau-de-parfum-unissex-original-10222",
+      "price_collected_at": "2026-12-26T14:12:42.791824+00:00"
+    },
+    {
+      "id": 14176,
+      "slug": "hidrabene-protetor-facial-solar-fps-70-toque-seco-antissinais-clareia-a-pele-50g-14176",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Hidrabene Protetor facial Solar FPS 70 Toque Seco Antissinais Clareia a pele 50g",
+      "short_description": "",
+      "current_price": "28.00",
+      "original_price": "59.00",
+      "discount_pct": "53.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_820427-MLA124290231767_122026-O.webp",
+      "affiliate_link": "https://meli.la/2NGJEeG",
+      "detail_url": "/oferta?slug=hidrabene-protetor-facial-solar-fps-70-toque-seco-antissinais-clareia-a-pele-50g-14176",
+      "price_collected_at": "2026-12-26T14:12:33.626669+00:00"
+    },
+    {
+      "id": 8123,
+      "slug": "nivea-hidratante-labial-original-care-48g-hidratacao-intensa-24h-protege-contra-ressecamento-cuidado-diario-manteiga-8123",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "NIVEA Hidratante Labial Original Care 4,8g, Hidratação Intensa 24h, Protege contra Ressecamento, Cuidado Diário, Manteiga ...",
+      "short_description": "",
+      "current_price": "16.99",
+      "original_price": "24.10",
+      "discount_pct": "30.00",
+      "image_url": "https://m.media-amazon.com/images/I/71UGgJgeicL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B00UYG172U?linkCode=sl2&tag=desconto.bot-20&linkId=2b673a255b57f08d2dc4516e3046d4f9&th=1",
+      "detail_url": "/oferta?slug=nivea-hidratante-labial-original-care-48g-hidratacao-intensa-24h-protege-contra-ressecamento-cuidado-diario-manteiga-8123",
+      "price_collected_at": "2026-12-26T14:12:24.329080+00:00"
+    },
+    {
+      "id": 154,
+      "slug": "tenis-casual-kappa-zenit-masculino-unissex-conforto-154",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Tênis Casual Kappa Zenit Masculino Unissex Conforto",
+      "short_description": "",
+      "current_price": "99.00",
+      "original_price": "229.00",
+      "discount_pct": "56.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_974922-MLB118087970434_102026-V-tnis-casual-kappa-zenit-masculino-unissex-conforto.webp",
+      "affiliate_link": "https://meli.la/2vhJT9W",
+      "detail_url": "/oferta?slug=tenis-casual-kappa-zenit-masculino-unissex-conforto-154",
+      "price_collected_at": "2026-12-26T14:07:52.998995+00:00"
+    },
+    {
+      "id": 30146,
+      "slug": "saida-de-praia-vestido-longo-regata-em-tule-estilo-gringa-30146",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Saída De Praia Vestido Longo Regata Em Tule (estilo Gringa)",
+      "short_description": "",
+      "current_price": "33.00",
+      "original_price": "39.00",
+      "discount_pct": "15.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_976756-MLB112016020243_052026-V-saida-de-praia-vestido-longo-regata-em-tule-estilo-gringa.webp",
+      "affiliate_link": "https://meli.la/2Pjxz1p",
+      "detail_url": "/oferta?slug=saida-de-praia-vestido-longo-regata-em-tule-estilo-gringa-30146",
+      "price_collected_at": "2026-12-26T14:07:42.565622+00:00"
+    },
+    {
+      "id": 28263,
+      "slug": "bemdita-ghee-oleo-capilar-de-banana-50ml-lola-cosmetics-nutre-e-finaliza-com-hidratacao-28263",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Bemdita Ghee Óleo Capilar de Banana 50ml, Lola Cosmetics | Nutre e finaliza com hidratação",
+      "short_description": "",
+      "current_price": "26.29",
+      "original_price": "44.90",
+      "discount_pct": "41.00",
+      "image_url": "https://m.media-amazon.com/images/I/61pcBiEykNL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0D84B8ZC6?linkCode=sl2&tag=desconto.bot-20&linkId=aa1b603ae89848341dfe1dab08b7a03e&th=1",
+      "detail_url": "/oferta?slug=bemdita-ghee-oleo-capilar-de-banana-50ml-lola-cosmetics-nutre-e-finaliza-com-hidratacao-28263",
+      "price_collected_at": "2026-12-26T14:07:12.312692+00:00"
+    },
     {
       "id": 28220,
       "slug": "delicious-pacoca-zero-cx24und-sabor-cookies-ftw-cookies-28220",
@@ -56,40 +481,6 @@
       "price_collected_at": "2026-12-26T14:02:44.497980+00:00"
     },
     {
-      "id": 999,
-      "slug": "kit-2-calcas-jogger-tactel-com-elastano-impulse-999",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Kit 2 Calças Jogger Tactel Com Elastano Impulse",
-      "short_description": "",
-      "current_price": "60.00",
-      "original_price": "112.00",
-      "discount_pct": "46.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_664658-MLB96932532195_112025-V-kit-2-calcas-jogger-tactel-com-elastano-impulse.webp",
-      "affiliate_link": "https://meli.la/2pJJ1HJ",
-      "detail_url": "/oferta?slug=kit-2-calcas-jogger-tactel-com-elastano-impulse-999",
-      "price_collected_at": "2026-12-26T14:02:41.887902+00:00"
-    },
-    {
-      "id": 12396,
-      "slug": "camisa-termica-voker-academia-protecao-solar-uv-dry-fit-12396",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Camisa Térmica Voker Academia Proteção Solar Uv Dry Fit",
-      "short_description": "",
-      "current_price": "33.00",
-      "original_price": "49.00",
-      "discount_pct": "33.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_882335-MLB118638885463_102026-V-camisa-termica-voker-academia-proteco-solar-uv-dry-fit.webp",
-      "affiliate_link": "https://meli.la/1N7VeZT",
-      "detail_url": "/oferta?slug=camisa-termica-voker-academia-protecao-solar-uv-dry-fit-12396",
-      "price_collected_at": "2026-12-26T14:02:39.994856+00:00"
-    },
-    {
       "id": 27217,
       "slug": "mimo-style-par-de-copos-para-cafe-parede-dupla-sem-alca-material-vidro-borossilicato-de-capacidade-de-80-ml2-contagemr-27217",
       "marketplace": {
@@ -122,23 +513,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B0BLSTVJVD?linkCode=sl2&tag=desconto.bot-20&linkId=1fa19d0d88dfdaa075cf047117592dd9&th=1",
       "detail_url": "/oferta?slug=sallve-hidratante-facial-40g-beta-glucan-phytoesqualano-25567",
       "price_collected_at": "2026-12-26T14:02:23.833231+00:00"
-    },
-    {
-      "id": 11629,
-      "slug": "samsung-galaxy-buds-core-fone-de-ouvido-sem-fio-cancelamento-de-ruido-interprete-inteligente-11629",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Samsung Galaxy Buds Core, Fone de Ouvido, sem fio, cancelamento de ruído, interprete inteligente",
-      "short_description": "",
-      "current_price": "173.40",
-      "original_price": "399.00",
-      "discount_pct": "57.00",
-      "image_url": "https://m.media-amazon.com/images/I/31GMcveipGL._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B0FP8KDP36?linkCode=sl2&tag=desconto.bot-20&linkId=2cd25f1ddfa1a2bfaca23dcab4b1c80b&th=1",
-      "detail_url": "/oferta?slug=samsung-galaxy-buds-core-fone-de-ouvido-sem-fio-cancelamento-de-ruido-interprete-inteligente-11629",
-      "price_collected_at": "2026-12-26T14:02:11.149474+00:00"
     },
     {
       "id": 30141,
@@ -241,23 +615,6 @@
       "affiliate_link": "https://s.shopee.com.br/40jAjxy3BY",
       "detail_url": "/oferta?slug=fogao-4-bocas-esmaltec-preto-ideal-pop-4120-30145",
       "price_collected_at": "2026-12-26T13:57:14.172378+00:00"
-    },
-    {
-      "id": 19435,
-      "slug": "kit-2-chinelos-estampados-polo-wear-19435",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Kit 2 Chinelos Estampados Polo Wear",
-      "short_description": "",
-      "current_price": "59.00",
-      "original_price": "99.00",
-      "discount_pct": "40.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_695648-MLB118262083275_092026-V-kit-2-chinelos-estampados-polo-wear.webp",
-      "affiliate_link": "https://meli.la/2YmMQdU",
-      "detail_url": "/oferta?slug=kit-2-chinelos-estampados-polo-wear-19435",
-      "price_collected_at": "2026-12-26T13:57:03.676218+00:00"
     },
     {
       "id": 20945,
@@ -1108,23 +1465,6 @@
       "affiliate_link": "https://meli.la/2AT3gGw",
       "detail_url": "/oferta?slug=egeo-bomb-o-boticario-black-desodorante-colonia-90-ml-5869",
       "price_collected_at": "2026-12-26T13:02:55.679303+00:00"
-    },
-    {
-      "id": 27984,
-      "slug": "lacta-amandita-wafer-recheado-sabor-chocolate-200g-27984",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Lacta Amandita - Wafer Recheado Sabor Chocolate 200g",
-      "short_description": "",
-      "current_price": "11.99",
-      "original_price": "21.19",
-      "discount_pct": "43.00",
-      "image_url": "https://m.media-amazon.com/images/I/61ez-3IrMFL._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B009UAA60U?linkCode=sl2&tag=desconto.bot-20&linkId=489c66664bad5e97a41f67f617f586ba&th=1",
-      "detail_url": "/oferta?slug=lacta-amandita-wafer-recheado-sabor-chocolate-200g-27984",
-      "price_collected_at": "2026-12-26T13:02:42.568108+00:00"
     },
     {
       "id": 30126,
@@ -2451,23 +2791,6 @@
       "affiliate_link": "https://meli.la/2uEvh6j",
       "detail_url": "/oferta?slug=kit-clareador-facial-hidrabene-skincare-4-produtos-23852",
       "price_collected_at": "2026-12-26T12:48:15.658648+00:00"
-    },
-    {
-      "id": 14176,
-      "slug": "hidrabene-protetor-facial-solar-fps-70-toque-seco-antissinais-clareia-a-pele-50g-14176",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Hidrabene Protetor facial Solar FPS 70 Toque Seco Antissinais Clareia a pele 50g",
-      "short_description": "",
-      "current_price": "28.00",
-      "original_price": "59.00",
-      "discount_pct": "53.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_820427-MLA124290231767_122026-AB.webp",
-      "affiliate_link": "https://meli.la/2NGJEeG",
-      "detail_url": "/oferta?slug=hidrabene-protetor-facial-solar-fps-70-toque-seco-antissinais-clareia-a-pele-50g-14176",
-      "price_collected_at": "2026-12-26T12:48:15.653862+00:00"
     },
     {
       "id": 22792,
@@ -9797,23 +10120,6 @@
       "price_collected_at": "2026-12-26T12:42:32.644004+00:00"
     },
     {
-      "id": 25385,
-      "slug": "camisa-de-linho-masculina-manga-curta-para-verao-moda-praia-25385",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Camisa De Linho Masculina Manga Curta Para Verão Moda Praia",
-      "short_description": "",
-      "current_price": "54.00",
-      "original_price": "99.00",
-      "discount_pct": "45.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_842510-MLB81986410202_022025-V-camisa-de-linho-masculina-manga-curta-para-vero-moda-praia.webp",
-      "affiliate_link": "https://meli.la/1FUkfp4",
-      "detail_url": "/oferta?slug=camisa-de-linho-masculina-manga-curta-para-verao-moda-praia-25385",
-      "price_collected_at": "2026-12-26T12:42:25.407966+00:00"
-    },
-    {
       "id": 26647,
       "slug": "amaciante-de-roupa-concentrado-comfort-puro-cuidado-1l-26647",
       "marketplace": {
@@ -10050,6 +10356,23 @@
       "affiliate_link": "https://meli.la/25F4sFq",
       "detail_url": "/oferta?slug=perfume-compartilhavel-effervescent-100-ml-lab-8-niche-23657",
       "price_collected_at": "2026-12-26T12:35:12.162431+00:00"
+    },
+    {
+      "id": 27984,
+      "slug": "lacta-amandita-wafer-recheado-sabor-chocolate-200g-27984",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Lacta Amandita - Wafer Recheado Sabor Chocolate 200g",
+      "short_description": "",
+      "current_price": "11.99",
+      "original_price": "21.19",
+      "discount_pct": "43.00",
+      "image_url": "https://m.media-amazon.com/images/I/61ez-3IrMFL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B009UAA60U?linkCode=sl2&tag=desconto.bot-20&linkId=489c66664bad5e97a41f67f617f586ba&th=1",
+      "detail_url": "/oferta?slug=lacta-amandita-wafer-recheado-sabor-chocolate-200g-27984",
+      "price_collected_at": "2026-12-26T12:33:09.386843+00:00"
     },
     {
       "id": 25034,
@@ -10868,23 +11191,6 @@
       "price_collected_at": "2026-12-26T11:57:59.389688+00:00"
     },
     {
-      "id": 22124,
-      "slug": "perfume-feminino-lancome-la-vie-est-belle-lelixir-eau-de-parfum-100ml-22124",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Perfume Feminino Lancôme La Vie Est Belle L'Elixir Eau de Parfum 100ml",
-      "short_description": "",
-      "current_price": "635.00",
-      "original_price": "1439.00",
-      "discount_pct": "55.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_748879-MLA121089437956_122026-O.webp",
-      "affiliate_link": "https://meli.la/2XwJQaB",
-      "detail_url": "/oferta?slug=perfume-feminino-lancome-la-vie-est-belle-lelixir-eau-de-parfum-100ml-22124",
-      "price_collected_at": "2026-12-26T11:57:53.766002+00:00"
-    },
-    {
       "id": 25359,
       "slug": "panasonic-micro-ondas-21l-branco-127v-nn-st25lwru-25359",
       "marketplace": {
@@ -11276,23 +11582,6 @@
       "price_collected_at": "2026-12-26T11:42:55.628087+00:00"
     },
     {
-      "id": 20913,
-      "slug": "calca-masculina-social-bolso-faca-embutido-lycra-sarja-slim-20913",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Calça Masculina Social Bolso Faca Embutido Lycra Sarja Slim",
-      "short_description": "",
-      "current_price": "78.00",
-      "original_price": "129.00",
-      "discount_pct": "38.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_648695-MLB86118941158_062025-V-calca-masculina-social-bolso-faca-embutido-lycra-sarja-slim.webp",
-      "affiliate_link": "https://meli.la/14ouRTv",
-      "detail_url": "/oferta?slug=calca-masculina-social-bolso-faca-embutido-lycra-sarja-slim-20913",
-      "price_collected_at": "2026-12-26T11:42:48.999349+00:00"
-    },
-    {
       "id": 25295,
       "slug": "pampers-sabonete-liquido-glicerina-400ml-limpeza-suave-para-bebes-25295",
       "marketplace": {
@@ -11308,6 +11597,23 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B0CPTB83ZW?linkCode=sl2&tag=desconto.bot-20&linkId=4a1f3bdf91e88d8f5960c1a631066450&th=1",
       "detail_url": "/oferta?slug=pampers-sabonete-liquido-glicerina-400ml-limpeza-suave-para-bebes-25295",
       "price_collected_at": "2026-12-26T11:42:43.629560+00:00"
+    },
+    {
+      "id": 20913,
+      "slug": "calca-masculina-social-bolso-faca-embutido-lycra-sarja-slim-20913",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Calça Masculina Social Bolso Faca Embutido Lycra Sarja Slim",
+      "short_description": "",
+      "current_price": "78.00",
+      "original_price": "129.00",
+      "discount_pct": "38.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_648695-MLB86118941158_062025-V-calca-masculina-social-bolso-faca-embutido-lycra-sarja-slim.webp",
+      "affiliate_link": "https://meli.la/14ouRTv",
+      "detail_url": "/oferta?slug=calca-masculina-social-bolso-faca-embutido-lycra-sarja-slim-20913",
+      "price_collected_at": "2026-12-26T11:42:38.544149+00:00"
     },
     {
       "id": 22445,
@@ -12126,23 +12432,6 @@
       "price_collected_at": "2026-12-26T11:07:59.302381+00:00"
     },
     {
-      "id": 26788,
-      "slug": "perfume-masculino-eau-de-toilette-ralph-lauren-polo-green-125-ml-26788",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Perfume Masculino Eau de Toilette Ralph Lauren Polo Green 125 ml",
-      "short_description": "",
-      "current_price": "456.00",
-      "original_price": "919.00",
-      "discount_pct": "50.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_925249-MLA106199792825_012026-O.webp",
-      "affiliate_link": "https://meli.la/1nfmduN",
-      "detail_url": "/oferta?slug=perfume-masculino-eau-de-toilette-ralph-lauren-polo-green-125-ml-26788",
-      "price_collected_at": "2026-12-26T11:07:53.207552+00:00"
-    },
-    {
       "id": 30066,
       "slug": "escova-secadora-cadence-arraso-3-em-1-30066",
       "marketplace": {
@@ -12158,6 +12447,23 @@
       "affiliate_link": "https://s.shopee.com.br/3LTTl61VtH",
       "detail_url": "/oferta?slug=escova-secadora-cadence-arraso-3-em-1-30066",
       "price_collected_at": "2026-12-26T11:07:40.627534+00:00"
+    },
+    {
+      "id": 26788,
+      "slug": "perfume-masculino-eau-de-toilette-ralph-lauren-polo-green-125-ml-26788",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Masculino Eau de Toilette Ralph Lauren Polo Green 125 ml",
+      "short_description": "",
+      "current_price": "456.00",
+      "original_price": "919.00",
+      "discount_pct": "50.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_925249-MLA106199792825_012026-O.webp",
+      "affiliate_link": "https://meli.la/1nfmduN",
+      "detail_url": "/oferta?slug=perfume-masculino-eau-de-toilette-ralph-lauren-polo-green-125-ml-26788",
+      "price_collected_at": "2026-12-26T11:07:36.826829+00:00"
     },
     {
       "id": 30067,
@@ -19213,23 +19519,6 @@
       "affiliate_link": "https://meli.la/1QhNcbG",
       "detail_url": "/oferta?slug=piscina-mor-5200-litros-circular-bege-28853",
       "price_collected_at": "2026-12-25T15:22:34.594085+00:00"
-    },
-    {
-      "id": 26577,
-      "slug": "brilhante-sabao-liquido-perfume-e-cuidado-extraordinario-3l-26577",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Brilhante Sabão Líquido Perfume e Cuidado Extraordinário 3L",
-      "short_description": "",
-      "current_price": "22.76",
-      "original_price": "34.99",
-      "discount_pct": "35.00",
-      "image_url": "https://m.media-amazon.com/images/I/61Qy81pNuDL._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B0FNQ2TPDZ?linkCode=sl2&tag=desconto.bot-20&linkId=de3f206c8ba2ef7b9e0d01adcb4b7ca7&th=1",
-      "detail_url": "/oferta?slug=brilhante-sabao-liquido-perfume-e-cuidado-extraordinario-3l-26577",
-      "price_collected_at": "2026-12-25T15:20:26.938263+00:00"
     },
     {
       "id": 25605,

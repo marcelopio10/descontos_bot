@@ -1,9 +1,417 @@
 {
   "version": "2.0",
-  "generated_at": "2026-12-27T01:23:34.282317+00:00",
+  "generated_at": "2026-12-27T01:33:26.412498+00:00",
   "site_base_url": "https://descontos-bot.vercel.app",
   "disclosure": "Como Associado da Amazon, ganho por compras qualificadas.",
   "offers": [
+    {
+      "id": 25639,
+      "slug": "cafe-baggio-cappuccino-pote-200g-25639",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Café Baggio Cappuccino Pote 200g",
+      "short_description": "",
+      "current_price": "19.90",
+      "original_price": "23.98",
+      "discount_pct": "17.00",
+      "image_url": "https://m.media-amazon.com/images/I/71GtfX11QLL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0FT8S54M5?linkCode=sl2&tag=desconto.bot-20&linkId=3e0a31b789136b4d35613f81aa9f4bcf&th=1",
+      "detail_url": "/oferta?slug=cafe-baggio-cappuccino-pote-200g-25639",
+      "price_collected_at": "2026-12-27T01:33:11.896412+00:00"
+    },
+    {
+      "id": 20449,
+      "slug": "duracell-pilhas-alcalinas-aa-pequena-pack-24-unidades-dura-ate-10x-mais-ideal-para-controle-de-videogame-e-brinquedos20-offoferta-black-fridayr-9963r9963der-12490r-12490-20449",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Duracell Pilhas Alcalinas AA Pequena Pack 24 Unidades – Dura até 10x Mais – Ideal para Controle de Videogame e Brinquedos",
+      "short_description": "",
+      "current_price": "109.90",
+      "original_price": "124.90",
+      "discount_pct": "12.00",
+      "image_url": "https://m.media-amazon.com/images/I/81dHFKPXSML._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0C9RVFRZD?linkCode=sl2&tag=desconto.bot-20&linkId=15b4afe665eb07741a1f0150d9ee835a&th=1",
+      "detail_url": "/oferta?slug=duracell-pilhas-alcalinas-aa-pequena-pack-24-unidades-dura-ate-10x-mais-ideal-para-controle-de-videogame-e-brinquedos20-offoferta-black-fridayr-9963r9963der-12490r-12490-20449",
+      "price_collected_at": "2026-12-27T01:33:06.223875+00:00"
+    },
+    {
+      "id": 28580,
+      "slug": "nivea-men-creme-4-em-1-30g-hidratacao-intensa-evita-ressecamento-corporal-facial-maos-pos-barba-pele-normal-e-extra-28580",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "NIVEA MEN Creme 4 em 1 30g, Hidratação Intensa, Evita Ressecamento, Corporal, Facial, Mãos, Pós Barba, Pele Normal e Extra...",
+      "short_description": "",
+      "current_price": "12.91",
+      "original_price": "12.91",
+      "discount_pct": "0.00",
+      "image_url": "https://m.media-amazon.com/images/I/51N4FtiyYWL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B07Y29XTVQ?linkCode=sl2&tag=desconto.bot-20&linkId=7972ada7c2d3505f52e5ef6ce4d74eb7&th=1",
+      "detail_url": "/oferta?slug=nivea-men-creme-4-em-1-30g-hidratacao-intensa-evita-ressecamento-corporal-facial-maos-pos-barba-pele-normal-e-extra-28580",
+      "price_collected_at": "2026-12-27T01:32:57.836653+00:00"
+    },
+    {
+      "id": 5498,
+      "slug": "anuncio-patrocinado-gin-japones-roku-700ml-5498",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Gin Japonês ROKU, 700ml",
+      "short_description": "",
+      "current_price": "111.45",
+      "original_price": "171.60",
+      "discount_pct": "35.00",
+      "image_url": "https://m.media-amazon.com/images/I/71iKGlNbSaL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B074Z72STD?linkCode=sl2&tag=desconto.bot-20&linkId=9226af9a49ccd9db070d1b87acfad878&th=1",
+      "detail_url": "/oferta?slug=anuncio-patrocinado-gin-japones-roku-700ml-5498",
+      "price_collected_at": "2026-12-27T01:32:51.974518+00:00"
+    },
+    {
+      "id": 25281,
+      "slug": "absorvente-noturno-com-abas-sempre-livre-cobertura-suave-32-unidades-cobertura-seca-com-abas-neutralizador-de-odor-25281",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Absorvente Noturno com Abas Sempre Livre, Cobertura Suave, 32 Unidades | Cobertura Seca, Com Abas, Neutralizador de Odor",
+      "short_description": "",
+      "current_price": "17.52",
+      "original_price": "35.99",
+      "discount_pct": "51.00",
+      "image_url": "https://m.media-amazon.com/images/I/61IxeaM7qML._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B07GM8DW4W?linkCode=sl2&tag=desconto.bot-20&linkId=e28168c93cc4815774b196db49d8d9eb&th=1",
+      "detail_url": "/oferta?slug=absorvente-noturno-com-abas-sempre-livre-cobertura-suave-32-unidades-cobertura-seca-com-abas-neutralizador-de-odor-25281",
+      "price_collected_at": "2026-12-27T01:32:44.080736+00:00"
+    },
+    {
+      "id": 25364,
+      "slug": "mascara-de-tratamento-capilar-fusion-wella-professionals-500ml-maciez-prolongada-e-toque-aveludado-25364",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Máscara de Tratamento Capilar Fusion Wella Professionals 500ml | Maciez prolongada e toque aveludado",
+      "short_description": "",
+      "current_price": "165.91",
+      "original_price": "186.82",
+      "discount_pct": "11.00",
+      "image_url": "https://m.media-amazon.com/images/I/41UawS18LJL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0812BFKXP?linkCode=sl2&tag=desconto.bot-20&linkId=ae1c74d233ac964034924e9d7fc3dd6d&th=1",
+      "detail_url": "/oferta?slug=mascara-de-tratamento-capilar-fusion-wella-professionals-500ml-maciez-prolongada-e-toque-aveludado-25364",
+      "price_collected_at": "2026-12-27T01:32:38.767297+00:00"
+    },
+    {
+      "id": 2685,
+      "slug": "salvatore-longobardo-limoncello-sabor-limao-siciliano-700-ml-2685",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Salvatore Longobardo Limoncello Sabor Limão Siciliano 700 Ml",
+      "short_description": "",
+      "current_price": "75.95",
+      "original_price": "90.49",
+      "discount_pct": "16.00",
+      "image_url": "https://m.media-amazon.com/images/I/41lpoS6W2lL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B07ZJWMNJX?linkCode=sl2&tag=desconto.bot-20&linkId=6fe8fbe995a3e98c7268686d0f6d529f&th=1",
+      "detail_url": "/oferta?slug=salvatore-longobardo-limoncello-sabor-limao-siciliano-700-ml-2685",
+      "price_collected_at": "2026-12-27T01:32:31.632815+00:00"
+    },
+    {
+      "id": 24721,
+      "slug": "kit-siage-hair-plastia-mini-alinha-e-repara-os-fios-24721",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Kit Siàge Hair Plastia Mini | Alinha e repara os fios",
+      "short_description": "",
+      "current_price": "39.90",
+      "original_price": "78.99",
+      "discount_pct": "49.00",
+      "image_url": "https://m.media-amazon.com/images/I/717PQyLvwVL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0FLRC6RS3?linkCode=sl2&tag=desconto.bot-20&linkId=5515e47c76f103e176c31040148a5609&th=1",
+      "detail_url": "/oferta?slug=kit-siage-hair-plastia-mini-alinha-e-repara-os-fios-24721",
+      "price_collected_at": "2026-12-27T01:32:23.920039+00:00"
+    },
+    {
+      "id": 25587,
+      "slug": "boss-pacote-com-3-camisetas-masculinas-de-algodao-e-gola-redonda-25587",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "BOSS Pacote com 3 camisetas masculinas de algodão e gola redonda",
+      "short_description": "",
+      "current_price": "288.49",
+      "original_price": "288.49",
+      "discount_pct": "0.00",
+      "image_url": "https://m.media-amazon.com/images/I/71dUCRFzvDL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0BFG62GYG?linkCode=sl2&tag=desconto.bot-20&linkId=a2cd9d7bbad824b20788c5d60b753c7c&th=1",
+      "detail_url": "/oferta?slug=boss-pacote-com-3-camisetas-masculinas-de-algodao-e-gola-redonda-25587",
+      "price_collected_at": "2026-12-27T01:32:17.385203+00:00"
+    },
+    {
+      "id": 25927,
+      "slug": "legend-red-montblanc-perfume-masculino-eau-de-parfum-30ml-25927",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Legend Red Montblanc – Perfume Masculino – Eau de Parfum 30ml",
+      "short_description": "",
+      "current_price": "246.05",
+      "original_price": "339.00",
+      "discount_pct": "27.00",
+      "image_url": "https://m.media-amazon.com/images/I/51-Wjro1HaL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B09NCVQ6R9?linkCode=sl2&tag=desconto.bot-20&linkId=94b1170f47e45488cb31fa14ffcdf2d1&th=1",
+      "detail_url": "/oferta?slug=legend-red-montblanc-perfume-masculino-eau-de-parfum-30ml-25927",
+      "price_collected_at": "2026-12-27T01:32:10.186089+00:00"
+    },
+    {
+      "id": 23860,
+      "slug": "kit-3-camisa-protecao-uv-masculina-segunda-pele-sol-23860",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Kit 3 Camisa Proteção Uv Masculina Segunda Pele Sol",
+      "short_description": "",
+      "current_price": "59.00",
+      "original_price": "127.00",
+      "discount_pct": "52.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_991214-MLB118986619036_112026-V-kit-3-camisa-proteco-uv-masculina-segunda-pele-sol.webp",
+      "affiliate_link": "https://meli.la/274JntY",
+      "detail_url": "/oferta?slug=kit-3-camisa-protecao-uv-masculina-segunda-pele-sol-23860",
+      "price_collected_at": "2026-12-27T01:32:02.645762+00:00"
+    },
+    {
+      "id": 30136,
+      "slug": "monitor-gamer-samsung-odyssey-g5-32-qhd-165hz-1ms-hdmi-dp-30136",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Monitor Gamer Samsung Odyssey G5 32\" QHD 165Hz 1Ms HDMI DP",
+      "short_description": "",
+      "current_price": "1144.00",
+      "original_price": "1699.00",
+      "discount_pct": "32.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_987462-MLA99509630578_112025-O.webp",
+      "affiliate_link": "https://meli.la/25QCfPU",
+      "detail_url": "/oferta?slug=monitor-gamer-samsung-odyssey-g5-32-qhd-165hz-1ms-hdmi-dp-30136",
+      "price_collected_at": "2026-12-27T01:28:29.828682+00:00"
+    },
+    {
+      "id": 19844,
+      "slug": "st-dalfour-geleia-de-morango-fraises-284g-19844",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "St Dalfour Geleia de Morango (Fraises), 284g",
+      "short_description": "",
+      "current_price": "33.98",
+      "original_price": "38.90",
+      "discount_pct": "13.00",
+      "image_url": "https://m.media-amazon.com/images/I/51b9tArEuOL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B009LJ1Y42?linkCode=sl2&tag=desconto.bot-20&linkId=43f49b32285fe015ec8d85be5715e66b&th=1",
+      "detail_url": "/oferta?slug=st-dalfour-geleia-de-morango-fraises-284g-19844",
+      "price_collected_at": "2026-12-27T01:28:13.702090+00:00"
+    },
+    {
+      "id": 26506,
+      "slug": "oleo-capilar-reparador-brae-gorgeous-shine-oil-revival-60ml-brilho-intenso-anti-frizz-e-maciez-tratamento-leve-26506",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Óleo Capilar Reparador Braé Gorgeous Shine Oil Revival 60ml - Brilho Intenso, Anti-Frizz e Maciez - Tratamento Leve",
+      "short_description": "",
+      "current_price": "56.05",
+      "original_price": "105.90",
+      "discount_pct": "47.00",
+      "image_url": "https://m.media-amazon.com/images/I/41ATNIVmjcS._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B088F2F1PX?linkCode=sl2&tag=desconto.bot-20&linkId=b42ef4afd587742a996420874e04c0ad&th=1",
+      "detail_url": "/oferta?slug=oleo-capilar-reparador-brae-gorgeous-shine-oil-revival-60ml-brilho-intenso-anti-frizz-e-maciez-tratamento-leve-26506",
+      "price_collected_at": "2026-12-27T01:28:07.155317+00:00"
+    },
+    {
+      "id": 28011,
+      "slug": "kit-12x1-cueca-polo-wear-boxer-microfibra-basic-lisa-sortido-28011",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Kit 12X1 Cueca Polo Wear Boxer Microfibra Basic Lisa Sortido",
+      "short_description": "",
+      "current_price": "94.45",
+      "original_price": "129.00",
+      "discount_pct": "27.00",
+      "image_url": "https://m.media-amazon.com/images/I/813tuqmCgKL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B08W76FF59?linkCode=sl2&tag=desconto.bot-20&linkId=1035356998f62c4a5abba10ab28f3691&th=1",
+      "detail_url": "/oferta?slug=kit-12x1-cueca-polo-wear-boxer-microfibra-basic-lisa-sortido-28011",
+      "price_collected_at": "2026-12-27T01:28:00.126431+00:00"
+    },
+    {
+      "id": 25665,
+      "slug": "kerastase-creme-leave-in-nutritive-nectar-thermique-50ml-protecao-termica-reducao-de-frizz-suavidade-e-brilho-instant-25665",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Kérastase Creme Leave In Nutritive Nectar Thermique, 50ml | Proteção Térmica, Redução de Frizz, Suavidade e Brilho Instant...",
+      "short_description": "",
+      "current_price": "99.00",
+      "original_price": "129.00",
+      "discount_pct": "23.00",
+      "image_url": "https://m.media-amazon.com/images/I/61HYe-CkRrL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0CD9F8FM7?linkCode=sl2&tag=desconto.bot-20&linkId=1eefbe772ce304faa53b6e711a784f06&th=1",
+      "detail_url": "/oferta?slug=kerastase-creme-leave-in-nutritive-nectar-thermique-50ml-protecao-termica-reducao-de-frizz-suavidade-e-brilho-instant-25665",
+      "price_collected_at": "2026-12-27T01:27:54.786575+00:00"
+    },
+    {
+      "id": 16231,
+      "slug": "anuncio-patrocinado-isdin-serum-hidratante-anti-idade-isdinceutics-hyaluronic-concentrate-30ml-16231",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "ISDIN Sérum Hidratante Anti-Idade Isdinceutics Hyaluronic Concentrate - 30ml",
+      "short_description": "",
+      "current_price": "163.57",
+      "original_price": "209.90",
+      "discount_pct": "22.00",
+      "image_url": "https://m.media-amazon.com/images/I/61NFPVA9WYL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B08H6B4R5K?linkCode=sl2&tag=desconto.bot-20&linkId=efd9077632ad0b5ae50174c3cbb7c0fd&th=1",
+      "detail_url": "/oferta?slug=anuncio-patrocinado-isdin-serum-hidratante-anti-idade-isdinceutics-hyaluronic-concentrate-30ml-16231",
+      "price_collected_at": "2026-12-27T01:27:48.840016+00:00"
+    },
+    {
+      "id": 21049,
+      "slug": "anuncio-patrocinado-gino-canesten-sabonete-intimo-puro-cuidado-hipoalergenico-200ml-puro-cuidado-200ml-sem-fragranc-21049",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Gino-Canesten Sabonete Íntimo Puro Cuidado, Hipoalergênico, 200ml | Puro Cuidado 200ml, Sem fragrância, Livre de parabenos...",
+      "short_description": "",
+      "current_price": "19.90",
+      "original_price": "29.90",
+      "discount_pct": "33.00",
+      "image_url": "https://m.media-amazon.com/images/I/610cXW3wxAL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0DP3J64BX?linkCode=sl2&tag=desconto.bot-20&linkId=bcce495acef9cf3c13c023e8df7446de&th=1",
+      "detail_url": "/oferta?slug=anuncio-patrocinado-gino-canesten-sabonete-intimo-puro-cuidado-hipoalergenico-200ml-puro-cuidado-200ml-sem-fragranc-21049",
+      "price_collected_at": "2026-12-27T01:27:43.976699+00:00"
+    },
+    {
+      "id": 28339,
+      "slug": "linea-adocante-liquido-sucralose-75ml-28339",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Linea Adoçante Líquido Sucralose 75ml",
+      "short_description": "",
+      "current_price": "12.35",
+      "original_price": "17.13",
+      "discount_pct": "28.00",
+      "image_url": "https://m.media-amazon.com/images/I/51WUvnaPATL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B07X22DGR2?linkCode=sl2&tag=desconto.bot-20&linkId=6e306cc574895d81c8d7a30f40178a76&th=1",
+      "detail_url": "/oferta?slug=linea-adocante-liquido-sucralose-75ml-28339",
+      "price_collected_at": "2026-12-27T01:27:38.931711+00:00"
+    },
+    {
+      "id": 28608,
+      "slug": "grill-eletrico-multifuncional-mallory-asteria-compact-220-volts-luzes-indicadoras-de-funcionamento-alca-com-toque-fri-28608",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Grill Elétrico Multifuncional Mallory Asteria Compact, 220 volts | Luzes Indicadoras de Funcionamento, Alça com Toque-Fri...",
+      "short_description": "",
+      "current_price": "88.99",
+      "original_price": "188.99",
+      "discount_pct": "53.00",
+      "image_url": "https://m.media-amazon.com/images/I/41hu9I+i25L._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B08TRLBH7M?linkCode=sl2&tag=desconto.bot-20&linkId=680e115e990d308e52a71e3a911b9f57&th=1",
+      "detail_url": "/oferta?slug=grill-eletrico-multifuncional-mallory-asteria-compact-220-volts-luzes-indicadoras-de-funcionamento-alca-com-toque-fri-28608",
+      "price_collected_at": "2026-12-27T01:27:30.934732+00:00"
+    },
+    {
+      "id": 25669,
+      "slug": "pato-desodorizador-sanitario-caixa-acoplada-marine-40g-25669",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Pato Desodorizador Sanitário Caixa Acoplada Marine, 40g",
+      "short_description": "",
+      "current_price": "26.98",
+      "original_price": "31.51",
+      "discount_pct": "14.00",
+      "image_url": "https://m.media-amazon.com/images/I/61-7uXsdvfL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B08C1C4RS9?linkCode=sl2&tag=desconto.bot-20&linkId=148320d82a24f05f02fb49b523609a0b&th=1",
+      "detail_url": "/oferta?slug=pato-desodorizador-sanitario-caixa-acoplada-marine-40g-25669",
+      "price_collected_at": "2026-12-27T01:27:23.642092+00:00"
+    },
+    {
+      "id": 25670,
+      "slug": "wella-professionals-invigo-nutri-enrich-mascara-capilar-150ml-25670",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Wella Professionals Invigo Nutri-Enrich - Máscara Capilar 150ml",
+      "short_description": "",
+      "current_price": "98.70",
+      "original_price": "113.90",
+      "discount_pct": "13.00",
+      "image_url": "https://m.media-amazon.com/images/I/51q7rjQ9zxL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B07NVXTGYL?linkCode=sl2&tag=desconto.bot-20&linkId=46149cb6f8f31afbe75af5e4a09d3e67&th=1",
+      "detail_url": "/oferta?slug=wella-professionals-invigo-nutri-enrich-mascara-capilar-150ml-25670",
+      "price_collected_at": "2026-12-27T01:27:16.556893+00:00"
+    },
+    {
+      "id": 6027,
+      "slug": "johnsons-baby-sabonete-liquido-relaxante-hora-do-sono-400ml-6027",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Sabonete Líquido Johnson's Baby Hora do Sono, Lavanda, 400ml | Ajuda a Dormir Mais Rápido e por Mais Tempo, Essência Calm,...",
+      "short_description": "",
+      "current_price": "26.08",
+      "original_price": "44.99",
+      "discount_pct": "42.00",
+      "image_url": "https://m.media-amazon.com/images/I/51ZGkcF+raL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B07DHRS6RN?linkCode=sl2&tag=desconto.bot-20&linkId=f3332054610ae2e2553cc9479b535603&th=1",
+      "detail_url": "/oferta?slug=johnsons-baby-sabonete-liquido-relaxante-hora-do-sono-400ml-6027",
+      "price_collected_at": "2026-12-27T01:27:09.833597+00:00"
+    },
+    {
+      "id": 20392,
+      "slug": "armani-beauty-perfume-masculino-stronger-with-you-intensely-eau-de-parfum-100ml-20392",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Armani Beauty Perfume Masculino Stronger With You Intensely Eau De Parfum 100ml",
+      "short_description": "",
+      "current_price": "682.00",
+      "original_price": "1019.00",
+      "discount_pct": "33.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_989114-MLA100252066188_122025-O.webp",
+      "affiliate_link": "https://meli.la/1YTTJGu",
+      "detail_url": "/oferta?slug=armani-beauty-perfume-masculino-stronger-with-you-intensely-eau-de-parfum-100ml-20392",
+      "price_collected_at": "2026-12-27T01:27:02.515830+00:00"
+    },
     {
       "id": 2622,
       "slug": "pack-de-refrigerante-guarana-antarctica-lata-350ml-12-unidades-2622",
@@ -10256,23 +10664,6 @@
       "price_collected_at": "2026-12-26T22:12:32.456345+00:00"
     },
     {
-      "id": 30136,
-      "slug": "monitor-gamer-samsung-odyssey-g5-32-qhd-165hz-1ms-hdmi-dp-30136",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Monitor Gamer Samsung Odyssey G5 32\" QHD 165Hz 1Ms HDMI DP",
-      "short_description": "",
-      "current_price": "1144.00",
-      "original_price": "1699.00",
-      "discount_pct": "32.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_987462-MLA99509630578_112025-O.webp",
-      "affiliate_link": "https://meli.la/25QCfPU",
-      "detail_url": "/oferta?slug=monitor-gamer-samsung-odyssey-g5-32-qhd-165hz-1ms-hdmi-dp-30136",
-      "price_collected_at": "2026-12-26T22:12:26.325148+00:00"
-    },
-    {
       "id": 3470,
       "slug": "tenis-kappa-pulse-rx-unissex-corrida-conforto-3470",
       "marketplace": {
@@ -11682,23 +12073,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B079827G7T?linkCode=sl2&tag=desconto.bot-20&linkId=badec66a1cc77ac2a8409d301ee69d63&th=1",
       "detail_url": "/oferta?slug=profuse-nutrel-balm-gel-creme-hidratante-peles-sensiveis-50g-hidratacao-suave-para-peles-sensiveis-30245",
       "price_collected_at": "2026-12-26T20:49:39.157873+00:00"
-    },
-    {
-      "id": 21049,
-      "slug": "anuncio-patrocinado-gino-canesten-sabonete-intimo-puro-cuidado-hipoalergenico-200ml-puro-cuidado-200ml-sem-fragranc-21049",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Anúncio patrocinado – Gino-Canesten Sabonete Íntimo Puro Cuidado, Hipoalergênico, 200ml | Puro Cuidado 200ml, Sem fragrânc...",
-      "short_description": "",
-      "current_price": "19.90",
-      "original_price": "29.90",
-      "discount_pct": "33.00",
-      "image_url": "https://m.media-amazon.com/images/I/610cXW3wxAL._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B0DP3J64BX?linkCode=sl2&tag=desconto.bot-20&linkId=bcce495acef9cf3c13c023e8df7446de&th=1",
-      "detail_url": "/oferta?slug=anuncio-patrocinado-gino-canesten-sabonete-intimo-puro-cuidado-hipoalergenico-200ml-puro-cuidado-200ml-sem-fragranc-21049",
-      "price_collected_at": "2026-12-26T20:49:38.881984+00:00"
     },
     {
       "id": 30202,

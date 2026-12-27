@@ -1,9 +1,281 @@
 {
   "version": "2.0",
-  "generated_at": "2026-12-27T14:22:36.173512+00:00",
+  "generated_at": "2026-12-27T14:37:46.185086+00:00",
   "site_base_url": "https://descontos-bot.vercel.app",
   "disclosure": "Como Associado da Amazon, ganho por compras qualificadas.",
   "offers": [
+    {
+      "id": 24763,
+      "slug": "calca-jeans-cargo-masculina-streetwear-cinza-grafite-nf-24763",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Calça Jeans Cargo Masculina Streetwear Cinza Grafite Nf",
+      "short_description": "",
+      "current_price": "54.00",
+      "original_price": "56.00",
+      "discount_pct": "5.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_678685-MLB92201070750_092025-V-calca-jeans-cargo-masculina-streetwear-cinza-grafite-nf.webp",
+      "affiliate_link": "https://meli.la/2FkaqT8",
+      "detail_url": "/oferta?slug=calca-jeans-cargo-masculina-streetwear-cinza-grafite-nf-24763",
+      "price_collected_at": "2026-12-27T14:37:19.600895+00:00"
+    },
+    {
+      "id": 2663,
+      "slug": "anuncio-patrocinado-whisky-johnnie-walker-18-anos-750ml-2663",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Whisky Johnnie Walker 18 Anos - 750ml",
+      "short_description": "",
+      "current_price": "455.99",
+      "original_price": "637.90",
+      "discount_pct": "29.00",
+      "image_url": "https://m.media-amazon.com/images/I/51XOnmR-LAL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B07H6CF2P3?linkCode=sl2&tag=desconto.bot-20&linkId=bef950e5068a1d240c4d467ba267c4f9&th=1",
+      "detail_url": "/oferta?slug=anuncio-patrocinado-whisky-johnnie-walker-18-anos-750ml-2663",
+      "price_collected_at": "2026-12-27T14:37:10.769337+00:00"
+    },
+    {
+      "id": 16387,
+      "slug": "short-masculino-bermuda-2-bolsos-ziper-secagem-rapida-fina-16387",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Short Masculino Bermuda 2 Bolsos Zíper Secagem Rápida Fina",
+      "short_description": "",
+      "current_price": "30.00",
+      "original_price": "49.00",
+      "discount_pct": "39.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_617250-MLB82961886889_032025-V-short-masculino-bermuda-2-bolsos-ziper-secagem-rapida-fina.webp",
+      "affiliate_link": "https://meli.la/1zmTzH3",
+      "detail_url": "/oferta?slug=short-masculino-bermuda-2-bolsos-ziper-secagem-rapida-fina-16387",
+      "price_collected_at": "2026-12-27T14:37:03.614790+00:00"
+    },
+    {
+      "id": 18724,
+      "slug": "versace-eros-parfum-masculino-amadeirado-200ml-18724",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Versace Eros Parfum Masculino Amadeirado 200ml",
+      "short_description": "",
+      "current_price": "793.00",
+      "original_price": "1468.00",
+      "discount_pct": "46.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_736859-MLU73570680922_122023-O.webp",
+      "affiliate_link": "https://meli.la/2cNLk3R",
+      "detail_url": "/oferta?slug=versace-eros-parfum-masculino-amadeirado-200ml-18724",
+      "price_collected_at": "2026-12-27T14:32:24.301416+00:00"
+    },
+    {
+      "id": 5032,
+      "slug": "vinho-fino-rose-seco-freixenet-italian-rose-750ml-5032",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Vinho Fino Rosé Seco Freixenet Italian Rose 750ml | Vegano",
+      "short_description": "",
+      "current_price": "104.50",
+      "original_price": "110.00",
+      "discount_pct": "5.00",
+      "image_url": "https://m.media-amazon.com/images/I/51sEcJFMmxL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B08HKNC1WS?linkCode=sl2&tag=desconto.bot-20&linkId=be85491159ddd5f4e28259a9eb3188b7&th=1",
+      "detail_url": "/oferta?slug=vinho-fino-rose-seco-freixenet-italian-rose-750ml-5032",
+      "price_collected_at": "2026-12-27T14:32:19.570139+00:00"
+    },
+    {
+      "id": 12618,
+      "slug": "fone-de-ouvido-bluetooth-54-tws-com-ear-clip-e-gancho-som-hifi-graves-potentes-e-3d-50h-bateria-e-carga-rapida-enc-cancelamento-de-ruido-ipx6-a-prova-dagua-ideal-para-academia-e-corrida-basike-12618",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Fone de Ouvido Bluetooth 5.4 TWS com Ear Clip e Gancho, Som HiFi Graves Potentes e 3D, 50h Bateria e Carga Rápida, ENC Cancelamento de Ruído, IPX6 à Prova d'Água – Ideal para Academia e Corrida Basike",
+      "short_description": "",
+      "current_price": "109.00",
+      "original_price": "169.00",
+      "discount_pct": "35.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_879049-MLA110247487019_042026-O.webp",
+      "affiliate_link": "https://meli.la/2Fr9ate",
+      "detail_url": "/oferta?slug=fone-de-ouvido-bluetooth-54-tws-com-ear-clip-e-gancho-som-hifi-graves-potentes-e-3d-50h-bateria-e-carga-rapida-enc-cancelamento-de-ruido-ipx6-a-prova-dagua-ideal-para-academia-e-corrida-basike-12618",
+      "price_collected_at": "2026-12-27T14:32:12.728698+00:00"
+    },
+    {
+      "id": 2610,
+      "slug": "ricca-bastao-para-area-dos-olhos-2610",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Ricca Bastão para área dos olhos | Cuidado para área dos olhos",
+      "short_description": "",
+      "current_price": "25.89",
+      "original_price": "46.24",
+      "discount_pct": "44.00",
+      "image_url": "https://m.media-amazon.com/images/I/41NVdh2ALNL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B09VC562H5?linkCode=sl2&tag=desconto.bot-20&linkId=96a2358af5741f5462aa68aab6a64688&th=1",
+      "detail_url": "/oferta?slug=ricca-bastao-para-area-dos-olhos-2610",
+      "price_collected_at": "2026-12-27T14:32:06.767492+00:00"
+    },
+    {
+      "id": 28388,
+      "slug": "mimo-style-conjunto-5-panelas-sartin-cook-estrutura-em-aluminio-revestida-em-ceramica-base-alto-relevo-tampa-vidro-tempe-28388",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Mimo Style Conjunto 5 Panelas Sartin Cook Estrutura em Alumínio Revestida em Cerâmica, Base Alto Relevo. Tampa Vidro Tempe...",
+      "short_description": "",
+      "current_price": "233.91",
+      "original_price": "259.90",
+      "discount_pct": "10.00",
+      "image_url": "https://m.media-amazon.com/images/I/51ix8wHLHcL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0B5M4S8WP?linkCode=sl2&tag=desconto.bot-20&linkId=b6d8faf8c145838b30ca52fb038e3177&th=1",
+      "detail_url": "/oferta?slug=mimo-style-conjunto-5-panelas-sartin-cook-estrutura-em-aluminio-revestida-em-ceramica-base-alto-relevo-tampa-vidro-tempe-28388",
+      "price_collected_at": "2026-12-27T14:28:08.682017+00:00"
+    },
+    {
+      "id": 30345,
+      "slug": "rexona-12-unidades-desodorante-antitranspirante-aerosol-antibac-invisible-150ml-30345",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Rexona 12 Unidades Desodorante Antitranspirante Aerosol Antibac + Invisible 150ml",
+      "short_description": "",
+      "current_price": "166.80",
+      "original_price": "199.99",
+      "discount_pct": "17.00",
+      "image_url": "https://m.media-amazon.com/images/I/71TDlYQVYHL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0DCWBJ7HQ?linkCode=sl2&tag=desconto.bot-20&linkId=4baa7a1432916ffa886add35bb21e581&th=1",
+      "detail_url": "/oferta?slug=rexona-12-unidades-desodorante-antitranspirante-aerosol-antibac-invisible-150ml-30345",
+      "price_collected_at": "2026-12-27T14:27:55.309974+00:00"
+    },
+    {
+      "id": 28073,
+      "slug": "sebastian-professional-dark-oil-oleo-capilar-de-brilho-e-maciez-com-absorcao-rapida-para-todos-os-tipos-de-cabelo-30ml-28073",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Sebastian Professional, Dark Oil, óleo capilar de brilho e maciez com absorção rápida para todos os tipos de cabelo, 30ml",
+      "short_description": "",
+      "current_price": "112.90",
+      "original_price": "112.90",
+      "discount_pct": "0.00",
+      "image_url": "https://m.media-amazon.com/images/I/41IDQaIPeoL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B079BSFRX6?linkCode=sl2&tag=desconto.bot-20&linkId=468d72ac13e1f38baf80ba25c507575e&th=1",
+      "detail_url": "/oferta?slug=sebastian-professional-dark-oil-oleo-capilar-de-brilho-e-maciez-com-absorcao-rapida-para-todos-os-tipos-de-cabelo-30ml-28073",
+      "price_collected_at": "2026-12-27T14:27:49.181793+00:00"
+    },
+    {
+      "id": 30344,
+      "slug": "creme-crocante-ovomaltine-260g-30344",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Creme Crocante Ovomaltine, 260g",
+      "short_description": "",
+      "current_price": "19.90",
+      "original_price": "29.90",
+      "discount_pct": "33.00",
+      "image_url": "https://m.media-amazon.com/images/I/61EnonAH9HL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0DJCFN5D9?linkCode=sl2&tag=desconto.bot-20&linkId=bc4ec09a5cd426d9460d481a5f33f498&th=1",
+      "detail_url": "/oferta?slug=creme-crocante-ovomaltine-260g-30344",
+      "price_collected_at": "2026-12-27T14:27:42.312791+00:00"
+    },
+    {
+      "id": 30346,
+      "slug": "escrivaninha-1-gaveta-1-porta-demobile-office-morada-30346",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Escrivaninha 1 Gaveta 1 Porta Demóbile Office Morada",
+      "short_description": "",
+      "current_price": "215.90",
+      "original_price": "354.38",
+      "discount_pct": "39.00",
+      "image_url": "https://m.media-amazon.com/images/I/41Xf8dIAf1L._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B091TVRWF2?linkCode=sl2&tag=desconto.bot-20&linkId=dad7d9b39bce98abd83e6ccd6f39c04b&th=1",
+      "detail_url": "/oferta?slug=escrivaninha-1-gaveta-1-porta-demobile-office-morada-30346",
+      "price_collected_at": "2026-12-27T14:27:34.584772+00:00"
+    },
+    {
+      "id": 25509,
+      "slug": "regata-de-linho-feminina-decote-v-hering-25509",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Regata De Linho Feminina Decote V Hering",
+      "short_description": "",
+      "current_price": "79.00",
+      "original_price": "159.00",
+      "discount_pct": "50.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_785473-MLB105982975550_022026-V-regata-de-linho-feminina-decote-v-hering.webp",
+      "affiliate_link": "https://meli.la/2b4PwEL",
+      "detail_url": "/oferta?slug=regata-de-linho-feminina-decote-v-hering-25509",
+      "price_collected_at": "2026-12-27T14:27:27.568289+00:00"
+    },
+    {
+      "id": 2723,
+      "slug": "mateus-rose-vinho-750ml-2723",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Mateus Rose Vinho 750Ml",
+      "short_description": "",
+      "current_price": "59.75",
+      "original_price": "62.89",
+      "discount_pct": "5.00",
+      "image_url": "https://m.media-amazon.com/images/I/518NSEVTsLL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B001TP8O4E?linkCode=sl2&tag=desconto.bot-20&linkId=97a4f97934ab83471f31f537a561911a&th=1",
+      "detail_url": "/oferta?slug=mateus-rose-vinho-750ml-2723",
+      "price_collected_at": "2026-12-27T14:27:23.732804+00:00"
+    },
+    {
+      "id": 30347,
+      "slug": "mochila-grande-sestini-nba-basics-30347",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Mochila Grande Sestini NBA Basics",
+      "short_description": "",
+      "current_price": "79.89",
+      "original_price": "96.90",
+      "discount_pct": "18.00",
+      "image_url": "https://m.media-amazon.com/images/I/71Y6tcTdXgL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0CST7JV15?linkCode=sl2&tag=desconto.bot-20&linkId=e745258fc4a9d2c96288fd3457dde22f&th=1",
+      "detail_url": "/oferta?slug=mochila-grande-sestini-nba-basics-30347",
+      "price_collected_at": "2026-12-27T14:27:13.449235+00:00"
+    },
+    {
+      "id": 25348,
+      "slug": "smart-tv-semp-50-led-full-hd-roku-tv-50s42r-25348",
+      "marketplace": {
+        "code": "shopee",
+        "name": "Shopee"
+      },
+      "title": "Smart TV Semp 50\" LED Full HD Roku TV - 50S42R",
+      "short_description": "",
+      "current_price": "1944.90",
+      "original_price": "2818.70",
+      "discount_pct": "31.00",
+      "image_url": "https://cf.shopee.com.br/file/br-11134207-820lg-mtzwd3xpgge86f",
+      "affiliate_link": "https://s.shopee.com.br/8poS7nCWKz",
+      "detail_url": "/oferta?slug=smart-tv-semp-50-led-full-hd-roku-tv-50s42r-25348",
+      "price_collected_at": "2026-12-27T14:27:08.297395+00:00"
+    },
     {
       "id": 25733,
       "slug": "buddemeyer-lencol-queen-percal-180-fios-basic-percalle-100-algodao-branco-25733",
@@ -379,23 +651,6 @@
       "price_collected_at": "2026-12-27T14:02:15.110491+00:00"
     },
     {
-      "id": 30344,
-      "slug": "creme-crocante-ovomaltine-260g-30344",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Creme Crocante Ovomaltine, 260g",
-      "short_description": "",
-      "current_price": "19.90",
-      "original_price": "29.90",
-      "discount_pct": "33.00",
-      "image_url": "https://m.media-amazon.com/images/I/61EnonAH9HL._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B0DJCFN5D9?linkCode=sl2&tag=desconto.bot-20&linkId=bc4ec09a5cd426d9460d481a5f33f498&th=1",
-      "detail_url": "/oferta?slug=creme-crocante-ovomaltine-260g-30344",
-      "price_collected_at": "2026-12-27T14:02:11.070514+00:00"
-    },
-    {
       "id": 24186,
       "slug": "afnan-9pm-rebel-100ml-unissex-edp-24186",
       "marketplace": {
@@ -598,23 +853,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B0DK3111J9?linkCode=sl2&tag=desconto.bot-20&linkId=4affbb4b4a7dc21146c4369efd141058&th=1",
       "detail_url": "/oferta?slug=pdrn-pink-cica-soothing-toner-250ml-medicube-25723",
       "price_collected_at": "2026-12-27T13:42:16.357875+00:00"
-    },
-    {
-      "id": 16387,
-      "slug": "short-masculino-bermuda-2-bolsos-ziper-secagem-rapida-fina-16387",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Short Masculino Bermuda 2 Bolsos Zíper Secagem Rápida Fina",
-      "short_description": "",
-      "current_price": "30.00",
-      "original_price": "49.00",
-      "discount_pct": "39.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_617250-MLB82961886889_032025-V-short-masculino-bermuda-2-bolsos-ziper-secagem-rapida-fina.webp",
-      "affiliate_link": "https://meli.la/1zmTzH3",
-      "detail_url": "/oferta?slug=short-masculino-bermuda-2-bolsos-ziper-secagem-rapida-fina-16387",
-      "price_collected_at": "2026-12-27T13:42:10.333994+00:00"
     },
     {
       "id": 25140,
@@ -2247,23 +2485,6 @@
       "affiliate_link": "https://meli.la/1JWrAQK",
       "detail_url": "/oferta?slug=fones-de-ouvido-baseus-bp1-ultra-anc-adaptativo-55db-ldac-bt-60-hi-res-driver-duplo-65h-6-microfones-ia-chamadas-nitidas-ip-55-cor-preto-29347",
       "price_collected_at": "2026-12-27T13:34:17.843622+00:00"
-    },
-    {
-      "id": 12618,
-      "slug": "fone-de-ouvido-bluetooth-54-tws-com-ear-clip-e-gancho-som-hifi-graves-potentes-e-3d-50h-bateria-e-carga-rapida-enc-cancelamento-de-ruido-ipx6-a-prova-dagua-ideal-para-academia-e-corrida-basike-12618",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Fone de Ouvido Bluetooth 5.4 TWS com Ear Clip e Gancho, Som HiFi Graves Potentes e 3D, 50h Bateria e Carga Rápida, ENC Cancelamento de Ruído, IPX6 à Prova d'Água – Ideal para Academia e Corrida Basike",
-      "short_description": "",
-      "current_price": "109.00",
-      "original_price": "169.00",
-      "discount_pct": "35.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_879049-MLA110247487019_042026-AB.webp",
-      "affiliate_link": "https://meli.la/2Fr9ate",
-      "detail_url": "/oferta?slug=fone-de-ouvido-bluetooth-54-tws-com-ear-clip-e-gancho-som-hifi-graves-potentes-e-3d-50h-bateria-e-carga-rapida-enc-cancelamento-de-ruido-ipx6-a-prova-dagua-ideal-para-academia-e-corrida-basike-12618",
-      "price_collected_at": "2026-12-27T13:34:17.833931+00:00"
     },
     {
       "id": 10170,
@@ -6803,23 +7024,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B0CXBJMSQF?linkCode=sl2&tag=desconto.bot-20&linkId=4c4846375b79b21f304259cc3f4e8162&th=1",
       "detail_url": "/oferta?slug=dove-oleo-serum-bifasico-bond-intense-repair-110-ml-1222",
       "price_collected_at": "2026-12-27T13:31:38.777978+00:00"
-    },
-    {
-      "id": 2610,
-      "slug": "ricca-bastao-para-area-dos-olhos-2610",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Ricca Bastão para área dos olhos | Cuidado para área dos olhos",
-      "short_description": "",
-      "current_price": "25.89",
-      "original_price": "46.24",
-      "discount_pct": "44.00",
-      "image_url": "https://m.media-amazon.com/images/I/41NVdh2ALNL._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B09VC562H5?linkCode=sl2&tag=desconto.bot-20&linkId=96a2358af5741f5462aa68aab6a64688&th=1",
-      "detail_url": "/oferta?slug=ricca-bastao-para-area-dos-olhos-2610",
-      "price_collected_at": "2026-12-27T13:31:38.761117+00:00"
     },
     {
       "id": 3769,
@@ -23346,23 +23550,6 @@
       "price_collected_at": "2026-12-26T13:47:40.432533+00:00"
     },
     {
-      "id": 18724,
-      "slug": "versace-eros-parfum-masculino-amadeirado-200ml-18724",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Versace Eros Parfum Masculino Amadeirado 200ml",
-      "short_description": "",
-      "current_price": "688.00",
-      "original_price": "1468.00",
-      "discount_pct": "53.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_736859-MLU73570680922_122023-O.webp",
-      "affiliate_link": "https://meli.la/1wczH6k",
-      "detail_url": "/oferta?slug=versace-eros-parfum-masculino-amadeirado-200ml-18724",
-      "price_collected_at": "2026-12-26T13:47:27.367798+00:00"
-    },
-    {
       "id": 30140,
       "slug": "lavadora-de-alta-pressao-soarfly-3800w-vazao-480lh-100-bar-cinza-escuro-60-30140",
       "marketplace": {
@@ -26183,23 +26370,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B0CQKKHT5J?linkCode=sl2&tag=desconto.bot-20&linkId=83a71b69735205b93ea499abb6de2c54&th=1",
       "detail_url": "/oferta?slug=controle-sem-fio-dualsense-midnight-black-30071",
       "price_collected_at": "2026-12-26T11:12:31.284384+00:00"
-    },
-    {
-      "id": 28073,
-      "slug": "sebastian-professional-dark-oil-oleo-capilar-de-brilho-e-maciez-com-absorcao-rapida-para-todos-os-tipos-de-cabelo-30ml-28073",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Sebastian Professional, Dark Oil, óleo capilar de brilho e maciez com absorção rápida para todos os tipos de cabelo, 30ml",
-      "short_description": "",
-      "current_price": "112.90",
-      "original_price": "112.90",
-      "discount_pct": "0.00",
-      "image_url": "https://m.media-amazon.com/images/I/41IDQaIPeoL._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B079BSFRX6?linkCode=sl2&tag=desconto.bot-20&linkId=468d72ac13e1f38baf80ba25c507575e&th=1",
-      "detail_url": "/oferta?slug=sebastian-professional-dark-oil-oleo-capilar-de-brilho-e-maciez-com-absorcao-rapida-para-todos-os-tipos-de-cabelo-30ml-28073",
-      "price_collected_at": "2026-12-26T11:12:22.217510+00:00"
     },
     {
       "id": 22796,

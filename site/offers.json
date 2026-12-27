@@ -1,9 +1,145 @@
 {
   "version": "2.0",
-  "generated_at": "2026-12-27T19:04:33.175616+00:00",
+  "generated_at": "2026-12-27T19:28:27.108508+00:00",
   "site_base_url": "https://descontos-bot.vercel.app",
   "disclosure": "Como Associado da Amazon, ganho por compras qualificadas.",
   "offers": [
+    {
+      "id": 25233,
+      "slug": "kit-10-spot-luminaria-7w-qd-rd-frio-6500k-quente-3000k-25233",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Kit 10 Spot Luminária 7w Qd Rd Frio 6500k Quente 3000k",
+      "short_description": "",
+      "current_price": "36.00",
+      "original_price": "66.00",
+      "discount_pct": "44.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_861345-MLB83608621344_042025-V-kit-10-spot-luminaria-7w-qd-rd-frio-6500k-quente-3000k.webp",
+      "affiliate_link": "https://meli.la/1hqZ3kE",
+      "detail_url": "/oferta?slug=kit-10-spot-luminaria-7w-qd-rd-frio-6500k-quente-3000k-25233",
+      "price_collected_at": "2026-12-27T19:27:25.240607+00:00"
+    },
+    {
+      "id": 24894,
+      "slug": "panettone-kopenhagen-lajotinha-870g-24894",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Panettone Kopenhagen Lajotinha 870g",
+      "short_description": "",
+      "current_price": "111.90",
+      "original_price": "159.90",
+      "discount_pct": "30.00",
+      "image_url": "https://m.media-amazon.com/images/I/71vzG8dJXsL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0H8Q8GW4F?linkCode=sl2&tag=desconto.bot-20&linkId=758e68fd80d2d195011283682927154e&th=1",
+      "detail_url": "/oferta?slug=panettone-kopenhagen-lajotinha-870g-24894",
+      "price_collected_at": "2026-12-27T19:27:13.548185+00:00"
+    },
+    {
+      "id": 25679,
+      "slug": "lancome-la-vie-est-belle-iris-absolu-edp-perfume-feminino-25679",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Lancôme, La Vie est Belle Iris Absolu EDP, Perfume Feminino",
+      "short_description": "",
+      "current_price": "742.14",
+      "original_price": "939.00",
+      "discount_pct": "21.00",
+      "image_url": "https://m.media-amazon.com/images/I/71oih5lzDQL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0BNWB8JRW?linkCode=sl2&tag=desconto.bot-20&linkId=2843df85a56c201d5eac48fe3d7a9ebe&th=1",
+      "detail_url": "/oferta?slug=lancome-la-vie-est-belle-iris-absolu-edp-perfume-feminino-25679",
+      "price_collected_at": "2026-12-27T19:23:45.682736+00:00"
+    },
+    {
+      "id": 2652,
+      "slug": "tenis-kappa-run-200-original-caminhada-academia-2652",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Tênis Kappa Run 200 Original Caminhada Academia",
+      "short_description": "",
+      "current_price": "99.00",
+      "original_price": "169.00",
+      "discount_pct": "41.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_852419-MLB97073558744_112025-V-tnis-kappa-run-200-original-caminhada-academia.webp",
+      "affiliate_link": "https://meli.la/31RJWgq",
+      "detail_url": "/oferta?slug=tenis-kappa-run-200-original-caminhada-academia-2652",
+      "price_collected_at": "2026-12-27T19:22:10.861022+00:00"
+    },
+    {
+      "id": 7385,
+      "slug": "bermuda-de-compressao-masculina-com-bolso-corrida-7385",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Bermuda De Compressão Masculina Com Bolso Corrida",
+      "short_description": "",
+      "current_price": "64.00",
+      "original_price": "78.00",
+      "discount_pct": "18.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_881918-MLB95941436779_102025-V-bermuda-de-compresso-masculina-com-bolso-corrida.webp",
+      "affiliate_link": "https://meli.la/15tgBbA",
+      "detail_url": "/oferta?slug=bermuda-de-compressao-masculina-com-bolso-corrida-7385",
+      "price_collected_at": "2026-12-27T19:22:06.459250+00:00"
+    },
+    {
+      "id": 10461,
+      "slug": "caixa-de-som-pcx6700-amplificada-650w-de-potencia-ex-bass-philco-10461",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Caixa de Som Philco PCX6700 Amplificada 650W Ex Bass",
+      "short_description": "",
+      "current_price": "599.00",
+      "original_price": "899.00",
+      "discount_pct": "33.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_977921-MLA96972461760_112025-O.webp",
+      "affiliate_link": "https://meli.la/1jXG7xS",
+      "detail_url": "/oferta?slug=caixa-de-som-pcx6700-amplificada-650w-de-potencia-ex-bass-philco-10461",
+      "price_collected_at": "2026-12-27T19:17:06.714981+00:00"
+    },
+    {
+      "id": 30405,
+      "slug": "perfume-vl-aguas-sport-vl-no11-evasion-polar-eau-de-toilette-150-ml-30405",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume V&L Aguas Sport V&L Nº11 Evasión Polar Eau de Toilette 150 ml",
+      "short_description": "",
+      "current_price": "99.00",
+      "original_price": "179.00",
+      "discount_pct": "44.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_787078-MLA103918270256_012026-O.webp",
+      "affiliate_link": "https://meli.la/2fLVSus",
+      "detail_url": "/oferta?slug=perfume-vl-aguas-sport-vl-no11-evasion-polar-eau-de-toilette-150-ml-30405",
+      "price_collected_at": "2026-12-27T19:12:06.271770+00:00"
+    },
+    {
+      "id": 30404,
+      "slug": "ar-condicionado-split-samsung-windfree-ai-pro-ar60h09d1-9000-btus-inverter-30404",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Ar Condicionado Split Samsung Windfree AI Pro Ar60H09D1 9000 BTUs Inverter",
+      "short_description": "",
+      "current_price": "2035.75",
+      "original_price": "3819.00",
+      "discount_pct": "47.00",
+      "image_url": "https://m.media-amazon.com/images/I/71XpLsM961L._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0HJ6KZ7WM?linkCode=sl2&tag=desconto.bot-20&linkId=3bf5564bee5138a7561c0282296d7cb9&th=1",
+      "detail_url": "/oferta?slug=ar-condicionado-split-samsung-windfree-ai-pro-ar60h09d1-9000-btus-inverter-30404",
+      "price_collected_at": "2026-12-27T19:07:12.070354+00:00"
+    },
     {
       "id": 28615,
       "slug": "cif-detergente-em-po-para-maquina-de-lavar-loucas-1kg-28615",
@@ -12925,23 +13061,6 @@
       "price_collected_at": "2026-12-27T14:12:10.474345+00:00"
     },
     {
-      "id": 25679,
-      "slug": "lancome-la-vie-est-belle-iris-absolu-edp-perfume-feminino-25679",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Lancôme, La Vie est Belle Iris Absolu EDP, Perfume Feminino",
-      "short_description": "",
-      "current_price": "742.14",
-      "original_price": "939.00",
-      "discount_pct": "21.00",
-      "image_url": "https://m.media-amazon.com/images/I/71oih5lzDQL._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B0BNWB8JRW?linkCode=sl2&tag=desconto.bot-20&linkId=2843df85a56c201d5eac48fe3d7a9ebe&th=1",
-      "detail_url": "/oferta?slug=lancome-la-vie-est-belle-iris-absolu-edp-perfume-feminino-25679",
-      "price_collected_at": "2026-12-27T14:12:05.535672+00:00"
-    },
-    {
       "id": 30322,
       "slug": "massa-corrida-suvinil-25kg-30322",
       "marketplace": {
@@ -18584,23 +18703,6 @@
       "affiliate_link": "https://meli.la/1xac3kd",
       "detail_url": "/oferta?slug=tenis-asics-revelation-original-corrida-macio-envio-imediato-28672",
       "price_collected_at": "2026-12-26T23:38:22.196437+00:00"
-    },
-    {
-      "id": 25233,
-      "slug": "kit-10-spot-luminaria-7w-qd-rd-frio-6500k-quente-3000k-25233",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Kit 10 Spot Luminária 7w Qd Rd Frio 6500k Quente 3000k",
-      "short_description": "",
-      "current_price": "36.00",
-      "original_price": "66.00",
-      "discount_pct": "44.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_861345-MLB83608621344_042025-AB-kit-10-spot-luminaria-7w-qd-rd-frio-6500k-quente-3000k.webp",
-      "affiliate_link": "https://meli.la/1hqZ3kE",
-      "detail_url": "/oferta?slug=kit-10-spot-luminaria-7w-qd-rd-frio-6500k-quente-3000k-25233",
-      "price_collected_at": "2026-12-26T23:38:22.187111+00:00"
     },
     {
       "id": 14020,

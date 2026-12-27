@@ -1,9 +1,281 @@
 {
   "version": "2.0",
-  "generated_at": "2026-12-27T14:37:46.185086+00:00",
+  "generated_at": "2026-12-27T15:07:45.895049+00:00",
   "site_base_url": "https://descontos-bot.vercel.app",
   "disclosure": "Como Associado da Amazon, ganho por compras qualificadas.",
   "offers": [
+    {
+      "id": 20452,
+      "slug": "apple-iphone-15-128-gb-preto30-offoferta-black-fridayr-419900r419900der-599900r-599900-20452",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Apple iPhone 15 (128 GB) — Preto",
+      "short_description": "",
+      "current_price": "3499.00",
+      "original_price": "5999.00",
+      "discount_pct": "42.00",
+      "image_url": "https://m.media-amazon.com/images/I/416MG51rNgL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0CP6CVJSG?linkCode=sl2&tag=desconto.bot-20&linkId=29bd9783bfcfe450e0f617bc9f87880b&th=1",
+      "detail_url": "/oferta?slug=apple-iphone-15-128-gb-preto30-offoferta-black-fridayr-419900r419900der-599900r-599900-20452",
+      "price_collected_at": "2026-12-27T15:07:13.632043+00:00"
+    },
+    {
+      "id": 25424,
+      "slug": "mochila-mala-t60-para-academia-natacao-camping-na-cor-preta-25424",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Mochila Mala T60 Para Academia Natação Camping na Cor Preta",
+      "short_description": "",
+      "current_price": "55.09",
+      "original_price": "57.99",
+      "discount_pct": "5.00",
+      "image_url": "https://m.media-amazon.com/images/I/41evW2MWKNL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B09YVVH7J1?linkCode=sl2&tag=desconto.bot-20&linkId=1a11b8ff3831c30c1c2f8452e9390205&th=1",
+      "detail_url": "/oferta?slug=mochila-mala-t60-para-academia-natacao-camping-na-cor-preta-25424",
+      "price_collected_at": "2026-12-27T15:07:06.536541+00:00"
+    },
+    {
+      "id": 12122,
+      "slug": "oculos-de-sol-club-masculino-feminino-premium-original-uv400-12122",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Óculos De Sol Club Masculino Feminino Premium Original Uv400",
+      "short_description": "",
+      "current_price": "79.00",
+      "original_price": "149.00",
+      "discount_pct": "46.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_690393-MLB92195235174_092025-V-oculos-de-sol-club-masculino-feminino-premium-original-uv400.webp",
+      "affiliate_link": "https://meli.la/2pKAWKL",
+      "detail_url": "/oferta?slug=oculos-de-sol-club-masculino-feminino-premium-original-uv400-12122",
+      "price_collected_at": "2026-12-27T15:06:24.320665+00:00"
+    },
+    {
+      "id": 75,
+      "slug": "creatina-monohidratada-250g-growth-supplements-sem-sabor-em-po-75",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Growth Supplements Creatina Monohidratada 100% Pura Pó 250g",
+      "short_description": "",
+      "current_price": "39.00",
+      "original_price": "64.00",
+      "discount_pct": "38.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_662415-MLA97812910758_112025-O.webp",
+      "affiliate_link": "https://meli.la/2JQm16E",
+      "detail_url": "/oferta?slug=creatina-monohidratada-250g-growth-supplements-sem-sabor-em-po-75",
+      "price_collected_at": "2026-12-27T15:06:13.735790+00:00"
+    },
+    {
+      "id": 23658,
+      "slug": "principia-kit-protecao-facial-fps-60-ps-01-corporal-60-ps-03-23658",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Principia Kit Proteção Facial FPS 60 PS-01 + Corporal 60 PS-03",
+      "short_description": "",
+      "current_price": "97.00",
+      "original_price": "118.00",
+      "discount_pct": "17.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_780688-MLA110475281681_042026-O.webp",
+      "affiliate_link": "https://meli.la/2GRuw1v",
+      "detail_url": "/oferta?slug=principia-kit-protecao-facial-fps-60-ps-01-corporal-60-ps-03-23658",
+      "price_collected_at": "2026-12-27T15:02:15.490866+00:00"
+    },
+    {
+      "id": 28389,
+      "slug": "protetor-solar-com-cor-loreal-paris-solar-expertise-fps-70-efeito-make-up-12h-cobertura-de-base-e-tripla-protecao-solar-28389",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Protetor Solar com cor L'Oréal Paris Solar Expertise FPS 70 Efeito Make-Up | 12h cobertura de base e tripla proteção solar...",
+      "short_description": "",
+      "current_price": "43.99",
+      "original_price": "59.99",
+      "discount_pct": "27.00",
+      "image_url": "https://m.media-amazon.com/images/I/61QfPj9CSUL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0FXHDTK12?linkCode=sl2&tag=desconto.bot-20&linkId=469c366bc026eb5bfd6c5adead84d12f&th=1",
+      "detail_url": "/oferta?slug=protetor-solar-com-cor-loreal-paris-solar-expertise-fps-70-efeito-make-up-12h-cobertura-de-base-e-tripla-protecao-solar-28389",
+      "price_collected_at": "2026-12-27T15:02:10.470100+00:00"
+    },
+    {
+      "id": 3997,
+      "slug": "tenis-lacoste-t-base-lancamento-3997",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Tênis Lacoste T-base Lancamento",
+      "short_description": "",
+      "current_price": "220.00",
+      "original_price": "489.00",
+      "discount_pct": "55.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_618359-MLB120871248993_112026-V-tnis-lacoste-t-base-lancamento.webp",
+      "affiliate_link": "https://meli.la/2UTTn8x",
+      "detail_url": "/oferta?slug=tenis-lacoste-t-base-lancamento-3997",
+      "price_collected_at": "2026-12-27T15:02:03.652195+00:00"
+    },
+    {
+      "id": 25684,
+      "slug": "colecao-bobbie-goods-do-dia-para-a-noite-dias-quentes-isso-e-aquilo-25684",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Coleção Bobbie Goods - Do dia para a noite + Dias quentes + Isso e aquilo",
+      "short_description": "",
+      "current_price": "56.36",
+      "original_price": "99.90",
+      "discount_pct": "44.00",
+      "image_url": "https://m.media-amazon.com/images/I/81ey-UyFbaL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/6555116986?linkCode=sl2&tag=desconto.bot-20&linkId=bf4f3c2118b3204da609bc027b9a0b5f&th=1",
+      "detail_url": "/oferta?slug=colecao-bobbie-goods-do-dia-para-a-noite-dias-quentes-isso-e-aquilo-25684",
+      "price_collected_at": "2026-12-27T14:57:25.544756+00:00"
+    },
+    {
+      "id": 3337,
+      "slug": "protetor-solar-facial-principia-fps-60-165-mix-de-filtros-uv-5-niacinamida-fps-60-ps-01-com-40ml-3337",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Principia Protetor Solar 16,5% Mix de Filtros UV + 5% Niacinamida FPS 60 Principia Skincare PS-01 com 40ml",
+      "short_description": "",
+      "current_price": "48.99",
+      "original_price": "48.99",
+      "discount_pct": "0.00",
+      "image_url": "https://m.media-amazon.com/images/I/61v1Sm8OlBL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0CTR4FL63?linkCode=sl2&tag=desconto.bot-20&linkId=a4a6da1c956f83e4db563d1779c30484&th=1",
+      "detail_url": "/oferta?slug=protetor-solar-facial-principia-fps-60-165-mix-de-filtros-uv-5-niacinamida-fps-60-ps-01-com-40ml-3337",
+      "price_collected_at": "2026-12-27T14:57:18.491522+00:00"
+    },
+    {
+      "id": 30348,
+      "slug": "veja-power-fusion-limpador-multiuso-laranja-500ml-limpeza-poderosa-com-laranja-30348",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Veja Power Fusion Limpador Multiuso Laranja 500ml | Limpeza poderosa com laranja",
+      "short_description": "",
+      "current_price": "5.92",
+      "original_price": "5.92",
+      "discount_pct": "0.00",
+      "image_url": "https://m.media-amazon.com/images/I/71+hLGioQ+L._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B07P5S4B6D?linkCode=sl2&tag=desconto.bot-20&linkId=5406ff7259e25995ef91b35cce206091&th=1",
+      "detail_url": "/oferta?slug=veja-power-fusion-limpador-multiuso-laranja-500ml-limpeza-poderosa-com-laranja-30348",
+      "price_collected_at": "2026-12-27T14:52:40.142022+00:00"
+    },
+    {
+      "id": 11894,
+      "slug": "conjunto-feminino-fitness-compact-top-e-short-arm-11894",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Conjunto Academia Feminino Compact Top E Short - Arm",
+      "short_description": "",
+      "current_price": "75.00",
+      "original_price": "149.00",
+      "discount_pct": "49.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_699252-MLB104697307394_012026-V-conjunto-academia-feminino-compact-top-e-short-arm.webp",
+      "affiliate_link": "https://meli.la/2GbuxZj",
+      "detail_url": "/oferta?slug=conjunto-feminino-fitness-compact-top-e-short-arm-11894",
+      "price_collected_at": "2026-12-27T14:52:35.003887+00:00"
+    },
+    {
+      "id": 30349,
+      "slug": "kit-3-mesinhas-lateral-pe-palito-redondas-sala-retro-30349",
+      "marketplace": {
+        "code": "shopee",
+        "name": "Shopee"
+      },
+      "title": "Kit 3 Mesinhas Lateral Pé Palito Redondas Sala Retro",
+      "short_description": "",
+      "current_price": "92.90",
+      "original_price": "178.65",
+      "discount_pct": "48.00",
+      "image_url": "https://cf.shopee.com.br/file/sg-11134201-7rd5w-m7v6zg58b9rxdf",
+      "affiliate_link": "https://s.shopee.com.br/5frQNiKTgm",
+      "detail_url": "/oferta?slug=kit-3-mesinhas-lateral-pe-palito-redondas-sala-retro-30349",
+      "price_collected_at": "2026-12-27T14:52:29.538751+00:00"
+    },
+    {
+      "id": 12,
+      "slug": "bundle-nintendo-switch-super-mario-bros-wonder-3-meses-de-assinatura-nintendo-switch-online-12",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Bundle Nintendo Switch + Super Mario Bros. Wonder + 3 Meses de Assinatura Nintendo Switch Online",
+      "short_description": "",
+      "current_price": "1599.00",
+      "original_price": "2299.00",
+      "discount_pct": "30.00",
+      "image_url": "https://m.media-amazon.com/images/I/61zaf8R7S7L._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0FR6N4WWH?linkCode=sl2&tag=desconto.bot-20&linkId=76ab080fa3f5845b9861fb6635c9f3af&th=1",
+      "detail_url": "/oferta?slug=bundle-nintendo-switch-super-mario-bros-wonder-3-meses-de-assinatura-nintendo-switch-online-12",
+      "price_collected_at": "2026-12-27T14:52:25.556126+00:00"
+    },
+    {
+      "id": 30350,
+      "slug": "smart-tv-tcl-55-polegadas-qled-4k-p7l-wifi-bluetooth-google-tv-hdr10-120-hz-vrr-aipq-55p7l-30350",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Smart Tv Tcl 55 Polegadas Qled 4k P7l Wifi Bluetooth Google Tv Hdr10+ 120 Hz Vrr Aipq 55p7l",
+      "short_description": "",
+      "current_price": "2372.00",
+      "original_price": "2497.00",
+      "discount_pct": "5.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_720285-MLA115957186523_082026-O.webp",
+      "affiliate_link": "https://meli.la/2jZCvGf",
+      "detail_url": "/oferta?slug=smart-tv-tcl-55-polegadas-qled-4k-p7l-wifi-bluetooth-google-tv-hdr10-120-hz-vrr-aipq-55p7l-30350",
+      "price_collected_at": "2026-12-27T14:52:18.115477+00:00"
+    },
+    {
+      "id": 30351,
+      "slug": "mesa-de-parede-dobravel-com-suporte-90x40cm-branca-preta-ou-mel-30351",
+      "marketplace": {
+        "code": "shopee",
+        "name": "Shopee"
+      },
+      "title": "Mesa De Parede Dobrável Com Suporte 90x40cm Branca Preta Ou Mel",
+      "short_description": "",
+      "current_price": "108.48",
+      "original_price": "130.70",
+      "discount_pct": "17.00",
+      "image_url": "https://cf.shopee.com.br/file/br-11134207-820m0-mtjyllntn5dte9",
+      "affiliate_link": "https://s.shopee.com.br/60UGmJEniq",
+      "detail_url": "/oferta?slug=mesa-de-parede-dobravel-com-suporte-90x40cm-branca-preta-ou-mel-30351",
+      "price_collected_at": "2026-12-27T14:52:14.530360+00:00"
+    },
+    {
+      "id": 2735,
+      "slug": "trapiche-vinho-tinto-vineyards-cabernet-sauvignon-750-ml-cabernet-sauvignon-2735",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Vinho Tinto Trapiche Vineyards, Cabernet Sauvignon, 750ml",
+      "short_description": "",
+      "current_price": "32.14",
+      "original_price": "48.12",
+      "discount_pct": "33.00",
+      "image_url": "https://m.media-amazon.com/images/I/61O-60X123L._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B08DPLQZCZ?linkCode=sl2&tag=desconto.bot-20&linkId=1a9c99b3899bad3906c7a692a676b490&th=1",
+      "detail_url": "/oferta?slug=trapiche-vinho-tinto-vineyards-cabernet-sauvignon-750-ml-cabernet-sauvignon-2735",
+      "price_collected_at": "2026-12-27T14:52:09.821635+00:00"
+    },
     {
       "id": 24763,
       "slug": "calca-jeans-cargo-masculina-streetwear-cinza-grafite-nf-24763",
@@ -19,7 +291,126 @@
       "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_678685-MLB92201070750_092025-V-calca-jeans-cargo-masculina-streetwear-cinza-grafite-nf.webp",
       "affiliate_link": "https://meli.la/2FkaqT8",
       "detail_url": "/oferta?slug=calca-jeans-cargo-masculina-streetwear-cinza-grafite-nf-24763",
-      "price_collected_at": "2026-12-27T14:37:19.600895+00:00"
+      "price_collected_at": "2026-12-27T14:47:24.746071+00:00"
+    },
+    {
+      "id": 26018,
+      "slug": "knut-cabelo-perfeito-kit-shampoo-condicionador-750-ml-550-ml-rosa-mosqueta-goji-berry-nutricao-brilho-para-26018",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "KNUT Cabelo Perfeito Kit | Shampoo + Condicionador (750 ml + 550 ml) – Rosa Mosqueta + Goji Berry, nutrição & brilho para ...",
+      "short_description": "",
+      "current_price": "64.49",
+      "original_price": "89.50",
+      "discount_pct": "28.00",
+      "image_url": "https://m.media-amazon.com/images/I/51i77OakYLL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0DHLCH1ZP?linkCode=sl2&tag=desconto.bot-20&linkId=4707c9b007eeefea47dc802f0c0a9cd0&th=1",
+      "detail_url": "/oferta?slug=knut-cabelo-perfeito-kit-shampoo-condicionador-750-ml-550-ml-rosa-mosqueta-goji-berry-nutricao-brilho-para-26018",
+      "price_collected_at": "2026-12-27T14:47:20.169418+00:00"
+    },
+    {
+      "id": 25789,
+      "slug": "vichy-dercos-ds-shampoo-anticaspa-para-cabelos-secos-125g-elimina-100-da-caspa-visivel-desde-a-1a-lavagem-acao-antirr-25789",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Vichy Dercos DS Shampoo Anticaspa para Cabelos Secos, 125g | Elimina 100% da Caspa Visível Desde a 1ª Lavagem, Ação Antirr...",
+      "short_description": "",
+      "current_price": "64.99",
+      "original_price": "79.90",
+      "discount_pct": "19.00",
+      "image_url": "https://m.media-amazon.com/images/I/41lpVeGA8ZL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0BY3JZNQ9?linkCode=sl2&tag=desconto.bot-20&linkId=5bc1a459d68431655d938f8603c1e603&th=1",
+      "detail_url": "/oferta?slug=vichy-dercos-ds-shampoo-anticaspa-para-cabelos-secos-125g-elimina-100-da-caspa-visivel-desde-a-1a-lavagem-acao-antirr-25789",
+      "price_collected_at": "2026-12-27T14:47:10.543973+00:00"
+    },
+    {
+      "id": 30238,
+      "slug": "sandalia-rasteirinha-vizzano-feminina-brilho-original-6371-30238",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Sandália Rasteirinha Vizzano Feminina Brilho Original 6371",
+      "short_description": "",
+      "current_price": "63.00",
+      "original_price": "78.00",
+      "discount_pct": "19.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_909943-MLB105243659399_012026-V-sandalia-rasteirinha-vizzano-feminina-brilho-original-6371.webp",
+      "affiliate_link": "https://meli.la/28bHTFY",
+      "detail_url": "/oferta?slug=sandalia-rasteirinha-vizzano-feminina-brilho-original-6371-30238",
+      "price_collected_at": "2026-12-27T14:43:04.458526+00:00"
+    },
+    {
+      "id": 30136,
+      "slug": "monitor-gamer-samsung-odyssey-g5-32-qhd-165hz-1ms-hdmi-dp-30136",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Monitor Gamer Samsung Odyssey G5 32\" QHD 165Hz 1Ms HDMI DP",
+      "short_description": "",
+      "current_price": "1144.00",
+      "original_price": "1699.00",
+      "discount_pct": "32.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_987462-MLA99509630578_112025-O.webp",
+      "affiliate_link": "https://meli.la/25QCfPU",
+      "detail_url": "/oferta?slug=monitor-gamer-samsung-odyssey-g5-32-qhd-165hz-1ms-hdmi-dp-30136",
+      "price_collected_at": "2026-12-27T14:43:03.176813+00:00"
+    },
+    {
+      "id": 28768,
+      "slug": "relogio-masculino-technos-prata-2115ucj1b-esportivo-confortavel-aco-inoxidavel-prova-dagua-50m-prateado-branco-28768",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Relogio Masculino Technos Prata 2115ucj/1b Esportivo Confortável Aço Inoxidável Prova D'água 50m Prateado Branco",
+      "short_description": "",
+      "current_price": "484.00",
+      "original_price": "484.00",
+      "discount_pct": "0.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_994552-MLA114975627849_072026-V-relogio-masculino-technos-prata-2115ucj1b-esportivo-confortavel-aco-inoxidavel-prova-dagua-50m-prateado-branco.webp",
+      "affiliate_link": "https://produto.mercadolivre.com.br/MLB-6670662948-relogio-masculino-technos-prata-2115ucj1b-esportivo-confortavel-aco-inoxidavel-prova-dagua-50m-prateado-branco-_JM",
+      "detail_url": "/oferta?slug=relogio-masculino-technos-prata-2115ucj1b-esportivo-confortavel-aco-inoxidavel-prova-dagua-50m-prateado-branco-28768",
+      "price_collected_at": "2026-12-27T14:42:15.837779+00:00"
+    },
+    {
+      "id": 24439,
+      "slug": "anuncio-patrocinado-decolab-jogo-de-cama-casal-essencial-100-algodao-macio-azul-marinho-inclui-lencol-com-elastico-e-24439",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Decolab Jogo de Cama Casal Essencial 100% Algodão Macio Azul-Marinho | Inclui lençol com elástico e 2 fronhas. Malha pente...",
+      "short_description": "",
+      "current_price": "52.05",
+      "original_price": "64.90",
+      "discount_pct": "20.00",
+      "image_url": "https://m.media-amazon.com/images/I/51RmWUHOgyL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0D92X58GV?linkCode=sl2&tag=desconto.bot-20&linkId=2b067c819a7133752e7b61875c08d0a1&th=1",
+      "detail_url": "/oferta?slug=anuncio-patrocinado-decolab-jogo-de-cama-casal-essencial-100-algodao-macio-azul-marinho-inclui-lencol-com-elastico-e-24439",
+      "price_collected_at": "2026-12-27T14:42:10.766282+00:00"
+    },
+    {
+      "id": 12618,
+      "slug": "fone-de-ouvido-bluetooth-54-tws-com-ear-clip-e-gancho-som-hifi-graves-potentes-e-3d-50h-bateria-e-carga-rapida-enc-cancelamento-de-ruido-ipx6-a-prova-dagua-ideal-para-academia-e-corrida-basike-12618",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Fone de Ouvido Bluetooth 5.4 TWS com Ear Clip e Gancho, Som HiFi Graves Potentes e 3D, 50h Bateria e Carga Rápida, ENC Cancelamento de Ruído, IPX6 à Prova d'Água – Ideal para Academia e Corrida Basike",
+      "short_description": "",
+      "current_price": "109.00",
+      "original_price": "169.00",
+      "discount_pct": "35.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_879049-MLA110247487019_042026-O.webp",
+      "affiliate_link": "https://meli.la/2Fr9ate",
+      "detail_url": "/oferta?slug=fone-de-ouvido-bluetooth-54-tws-com-ear-clip-e-gancho-som-hifi-graves-potentes-e-3d-50h-bateria-e-carga-rapida-enc-cancelamento-de-ruido-ipx6-a-prova-dagua-ideal-para-academia-e-corrida-basike-12618",
+      "price_collected_at": "2026-12-27T14:42:03.133563+00:00"
     },
     {
       "id": 2663,
@@ -88,23 +479,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B08HKNC1WS?linkCode=sl2&tag=desconto.bot-20&linkId=be85491159ddd5f4e28259a9eb3188b7&th=1",
       "detail_url": "/oferta?slug=vinho-fino-rose-seco-freixenet-italian-rose-750ml-5032",
       "price_collected_at": "2026-12-27T14:32:19.570139+00:00"
-    },
-    {
-      "id": 12618,
-      "slug": "fone-de-ouvido-bluetooth-54-tws-com-ear-clip-e-gancho-som-hifi-graves-potentes-e-3d-50h-bateria-e-carga-rapida-enc-cancelamento-de-ruido-ipx6-a-prova-dagua-ideal-para-academia-e-corrida-basike-12618",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Fone de Ouvido Bluetooth 5.4 TWS com Ear Clip e Gancho, Som HiFi Graves Potentes e 3D, 50h Bateria e Carga Rápida, ENC Cancelamento de Ruído, IPX6 à Prova d'Água – Ideal para Academia e Corrida Basike",
-      "short_description": "",
-      "current_price": "109.00",
-      "original_price": "169.00",
-      "discount_pct": "35.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_879049-MLA110247487019_042026-O.webp",
-      "affiliate_link": "https://meli.la/2Fr9ate",
-      "detail_url": "/oferta?slug=fone-de-ouvido-bluetooth-54-tws-com-ear-clip-e-gancho-som-hifi-graves-potentes-e-3d-50h-bateria-e-carga-rapida-enc-cancelamento-de-ruido-ipx6-a-prova-dagua-ideal-para-academia-e-corrida-basike-12618",
-      "price_collected_at": "2026-12-27T14:32:12.728698+00:00"
     },
     {
       "id": 2610,
@@ -734,23 +1108,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B08N36CBX3?linkCode=sl2&tag=desconto.bot-20&linkId=47da541b47f75a43afc857db64017ba0&th=1",
       "detail_url": "/oferta?slug=100-whey-refil-900g-chocolate-max-titanium-oferece-ate-21g-de-proteina-por-porcaodose-28627",
       "price_collected_at": "2026-12-27T13:52:12.289263+00:00"
-    },
-    {
-      "id": 75,
-      "slug": "creatina-monohidratada-250g-growth-supplements-sem-sabor-em-po-75",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Growth Supplements Creatina Monohidratada 100% Pura Pó 250g",
-      "short_description": "",
-      "current_price": "39.00",
-      "original_price": "64.00",
-      "discount_pct": "38.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_662415-MLA97812910758_112025-O.webp",
-      "affiliate_link": "https://meli.la/2JQm16E",
-      "detail_url": "/oferta?slug=creatina-monohidratada-250g-growth-supplements-sem-sabor-em-po-75",
-      "price_collected_at": "2026-12-27T13:52:03.658348+00:00"
     },
     {
       "id": 30340,
@@ -10579,23 +10936,6 @@
       "price_collected_at": "2026-12-27T11:27:40.545392+00:00"
     },
     {
-      "id": 20452,
-      "slug": "apple-iphone-15-128-gb-preto30-offoferta-black-fridayr-419900r419900der-599900r-599900-20452",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Apple iPhone 15 (128 GB) — Preto",
-      "short_description": "",
-      "current_price": "3499.00",
-      "original_price": "5999.00",
-      "discount_pct": "42.00",
-      "image_url": "https://m.media-amazon.com/images/I/416MG51rNgL._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B0CP6CVJSG?linkCode=sl2&tag=desconto.bot-20&linkId=29bd9783bfcfe450e0f617bc9f87880b&th=1",
-      "detail_url": "/oferta?slug=apple-iphone-15-128-gb-preto30-offoferta-black-fridayr-419900r419900der-599900r-599900-20452",
-      "price_collected_at": "2026-12-27T11:27:28.181412+00:00"
-    },
-    {
       "id": 30305,
       "slug": "kit-wella-invigo-nutri-enrich-sh-1l-cond-1l-30305",
       "marketplace": {
@@ -12328,23 +12668,6 @@
       "affiliate_link": "https://meli.la/274JntY",
       "detail_url": "/oferta?slug=kit-3-camisa-protecao-uv-masculina-segunda-pele-sol-23860",
       "price_collected_at": "2026-12-27T01:32:02.645762+00:00"
-    },
-    {
-      "id": 30136,
-      "slug": "monitor-gamer-samsung-odyssey-g5-32-qhd-165hz-1ms-hdmi-dp-30136",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Monitor Gamer Samsung Odyssey G5 32\" QHD 165Hz 1Ms HDMI DP",
-      "short_description": "",
-      "current_price": "1144.00",
-      "original_price": "1699.00",
-      "discount_pct": "32.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_987462-MLA99509630578_112025-O.webp",
-      "affiliate_link": "https://meli.la/25QCfPU",
-      "detail_url": "/oferta?slug=monitor-gamer-samsung-odyssey-g5-32-qhd-165hz-1ms-hdmi-dp-30136",
-      "price_collected_at": "2026-12-27T01:28:29.828682+00:00"
     },
     {
       "id": 19844,
@@ -16308,23 +16631,6 @@
       "price_collected_at": "2026-12-26T22:57:31.775836+00:00"
     },
     {
-      "id": 30238,
-      "slug": "sandalia-rasteirinha-vizzano-feminina-brilho-original-6371-30238",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Sandália Rasteirinha Vizzano Feminina Brilho Original 6371",
-      "short_description": "",
-      "current_price": "63.00",
-      "original_price": "78.00",
-      "discount_pct": "19.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_909943-MLB105243659399_012026-V-sandalia-rasteirinha-vizzano-feminina-brilho-original-6371.webp",
-      "affiliate_link": "https://meli.la/28bHTFY",
-      "detail_url": "/oferta?slug=sandalia-rasteirinha-vizzano-feminina-brilho-original-6371-30238",
-      "price_collected_at": "2026-12-26T22:57:29.277513+00:00"
-    },
-    {
       "id": 12237,
       "slug": "perfume-rabanne-invictus-victory-elixir-parfum-200-ml-masculino-12237",
       "marketplace": {
@@ -16544,23 +16850,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B0GKQ266RY?linkCode=sl2&tag=desconto.bot-20&linkId=1d8021a7b93709a9b543a35349e19f24&th=1",
       "detail_url": "/oferta?slug=sebastian-professional-dark-oil-mascara-capilar-nutricao-profunda-sem-pesar-para-todos-os-tipos-de-cabelo-145-ml-26423",
       "price_collected_at": "2026-12-26T22:32:55.438605+00:00"
-    },
-    {
-      "id": 3997,
-      "slug": "tenis-lacoste-t-base-lancamento-3997",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Tênis Lacoste T-base Lancamento",
-      "short_description": "",
-      "current_price": "220.00",
-      "original_price": "489.00",
-      "discount_pct": "55.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_618359-MLB120871248993_112026-V-tnis-lacoste-t-base-lancamento.webp",
-      "affiliate_link": "https://meli.la/2UTTn8x",
-      "detail_url": "/oferta?slug=tenis-lacoste-t-base-lancamento-3997",
-      "price_collected_at": "2026-12-26T22:32:33.799688+00:00"
     },
     {
       "id": 279,

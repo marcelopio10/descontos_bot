@@ -1,25 +1,42 @@
 {
   "version": "2.0",
-  "generated_at": "2026-12-27T12:38:10.255185+00:00",
+  "generated_at": "2026-12-27T12:42:56.284251+00:00",
   "site_base_url": "https://descontos-bot.vercel.app",
   "disclosure": "Como Associado da Amazon, ganho por compras qualificadas.",
   "offers": [
     {
-      "id": 1807,
-      "slug": "vodka-absolut-raspberri-750-ml-1807",
+      "id": 24367,
+      "slug": "perfume-lattafa-fahad-masculino-arabe-original-80ml-24367",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Lattafa Fahad Masculino Árabe Original 80ml",
+      "short_description": "",
+      "current_price": "216.00",
+      "original_price": "216.00",
+      "discount_pct": "0.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_643981-MLA118521093641_092026-O.webp",
+      "affiliate_link": "https://meli.la/1PcMJ13",
+      "detail_url": "/oferta?slug=perfume-lattafa-fahad-masculino-arabe-original-80ml-24367",
+      "price_collected_at": "2026-12-27T12:42:16.807166+00:00"
+    },
+    {
+      "id": 5000,
+      "slug": "vodka-skyy-980ml-5000",
       "marketplace": {
         "code": "amazon",
         "name": "Amazon"
       },
-      "title": "Vodka Absolut Raspberri - 750 ml",
+      "title": "Vodka Skyy 980ml",
       "short_description": "",
-      "current_price": "69.20",
-      "original_price": "117.90",
-      "discount_pct": "41.00",
-      "image_url": "https://m.media-amazon.com/images/I/61Eb2qGG4zL._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B09W65NNN6?linkCode=sl2&tag=desconto.bot-20&linkId=ff78ba2561db3ab32d1c92f6b0d446d4&th=1",
-      "detail_url": "/oferta?slug=vodka-absolut-raspberri-750-ml-1807",
-      "price_collected_at": "2026-12-27T12:37:39.803207+00:00"
+      "current_price": "26.99",
+      "original_price": "46.90",
+      "discount_pct": "42.00",
+      "image_url": "https://m.media-amazon.com/images/I/61dTZ5s2jJL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B07XS8JM94?linkCode=sl2&tag=desconto.bot-20&linkId=8f9d1f5ddfbf849cbebb6ab9332b6175&th=1",
+      "detail_url": "/oferta?slug=vodka-skyy-980ml-5000",
+      "price_collected_at": "2026-12-27T12:42:11.854295+00:00"
     },
     {
       "id": 24802,
@@ -36,7 +53,24 @@
       "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_921790-MLA101582098967_122025-O.webp",
       "affiliate_link": "https://meli.la/21HPy4Z",
       "detail_url": "/oferta?slug=perfume-masculino-banderas-the-icon-eau-de-toilette-200-ml-24802",
-      "price_collected_at": "2026-12-27T12:37:31.579184+00:00"
+      "price_collected_at": "2026-12-27T12:42:03.802855+00:00"
+    },
+    {
+      "id": 1807,
+      "slug": "vodka-absolut-raspberri-750-ml-1807",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Vodka Absolut Raspberri - 750 ml",
+      "short_description": "",
+      "current_price": "69.20",
+      "original_price": "117.90",
+      "discount_pct": "41.00",
+      "image_url": "https://m.media-amazon.com/images/I/61Eb2qGG4zL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B09W65NNN6?linkCode=sl2&tag=desconto.bot-20&linkId=ff78ba2561db3ab32d1c92f6b0d446d4&th=1",
+      "detail_url": "/oferta?slug=vodka-absolut-raspberri-750-ml-1807",
+      "price_collected_at": "2026-12-27T12:37:39.803207+00:00"
     },
     {
       "id": 30311,

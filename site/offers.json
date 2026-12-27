@@ -1,9 +1,230 @@
 {
   "version": "2.0",
-  "generated_at": "2026-12-27T13:53:07.876342+00:00",
+  "generated_at": "2026-12-27T14:03:40.110337+00:00",
   "site_base_url": "https://descontos-bot.vercel.app",
   "disclosure": "Como Associado da Amazon, ganho por compras qualificadas.",
   "offers": [
+    {
+      "id": 514,
+      "slug": "samsung-vision-ai-tv-55-qled-ultra-4k-qef1-2025-514",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Samsung Vision AI TV 55\" QLED ULTRA 4K QEF1 2025",
+      "short_description": "",
+      "current_price": "2811.05",
+      "original_price": "3299.99",
+      "discount_pct": "10.00",
+      "image_url": "https://m.media-amazon.com/images/I/811U6yv29HL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0F5X6Y8R6?linkCode=sl2&tag=desconto.bot-20&linkId=f7627710e75fa03a01839ce5c624fed3&th=1",
+      "detail_url": "/oferta?slug=samsung-vision-ai-tv-55-qled-ultra-4k-qef1-2025-514",
+      "price_collected_at": "2026-12-27T14:03:09.747458+00:00"
+    },
+    {
+      "id": 30341,
+      "slug": "lysoform-suave-odor-desinfetante-liquido-limpeza-pesada-500ml-30341",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Lysoform Suave Odor Desinfetante Líquido Limpeza Pesada, 500ml",
+      "short_description": "",
+      "current_price": "8.94",
+      "original_price": "8.94",
+      "discount_pct": "0.00",
+      "image_url": "https://m.media-amazon.com/images/I/51oeVmt9TlL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B07FN1XNGN?linkCode=sl2&tag=desconto.bot-20&linkId=60d5fe9b31dca0719a2012c4f20e8e23&th=1",
+      "detail_url": "/oferta?slug=lysoform-suave-odor-desinfetante-liquido-limpeza-pesada-500ml-30341",
+      "price_collected_at": "2026-12-27T14:02:56.990415+00:00"
+    },
+    {
+      "id": 22312,
+      "slug": "aspirador-de-po-e-agua-electrolux-acqua-power-1400w-11l-com-funcao-sopro-rodas-360-alta-succao-e-acessorios-para-limpeza-residencial-e-automotiva-aqp20-22312",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Aspirador de Pó e Água Electrolux Acqua Power 1400W 11L com Função Sopro, Rodas 360°, Alta Sucção e Acessórios para Limpeza Residencial e Automotiva AQP20",
+      "short_description": "",
+      "current_price": "234.00",
+      "original_price": "339.00",
+      "discount_pct": "30.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_653281-MLA117211961442_102026-O.webp",
+      "affiliate_link": "https://meli.la/1UqqUi2",
+      "detail_url": "/oferta?slug=aspirador-de-po-e-agua-electrolux-acqua-power-1400w-11l-com-funcao-sopro-rodas-360-alta-succao-e-acessorios-para-limpeza-residencial-e-automotiva-aqp20-22312",
+      "price_collected_at": "2026-12-27T14:02:49.870292+00:00"
+    },
+    {
+      "id": 30342,
+      "slug": "mistura-para-mousse-sabor-chocolate-branco-suflair-500g-30342",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Mistura para Mousse Sabor Chocolate Branco SUFLAIR 500g",
+      "short_description": "",
+      "current_price": "27.79",
+      "original_price": "27.79",
+      "discount_pct": "0.00",
+      "image_url": "https://m.media-amazon.com/images/I/61Ksq2UuBQL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B09X28N7J6?linkCode=sl2&tag=desconto.bot-20&linkId=03ed677e3d9b326c7008511ebfaa757e&th=1",
+      "detail_url": "/oferta?slug=mistura-para-mousse-sabor-chocolate-branco-suflair-500g-30342",
+      "price_collected_at": "2026-12-27T14:02:46.217711+00:00"
+    },
+    {
+      "id": 16471,
+      "slug": "armani-beauty-perfume-masculino-stronger-with-you-eau-de-toilette-50ml-16471",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Armani Beauty Perfume Masculino Stronger With You Eau de Toilette 50ml",
+      "short_description": "",
+      "current_price": "329.00",
+      "original_price": "629.00",
+      "discount_pct": "47.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_700968-MLA100853776915_122025-O.webp",
+      "affiliate_link": "https://meli.la/14YzrVC",
+      "detail_url": "/oferta?slug=armani-beauty-perfume-masculino-stronger-with-you-eau-de-toilette-50ml-16471",
+      "price_collected_at": "2026-12-27T14:02:38.597691+00:00"
+    },
+    {
+      "id": 30343,
+      "slug": "cafe-torrado-gourmet-e-graos-500g-torra-media-encorpado-artis-torrefacao-100-arabica-selecao-nobre-e-limpa-sem-paus-30343",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Café Torrado Gourmet e Grãos 500g Torra Média Encorpado - Artis Torrefação | 100% ARÁBICA: seleção nobre e limpa, sem paus...",
+      "short_description": "",
+      "current_price": "29.90",
+      "original_price": "29.90",
+      "discount_pct": "0.00",
+      "image_url": "https://m.media-amazon.com/images/I/71t2ky+zYKL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0HM3ZWH77?linkCode=sl2&tag=desconto.bot-20&linkId=62c576124907d434dabb1421763674dc&th=1",
+      "detail_url": "/oferta?slug=cafe-torrado-gourmet-e-graos-500g-torra-media-encorpado-artis-torrefacao-100-arabica-selecao-nobre-e-limpa-sem-paus-30343",
+      "price_collected_at": "2026-12-27T14:02:34.463622+00:00"
+    },
+    {
+      "id": 8057,
+      "slug": "perfume-feminino-eau-de-parfum-fragrancia-floral-gourmand-inebriante-com-iris-nobre-e-baunilha-aroma-de-felicidade-e-feminilidade-la-vie-est-belle-lancome-frasco-com-30ml-8057",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Feminino Eau de Parfum, Fragrância Floral Gourmand Inebriante com Íris Nobre e Baunilha, Aroma de Felicidade e Feminilidade, La Vie Est Belle Lancôme, Frasco com 30ml",
+      "short_description": "",
+      "current_price": "298.00",
+      "original_price": "599.00",
+      "discount_pct": "50.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_662420-MLA121091951874_122026-O.webp",
+      "affiliate_link": "https://meli.la/31athaW",
+      "detail_url": "/oferta?slug=perfume-feminino-eau-de-parfum-fragrancia-floral-gourmand-inebriante-com-iris-nobre-e-baunilha-aroma-de-felicidade-e-feminilidade-la-vie-est-belle-lancome-frasco-com-30ml-8057",
+      "price_collected_at": "2026-12-27T14:02:27.298771+00:00"
+    },
+    {
+      "id": 25729,
+      "slug": "wap-air-fryer-barbecue-digital-12-em-1-10l-1800w-220v-4-niveis-de-temperatura-antiaderente-25729",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "WAP Air Fryer Barbecue Digital 12 em 1 10L 1800W 220V | 4 Níveis de Temperatura, Antiaderente",
+      "short_description": "",
+      "current_price": "999.00",
+      "original_price": "1666.64",
+      "discount_pct": "40.00",
+      "image_url": "https://m.media-amazon.com/images/I/61pS0GnqhCL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0CH5JQWHJ?linkCode=sl2&tag=desconto.bot-20&linkId=9ae66ebcfe1e44df733451884a304dc6&th=1",
+      "detail_url": "/oferta?slug=wap-air-fryer-barbecue-digital-12-em-1-10l-1800w-220v-4-niveis-de-temperatura-antiaderente-25729",
+      "price_collected_at": "2026-12-27T14:02:21.749740+00:00"
+    },
+    {
+      "id": 281,
+      "slug": "kit-4-camiseta-dry-fit-sandrini-masculina-academia-caminhada-281",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Kit 4 Camiseta Dry-fit Sandrini Masculina Academia Caminhada",
+      "short_description": "",
+      "current_price": "69.00",
+      "original_price": "135.00",
+      "discount_pct": "48.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_774830-MLB122193134687_112026-V-kit-4-camiseta-dry-fit-sandrini-masculina-academia-caminhada.webp",
+      "affiliate_link": "https://meli.la/2RMDUbW",
+      "detail_url": "/oferta?slug=kit-4-camiseta-dry-fit-sandrini-masculina-academia-caminhada-281",
+      "price_collected_at": "2026-12-27T14:02:15.110491+00:00"
+    },
+    {
+      "id": 30344,
+      "slug": "creme-crocante-ovomaltine-260g-30344",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Creme Crocante Ovomaltine, 260g",
+      "short_description": "",
+      "current_price": "19.90",
+      "original_price": "29.90",
+      "discount_pct": "33.00",
+      "image_url": "https://m.media-amazon.com/images/I/61EnonAH9HL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0DJCFN5D9?linkCode=sl2&tag=desconto.bot-20&linkId=bc4ec09a5cd426d9460d481a5f33f498&th=1",
+      "detail_url": "/oferta?slug=creme-crocante-ovomaltine-260g-30344",
+      "price_collected_at": "2026-12-27T14:02:11.070514+00:00"
+    },
+    {
+      "id": 24186,
+      "slug": "afnan-9pm-rebel-100ml-unissex-edp-24186",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Afnan 9pm Rebel 100ml Unissex Edp",
+      "short_description": "",
+      "current_price": "269.00",
+      "original_price": "395.00",
+      "discount_pct": "31.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_988124-MLA108744686458_032026-O.webp",
+      "affiliate_link": "https://meli.la/1Qdsc9f",
+      "detail_url": "/oferta?slug=afnan-9pm-rebel-100ml-unissex-edp-24186",
+      "price_collected_at": "2026-12-27T13:58:19.300832+00:00"
+    },
+    {
+      "id": 26949,
+      "slug": "perfume-carolina-herrera-bad-boy-extreme-eau-de-parfum-extreme-100-ml-masculino-26949",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Carolina Herrera Bad Boy Extreme Eau de Parfum Extreme 100 ml Masculino",
+      "short_description": "",
+      "current_price": "550.00",
+      "original_price": "849.00",
+      "discount_pct": "35.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_853207-MLU73267261259_122023-O.webp",
+      "affiliate_link": "https://meli.la/2SzxEzU",
+      "detail_url": "/oferta?slug=perfume-carolina-herrera-bad-boy-extreme-eau-de-parfum-extreme-100-ml-masculino-26949",
+      "price_collected_at": "2026-12-27T13:58:07.624178+00:00"
+    },
+    {
+      "id": 12744,
+      "slug": "perfume-masculino-eau-de-parfum-azzaro-the-most-wanted-intense-100-ml-12744",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Masculino Eau de Parfum Azzaro The Most Wanted Intense 100 ml",
+      "short_description": "",
+      "current_price": "426.00",
+      "original_price": "426.00",
+      "discount_pct": "0.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_694415-MLA124242976453_122026-O.webp",
+      "affiliate_link": "https://meli.la/2i3n7ca",
+      "detail_url": "/oferta?slug=perfume-masculino-eau-de-parfum-azzaro-the-most-wanted-intense-100-ml-12744",
+      "price_collected_at": "2026-12-27T13:57:17.172766+00:00"
+    },
     {
       "id": 25725,
       "slug": "caneta-paper-mate-flair-bold-blister-c4-sortido-25725",
@@ -90,23 +311,6 @@
       "price_collected_at": "2026-12-27T13:47:20.101449+00:00"
     },
     {
-      "id": 281,
-      "slug": "kit-4-camiseta-dry-fit-sandrini-masculina-academia-caminhada-281",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Kit 4 Camiseta Dry-fit Sandrini Masculina Academia Caminhada",
-      "short_description": "",
-      "current_price": "69.00",
-      "original_price": "135.00",
-      "discount_pct": "48.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_774830-MLB122193134687_112026-V-kit-4-camiseta-dry-fit-sandrini-masculina-academia-caminhada.webp",
-      "affiliate_link": "https://meli.la/2RMDUbW",
-      "detail_url": "/oferta?slug=kit-4-camiseta-dry-fit-sandrini-masculina-academia-caminhada-281",
-      "price_collected_at": "2026-12-27T13:47:15.955974+00:00"
-    },
-    {
       "id": 25510,
       "slug": "libre-edp-90ml-yves-saint-laurent-yves-saint-laurent-25510",
       "marketplace": {
@@ -156,23 +360,6 @@
       "affiliate_link": "https://meli.la/1Q6U48Y",
       "detail_url": "/oferta?slug=perfume-arabe-khadlaj-island-dreams-100-ml-25114",
       "price_collected_at": "2026-12-27T13:42:26.134315+00:00"
-    },
-    {
-      "id": 16471,
-      "slug": "armani-beauty-perfume-masculino-stronger-with-you-eau-de-toilette-50ml-16471",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Armani Beauty Perfume Masculino Stronger With You Eau de Toilette 50ml",
-      "short_description": "",
-      "current_price": "329.00",
-      "original_price": "629.00",
-      "discount_pct": "47.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_700968-MLA100853776915_122025-O.webp",
-      "affiliate_link": "https://meli.la/14YzrVC",
-      "detail_url": "/oferta?slug=armani-beauty-perfume-masculino-stronger-with-you-eau-de-toilette-50ml-16471",
-      "price_collected_at": "2026-12-27T13:42:20.288739+00:00"
     },
     {
       "id": 25723,
@@ -11582,23 +11769,6 @@
       "price_collected_at": "2026-12-27T11:03:24.381107+00:00"
     },
     {
-      "id": 24186,
-      "slug": "afnan-9pm-rebel-100ml-unissex-edp-24186",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Afnan 9pm Rebel 100ml Unissex Edp",
-      "short_description": "",
-      "current_price": "265.00",
-      "original_price": "395.00",
-      "discount_pct": "32.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_988124-MLA108744686458_032026-O.webp",
-      "affiliate_link": "https://meli.la/1Qdsc9f",
-      "detail_url": "/oferta?slug=afnan-9pm-rebel-100ml-unissex-edp-24186",
-      "price_collected_at": "2026-12-27T02:57:17.526339+00:00"
-    },
-    {
       "id": 25639,
       "slug": "cafe-baggio-cappuccino-pote-200g-25639",
       "marketplace": {
@@ -16019,23 +16189,6 @@
       "price_collected_at": "2026-12-26T22:32:33.799688+00:00"
     },
     {
-      "id": 26949,
-      "slug": "perfume-carolina-herrera-bad-boy-extreme-eau-de-parfum-extreme-100-ml-masculino-26949",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Perfume Carolina Herrera Bad Boy Extreme Eau de Parfum Extreme 100 ml Masculino",
-      "short_description": "",
-      "current_price": "550.00",
-      "original_price": "849.00",
-      "discount_pct": "35.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_853207-MLU73267261259_122023-O.webp",
-      "affiliate_link": "https://meli.la/2SzxEzU",
-      "detail_url": "/oferta?slug=perfume-carolina-herrera-bad-boy-extreme-eau-de-parfum-extreme-100-ml-masculino-26949",
-      "price_collected_at": "2026-12-26T22:32:29.258743+00:00"
-    },
-    {
       "id": 279,
       "slug": "basic-whey-1kg-growth-supplements-chocolate-279",
       "marketplace": {
@@ -17649,23 +17802,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B07CVMC9BY?linkCode=sl2&tag=desconto.bot-20&linkId=f2b7535ef30fc67a858aaffd67ae11c0&th=1",
       "detail_url": "/oferta?slug=hot-wheels-action-pista-de-acrobacia-classica-mattel-modelos-sortidos-fth79-30131",
       "price_collected_at": "2026-12-26T20:22:34.687682+00:00"
-    },
-    {
-      "id": 12744,
-      "slug": "perfume-masculino-eau-de-parfum-azzaro-the-most-wanted-intense-100-ml-12744",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Perfume Masculino Eau de Parfum Azzaro The Most Wanted Intense 100 ml",
-      "short_description": "",
-      "current_price": "409.00",
-      "original_price": "409.00",
-      "discount_pct": "0.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_694415-MLA124242976453_122026-O.webp",
-      "affiliate_link": "https://meli.la/1xwMoju",
-      "detail_url": "/oferta?slug=perfume-masculino-eau-de-parfum-azzaro-the-most-wanted-intense-100-ml-12744",
-      "price_collected_at": "2026-12-26T20:06:39.972402+00:00"
     },
     {
       "id": 23040,
@@ -19740,23 +19876,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B08YMPX9K5?linkCode=sl2&tag=desconto.bot-20&linkId=cc32b98f8e4e42985e4c325d635a3471&th=1",
       "detail_url": "/oferta?slug=nivea-fluido-facial-protetor-cellular-luminous-630-fps-50-40ml-reduz-e-previne-manchas-escurecidas-uniformiza-o-tom-da-25936",
       "price_collected_at": "2026-12-26T17:32:04.990503+00:00"
-    },
-    {
-      "id": 8057,
-      "slug": "perfume-feminino-eau-de-parfum-fragrancia-floral-gourmand-inebriante-com-iris-nobre-e-baunilha-aroma-de-felicidade-e-feminilidade-la-vie-est-belle-lancome-frasco-com-30ml-8057",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Perfume Feminino Eau de Parfum, Fragrância Floral Gourmand Inebriante com Íris Nobre e Baunilha, Aroma de Felicidade e Feminilidade, La Vie Est Belle Lancôme, Frasco com 30ml",
-      "short_description": "",
-      "current_price": "298.00",
-      "original_price": "599.00",
-      "discount_pct": "50.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_662420-MLA121091951874_122026-O.webp",
-      "affiliate_link": "https://meli.la/31athaW",
-      "detail_url": "/oferta?slug=perfume-feminino-eau-de-parfum-fragrancia-floral-gourmand-inebriante-com-iris-nobre-e-baunilha-aroma-de-felicidade-e-feminilidade-la-vie-est-belle-lancome-frasco-com-30ml-8057",
-      "price_collected_at": "2026-12-26T17:22:25.266102+00:00"
     },
     {
       "id": 27414,

@@ -1,9 +1,111 @@
 {
   "version": "2.0",
-  "generated_at": "2026-12-27T13:08:05.663885+00:00",
+  "generated_at": "2026-12-27T13:18:04.765756+00:00",
   "site_base_url": "https://descontos-bot.vercel.app",
   "disclosure": "Como Associado da Amazon, ganho por compras qualificadas.",
   "offers": [
+    {
+      "id": 1763,
+      "slug": "perfume-masculino-emporio-armani-stronger-with-you-edt-100ml-1763",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Masculino Emporio Armani Stronger With You Edt 100ml",
+      "short_description": "",
+      "current_price": "438.00",
+      "original_price": "789.00",
+      "discount_pct": "44.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_733398-MLA114453273457_072026-O.webp",
+      "affiliate_link": "https://meli.la/1BLX5kC",
+      "detail_url": "/oferta?slug=perfume-masculino-emporio-armani-stronger-with-you-edt-100ml-1763",
+      "price_collected_at": "2026-12-27T13:17:26.347787+00:00"
+    },
+    {
+      "id": 25714,
+      "slug": "barra-bacio-di-latte-sabor-pistache-40g-pack-com-12-unidades-25714",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Barra Bacio di Latte, Sabor Pistache, 40g, Pack com 12 Unidades",
+      "short_description": "",
+      "current_price": "82.64",
+      "original_price": "140.00",
+      "discount_pct": "41.00",
+      "image_url": "https://m.media-amazon.com/images/I/61z0eC9PEtL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0FL6TH2NB?linkCode=sl2&tag=desconto.bot-20&linkId=3c95bd1062ad1f253c4f2c09318ad93e&th=1",
+      "detail_url": "/oferta?slug=barra-bacio-di-latte-sabor-pistache-40g-pack-com-12-unidades-25714",
+      "price_collected_at": "2026-12-27T13:17:21.759960+00:00"
+    },
+    {
+      "id": 19377,
+      "slug": "la-roche-posay-ultra-cover-protetor-solar-com-cor-e-performance-de-maquiagem-12h-de-cobertura-de-base-em-uma-unica-camada-textura-fluida-oil-free-toque-seco-fps60-30g-19377",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "La Roche-Posay, Ultra Cover, Protetor Solar com Cor e Performance de Maquiagem, 12h de cobertura de base em uma única cama...",
+      "short_description": "",
+      "current_price": "69.99",
+      "original_price": "89.90",
+      "discount_pct": "22.00",
+      "image_url": "https://m.media-amazon.com/images/I/41QfIDvJ8WL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0BJ33R7RL?linkCode=sl2&tag=desconto.bot-20&linkId=969b7736ddae929f4251fce829d3d3af&th=1",
+      "detail_url": "/oferta?slug=la-roche-posay-ultra-cover-protetor-solar-com-cor-e-performance-de-maquiagem-12h-de-cobertura-de-base-em-uma-unica-camada-textura-fluida-oil-free-toque-seco-fps60-30g-19377",
+      "price_collected_at": "2026-12-27T13:17:10.645839+00:00"
+    },
+    {
+      "id": 22153,
+      "slug": "growth-supplements-creatina-monohidratada-250g-growth-supplements-sem-sabor-em-po-22153",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Growth Supplements - Creatina Monohidratada 250g - Growth Supplements - Sem sabor em pó",
+      "short_description": "",
+      "current_price": "34.90",
+      "original_price": "39.90",
+      "discount_pct": "13.00",
+      "image_url": "https://m.media-amazon.com/images/I/61cmPzYpYpL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0H91SW8FW?linkCode=sl2&tag=desconto.bot-20&linkId=9ae317f035a9efa45b147db9e1e06af8&th=1",
+      "detail_url": "/oferta?slug=growth-supplements-creatina-monohidratada-250g-growth-supplements-sem-sabor-em-po-22153",
+      "price_collected_at": "2026-12-27T13:12:12.191977+00:00"
+    },
+    {
+      "id": 1,
+      "slug": "apple-iphone-16e-de-128-gb-preto-1",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Apple iPhone 16e de 128 GB — Preto",
+      "short_description": "",
+      "current_price": "3039.06",
+      "original_price": "5799.00",
+      "discount_pct": "48.00",
+      "image_url": "https://m.media-amazon.com/images/I/412RWxKFt8L._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0DXR7GNWJ?linkCode=sl2&tag=desconto.bot-20&linkId=87af6fe8220c4ebf19e111c59f998cb3&th=1",
+      "detail_url": "/oferta?slug=apple-iphone-16e-de-128-gb-preto-1",
+      "price_collected_at": "2026-12-27T13:12:05.431728+00:00"
+    },
+    {
+      "id": 30313,
+      "slug": "maquina-de-gelo-tomate-ice-maker-13l-12kg-dia-110v-ou-220v-30313",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Máquina De Gelo Tomate Ice Maker 1,3l 12kg Dia 110v Ou 220v",
+      "short_description": "",
+      "current_price": "485.00",
+      "original_price": "668.00",
+      "discount_pct": "27.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_988865-MLB80616577840_112024-V-maquina-de-gelo-tomate-ice-maker-13l-12kg-dia-110v-ou-220v.webp",
+      "affiliate_link": "https://meli.la/26wBTBY",
+      "detail_url": "/oferta?slug=maquina-de-gelo-tomate-ice-maker-13l-12kg-dia-110v-ou-220v-30313",
+      "price_collected_at": "2026-12-27T13:10:44.287921+00:00"
+    },
     {
       "id": 5479,
       "slug": "camiseta-masculina-basica-slim-algodao-varias-cores-ogochi-5479",
@@ -54,23 +156,6 @@
       "affiliate_link": "https://meli.la/1TxmxmN",
       "detail_url": "/oferta?slug=kit-elastico-extensor-com-mini-band-jcanova-store-16-pecas-academia-em-casa-para-treino-de-musculacao-e-exercicio-funcional-30316",
       "price_collected_at": "2026-12-27T13:07:14.484319+00:00"
-    },
-    {
-      "id": 30313,
-      "slug": "maquina-de-gelo-tomate-ice-maker-13l-12kg-dia-110v-ou-220v-30313",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Máquina De Gelo Tomate Ice Maker 1,3l 12kg Dia 110v Ou 220v",
-      "short_description": "",
-      "current_price": "485.00",
-      "original_price": "668.00",
-      "discount_pct": "27.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_988865-MLB80616577840_112024-V-maquina-de-gelo-tomate-ice-maker-13l-12kg-dia-110v-ou-220v.webp",
-      "affiliate_link": "https://meli.la/26wBTBY",
-      "detail_url": "/oferta?slug=maquina-de-gelo-tomate-ice-maker-13l-12kg-dia-110v-ou-220v-30313",
-      "price_collected_at": "2026-12-27T13:02:58.898770+00:00"
     },
     {
       "id": 30272,
@@ -13945,23 +14030,6 @@
       "price_collected_at": "2026-12-26T23:07:18.710366+00:00"
     },
     {
-      "id": 1,
-      "slug": "apple-iphone-16e-de-128-gb-preto-1",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Apple iPhone 16e de 128 GB — Preto",
-      "short_description": "",
-      "current_price": "3039.04",
-      "original_price": "5799.00",
-      "discount_pct": "48.00",
-      "image_url": "https://m.media-amazon.com/images/I/412RWxKFt8L._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B0DXR7GNWJ?linkCode=sl2&tag=desconto.bot-20&linkId=87af6fe8220c4ebf19e111c59f998cb3&th=1",
-      "detail_url": "/oferta?slug=apple-iphone-16e-de-128-gb-preto-1",
-      "price_collected_at": "2026-12-26T23:07:10.009783+00:00"
-    },
-    {
       "id": 640,
       "slug": "kit-9-pares-meias-puma-sapatilha-soquete-invisivel-original-640",
       "marketplace": {
@@ -16068,23 +16136,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B07CVMC9BY?linkCode=sl2&tag=desconto.bot-20&linkId=f2b7535ef30fc67a858aaffd67ae11c0&th=1",
       "detail_url": "/oferta?slug=hot-wheels-action-pista-de-acrobacia-classica-mattel-modelos-sortidos-fth79-30131",
       "price_collected_at": "2026-12-26T20:22:34.687682+00:00"
-    },
-    {
-      "id": 1763,
-      "slug": "perfume-masculino-emporio-armani-stronger-with-you-edt-100ml-1763",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Perfume Masculino Emporio Armani Stronger With You Edt 100ml",
-      "short_description": "",
-      "current_price": "438.00",
-      "original_price": "789.00",
-      "discount_pct": "44.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_733398-MLA114453273457_072026-O.webp",
-      "affiliate_link": "https://meli.la/1BLX5kC",
-      "detail_url": "/oferta?slug=perfume-masculino-emporio-armani-stronger-with-you-edt-100ml-1763",
-      "price_collected_at": "2026-12-26T20:17:03.769416+00:00"
     },
     {
       "id": 12744,

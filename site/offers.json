@@ -1,9 +1,94 @@
 {
   "version": "2.0",
-  "generated_at": "2026-12-27T15:25:16.189719+00:00",
+  "generated_at": "2026-12-27T15:28:50.708815+00:00",
   "site_base_url": "https://descontos-bot.vercel.app",
   "disclosure": "Como Associado da Amazon, ganho por compras qualificadas.",
   "offers": [
+    {
+      "id": 30369,
+      "slug": "eucatex-latex-acrilico-peg-pint-18litros-acabamento-fosco-cor-branco-neve-30369",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Eucatex Latex Acrílico Peg Pint 18litros Acabamento Fosco Cor Branco neve",
+      "short_description": "",
+      "current_price": "167.00",
+      "original_price": "239.00",
+      "discount_pct": "30.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_775855-MLA86415920735_062025-O.webp",
+      "affiliate_link": "https://meli.la/1d89n57",
+      "detail_url": "/oferta?slug=eucatex-latex-acrilico-peg-pint-18litros-acabamento-fosco-cor-branco-neve-30369",
+      "price_collected_at": "2026-12-27T15:27:48.298777+00:00"
+    },
+    {
+      "id": 30370,
+      "slug": "buddemeyer-jogo-de-toalhas-doris-extra-soft-banho-cinzacinza-claro-4-pecas-30370",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Buddemeyer Jogo de toalhas Doris Extra Soft Banho Cinza/Cinza Claro 4 peças",
+      "short_description": "",
+      "current_price": "161.40",
+      "original_price": "249.90",
+      "discount_pct": "35.00",
+      "image_url": "https://m.media-amazon.com/images/I/61KtjRevt8L._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0HLMR743P?linkCode=sl2&tag=desconto.bot-20&linkId=2e001d2c33723ee2220e944af2f19374&th=1",
+      "detail_url": "/oferta?slug=buddemeyer-jogo-de-toalhas-doris-extra-soft-banho-cinzacinza-claro-4-pecas-30370",
+      "price_collected_at": "2026-12-27T15:27:38.865127+00:00"
+    },
+    {
+      "id": 16401,
+      "slug": "balanca-digital-smart-bioimpedancia-180kg-bluetooth-imc-corporal-app-android-ios-pacotinho-decor-16401",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "BaIança Smart 180kg Bluetooth IMC App Android Pacotinho Decor",
+      "short_description": "",
+      "current_price": "24.00",
+      "original_price": "49.00",
+      "discount_pct": "50.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_770142-MLA116843636296_092026-O.webp",
+      "affiliate_link": "https://meli.la/2Q8a7Gr",
+      "detail_url": "/oferta?slug=balanca-digital-smart-bioimpedancia-180kg-bluetooth-imc-corporal-app-android-ios-pacotinho-decor-16401",
+      "price_collected_at": "2026-12-27T15:27:31.769762+00:00"
+    },
+    {
+      "id": 28385,
+      "slug": "lola-cosmetics-kit-lola-morte-subita-shampoo-condicionador-mascara-28385",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Lola Cosmetics Kit Lola Morte Subita: Shampoo + Condicionador + Máscara",
+      "short_description": "",
+      "current_price": "73.80",
+      "original_price": "149.70",
+      "discount_pct": "51.00",
+      "image_url": "https://m.media-amazon.com/images/I/515D15q29fL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0C226DV9N?linkCode=sl2&tag=desconto.bot-20&linkId=3e4ce29b60a8e336c2daba741107a3b0&th=1",
+      "detail_url": "/oferta?slug=lola-cosmetics-kit-lola-morte-subita-shampoo-condicionador-mascara-28385",
+      "price_collected_at": "2026-12-27T15:27:25.597894+00:00"
+    },
+    {
+      "id": 29110,
+      "slug": "tenis-osklen-tide-masculino-29110",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Tênis Osklen Tide masculino",
+      "short_description": "",
+      "current_price": "171.79",
+      "original_price": "397.00",
+      "discount_pct": "57.00",
+      "image_url": "https://m.media-amazon.com/images/I/51PfF9H4BVL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0H37R4241?linkCode=sl2&tag=desconto.bot-20&linkId=4dc95a144627705c2fe72c3f56b1e6ba&th=1",
+      "detail_url": "/oferta?slug=tenis-osklen-tide-masculino-29110",
+      "price_collected_at": "2026-12-27T15:27:12.950818+00:00"
+    },
     {
       "id": 30366,
       "slug": "kit-2-bermuda-fitness-feminina-c-bolso-para-celular-academia-30366",
@@ -54,23 +139,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B0FR6N4WWH?linkCode=sl2&tag=desconto.bot-20&linkId=76ab080fa3f5845b9861fb6635c9f3af&th=1",
       "detail_url": "/oferta?slug=bundle-nintendo-switch-super-mario-bros-wonder-3-meses-de-assinatura-nintendo-switch-online-12",
       "price_collected_at": "2026-12-27T15:22:51.063416+00:00"
-    },
-    {
-      "id": 29110,
-      "slug": "tenis-osklen-tide-masculino-29110",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Tênis Osklen Tide masculino",
-      "short_description": "",
-      "current_price": "171.79",
-      "original_price": "397.00",
-      "discount_pct": "57.00",
-      "image_url": "https://m.media-amazon.com/images/I/51PfF9H4BVL._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B0H37R4241?linkCode=sl2&tag=desconto.bot-20&linkId=4dc95a144627705c2fe72c3f56b1e6ba&th=1",
-      "detail_url": "/oferta?slug=tenis-osklen-tide-masculino-29110",
-      "price_collected_at": "2026-12-27T15:22:40.919183+00:00"
     },
     {
       "id": 275,

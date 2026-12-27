@@ -12,6 +12,7 @@
  *   gr  indicação feita dentro do próprio grupo
  *   dir diretórios de grupos
  *   ads anúncio pago (fase 2)
+ *   dm  resposta automática do Instagram (campanha QUERO)
  *
  * Registra o clique na lista `go:events` do Vercel KV (código, horário,
  * user-agent, IP ofuscado) e redireciona (302) para o convite. Falha do KV
@@ -22,7 +23,7 @@ import { kv } from '@vercel/kv';
 
 const EVENTS_KEY = 'go:events';
 const GROUP_INVITE = 'https://chat.whatsapp.com/EKf4vnNG8MdLurY9xKrqAm';
-const CODES = new Set(['st', 'ig', 'fb', 'ct', 'gr', 'dir', 'ads']);
+const CODES = new Set(['st', 'ig', 'fb', 'ct', 'gr', 'dir', 'ads', 'dm']);
 
 async function handle(request) {
   const { searchParams } = new URL(request.url);

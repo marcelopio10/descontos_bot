@@ -1,9 +1,128 @@
 {
   "version": "2.0",
-  "generated_at": "2026-12-28T13:38:14.861290+00:00",
+  "generated_at": "2026-12-28T13:43:10.597549+00:00",
   "site_base_url": "https://descontos-bot.vercel.app",
   "disclosure": "Como Associado da Amazon, ganho por compras qualificadas.",
   "offers": [
+    {
+      "id": 154,
+      "slug": "tenis-casual-kappa-zenit-masculino-unissex-conforto-154",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Tênis Casual Kappa Zenit Masculino Unissex Conforto",
+      "short_description": "",
+      "current_price": "78.00",
+      "original_price": "229.00",
+      "discount_pct": "65.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_974922-MLB118087970434_102026-V-tnis-casual-kappa-zenit-masculino-unissex-conforto.webp",
+      "affiliate_link": "https://meli.la/2vhJT9W",
+      "detail_url": "/oferta?slug=tenis-casual-kappa-zenit-masculino-unissex-conforto-154",
+      "price_collected_at": "2026-12-28T13:42:52.273956+00:00"
+    },
+    {
+      "id": 50,
+      "slug": "tenis-masculino-feminino-kappa-park-20-original-50",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Tênis Kappa Park 2.0 Original Unissex Caminhada Academia",
+      "short_description": "",
+      "current_price": "99.00",
+      "original_price": "169.00",
+      "discount_pct": "41.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_636204-MLB92283366432_092025-V-tnis-kappa-park-20-original-unissex-caminhada-academia.webp",
+      "affiliate_link": "https://meli.la/1rJLrgP",
+      "detail_url": "/oferta?slug=tenis-masculino-feminino-kappa-park-20-original-50",
+      "price_collected_at": "2026-12-28T13:42:46.924710+00:00"
+    },
+    {
+      "id": 30524,
+      "slug": "boss-kit-coffret-hugo-man-edt-75-ml-desodorante-150-ml-30524",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Boss Kit Coffret Hugo Man Edt 75 Ml + Desodorante 150 Ml",
+      "short_description": "",
+      "current_price": "341.00",
+      "original_price": "589.00",
+      "discount_pct": "42.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_709378-MLU77347529387_062024-O.webp",
+      "affiliate_link": "https://produto.mercadolivre.com.br/MLB-7071396174",
+      "detail_url": "/oferta?slug=boss-kit-coffret-hugo-man-edt-75-ml-desodorante-150-ml-30524",
+      "price_collected_at": "2026-12-28T13:42:38.257461+00:00"
+    },
+    {
+      "id": 20251,
+      "slug": "mondial-lap-04-gy-lavadora-de-alta-pressao-1400w-jato-ajustavel-20251",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Mondial LAP-04 GY Lavadora de Alta Pressão 1400W + Jato Ajustável",
+      "short_description": "",
+      "current_price": "284.00",
+      "original_price": "479.00",
+      "discount_pct": "40.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_868061-MLA118695196900_102026-O.webp",
+      "affiliate_link": "https://meli.la/17BsChw",
+      "detail_url": "/oferta?slug=mondial-lap-04-gy-lavadora-de-alta-pressao-1400w-jato-ajustavel-20251",
+      "price_collected_at": "2026-12-28T13:42:34.454625+00:00"
+    },
+    {
+      "id": 20326,
+      "slug": "2-meias-corrida-lupo-dry-fit-cano-medio-anti-bolha-poliamida-20326",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "2 Meias Corrida Lupo Dry Fit Cano Médio Anti Bolha Poliamida",
+      "short_description": "",
+      "current_price": "52.00",
+      "original_price": "57.00",
+      "discount_pct": "7.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_987411-MLB120951855225_112026-V-2-meias-corrida-lupo-dry-fit-cano-medio-anti-bolha-poliamida.webp",
+      "affiliate_link": "https://meli.la/1HFAetL",
+      "detail_url": "/oferta?slug=2-meias-corrida-lupo-dry-fit-cano-medio-anti-bolha-poliamida-20326",
+      "price_collected_at": "2026-12-28T13:42:25.950705+00:00"
+    },
+    {
+      "id": 25207,
+      "slug": "calvin-klein-euphoria-feminino-eau-de-parfum-100ml-25207",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Calvin Klein Euphoria Feminino Eau De Parfum 100Ml,",
+      "short_description": "",
+      "current_price": "384.75",
+      "original_price": "649.00",
+      "discount_pct": "41.00",
+      "image_url": "https://m.media-amazon.com/images/I/61QqpBrA5KL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B00N54IQ5E?linkCode=sl2&tag=desconto.bot-20&linkId=73ca346c5951a6b70a09a3be0dafb110&th=1",
+      "detail_url": "/oferta?slug=calvin-klein-euphoria-feminino-eau-de-parfum-100ml-25207",
+      "price_collected_at": "2026-12-28T13:42:21.514569+00:00"
+    },
+    {
+      "id": 28044,
+      "slug": "camiseta-red-nose-classica-tradicional-28044",
+      "marketplace": {
+        "code": "shopee",
+        "name": "Shopee"
+      },
+      "title": "Camiseta Red Nose Clássica Tradicional",
+      "short_description": "",
+      "current_price": "56.91",
+      "original_price": "59.91",
+      "discount_pct": "5.00",
+      "image_url": "https://cf.shopee.com.br/file/br-11134207-7r98o-lweq8csoh76a29",
+      "affiliate_link": "https://s.shopee.com.br/6VQYtIoWQ4",
+      "detail_url": "/oferta?slug=camiseta-red-nose-classica-tradicional-28044",
+      "price_collected_at": "2026-12-28T13:42:06.144883+00:00"
+    },
     {
       "id": 15416,
       "slug": "legend-montblanc-perfume-masculino-edp-100ml-15416",
@@ -1329,23 +1448,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B079Y8XFNN?linkCode=sl2&tag=desconto.bot-20&linkId=306d495ac697c66bf8704e0c828efca0&th=1",
       "detail_url": "/oferta?slug=stanley-copo-de-cerveja-isolado-copo-empilhavel-stay-chill-de-473-ml-para-bebidas-quentes-ou-frias-25691",
       "price_collected_at": "2026-12-28T12:47:11.118972+00:00"
-    },
-    {
-      "id": 154,
-      "slug": "tenis-casual-kappa-zenit-masculino-unissex-conforto-154",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Tênis Casual Kappa Zenit Masculino Unissex Conforto",
-      "short_description": "",
-      "current_price": "78.00",
-      "original_price": "229.00",
-      "discount_pct": "65.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_974922-MLB118087970434_102026-V-tnis-casual-kappa-zenit-masculino-unissex-conforto.webp",
-      "affiliate_link": "https://meli.la/2vhJT9W",
-      "detail_url": "/oferta?slug=tenis-casual-kappa-zenit-masculino-unissex-conforto-154",
-      "price_collected_at": "2026-12-28T12:47:02.818197+00:00"
     },
     {
       "id": 12237,

@@ -1,9 +1,519 @@
 {
   "version": "2.0",
-  "generated_at": "2026-12-28T17:38:27.226321+00:00",
+  "generated_at": "2026-12-28T17:54:03.288444+00:00",
   "site_base_url": "https://descontos-bot.vercel.app",
   "disclosure": "Como Associado da Amazon, ganho por compras qualificadas.",
   "offers": [
+    {
+      "id": 30594,
+      "slug": "tenis-under-armour-charged-endless-30594",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Tênis Under Armour Charged Endless",
+      "short_description": "",
+      "current_price": "254.90",
+      "original_price": "399.99",
+      "discount_pct": "36.00",
+      "image_url": "https://m.media-amazon.com/images/I/519TnpFRBfL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0HKYGFG71?linkCode=sl2&tag=desconto.bot-20&linkId=7ffecd3472d52186e8b2d6cf9ce19482&th=1",
+      "detail_url": "/oferta?slug=tenis-under-armour-charged-endless-30594",
+      "price_collected_at": "2026-12-28T17:53:06.978779+00:00"
+    },
+    {
+      "id": 30595,
+      "slug": "kit-organizador-de-mala-8-pecas-packing-cubes-com-compressao-porta-sapatos-necessaire-transparente-roupas-sujas-para-viage-30595",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Kit Organizador de Mala 8 Peças Packing Cubes com Compressão Porta Sapatos Necessaire Transparente Roupas Sujas para Viage...",
+      "short_description": "",
+      "current_price": "31.20",
+      "original_price": "69.00",
+      "discount_pct": "55.00",
+      "image_url": "https://m.media-amazon.com/images/I/81j25mq7LVL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0GZLQT69R?linkCode=sl2&tag=desconto.bot-20&linkId=0e6b9b03030ea7d3db4ff8c1a9c04ef3&th=1",
+      "detail_url": "/oferta?slug=kit-organizador-de-mala-8-pecas-packing-cubes-com-compressao-porta-sapatos-necessaire-transparente-roupas-sujas-para-viage-30595",
+      "price_collected_at": "2026-12-28T17:52:59.337431+00:00"
+    },
+    {
+      "id": 2704,
+      "slug": "whisky-ballantines-finest-blended-escoces-750-ml-2704",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Whisky Ballantine's Finest Blended Escocês - 750 ml",
+      "short_description": "",
+      "current_price": "54.34",
+      "original_price": "84.90",
+      "discount_pct": "36.00",
+      "image_url": "https://m.media-amazon.com/images/I/51eQv8xcN-L._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B07YNYMP5B?linkCode=sl2&tag=desconto.bot-20&linkId=a5e016e237223beab017dca2b11fb563&th=1",
+      "detail_url": "/oferta?slug=whisky-ballantines-finest-blended-escoces-750-ml-2704",
+      "price_collected_at": "2026-12-28T17:52:52.482536+00:00"
+    },
+    {
+      "id": 2678,
+      "slug": "buchanans-whisky-escoces-blended-deluxe-garrafa-750ml-2678",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Whisky Buchanan's Deluxe 12 anos 750ml",
+      "short_description": "",
+      "current_price": "105.99",
+      "original_price": "189.90",
+      "discount_pct": "44.00",
+      "image_url": "https://m.media-amazon.com/images/I/61pkETLYLaL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B001QZ5GUW?linkCode=sl2&tag=desconto.bot-20&linkId=d13d3b492ac26c87e5a6679d770987c2&th=1",
+      "detail_url": "/oferta?slug=buchanans-whisky-escoces-blended-deluxe-garrafa-750ml-2678",
+      "price_collected_at": "2026-12-28T17:52:45.669989+00:00"
+    },
+    {
+      "id": 30596,
+      "slug": "tumbler-termico-flip-straw-stanley887ml-30596",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Tumbler Térmico Flip Straw Stanley|887ml",
+      "short_description": "",
+      "current_price": "177.44",
+      "original_price": "319.00",
+      "discount_pct": "44.00",
+      "image_url": "https://m.media-amazon.com/images/I/41vo3fG88cL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0DMV2VL35?linkCode=sl2&tag=desconto.bot-20&linkId=8ee36d225eb899ed8f2624e2f02fbedf&th=1",
+      "detail_url": "/oferta?slug=tumbler-termico-flip-straw-stanley887ml-30596",
+      "price_collected_at": "2026-12-28T17:52:38.152416+00:00"
+    },
+    {
+      "id": 25072,
+      "slug": "whisky-jack-daniels-old-no-7-tennessee-whiskey-700ml-25072",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Whisky Jack Daniel’s Old No. 7 Tennessee Whiskey 700ml",
+      "short_description": "",
+      "current_price": "78.90",
+      "original_price": "144.90",
+      "discount_pct": "46.00",
+      "image_url": "https://m.media-amazon.com/images/I/71CTe+rARVL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B000TVHK26?linkCode=sl2&tag=desconto.bot-20&linkId=abfd8bcebf337c8eb289289933e7bddb&th=1",
+      "detail_url": "/oferta?slug=whisky-jack-daniels-old-no-7-tennessee-whiskey-700ml-25072",
+      "price_collected_at": "2026-12-28T17:52:22.044793+00:00"
+    },
+    {
+      "id": 25518,
+      "slug": "cafe-starbucks-frappuccino-caramelo-280ml-25518",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Café STARBUCKS Frappuccino Caramelo 280ml",
+      "short_description": "",
+      "current_price": "9.98",
+      "original_price": "11.69",
+      "discount_pct": "15.00",
+      "image_url": "https://m.media-amazon.com/images/I/41aTYtZaEtL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0CR4J8B67?linkCode=sl2&tag=desconto.bot-20&linkId=337f754b6c17c2f20b1d0bcd421e05a6&th=1",
+      "detail_url": "/oferta?slug=cafe-starbucks-frappuccino-caramelo-280ml-25518",
+      "price_collected_at": "2026-12-28T17:52:15.083833+00:00"
+    },
+    {
+      "id": 20452,
+      "slug": "apple-iphone-15-128-gb-preto30-offoferta-black-fridayr-419900r419900der-599900r-599900-20452",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Apple iPhone 15 (128 GB) — Preto",
+      "short_description": "",
+      "current_price": "3499.00",
+      "original_price": "5999.00",
+      "discount_pct": "42.00",
+      "image_url": "https://m.media-amazon.com/images/I/416MG51rNgL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0CP6CVJSG?linkCode=sl2&tag=desconto.bot-20&linkId=29bd9783bfcfe450e0f617bc9f87880b&th=1",
+      "detail_url": "/oferta?slug=apple-iphone-15-128-gb-preto30-offoferta-black-fridayr-419900r419900der-599900r-599900-20452",
+      "price_collected_at": "2026-12-28T17:52:07.612512+00:00"
+    },
+    {
+      "id": 30597,
+      "slug": "perfume-unissex-rayhaan-terra-edp-100ml-30597",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Unissex Rayhaan Terra Edp 100ml",
+      "short_description": "",
+      "current_price": "223.00",
+      "original_price": "359.00",
+      "discount_pct": "37.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_821126-MLA116969180436_092026-O.webp",
+      "affiliate_link": "https://produto.mercadolivre.com.br/MLB-8156318602",
+      "detail_url": "/oferta?slug=perfume-unissex-rayhaan-terra-edp-100ml-30597",
+      "price_collected_at": "2026-12-28T17:51:49.302809+00:00"
+    },
+    {
+      "id": 6285,
+      "slug": "the-secret-edt-200ml-para-masculino-distribuidor-autorizado-6285",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Masculino Banderas The Secret EDT 200 ml",
+      "short_description": "",
+      "current_price": "157.00",
+      "original_price": "329.00",
+      "discount_pct": "52.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_662524-MLA80089375935_102024-O.webp",
+      "affiliate_link": "https://meli.la/2meCBnp",
+      "detail_url": "/oferta?slug=the-secret-edt-200ml-para-masculino-distribuidor-autorizado-6285",
+      "price_collected_at": "2026-12-28T17:51:44.668734+00:00"
+    },
+    {
+      "id": 30598,
+      "slug": "conjunto-trikini-kit-3-pecas-biquini-short-moda-praia-lindo-30598",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Conjunto Trikini Kit 3 Peças Biquini Short Moda Praia Lindo",
+      "short_description": "",
+      "current_price": "58.00",
+      "original_price": "78.00",
+      "discount_pct": "25.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_892426-MLB119573879505_102026-V-conjunto-trikini-kit-3-pecas-biquini-short-moda-praia-lindo.webp",
+      "affiliate_link": "https://produto.mercadolivre.com.br/MLB-3420840659-conjunto-trikini-kit-3-pecas-biquini-short-moda-praia-lindo-_JM",
+      "detail_url": "/oferta?slug=conjunto-trikini-kit-3-pecas-biquini-short-moda-praia-lindo-30598",
+      "price_collected_at": "2026-12-28T17:51:39.908646+00:00"
+    },
+    {
+      "id": 22269,
+      "slug": "jogo-6-tacas-de-champanhe-190ml-vidro-premium-para-espumante-prosecco-festas-casamento-e-brindes-22269",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Jogo 6 Taças de Champanhe 190ml Vidro Premium para Espumante Prosecco Festas Casamento e Brindes",
+      "short_description": "",
+      "current_price": "59.00",
+      "original_price": "89.00",
+      "discount_pct": "33.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_925792-MLA118816714434_102026-O.webp",
+      "affiliate_link": "https://produto.mercadolivre.com.br/MLB-7924790572",
+      "detail_url": "/oferta?slug=jogo-6-tacas-de-champanhe-190ml-vidro-premium-para-espumante-prosecco-festas-casamento-e-brindes-22269",
+      "price_collected_at": "2026-12-28T17:51:29.525774+00:00"
+    },
+    {
+      "id": 23017,
+      "slug": "tenis-fila-masculino-speed-lite-esportivo-treino-original-23017",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Tênis Fila Masculino Speed Lite Esportivo Treino Original",
+      "short_description": "",
+      "current_price": "199.00",
+      "original_price": "399.00",
+      "discount_pct": "49.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_631393-MLB119772573111_102026-V-tnis-fila-masculino-speed-lite-esportivo-treino-original.webp",
+      "affiliate_link": "https://meli.la/12mHWCq",
+      "detail_url": "/oferta?slug=tenis-fila-masculino-speed-lite-esportivo-treino-original-23017",
+      "price_collected_at": "2026-12-28T17:51:17.067540+00:00"
+    },
+    {
+      "id": 3963,
+      "slug": "maquina-de-lavar-consul-14-kg-cwn14ab-automatica-painel-digital-economica-ciclo-rapido-branca-110v-127v-branco-3963",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Máquina de Lavar Consul 14Kg Branca com Modo Eco - CWN14AB",
+      "short_description": "",
+      "current_price": "1690.00",
+      "original_price": "2989.00",
+      "discount_pct": "43.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_799132-MLA108582680591_032026-O.webp",
+      "affiliate_link": "https://meli.la/2nBn3Qi",
+      "detail_url": "/oferta?slug=maquina-de-lavar-consul-14-kg-cwn14ab-automatica-painel-digital-economica-ciclo-rapido-branca-110v-127v-branco-3963",
+      "price_collected_at": "2026-12-28T17:49:56.252458+00:00"
+    },
+    {
+      "id": 30549,
+      "slug": "kit-tabua-de-frios-e-queijos-grande-bambu-40cm-jogo-de-facas-4-pecas-petisqueira-para-servir-mesa-posta-gourmet-encontro-familiar-romantico-premium-e-ecologica-30549",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Kit Tábua De Frios E Queijos Grande Bambu 40cm + Jogo De Facas 4 Peças Petisqueira Para Servir Mesa Posta Gourmet Encontro Familiar Romântico Premium E Ecológica",
+      "short_description": "",
+      "current_price": "54.00",
+      "original_price": "109.00",
+      "discount_pct": "49.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_980298-MLA107431597255_022026-O.webp",
+      "affiliate_link": "https://produto.mercadolivre.com.br/MLB-6284506236",
+      "detail_url": "/oferta?slug=kit-tabua-de-frios-e-queijos-grande-bambu-40cm-jogo-de-facas-4-pecas-petisqueira-para-servir-mesa-posta-gourmet-encontro-familiar-romantico-premium-e-ecologica-30549",
+      "price_collected_at": "2026-12-28T17:49:53.723010+00:00"
+    },
+    {
+      "id": 30545,
+      "slug": "cadeira-de-escritorio-presidente-travis-healer-preto-couro-sintetico-30545",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Cadeira De Escritório Presidente Travis Healer Preto Couro Sintético",
+      "short_description": "",
+      "current_price": "399.00",
+      "original_price": "1290.00",
+      "discount_pct": "69.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_810373-MLA120066944560_112026-V-cadeira-de-escritorio-presidente-travis-healer-preto-couro-sintetico.webp",
+      "affiliate_link": "https://produto.mercadolivre.com.br/MLB-6712283508-cadeira-de-escritorio-presidente-travis-healer-preto-couro-sintetico-_JM",
+      "detail_url": "/oferta?slug=cadeira-de-escritorio-presidente-travis-healer-preto-couro-sintetico-30545",
+      "price_collected_at": "2026-12-28T17:48:58.991335+00:00"
+    },
+    {
+      "id": 16403,
+      "slug": "dr-good-melatonina-fini-melatonina-em-gomas-16403",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Melatonina Em Gomas Fini Morango Dr Good",
+      "short_description": "",
+      "current_price": "42.00",
+      "original_price": "61.00",
+      "discount_pct": "31.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_791277-MLA112803327899_062026-O.webp",
+      "affiliate_link": "https://produto.mercadolivre.com.br/MLB-4186307717",
+      "detail_url": "/oferta?slug=dr-good-melatonina-fini-melatonina-em-gomas-16403",
+      "price_collected_at": "2026-12-28T17:47:45.471511+00:00"
+    },
+    {
+      "id": 11686,
+      "slug": "chinelo-sandalia-havaianas-masculino-top-max-comfort-11686",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Chinelo Sandália Havaianas Masculino Top Max Comfort",
+      "short_description": "",
+      "current_price": "54.00",
+      "original_price": "78.00",
+      "discount_pct": "30.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_744349-MLB117056188426_102026-V-chinelo-sandalia-havaianas-masculino-top-max-comfort.webp",
+      "affiliate_link": "https://meli.la/1gBoSTz",
+      "detail_url": "/oferta?slug=chinelo-sandalia-havaianas-masculino-top-max-comfort-11686",
+      "price_collected_at": "2026-12-28T17:47:40.078019+00:00"
+    },
+    {
+      "id": 16776,
+      "slug": "tenis-reserva-logan-masculino-basico-lancamento-macio-16776",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Tênis Reserva Logan Masculino Básico Lançamento Macio",
+      "short_description": "",
+      "current_price": "193.00",
+      "original_price": "429.00",
+      "discount_pct": "55.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_942593-MLB120675643609_112026-V-tnis-reserva-logan-masculino-basico-lancamento-macio.webp",
+      "affiliate_link": "https://meli.la/1eqns4w",
+      "detail_url": "/oferta?slug=tenis-reserva-logan-masculino-basico-lancamento-macio-16776",
+      "price_collected_at": "2026-12-28T17:47:34.736729+00:00"
+    },
+    {
+      "id": 26417,
+      "slug": "creatina-monohidratada-max-titanium-sem-sabor-100g-26417",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Creatina Monohidratada Max Titanium Sem Sabor 100g",
+      "short_description": "",
+      "current_price": "21.00",
+      "original_price": "71.00",
+      "discount_pct": "70.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_697835-MLA117269994412_102026-O.webp",
+      "affiliate_link": "https://meli.la/1xjxF1J",
+      "detail_url": "/oferta?slug=creatina-monohidratada-max-titanium-sem-sabor-100g-26417",
+      "price_collected_at": "2026-12-28T17:47:30.340573+00:00"
+    },
+    {
+      "id": 27832,
+      "slug": "camiseta-feminina-dry-fit-protecao-uv50-academia-caminhada-27832",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Camiseta Feminina Dry Fit Proteção Uv50+ Academia Caminhada",
+      "short_description": "",
+      "current_price": "36.00",
+      "original_price": "49.00",
+      "discount_pct": "26.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_689707-MLB114545781500_082026-V-camiseta-feminina-dry-fit-proteco-uv50-academia-caminhada.webp",
+      "affiliate_link": "https://meli.la/1K2y5d2",
+      "detail_url": "/oferta?slug=camiseta-feminina-dry-fit-protecao-uv50-academia-caminhada-27832",
+      "price_collected_at": "2026-12-28T17:47:26.746386+00:00"
+    },
+    {
+      "id": 24204,
+      "slug": "perfume-lattafa-asad-edp-100ml-masculino-original-24204",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Lattafa Asad Eau de Parfum 100ml Masculino versão Importada",
+      "short_description": "",
+      "current_price": "134.00",
+      "original_price": "134.00",
+      "discount_pct": "0.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_661929-MLA118777056008_102026-O.webp",
+      "affiliate_link": "https://meli.la/2UfXduV",
+      "detail_url": "/oferta?slug=perfume-lattafa-asad-edp-100ml-masculino-original-24204",
+      "price_collected_at": "2026-12-28T17:47:17.558681+00:00"
+    },
+    {
+      "id": 25985,
+      "slug": "nivea-men-creme-4-em-1-75g-hidratacao-intensa-evita-ressecamento-corporal-facial-maos-pos-barba-pele-normal-e-extra-25985",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "NIVEA MEN Creme 4 em 1 75g, Hidratação Intensa, Evita Ressecamento, Corporal, Facial, Mãos, Pós Barba, Pele Normal e Extra...",
+      "short_description": "",
+      "current_price": "19.99",
+      "original_price": "25.10",
+      "discount_pct": "20.00",
+      "image_url": "https://m.media-amazon.com/images/I/610hj-8oLAL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B07YNFZ3LF?linkCode=sl2&tag=desconto.bot-20&linkId=83f9455bf1c7f3892f64bc0f27699f16&th=1",
+      "detail_url": "/oferta?slug=nivea-men-creme-4-em-1-75g-hidratacao-intensa-evita-ressecamento-corporal-facial-maos-pos-barba-pele-normal-e-extra-25985",
+      "price_collected_at": "2026-12-28T17:47:13.202399+00:00"
+    },
+    {
+      "id": 16387,
+      "slug": "short-masculino-bermuda-2-bolsos-ziper-secagem-rapida-fina-16387",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Short Masculino Bermuda 2 Bolsos Zíper Secagem Rápida Fina",
+      "short_description": "",
+      "current_price": "30.00",
+      "original_price": "49.00",
+      "discount_pct": "38.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_617250-MLB82961886889_032025-V-short-masculino-bermuda-2-bolsos-ziper-secagem-rapida-fina.webp",
+      "affiliate_link": "https://meli.la/1zmTzH3",
+      "detail_url": "/oferta?slug=short-masculino-bermuda-2-bolsos-ziper-secagem-rapida-fina-16387",
+      "price_collected_at": "2026-12-28T17:47:05.606805+00:00"
+    },
+    {
+      "id": 13793,
+      "slug": "perfume-carolina-herrera-ch-men-eau-de-toilette-200ml-masculino-13793",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Carolina Herrera CH Men Eau De Toilette 200ml Masculino",
+      "short_description": "",
+      "current_price": "650.00",
+      "original_price": "1048.00",
+      "discount_pct": "38.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_957388-MLA45187812752_032021-O.webp",
+      "affiliate_link": "https://meli.la/1QdiCpy",
+      "detail_url": "/oferta?slug=perfume-carolina-herrera-ch-men-eau-de-toilette-200ml-masculino-13793",
+      "price_collected_at": "2026-12-28T17:42:45.127171+00:00"
+    },
+    {
+      "id": 14849,
+      "slug": "kit-2-garrafas-galao-de-agua-dagg-tank-2l-academia-treino-14849",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Kit 2 Garrafas Galão De Água Dagg Tank 2l Academia Treino",
+      "short_description": "",
+      "current_price": "39.00",
+      "original_price": "59.00",
+      "discount_pct": "33.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_883694-MLA99598161702_122025-O.webp",
+      "affiliate_link": "https://meli.la/13CFDSZ",
+      "detail_url": "/oferta?slug=kit-2-garrafas-galao-de-agua-dagg-tank-2l-academia-treino-14849",
+      "price_collected_at": "2026-12-28T17:42:41.755405+00:00"
+    },
+    {
+      "id": 17406,
+      "slug": "essencial-atrai-deo-parfum-masculino-100-ml-17406",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Essencial Atrai Deo Parfum Masculino 100 Ml",
+      "short_description": "",
+      "current_price": "159.00",
+      "original_price": "159.00",
+      "discount_pct": "0.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_967596-MLA119344021397_102026-O.webp",
+      "affiliate_link": "https://meli.la/19Gw21H",
+      "detail_url": "/oferta?slug=essencial-atrai-deo-parfum-masculino-100-ml-17406",
+      "price_collected_at": "2026-12-28T17:42:33.207388+00:00"
+    },
+    {
+      "id": 26684,
+      "slug": "limpador-multiuso-veja-gold-original-500ml-pack-com-4-unidades-azul-26684",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Limpador Multiuso Veja Gold, Original, 500ml, Pack com 4 Unidades | Azul",
+      "short_description": "",
+      "current_price": "19.99",
+      "original_price": "25.59",
+      "discount_pct": "22.00",
+      "image_url": "https://m.media-amazon.com/images/I/71k0vQE3GTL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B08NDWZJ2D?linkCode=sl2&tag=desconto.bot-20&linkId=13003853f9174ecff14d18881c617826&th=1",
+      "detail_url": "/oferta?slug=limpador-multiuso-veja-gold-original-500ml-pack-com-4-unidades-azul-26684",
+      "price_collected_at": "2026-12-28T17:42:29.806827+00:00"
+    },
+    {
+      "id": 30593,
+      "slug": "cabo-usb-c-para-usb-c-60w-nylon-compativel-com-iphone-15-16-17-18-conexao-pratica-versatilidade-no-uso-e-energia-par-30593",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Cabo USB-C para USB-C 60W Nylon Compatível com iPhone 15, 16, 17, 18 | Conexão Prática, Versatilidade no Uso e Energia par...",
+      "short_description": "",
+      "current_price": "12.90",
+      "original_price": "15.90",
+      "discount_pct": "19.00",
+      "image_url": "https://m.media-amazon.com/images/I/61-Kc5CAjvL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0F6YMPWC2?linkCode=sl2&tag=desconto.bot-20&linkId=d7a22e9894e1d1a03fbbeaaf8adf932f&th=1",
+      "detail_url": "/oferta?slug=cabo-usb-c-para-usb-c-60w-nylon-compativel-com-iphone-15-16-17-18-conexao-pratica-versatilidade-no-uso-e-energia-par-30593",
+      "price_collected_at": "2026-12-28T17:42:20.647219+00:00"
+    },
+    {
+      "id": 75,
+      "slug": "creatina-monohidratada-250g-growth-supplements-sem-sabor-em-po-75",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Growth Supplements Creatina Monohidratada 100% Pura Pó 250g",
+      "short_description": "",
+      "current_price": "37.00",
+      "original_price": "64.00",
+      "discount_pct": "41.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_662415-MLA97812910758_112025-O.webp",
+      "affiliate_link": "https://meli.la/2JQm16E",
+      "detail_url": "/oferta?slug=creatina-monohidratada-250g-growth-supplements-sem-sabor-em-po-75",
+      "price_collected_at": "2026-12-28T17:42:03.801284+00:00"
+    },
     {
       "id": 24786,
       "slug": "mixer-3-em-1-500w-2-velocidades-bmx400-preto-220v-britania-24786",
@@ -343,23 +853,6 @@
       "affiliate_link": "https://produto.mercadolivre.com.br/MLB-5539893422",
       "detail_url": "/oferta?slug=stick-boca-rosa-gyn-cor-multifuncional-6g-30590",
       "price_collected_at": "2026-12-28T17:22:48.503677+00:00"
-    },
-    {
-      "id": 26417,
-      "slug": "creatina-monohidratada-max-titanium-sem-sabor-100g-26417",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Creatina Monohidratada Max Titanium Sem Sabor 100g",
-      "short_description": "",
-      "current_price": "21.00",
-      "original_price": "71.00",
-      "discount_pct": "70.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_697835-MLA117269994412_102026-O.webp",
-      "affiliate_link": "https://meli.la/1xjxF1J",
-      "detail_url": "/oferta?slug=creatina-monohidratada-max-titanium-sem-sabor-100g-26417",
-      "price_collected_at": "2026-12-28T17:22:43.735631+00:00"
     },
     {
       "id": 11654,
@@ -8845,23 +9338,6 @@
       "price_collected_at": "2026-12-28T14:52:15.491078+00:00"
     },
     {
-      "id": 30549,
-      "slug": "kit-tabua-de-frios-e-queijos-grande-bambu-40cm-jogo-de-facas-4-pecas-petisqueira-para-servir-mesa-posta-gourmet-encontro-familiar-romantico-premium-e-ecologica-30549",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Kit Tábua De Frios E Queijos Grande Bambu 40cm + Jogo De Facas 4 Peças Petisqueira Para Servir Mesa Posta Gourmet Encontro Familiar Romântico Premium E Ecológica",
-      "short_description": "",
-      "current_price": "54.00",
-      "original_price": "109.00",
-      "discount_pct": "49.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_980298-MLA107431597255_022026-O.webp",
-      "affiliate_link": "https://produto.mercadolivre.com.br/MLB-6284506236",
-      "detail_url": "/oferta?slug=kit-tabua-de-frios-e-queijos-grande-bambu-40cm-jogo-de-facas-4-pecas-petisqueira-para-servir-mesa-posta-gourmet-encontro-familiar-romantico-premium-e-ecologica-30549",
-      "price_collected_at": "2026-12-28T14:47:53.073869+00:00"
-    },
-    {
       "id": 30550,
       "slug": "eucerin-anti-pigment-gel-de-limpeza-esfoliante-400ml-pele-uniforme-e-radiante-acao-esfoliante-30550",
       "marketplace": {
@@ -8947,23 +9423,6 @@
       "price_collected_at": "2026-12-28T14:42:39.126634+00:00"
     },
     {
-      "id": 3963,
-      "slug": "maquina-de-lavar-consul-14-kg-cwn14ab-automatica-painel-digital-economica-ciclo-rapido-branca-110v-127v-branco-3963",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Máquina de Lavar Consul 14Kg Branca com Modo Eco - CWN14AB",
-      "short_description": "",
-      "current_price": "1690.00",
-      "original_price": "2989.00",
-      "discount_pct": "43.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_799132-MLA108582680591_032026-O.webp",
-      "affiliate_link": "https://meli.la/2nBn3Qi",
-      "detail_url": "/oferta?slug=maquina-de-lavar-consul-14-kg-cwn14ab-automatica-painel-digital-economica-ciclo-rapido-branca-110v-127v-branco-3963",
-      "price_collected_at": "2026-12-28T14:42:31.097674+00:00"
-    },
-    {
       "id": 30548,
       "slug": "geladeira-consul-degelo-seco-263-litros-cra30mb-30548",
       "marketplace": {
@@ -9030,23 +9489,6 @@
       "affiliate_link": "https://meli.la/1HVEZNk",
       "detail_url": "/oferta?slug=deo-parfum-homem-coragio-elixir-masculino-100ml-22315",
       "price_collected_at": "2026-12-28T14:37:56.231434+00:00"
-    },
-    {
-      "id": 30545,
-      "slug": "cadeira-de-escritorio-presidente-travis-healer-preto-couro-sintetico-30545",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Cadeira De Escritório Presidente Travis Healer Preto Couro Sintético",
-      "short_description": "",
-      "current_price": "399.00",
-      "original_price": "1290.00",
-      "discount_pct": "69.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_810373-MLA120066944560_112026-V-cadeira-de-escritorio-presidente-travis-healer-preto-couro-sintetico.webp",
-      "affiliate_link": "https://produto.mercadolivre.com.br/MLB-6712283508-cadeira-de-escritorio-presidente-travis-healer-preto-couro-sintetico-_JM",
-      "detail_url": "/oferta?slug=cadeira-de-escritorio-presidente-travis-healer-preto-couro-sintetico-30545",
-      "price_collected_at": "2026-12-28T14:37:52.862971+00:00"
     },
     {
       "id": 25979,
@@ -12602,23 +13044,6 @@
       "price_collected_at": "2026-12-28T12:27:48.871970+00:00"
     },
     {
-      "id": 20452,
-      "slug": "apple-iphone-15-128-gb-preto30-offoferta-black-fridayr-419900r419900der-599900r-599900-20452",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Apple iPhone 15 (128 GB) — Preto",
-      "short_description": "",
-      "current_price": "3499.00",
-      "original_price": "5999.00",
-      "discount_pct": "42.00",
-      "image_url": "https://m.media-amazon.com/images/I/416MG51rNgL._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B0CP6CVJSG?linkCode=sl2&tag=desconto.bot-20&linkId=29bd9783bfcfe450e0f617bc9f87880b&th=1",
-      "detail_url": "/oferta?slug=apple-iphone-15-128-gb-preto30-offoferta-black-fridayr-419900r419900der-599900r-599900-20452",
-      "price_collected_at": "2026-12-28T12:27:32.835400+00:00"
-    },
-    {
       "id": 27251,
       "slug": "clear-men-shampoo-anticaspa-ice-cool-menthol-400ml-anticaspa-refrescante-mentolado-27251",
       "marketplace": {
@@ -12804,23 +13229,6 @@
       "affiliate_link": "https://meli.la/1YcuvbV",
       "detail_url": "/oferta?slug=chinelo-sandalia-top-praia-verao-cores-original-havaianas-483",
       "price_collected_at": "2026-12-28T12:12:13.324990+00:00"
-    },
-    {
-      "id": 25072,
-      "slug": "whisky-jack-daniels-old-no-7-tennessee-whiskey-700ml-25072",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Whisky Jack Daniel’s Old No. 7 Tennessee Whiskey 700ml",
-      "short_description": "",
-      "current_price": "78.90",
-      "original_price": "144.90",
-      "discount_pct": "46.00",
-      "image_url": "https://m.media-amazon.com/images/I/71CTe+rARVL._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B000TVHK26?linkCode=sl2&tag=desconto.bot-20&linkId=abfd8bcebf337c8eb289289933e7bddb&th=1",
-      "detail_url": "/oferta?slug=whisky-jack-daniels-old-no-7-tennessee-whiskey-700ml-25072",
-      "price_collected_at": "2026-12-28T12:12:09.448442+00:00"
     },
     {
       "id": 13459,
@@ -21000,23 +21408,6 @@
       "price_collected_at": "2026-12-27T22:30:12.125719+00:00"
     },
     {
-      "id": 24204,
-      "slug": "perfume-lattafa-asad-edp-100ml-masculino-original-24204",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Perfume Lattafa Asad Eau de Parfum 100ml Masculino versão Importada",
-      "short_description": "",
-      "current_price": "140.00",
-      "original_price": "140.00",
-      "discount_pct": "0.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_661929-MLA118777056008_102026-O.webp",
-      "affiliate_link": "https://meli.la/2UfXduV",
-      "detail_url": "/oferta?slug=perfume-lattafa-asad-edp-100ml-masculino-original-24204",
-      "price_collected_at": "2026-12-27T22:30:08.056829+00:00"
-    },
-    {
       "id": 24113,
       "slug": "afnan-9am-dive-edp-100-ml-e-24113",
       "marketplace": {
@@ -23907,23 +24298,6 @@
       "price_collected_at": "2026-12-27T18:16:47.974610+00:00"
     },
     {
-      "id": 23017,
-      "slug": "tenis-fila-masculino-speed-lite-esportivo-treino-original-23017",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Tênis Fila Masculino Speed Lite Esportivo Treino Original",
-      "short_description": "",
-      "current_price": "199.00",
-      "original_price": "399.00",
-      "discount_pct": "49.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_631393-MLB119772573111_102026-V-tnis-fila-masculino-speed-lite-esportivo-treino-original.webp",
-      "affiliate_link": "https://meli.la/12mHWCq",
-      "detail_url": "/oferta?slug=tenis-fila-masculino-speed-lite-esportivo-treino-original-23017",
-      "price_collected_at": "2026-12-27T18:12:19.967151+00:00"
-    },
-    {
       "id": 22193,
       "slug": "perfume-arabe-lattafa-his-confession-masculino-eau-de-parfum-100-ml-22193",
       "marketplace": {
@@ -25794,23 +26168,6 @@
       "price_collected_at": "2026-12-27T15:07:06.536541+00:00"
     },
     {
-      "id": 75,
-      "slug": "creatina-monohidratada-250g-growth-supplements-sem-sabor-em-po-75",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Growth Supplements Creatina Monohidratada 100% Pura Pó 250g",
-      "short_description": "",
-      "current_price": "39.00",
-      "original_price": "64.00",
-      "discount_pct": "38.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_662415-MLA97812910758_112025-O.webp",
-      "affiliate_link": "https://meli.la/2JQm16E",
-      "detail_url": "/oferta?slug=creatina-monohidratada-250g-growth-supplements-sem-sabor-em-po-75",
-      "price_collected_at": "2026-12-27T15:06:13.735790+00:00"
-    },
-    {
       "id": 28389,
       "slug": "protetor-solar-com-cor-loreal-paris-solar-expertise-fps-70-efeito-make-up-12h-cobertura-de-base-e-tripla-protecao-solar-28389",
       "marketplace": {
@@ -26015,23 +26372,6 @@
       "price_collected_at": "2026-12-27T14:37:10.769337+00:00"
     },
     {
-      "id": 16387,
-      "slug": "short-masculino-bermuda-2-bolsos-ziper-secagem-rapida-fina-16387",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Short Masculino Bermuda 2 Bolsos Zíper Secagem Rápida Fina",
-      "short_description": "",
-      "current_price": "30.00",
-      "original_price": "49.00",
-      "discount_pct": "39.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_617250-MLB82961886889_032025-V-short-masculino-bermuda-2-bolsos-ziper-secagem-rapida-fina.webp",
-      "affiliate_link": "https://meli.la/1zmTzH3",
-      "detail_url": "/oferta?slug=short-masculino-bermuda-2-bolsos-ziper-secagem-rapida-fina-16387",
-      "price_collected_at": "2026-12-27T14:37:03.614790+00:00"
-    },
-    {
       "id": 18724,
       "slug": "versace-eros-parfum-masculino-amadeirado-200ml-18724",
       "marketplace": {
@@ -26234,23 +26574,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B086TS6XZR?linkCode=sl2&tag=desconto.bot-20&linkId=575ce3b62155e30ff80728a7b0cbe8ae&th=1",
       "detail_url": "/oferta?slug=buddemeyer-lencol-queen-percal-180-fios-basic-percalle-100-algodao-branco-25733",
       "price_collected_at": "2026-12-27T14:22:07.258520+00:00"
-    },
-    {
-      "id": 14849,
-      "slug": "kit-2-garrafas-galao-de-agua-dagg-tank-2l-academia-treino-14849",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Kit 2 Garrafas Galão De Água Dagg Tank 2l Academia Treino",
-      "short_description": "",
-      "current_price": "39.00",
-      "original_price": "59.00",
-      "discount_pct": "33.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_883694-MLA99598161702_122025-O.webp",
-      "affiliate_link": "https://meli.la/13CFDSZ",
-      "detail_url": "/oferta?slug=kit-2-garrafas-galao-de-agua-dagg-tank-2l-academia-treino-14849",
-      "price_collected_at": "2026-12-27T14:17:16.143397+00:00"
     },
     {
       "id": 25968,

@@ -1,9 +1,485 @@
 {
   "version": "2.0",
-  "generated_at": "2026-12-28T14:38:16.268341+00:00",
+  "generated_at": "2026-12-28T14:58:22.726684+00:00",
   "site_base_url": "https://descontos-bot.vercel.app",
   "disclosure": "Como Associado da Amazon, ganho por compras qualificadas.",
   "offers": [
+    {
+      "id": 30554,
+      "slug": "air-fryer-philco-65l-visor-glass-1700w-paf65-127v-30554",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Air Fryer Philco 6,5L Visor Glass 1700W PAF65 127V",
+      "short_description": "",
+      "current_price": "329.00",
+      "original_price": "339.00",
+      "discount_pct": "3.00",
+      "image_url": "https://m.media-amazon.com/images/I/514ZR1J3CPL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0F99ZSRXH?linkCode=sl2&tag=desconto.bot-20&linkId=abd1c3b0e5ea33bf7b08cfa170906e25&th=1",
+      "detail_url": "/oferta?slug=air-fryer-philco-65l-visor-glass-1700w-paf65-127v-30554",
+      "price_collected_at": "2026-12-28T14:58:05.522741+00:00"
+    },
+    {
+      "id": 19828,
+      "slug": "perfume-masculino-rabanne-phantom-parfum-de-100-ml-19828",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Masculino Rabanne Phantom Parfum de 100 mL",
+      "short_description": "",
+      "current_price": "659.00",
+      "original_price": "829.00",
+      "discount_pct": "20.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_963692-MLA73417336392_122023-O.webp",
+      "affiliate_link": "https://produto.mercadolivre.com.br/MLB-5775374574",
+      "detail_url": "/oferta?slug=perfume-masculino-rabanne-phantom-parfum-de-100-ml-19828",
+      "price_collected_at": "2026-12-28T14:57:58.521439+00:00"
+    },
+    {
+      "id": 1222,
+      "slug": "dove-oleo-serum-bifasico-bond-intense-repair-110-ml-1222",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Dove Óleo + Sérum Bifásico Bond Intense Repair 110 ml",
+      "short_description": "",
+      "current_price": "23.34",
+      "original_price": "50.03",
+      "discount_pct": "53.00",
+      "image_url": "https://m.media-amazon.com/images/I/61+-OgmlRlL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0CXBJMSQF?linkCode=sl2&tag=desconto.bot-20&linkId=4c4846375b79b21f304259cc3f4e8162&th=1",
+      "detail_url": "/oferta?slug=dove-oleo-serum-bifasico-bond-intense-repair-110-ml-1222",
+      "price_collected_at": "2026-12-28T14:57:55.525533+00:00"
+    },
+    {
+      "id": 29141,
+      "slug": "gokoco-secador-de-cabelo-profissional-110v-127v-120000-rpm-high-speed-hair-dryer-1600w-com-display-digital-led-e-bocal-de-29141",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "GOKOCO Secador De Cabelo Profissional 110v 127v, 120000 RPM High Speed Hair Dryer 1600W com Display Digital LED e Bocal de...",
+      "short_description": "",
+      "current_price": "186.80",
+      "original_price": "229.99",
+      "discount_pct": "19.00",
+      "image_url": "https://m.media-amazon.com/images/I/51toozskCJL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0H12493HQ?linkCode=sl2&tag=desconto.bot-20&linkId=01adf821c38e718596da8860a6cef821&th=1",
+      "detail_url": "/oferta?slug=gokoco-secador-de-cabelo-profissional-110v-127v-120000-rpm-high-speed-hair-dryer-1600w-com-display-digital-led-e-bocal-de-29141",
+      "price_collected_at": "2026-12-28T14:57:45.246925+00:00"
+    },
+    {
+      "id": 28000,
+      "slug": "dove-beauty-scrub-esfoliante-corporal-de-roma-e-manteiga-de-karite-280g-28000",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Dove Beauty Scrub Esfoliante Corporal de Romã e Manteiga de Karité 280g",
+      "short_description": "",
+      "current_price": "39.89",
+      "original_price": "60.54",
+      "discount_pct": "34.00",
+      "image_url": "https://m.media-amazon.com/images/I/71xUAqpeJTL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0F2TPY1KZ?linkCode=sl2&tag=desconto.bot-20&linkId=1f918ea3eee2609571b74568c2654b63&th=1",
+      "detail_url": "/oferta?slug=dove-beauty-scrub-esfoliante-corporal-de-roma-e-manteiga-de-karite-280g-28000",
+      "price_collected_at": "2026-12-28T14:57:33.353624+00:00"
+    },
+    {
+      "id": 20517,
+      "slug": "pasta-de-amendoim-integral-torrado-1kg-growth-supplements-natural-20517",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Pasta De Amendoim Integral Torrado 1kg Growth Supplements Natural",
+      "short_description": "",
+      "current_price": "42.00",
+      "original_price": "69.00",
+      "discount_pct": "38.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_738150-MLA117461043569_092026-O.webp",
+      "affiliate_link": "https://produto.mercadolivre.com.br/MLB-5385735893",
+      "detail_url": "/oferta?slug=pasta-de-amendoim-integral-torrado-1kg-growth-supplements-natural-20517",
+      "price_collected_at": "2026-12-28T14:57:25.554892+00:00"
+    },
+    {
+      "id": 2778,
+      "slug": "whiskey-jameson-caskmates-ipa-irlandes-750-ml-2778",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Whiskey Jameson Caskmates IPA Irlandês - 750 ml",
+      "short_description": "",
+      "current_price": "79.90",
+      "original_price": "134.90",
+      "discount_pct": "41.00",
+      "image_url": "https://m.media-amazon.com/images/I/51x2X2mg+9L._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B07XQM4PH3?linkCode=sl2&tag=desconto.bot-20&linkId=7fd733384527c72b28c61a74382a2078&th=1",
+      "detail_url": "/oferta?slug=whiskey-jameson-caskmates-ipa-irlandes-750-ml-2778",
+      "price_collected_at": "2026-12-28T14:57:22.429592+00:00"
+    },
+    {
+      "id": 28051,
+      "slug": "cerveja-corona-lata-350ml-pack-com-8-unidades-28051",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Cerveja Corona, Lata 350ml, Pack com 8 unidades",
+      "short_description": "",
+      "current_price": "44.35",
+      "original_price": "50.32",
+      "discount_pct": "12.00",
+      "image_url": "https://m.media-amazon.com/images/I/51TETaSSr8L._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0DB9568JH?linkCode=sl2&tag=desconto.bot-20&linkId=950066c46cb1f86d22382d8a50979a2e&th=1",
+      "detail_url": "/oferta?slug=cerveja-corona-lata-350ml-pack-com-8-unidades-28051",
+      "price_collected_at": "2026-12-28T14:57:11.606441+00:00"
+    },
+    {
+      "id": 1557,
+      "slug": "principia-kit-primeira-rotina-c-gl-02-ah-2-ps-01-fps60-1557",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Principia Kit Primeira Rotina C/ Gl-02 + Ah-2 + Ps-01 Fps60",
+      "short_description": "",
+      "current_price": "85.00",
+      "original_price": "162.00",
+      "discount_pct": "47.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_805750-MLA101175903019_122025-O.webp",
+      "affiliate_link": "https://meli.la/2X54chw",
+      "detail_url": "/oferta?slug=principia-kit-primeira-rotina-c-gl-02-ah-2-ps-01-fps60-1557",
+      "price_collected_at": "2026-12-28T14:57:03.425868+00:00"
+    },
+    {
+      "id": 26771,
+      "slug": "perfume-masculino-rasasi-hawas-elixir-edp-100ml-notas-gourmand-26771",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Masculino Rasasi Hawas Elixir EDP 100ml Notas Gourmand",
+      "short_description": "",
+      "current_price": "195.00",
+      "original_price": "289.00",
+      "discount_pct": "32.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_856944-MLA91924210524_092025-O.webp",
+      "affiliate_link": "https://meli.la/1kyL6qb",
+      "detail_url": "/oferta?slug=perfume-masculino-rasasi-hawas-elixir-edp-100ml-notas-gourmand-26771",
+      "price_collected_at": "2026-12-28T14:52:36.855301+00:00"
+    },
+    {
+      "id": 16338,
+      "slug": "perfume-masculino-azzaro-chrome-united-edt-100ml-16338",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Masculino Azzaro Chrome United EDT 100ml",
+      "short_description": "",
+      "current_price": "268.00",
+      "original_price": "304.00",
+      "discount_pct": "12.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_798870-MLA79592785745_092024-O.webp",
+      "affiliate_link": "https://meli.la/2wQyXPB",
+      "detail_url": "/oferta?slug=perfume-masculino-azzaro-chrome-united-edt-100ml-16338",
+      "price_collected_at": "2026-12-28T14:52:33.843386+00:00"
+    },
+    {
+      "id": 9523,
+      "slug": "creatina-7-belo-300g-creatina-monohidratada-sabor-framboesa-forca-energia-alta-performance-treino-9523",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Creatina Max Titanium 7 Belo 300g em Pó Sabor Framboesa",
+      "short_description": "",
+      "current_price": "44.00",
+      "original_price": "78.00",
+      "discount_pct": "43.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_676100-MLA110120181598_042026-O.webp",
+      "affiliate_link": "https://meli.la/2HgbfSp",
+      "detail_url": "/oferta?slug=creatina-7-belo-300g-creatina-monohidratada-sabor-framboesa-forca-energia-alta-performance-treino-9523",
+      "price_collected_at": "2026-12-28T14:52:24.508807+00:00"
+    },
+    {
+      "id": 30552,
+      "slug": "cuide-se-bem-cereja-de-fases-locao-corporal-cereja-200ml-o-boticario-30552",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Cuide-se Bem Cereja De Fases Loção Corporal Cereja 200ml O Boticário",
+      "short_description": "",
+      "current_price": "34.00",
+      "original_price": "59.00",
+      "discount_pct": "41.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_771173-MLA107388099423_022026-O.webp",
+      "affiliate_link": "https://produto.mercadolivre.com.br/MLB-4481997457",
+      "detail_url": "/oferta?slug=cuide-se-bem-cereja-de-fases-locao-corporal-cereja-200ml-o-boticario-30552",
+      "price_collected_at": "2026-12-28T14:52:20.175250+00:00"
+    },
+    {
+      "id": 30553,
+      "slug": "base-liquida-lancome-teint-idole-ultra-wear-245c-30553",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Base Líquida Lancôme Teint Idôle Ultra Wear 245C",
+      "short_description": "",
+      "current_price": "295.00",
+      "original_price": "509.00",
+      "discount_pct": "41.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_728919-MLA92035507251_092025-O.webp",
+      "affiliate_link": "https://produto.mercadolivre.com.br/MLB-5157495580",
+      "detail_url": "/oferta?slug=base-liquida-lancome-teint-idole-ultra-wear-245c-30553",
+      "price_collected_at": "2026-12-28T14:52:15.491078+00:00"
+    },
+    {
+      "id": 13191,
+      "slug": "perfume-masculino-eau-de-toilette-azzaro-azzaro-pour-homme-50-ml-13191",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Masculino Eau de Toilette Azzaro - Azzaro Pour Homme 50 ml",
+      "short_description": "",
+      "current_price": "158.00",
+      "original_price": "309.00",
+      "discount_pct": "48.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_768179-MLA106199807199_012026-O.webp",
+      "affiliate_link": "https://meli.la/1utkaHg",
+      "detail_url": "/oferta?slug=perfume-masculino-eau-de-toilette-azzaro-azzaro-pour-homme-50-ml-13191",
+      "price_collected_at": "2026-12-28T14:52:12.154559+00:00"
+    },
+    {
+      "id": 12660,
+      "slug": "rabanne-lady-million-edp-80ml-para-feminino-12660",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Rabanne Lady Million EDP 80ml para feminino",
+      "short_description": "",
+      "current_price": "529.00",
+      "original_price": "868.00",
+      "discount_pct": "39.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_659963-MLA47584294838_092021-O.webp",
+      "affiliate_link": "https://meli.la/1icJDvP",
+      "detail_url": "/oferta?slug=rabanne-lady-million-edp-80ml-para-feminino-12660",
+      "price_collected_at": "2026-12-28T14:47:57.642458+00:00"
+    },
+    {
+      "id": 30549,
+      "slug": "kit-tabua-de-frios-e-queijos-grande-bambu-40cm-jogo-de-facas-4-pecas-petisqueira-para-servir-mesa-posta-gourmet-encontro-familiar-romantico-premium-e-ecologica-30549",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Kit Tábua De Frios E Queijos Grande Bambu 40cm + Jogo De Facas 4 Peças Petisqueira Para Servir Mesa Posta Gourmet Encontro Familiar Romântico Premium E Ecológica",
+      "short_description": "",
+      "current_price": "54.00",
+      "original_price": "109.00",
+      "discount_pct": "49.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_980298-MLA107431597255_022026-O.webp",
+      "affiliate_link": "https://produto.mercadolivre.com.br/MLB-6284506236",
+      "detail_url": "/oferta?slug=kit-tabua-de-frios-e-queijos-grande-bambu-40cm-jogo-de-facas-4-pecas-petisqueira-para-servir-mesa-posta-gourmet-encontro-familiar-romantico-premium-e-ecologica-30549",
+      "price_collected_at": "2026-12-28T14:47:53.073869+00:00"
+    },
+    {
+      "id": 30550,
+      "slug": "eucerin-anti-pigment-gel-de-limpeza-esfoliante-400ml-pele-uniforme-e-radiante-acao-esfoliante-30550",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "EUCERIN Anti-Pigment Gel de Limpeza Esfoliante 400ml, Pele uniforme e radiante, Ação esfoliante",
+      "short_description": "",
+      "current_price": "134.00",
+      "original_price": "149.00",
+      "discount_pct": "10.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_761020-MLA116206381495_082026-O.webp",
+      "affiliate_link": "https://produto.mercadolivre.com.br/MLB-5079126237",
+      "detail_url": "/oferta?slug=eucerin-anti-pigment-gel-de-limpeza-esfoliante-400ml-pele-uniforme-e-radiante-acao-esfoliante-30550",
+      "price_collected_at": "2026-12-28T14:47:35.650526+00:00"
+    },
+    {
+      "id": 16222,
+      "slug": "perfume-masculino-armani-code-eau-de-toilette-refilavel-125ml-16222",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Masculino Armani Code Eau de Toilette Refilável, 125ml",
+      "short_description": "",
+      "current_price": "635.00",
+      "original_price": "1019.00",
+      "discount_pct": "37.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_666002-MLA92296026438_092025-O.webp",
+      "affiliate_link": "https://meli.la/2xoLutS",
+      "detail_url": "/oferta?slug=perfume-masculino-armani-code-eau-de-toilette-refilavel-125ml-16222",
+      "price_collected_at": "2026-12-28T14:47:31.540253+00:00"
+    },
+    {
+      "id": 1763,
+      "slug": "perfume-masculino-emporio-armani-stronger-with-you-edt-100ml-1763",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Masculino Emporio Armani Stronger With You Edt 100ml",
+      "short_description": "",
+      "current_price": "438.00",
+      "original_price": "789.00",
+      "discount_pct": "44.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_733398-MLA114453273457_072026-O.webp",
+      "affiliate_link": "https://meli.la/1BLX5kC",
+      "detail_url": "/oferta?slug=perfume-masculino-emporio-armani-stronger-with-you-edt-100ml-1763",
+      "price_collected_at": "2026-12-28T14:47:27.177343+00:00"
+    },
+    {
+      "id": 25342,
+      "slug": "electrolux-kit-16-potes-hermeticos-plastico-multiuso-vedacao-silicone-bpa-free-porta-mantimentos-25342",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Electrolux Kit 16 Potes Herméticos Plástico Multiuso Vedação Silicone | BPA Free, Porta Mantimentos",
+      "short_description": "",
+      "current_price": "134.31",
+      "original_price": "142.00",
+      "discount_pct": "5.00",
+      "image_url": "https://m.media-amazon.com/images/I/71PuXdjXGSL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0FVJWQ3PX?linkCode=sl2&tag=desconto.bot-20&linkId=2d74aaeafdbb98c07880f7fc897875a4&th=1",
+      "detail_url": "/oferta?slug=electrolux-kit-16-potes-hermeticos-plastico-multiuso-vedacao-silicone-bpa-free-porta-mantimentos-25342",
+      "price_collected_at": "2026-12-28T14:47:21.927464+00:00"
+    },
+    {
+      "id": 5241,
+      "slug": "kit-3-shorts-masculino-bermuda-linho-verao-envio-imediato-5241",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Kit 3 Shorts Masculino Bermuda Linho Verão Envio Imediato",
+      "short_description": "",
+      "current_price": "78.00",
+      "original_price": "119.00",
+      "discount_pct": "34.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_742360-MLB93825750299_092025-V-kit-3-shorts-masculino-bermuda-linho-vero-envio-imediato.webp",
+      "affiliate_link": "https://meli.la/2kX8Gbc",
+      "detail_url": "/oferta?slug=kit-3-shorts-masculino-bermuda-linho-verao-envio-imediato-5241",
+      "price_collected_at": "2026-12-28T14:47:14.554269+00:00"
+    },
+    {
+      "id": 30551,
+      "slug": "cereal-matinal-negresco-200g-30551",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Cereal Matinal Negresco, 200g",
+      "short_description": "",
+      "current_price": "10.87",
+      "original_price": "13.39",
+      "discount_pct": "19.00",
+      "image_url": "https://m.media-amazon.com/images/I/71szVkv8njL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0CDJKMBXX?linkCode=sl2&tag=desconto.bot-20&linkId=32a131128e8ac53041bfa70c70aa5640&th=1",
+      "detail_url": "/oferta?slug=cereal-matinal-negresco-200g-30551",
+      "price_collected_at": "2026-12-28T14:47:09.713806+00:00"
+    },
+    {
+      "id": 1632,
+      "slug": "kit-2-top-academia-puma-treino-fitness-esportivo-algodao-1632",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Kit 2 Top Academia Puma Treino Fitness Esportivo Algodão",
+      "short_description": "",
+      "current_price": "77.00",
+      "original_price": "163.00",
+      "discount_pct": "52.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_908189-MLB81180363836_122024-V-kit-2-top-academia-puma-treino-fitness-esportivo-algodo.webp",
+      "affiliate_link": "https://meli.la/2jTBxWG",
+      "detail_url": "/oferta?slug=kit-2-top-academia-puma-treino-fitness-esportivo-algodao-1632",
+      "price_collected_at": "2026-12-28T14:42:39.126634+00:00"
+    },
+    {
+      "id": 3963,
+      "slug": "maquina-de-lavar-consul-14-kg-cwn14ab-automatica-painel-digital-economica-ciclo-rapido-branca-110v-127v-branco-3963",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Máquina de Lavar Consul 14Kg Branca com Modo Eco - CWN14AB",
+      "short_description": "",
+      "current_price": "1690.00",
+      "original_price": "2989.00",
+      "discount_pct": "43.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_799132-MLA108582680591_032026-O.webp",
+      "affiliate_link": "https://meli.la/2nBn3Qi",
+      "detail_url": "/oferta?slug=maquina-de-lavar-consul-14-kg-cwn14ab-automatica-painel-digital-economica-ciclo-rapido-branca-110v-127v-branco-3963",
+      "price_collected_at": "2026-12-28T14:42:31.097674+00:00"
+    },
+    {
+      "id": 30548,
+      "slug": "geladeira-consul-degelo-seco-263-litros-cra30mb-30548",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Geladeira Consul Degelo Seco 263 Litros - CRA30MB",
+      "short_description": "",
+      "current_price": "1699.00",
+      "original_price": "1799.00",
+      "discount_pct": "5.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_758937-MLA99982189827_112025-O.webp",
+      "affiliate_link": "https://produto.mercadolivre.com.br/MLB-7900711454",
+      "detail_url": "/oferta?slug=geladeira-consul-degelo-seco-263-litros-cra30mb-30548",
+      "price_collected_at": "2026-12-28T14:42:22.851417+00:00"
+    },
+    {
+      "id": 30542,
+      "slug": "geladeira-refrigerador-hq-frost-free-side-by-side-460-litros-cinza-hq-460sbsff-220v-30542",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Geladeira Refrigerador HQ Frost Free Side By Side 460 Litros Cinza HQ-460SBSFF (220V)",
+      "short_description": "",
+      "current_price": "2988.99",
+      "original_price": "3321.11",
+      "discount_pct": "10.00",
+      "image_url": "https://m.media-amazon.com/images/I/41-eSvkKV3L._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0DX2M9CGP?linkCode=sl2&tag=desconto.bot-20&linkId=d2c4579c0c5d82074c7d083b7146eb13&th=1",
+      "detail_url": "/oferta?slug=geladeira-refrigerador-hq-frost-free-side-by-side-460-litros-cinza-hq-460sbsff-220v-30542",
+      "price_collected_at": "2026-12-28T14:42:18.417665+00:00"
+    },
+    {
+      "id": 25534,
+      "slug": "electrolux-kit-8-potes-hermeticos-plastico-multiuso-vedacao-silicone-bpa-free-porta-mantimentos-25534",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Electrolux Kit 8 Potes Herméticos Plástico Multiuso Vedação Silicone | BPA Free, Porta Mantimentos",
+      "short_description": "",
+      "current_price": "59.90",
+      "original_price": "89.90",
+      "discount_pct": "33.00",
+      "image_url": "https://m.media-amazon.com/images/I/51wgNlpJxjL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B09XJK1XS1?linkCode=sl2&tag=desconto.bot-20&linkId=e7e315bfea0fb0898cd51379b54f3507&th=1",
+      "detail_url": "/oferta?slug=electrolux-kit-8-potes-hermeticos-plastico-multiuso-vedacao-silicone-bpa-free-porta-mantimentos-25534",
+      "price_collected_at": "2026-12-28T14:42:09.776181+00:00"
+    },
     {
       "id": 22315,
       "slug": "deo-parfum-homem-coragio-elixir-masculino-100ml-22315",
@@ -107,23 +583,6 @@
       "price_collected_at": "2026-12-28T14:37:19.614209+00:00"
     },
     {
-      "id": 20517,
-      "slug": "pasta-de-amendoim-integral-torrado-1kg-growth-supplements-natural-20517",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Pasta De Amendoim Integral Torrado 1kg Growth Supplements Natural",
-      "short_description": "",
-      "current_price": "42.00",
-      "original_price": "69.00",
-      "discount_pct": "38.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_738150-MLA117461043569_092026-O.webp",
-      "affiliate_link": "https://produto.mercadolivre.com.br/MLB-5385735893",
-      "detail_url": "/oferta?slug=pasta-de-amendoim-integral-torrado-1kg-growth-supplements-natural-20517",
-      "price_collected_at": "2026-12-28T14:37:13.409826+00:00"
-    },
-    {
       "id": 30543,
       "slug": "monitor-gamer-samsung-odyssey-g5-27-resolucao-qhd-taxa-de-atualizacao-de-165hz-1ms-de-tempo-de-resposta-mprt-curvat-30543",
       "marketplace": {
@@ -207,23 +666,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B004Z4IBMQ?linkCode=sl2&tag=desconto.bot-20&linkId=eb367f3d4a27e7a326c945e304516d4b&th=1",
       "detail_url": "/oferta?slug=freixenet-cava-carta-nevada-750-ml-29842",
       "price_collected_at": "2026-12-28T14:32:19.444712+00:00"
-    },
-    {
-      "id": 1557,
-      "slug": "principia-kit-primeira-rotina-c-gl-02-ah-2-ps-01-fps60-1557",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Principia Kit Primeira Rotina C/ Gl-02 + Ah-2 + Ps-01 Fps60",
-      "short_description": "",
-      "current_price": "85.00",
-      "original_price": "162.00",
-      "discount_pct": "47.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_805750-MLA101175903019_122025-O.webp",
-      "affiliate_link": "https://meli.la/2X54chw",
-      "detail_url": "/oferta?slug=principia-kit-primeira-rotina-c-gl-02-ah-2-ps-01-fps60-1557",
-      "price_collected_at": "2026-12-28T14:32:12.947606+00:00"
     },
     {
       "id": 25845,
@@ -377,23 +819,6 @@
       "affiliate_link": "https://meli.la/1QX5bvR",
       "detail_url": "/oferta?slug=pulseira-pandora-rigido-30424",
       "price_collected_at": "2026-12-28T14:17:22.701326+00:00"
-    },
-    {
-      "id": 30542,
-      "slug": "geladeira-refrigerador-hq-frost-free-side-by-side-460-litros-cinza-hq-460sbsff-220v-30542",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Geladeira Refrigerador HQ Frost Free Side By Side 460 Litros Cinza HQ-460SBSFF (220V)",
-      "short_description": "",
-      "current_price": "2988.99",
-      "original_price": "3321.11",
-      "discount_pct": "10.00",
-      "image_url": "https://m.media-amazon.com/images/I/41-eSvkKV3L._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B0DX2M9CGP?linkCode=sl2&tag=desconto.bot-20&linkId=d2c4579c0c5d82074c7d083b7146eb13&th=1",
-      "detail_url": "/oferta?slug=geladeira-refrigerador-hq-frost-free-side-by-side-460-litros-cinza-hq-460sbsff-220v-30542",
-      "price_collected_at": "2026-12-28T14:17:10.681482+00:00"
     },
     {
       "id": 18900,
@@ -1125,23 +1550,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B0D8RHX3C6?linkCode=sl2&tag=desconto.bot-20&linkId=4a90d7bcb7e1b29a1762e3609c306a8a&th=1",
       "detail_url": "/oferta?slug=dove-serum-hidratante-corporal-niacinamida-uniformizador-380ml-39",
       "price_collected_at": "2026-12-28T13:57:38.879331+00:00"
-    },
-    {
-      "id": 1222,
-      "slug": "dove-oleo-serum-bifasico-bond-intense-repair-110-ml-1222",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Dove Óleo + Sérum Bifásico Bond Intense Repair 110 ml",
-      "short_description": "",
-      "current_price": "23.34",
-      "original_price": "50.03",
-      "discount_pct": "53.00",
-      "image_url": "https://m.media-amazon.com/images/I/61+-OgmlRlL._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B0CXBJMSQF?linkCode=sl2&tag=desconto.bot-20&linkId=4c4846375b79b21f304259cc3f4e8162&th=1",
-      "detail_url": "/oferta?slug=dove-oleo-serum-bifasico-bond-intense-repair-110-ml-1222",
-      "price_collected_at": "2026-12-28T13:57:38.876508+00:00"
     },
     {
       "id": 2546,
@@ -9032,23 +9440,6 @@
       "price_collected_at": "2026-12-28T12:07:38.672697+00:00"
     },
     {
-      "id": 1763,
-      "slug": "perfume-masculino-emporio-armani-stronger-with-you-edt-100ml-1763",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Perfume Masculino Emporio Armani Stronger With You Edt 100ml",
-      "short_description": "",
-      "current_price": "438.00",
-      "original_price": "789.00",
-      "discount_pct": "44.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_733398-MLA114453273457_072026-O.webp",
-      "affiliate_link": "https://meli.la/1BLX5kC",
-      "detail_url": "/oferta?slug=perfume-masculino-emporio-armani-stronger-with-you-edt-100ml-1763",
-      "price_collected_at": "2026-12-28T12:07:28.513827+00:00"
-    },
-    {
       "id": 13459,
       "slug": "bermuda-masculina-tactel-short-academia-treino-plus-size-g3-13459",
       "marketplace": {
@@ -11376,23 +11767,6 @@
       "affiliate_link": "https://meli.la/1VDRjX5",
       "detail_url": "/oferta?slug=kit-6-cuecas-masculinas-boxer-variadas-alta-qualidade-aaa-594",
       "price_collected_at": "2026-12-28T11:05:35.717797+00:00"
-    },
-    {
-      "id": 5241,
-      "slug": "kit-3-shorts-masculino-bermuda-linho-verao-envio-imediato-5241",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Kit 3 Shorts Masculino Bermuda Linho Verão Envio Imediato",
-      "short_description": "",
-      "current_price": "78.00",
-      "original_price": "119.00",
-      "discount_pct": "34.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_742360-MLB93825750299_092025-AB-kit-3-shorts-masculino-bermuda-linho-vero-envio-imediato.webp",
-      "affiliate_link": "https://meli.la/2kX8Gbc",
-      "detail_url": "/oferta?slug=kit-3-shorts-masculino-bermuda-linho-verao-envio-imediato-5241",
-      "price_collected_at": "2026-12-28T11:05:35.712633+00:00"
     },
     {
       "id": 30391,
@@ -23871,23 +24245,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B07X1YGWSX?linkCode=sl2&tag=desconto.bot-20&linkId=f7fe77cddeb89701a2844a808cf0aa89&th=1",
       "detail_url": "/oferta?slug=libre-edp-90ml-yves-saint-laurent-yves-saint-laurent-25510",
       "price_collected_at": "2026-12-27T13:47:10.755803+00:00"
-    },
-    {
-      "id": 13191,
-      "slug": "perfume-masculino-eau-de-toilette-azzaro-azzaro-pour-homme-50-ml-13191",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Perfume Masculino Eau de Toilette Azzaro - Azzaro Pour Homme 50 ml",
-      "short_description": "",
-      "current_price": "158.00",
-      "original_price": "309.00",
-      "discount_pct": "48.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_768179-MLA106199807199_012026-O.webp",
-      "affiliate_link": "https://meli.la/1utkaHg",
-      "detail_url": "/oferta?slug=perfume-masculino-eau-de-toilette-azzaro-azzaro-pour-homme-50-ml-13191",
-      "price_collected_at": "2026-12-27T13:42:30.787894+00:00"
     },
     {
       "id": 25114,

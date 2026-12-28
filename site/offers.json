@@ -1,9 +1,502 @@
 {
   "version": "2.0",
-  "generated_at": "2026-12-28T17:14:06.659572+00:00",
+  "generated_at": "2026-12-28T17:33:22.453451+00:00",
   "site_base_url": "https://descontos-bot.vercel.app",
   "disclosure": "Como Associado da Amazon, ganho por compras qualificadas.",
   "offers": [
+    {
+      "id": 29374,
+      "slug": "montblanc-explorer-platinum-edp-60ml-29374",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Montblanc Explorer Platinum EDP 60Ml",
+      "short_description": "",
+      "current_price": "440.64",
+      "original_price": "528.31",
+      "discount_pct": "17.00",
+      "image_url": "https://m.media-amazon.com/images/I/71R+-aTdyqL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0C1NLYSW9?linkCode=sl2&tag=desconto.bot-20&linkId=8fdbac2434976f9940990b63f5757195&th=1",
+      "detail_url": "/oferta?slug=montblanc-explorer-platinum-edp-60ml-29374",
+      "price_collected_at": "2026-12-28T17:32:21.357821+00:00"
+    },
+    {
+      "id": 26683,
+      "slug": "sallve-bastao-antiatrito-15g-26683",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Sallve Bastão Antiatrito 15g",
+      "short_description": "",
+      "current_price": "64.89",
+      "original_price": "64.89",
+      "discount_pct": "0.00",
+      "image_url": "https://m.media-amazon.com/images/I/61eJo4HuuML._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0DTV3WN3V?linkCode=sl2&tag=desconto.bot-20&linkId=3d2390b052374a4557b5bb318b183c94&th=1",
+      "detail_url": "/oferta?slug=sallve-bastao-antiatrito-15g-26683",
+      "price_collected_at": "2026-12-28T17:32:14.036677+00:00"
+    },
+    {
+      "id": 27017,
+      "slug": "sabonete-liquido-giorno-bagno-flor-de-laranjeira-350ml-limpeza-suave-das-maos-com-hidratacao-e-fragrancia-persistente-27017",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Sabonete líquido, Giorno Bagno, Flor de Laranjeira, 350ml | Limpeza suave das mãos com hidratação e fragrância persistente...",
+      "short_description": "",
+      "current_price": "24.26",
+      "original_price": "31.99",
+      "discount_pct": "24.00",
+      "image_url": "https://m.media-amazon.com/images/I/81Vri1WodeL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B09G82XYJ3?linkCode=sl2&tag=desconto.bot-20&linkId=2d47381532a7286ecaee2124f5f5f254&th=1",
+      "detail_url": "/oferta?slug=sabonete-liquido-giorno-bagno-flor-de-laranjeira-350ml-limpeza-suave-das-maos-com-hidratacao-e-fragrancia-persistente-27017",
+      "price_collected_at": "2026-12-28T17:32:07.026948+00:00"
+    },
+    {
+      "id": 12539,
+      "slug": "perfume-arabe-9pm-afnan-masculino-100ml-12539",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Árabe 9pm Afnan Masculino 100ML",
+      "short_description": "",
+      "current_price": "219.00",
+      "original_price": "324.00",
+      "discount_pct": "32.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_883855-MLA113719306613_062026-O.webp",
+      "affiliate_link": "https://meli.la/1kLA1AT",
+      "detail_url": "/oferta?slug=perfume-arabe-9pm-afnan-masculino-100ml-12539",
+      "price_collected_at": "2026-12-28T17:30:31.801169+00:00"
+    },
+    {
+      "id": 5241,
+      "slug": "kit-3-shorts-masculino-bermuda-linho-verao-envio-imediato-5241",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Kit 3 Shorts Masculino Bermuda Linho Verão Envio Imediato",
+      "short_description": "",
+      "current_price": "78.00",
+      "original_price": "119.00",
+      "discount_pct": "34.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_742360-MLB93825750299_092025-V-kit-3-shorts-masculino-bermuda-linho-vero-envio-imediato.webp",
+      "affiliate_link": "https://produto.mercadolivre.com.br/MLB-5755197830-kit-3-shorts-masculino-bermuda-linho-vero-envio-imediato-_JM",
+      "detail_url": "/oferta?slug=kit-3-shorts-masculino-bermuda-linho-verao-envio-imediato-5241",
+      "price_collected_at": "2026-12-28T17:30:18.786480+00:00"
+    },
+    {
+      "id": 14702,
+      "slug": "supremacy-collectors-edition-afnan-perfume-arabe-eau-de-parfum-100ml-masculino-14702",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Supremacy Collector's Edition Afnan Perfume Árabe Eau De Parfum 100ml Masculino",
+      "short_description": "",
+      "current_price": "469.00",
+      "original_price": "629.00",
+      "discount_pct": "25.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_910008-MLA83455062587_042025-O.webp",
+      "affiliate_link": "https://meli.la/33HKXkb",
+      "detail_url": "/oferta?slug=supremacy-collectors-edition-afnan-perfume-arabe-eau-de-parfum-100ml-masculino-14702",
+      "price_collected_at": "2026-12-28T17:30:10.852523+00:00"
+    },
+    {
+      "id": 27113,
+      "slug": "refil-de-repelente-eletrico-sbp-329ml-pack-com-3-unidades-trio-de-refis-antimosquito-27113",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Refil de Repelente Elétrico SBP, 32,9ml, Pack com 3 Unidades | Trio de refis antimosquito",
+      "short_description": "",
+      "current_price": "35.88",
+      "original_price": "39.79",
+      "discount_pct": "10.00",
+      "image_url": "https://m.media-amazon.com/images/I/61mGPpmCQ8L._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B07RHKQJBP?linkCode=sl2&tag=desconto.bot-20&linkId=81929be58d086e74284fa100254c5921&th=1",
+      "detail_url": "/oferta?slug=refil-de-repelente-eletrico-sbp-329ml-pack-com-3-unidades-trio-de-refis-antimosquito-27113",
+      "price_collected_at": "2026-12-28T17:28:11.639304+00:00"
+    },
+    {
+      "id": 30591,
+      "slug": "kit-presente-especial-zaad-3-itens-30591",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Kit Presente Especial Zaad (3 Itens)",
+      "short_description": "",
+      "current_price": "243.00",
+      "original_price": "243.00",
+      "discount_pct": "0.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_738746-MLA91831957036_092025-O.webp",
+      "affiliate_link": "https://produto.mercadolivre.com.br/MLB-7229607210",
+      "detail_url": "/oferta?slug=kit-presente-especial-zaad-3-itens-30591",
+      "price_collected_at": "2026-12-28T17:28:03.741913+00:00"
+    },
+    {
+      "id": 2675,
+      "slug": "vodka-smirnoff-175l-2675",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Vodka Smirnoff Nº 21 1,75L | Vodka nº 1 do mundo em garrafa econômica de 1,75L ideal para drinks",
+      "short_description": "",
+      "current_price": "49.99",
+      "original_price": "63.90",
+      "discount_pct": "22.00",
+      "image_url": "https://m.media-amazon.com/images/I/511TSrqzmCL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B005IZZDAY?linkCode=sl2&tag=desconto.bot-20&linkId=3c046372aa4e8d294e18ef3195cf5245&th=1",
+      "detail_url": "/oferta?slug=vodka-smirnoff-175l-2675",
+      "price_collected_at": "2026-12-28T17:27:58.475103+00:00"
+    },
+    {
+      "id": 172,
+      "slug": "creatina-monohidratada-1200g-soldiers-nutrition-100-pura-sem-sabor-172",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Creatina Soldiers Nutrition Em Pó Sem Sabor 2X 600g",
+      "short_description": "",
+      "current_price": "78.00",
+      "original_price": "229.00",
+      "discount_pct": "65.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_917220-MLB119848214055_102026-O.webp",
+      "affiliate_link": "https://meli.la/12w7qaa",
+      "detail_url": "/oferta?slug=creatina-monohidratada-1200g-soldiers-nutrition-100-pura-sem-sabor-172",
+      "price_collected_at": "2026-12-28T17:27:51.279180+00:00"
+    },
+    {
+      "id": 3236,
+      "slug": "whisky-johnnie-walker-gold-label-750ml-3236",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Whisky Johnnie Walker Gold Label, 750ml",
+      "short_description": "",
+      "current_price": "198.90",
+      "original_price": "343.90",
+      "discount_pct": "42.00",
+      "image_url": "https://m.media-amazon.com/images/I/71-PlCSymhL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0DVT7GM9C?linkCode=sl2&tag=desconto.bot-20&linkId=dcba5eff0b635a9843ce6c808be1c027&th=1",
+      "detail_url": "/oferta?slug=whisky-johnnie-walker-gold-label-750ml-3236",
+      "price_collected_at": "2026-12-28T17:27:46.357021+00:00"
+    },
+    {
+      "id": 3994,
+      "slug": "licor-importado-fireball-750ml-3994",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Licor de whisky com canela Fireball – 750ml | Fireball Cinnamon Whisky Licor, whisky canadense com canela real, 33% vol, 7...",
+      "short_description": "",
+      "current_price": "74.04",
+      "original_price": "78.90",
+      "discount_pct": "6.00",
+      "image_url": "https://m.media-amazon.com/images/I/51yZsCdhJcL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B004CYZ7ZI?linkCode=sl2&tag=desconto.bot-20&linkId=6738dab181507ad0eddbb9bde9a3455d&th=1",
+      "detail_url": "/oferta?slug=licor-importado-fireball-750ml-3994",
+      "price_collected_at": "2026-12-28T17:27:34.046733+00:00"
+    },
+    {
+      "id": 2694,
+      "slug": "white-horse-whisky-1l-2694",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "White Horse Whisky 1L | Whisky escocês blended de 1L, com sabor equilibrado, notas doces e frutadas e um toque defumado ma...",
+      "short_description": "",
+      "current_price": "59.90",
+      "original_price": "89.90",
+      "discount_pct": "33.00",
+      "image_url": "https://m.media-amazon.com/images/I/51VHnK8ONqL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B009UWD34O?linkCode=sl2&tag=desconto.bot-20&linkId=b6506f9fd4c688de8a7375019e521162&th=1",
+      "detail_url": "/oferta?slug=white-horse-whisky-1l-2694",
+      "price_collected_at": "2026-12-28T17:27:23.845158+00:00"
+    },
+    {
+      "id": 30592,
+      "slug": "bepantol-derma-hidratante-multirrestaurador-para-pele-seca-40g-multirrestaurador-40g-com-dexpantenol-pele-seca-a-extr-30592",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Bepantol Derma Hidratante Multirrestaurador para Pele Seca, 40g | Multirrestaurador 40g, Com dexpantenol, Pele seca a extr...",
+      "short_description": "",
+      "current_price": "34.51",
+      "original_price": "63.89",
+      "discount_pct": "46.00",
+      "image_url": "https://m.media-amazon.com/images/I/71ucU+yttGL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B07M6LYL65?linkCode=sl2&tag=desconto.bot-20&linkId=eead91e65a644defcf2ac2aaf7fed647&th=1",
+      "detail_url": "/oferta?slug=bepantol-derma-hidratante-multirrestaurador-para-pele-seca-40g-multirrestaurador-40g-com-dexpantenol-pele-seca-a-extr-30592",
+      "price_collected_at": "2026-12-28T17:27:12.211522+00:00"
+    },
+    {
+      "id": 12003,
+      "slug": "chinelo-kenner-new-summer-masculino-dgx-gel-12003",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Chinelo Kenner New Summer Masculino Dgx - Gel",
+      "short_description": "",
+      "current_price": "79.00",
+      "original_price": "119.00",
+      "discount_pct": "33.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_870694-MLB117247640476_102026-V-chinelo-kenner-new-summer-masculino-dgx-gel.webp",
+      "affiliate_link": "https://meli.la/22jRVj4",
+      "detail_url": "/oferta?slug=chinelo-kenner-new-summer-masculino-dgx-gel-12003",
+      "price_collected_at": "2026-12-28T17:22:52.725088+00:00"
+    },
+    {
+      "id": 30590,
+      "slug": "stick-boca-rosa-gyn-cor-multifuncional-6g-30590",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Stick Boca Rosa Gyn Cor Multifuncional 6g",
+      "short_description": "",
+      "current_price": "40.00",
+      "original_price": "57.00",
+      "discount_pct": "29.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_974914-MLA86416327670_062025-O.webp",
+      "affiliate_link": "https://produto.mercadolivre.com.br/MLB-5539893422",
+      "detail_url": "/oferta?slug=stick-boca-rosa-gyn-cor-multifuncional-6g-30590",
+      "price_collected_at": "2026-12-28T17:22:48.503677+00:00"
+    },
+    {
+      "id": 26417,
+      "slug": "creatina-monohidratada-max-titanium-sem-sabor-100g-26417",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Creatina Monohidratada Max Titanium Sem Sabor 100g",
+      "short_description": "",
+      "current_price": "21.00",
+      "original_price": "71.00",
+      "discount_pct": "70.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_697835-MLA117269994412_102026-O.webp",
+      "affiliate_link": "https://meli.la/1xjxF1J",
+      "detail_url": "/oferta?slug=creatina-monohidratada-max-titanium-sem-sabor-100g-26417",
+      "price_collected_at": "2026-12-28T17:22:43.735631+00:00"
+    },
+    {
+      "id": 11654,
+      "slug": "colonia-club-6-fever-95ml-eudora-11654",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Colônia Club 6 Fever 95ml - Eudora",
+      "short_description": "",
+      "current_price": "98.00",
+      "original_price": "98.00",
+      "discount_pct": "0.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_654116-MLU77791384719_072024-O.webp",
+      "affiliate_link": "https://meli.la/1avRRD2",
+      "detail_url": "/oferta?slug=colonia-club-6-fever-95ml-eudora-11654",
+      "price_collected_at": "2026-12-28T17:22:38.232202+00:00"
+    },
+    {
+      "id": 1948,
+      "slug": "escova-secadora-britania-bec07r-4-em-1-1300w-cabo-giratorio-rosa-127220v-1948",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Escova Secadora Britânia Soft BEC07R 4 em 1 1300W Bivolt",
+      "short_description": "",
+      "current_price": "110.00",
+      "original_price": "139.00",
+      "discount_pct": "21.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_878925-MLA121532297759_112026-O.webp",
+      "affiliate_link": "https://meli.la/2xHHaPp",
+      "detail_url": "/oferta?slug=escova-secadora-britania-bec07r-4-em-1-1300w-cabo-giratorio-rosa-127220v-1948",
+      "price_collected_at": "2026-12-28T17:22:32.703863+00:00"
+    },
+    {
+      "id": 12578,
+      "slug": "camiseta-calvin-klein-masculina-piquet-organico-preta-12578",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Camiseta Calvin Klein Masculina Piquet Orgânico Preta",
+      "short_description": "",
+      "current_price": "119.00",
+      "original_price": "299.00",
+      "discount_pct": "60.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_905711-MLB89370335220_082025-V-camiseta-calvin-klein-masculina-piquet-orgnico-preta.webp",
+      "affiliate_link": "https://meli.la/2Fp38sJ",
+      "detail_url": "/oferta?slug=camiseta-calvin-klein-masculina-piquet-organico-preta-12578",
+      "price_collected_at": "2026-12-28T17:22:16.028414+00:00"
+    },
+    {
+      "id": 14986,
+      "slug": "perfume-arabe-maison-alhambra-jean-lowe-summer-vibes-100ml-14986",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Árabe - Maison Alhambra Jean Lowe Summer Vibes 100ml",
+      "short_description": "",
+      "current_price": "189.00",
+      "original_price": "381.00",
+      "discount_pct": "50.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_667704-MLA111493889831_052026-O.webp",
+      "affiliate_link": "https://meli.la/2M4mzFk",
+      "detail_url": "/oferta?slug=perfume-arabe-maison-alhambra-jean-lowe-summer-vibes-100ml-14986",
+      "price_collected_at": "2026-12-28T17:18:05.101734+00:00"
+    },
+    {
+      "id": 1540,
+      "slug": "perfume-jean-paul-gaultier-le-male-eau-de-toilette-200-ml-masculino-1540",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Jean Paul Gaultier Le Male Eau de Toilette 200 ml Masculino",
+      "short_description": "",
+      "current_price": "701.00",
+      "original_price": "1078.00",
+      "discount_pct": "35.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_955480-MLA84544427472_052025-O.webp",
+      "affiliate_link": "https://produto.mercadolivre.com.br/MLB-3500854779",
+      "detail_url": "/oferta?slug=perfume-jean-paul-gaultier-le-male-eau-de-toilette-200-ml-masculino-1540",
+      "price_collected_at": "2026-12-28T17:18:01.596208+00:00"
+    },
+    {
+      "id": 30586,
+      "slug": "colgate-total-whitening-fresh-mint-creme-dental-clareador-6-x-90-g-clareamento-dental-com-tecnologia-patenteada-sorr-30586",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Colgate Total Whitening & Fresh Mint Creme Dental Clareador, 6 x 90 g | Clareamento Dental com Tecnologia Patenteada, Sorr...",
+      "short_description": "",
+      "current_price": "41.47",
+      "original_price": "62.91",
+      "discount_pct": "34.00",
+      "image_url": "https://m.media-amazon.com/images/I/71Ir2xsF1HL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0CJ9RHCTM?linkCode=sl2&tag=desconto.bot-20&linkId=418be77180f238be31b523838951d23c&th=1",
+      "detail_url": "/oferta?slug=colgate-total-whitening-fresh-mint-creme-dental-clareador-6-x-90-g-clareamento-dental-com-tecnologia-patenteada-sorr-30586",
+      "price_collected_at": "2026-12-28T17:17:56.592940+00:00"
+    },
+    {
+      "id": 30587,
+      "slug": "filtro-de-linha-profissional-extensao-eletrica-regua-energia-rack-usb-tipo-c-preto-protetor-eletronico-tomadas-espacadas-fusivel-ruido-usb-c-multiplas-surto-geladeira-computador-smart-30587",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Filtro De Linha Profissional Extensão Elétrica Régua Energia Rack Usb Tipo C Preto Protetor Eletrônico Tomadas Espaçadas Fusível Ruído Usb-c Múltiplas Surto Geladeira Computador Smart",
+      "short_description": "",
+      "current_price": "59.00",
+      "original_price": "78.00",
+      "discount_pct": "24.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_800620-MLA106837991340_022026-O.webp",
+      "affiliate_link": "https://produto.mercadolivre.com.br/MLB-8042231756",
+      "detail_url": "/oferta?slug=filtro-de-linha-profissional-extensao-eletrica-regua-energia-rack-usb-tipo-c-preto-protetor-eletronico-tomadas-espacadas-fusivel-ruido-usb-c-multiplas-surto-geladeira-computador-smart-30587",
+      "price_collected_at": "2026-12-28T17:17:49.010484+00:00"
+    },
+    {
+      "id": 30588,
+      "slug": "kit-4-pacotes-cafe-especial-em-graos-coffee-mais-variedades-cerrado-mineiro-sul-de-minas-arara-e-classico-100-arabic-30588",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Kit 4 Pacotes Café Especial em Grãos Coffee Mais Variedades: Cerrado Mineiro, Sul de Minas, Arara e Clássico - 100% Arábic...",
+      "short_description": "",
+      "current_price": "90.81",
+      "original_price": "119.90",
+      "discount_pct": "24.00",
+      "image_url": "https://m.media-amazon.com/images/I/61ZS9IgzvHL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0CKSQV6Q3?linkCode=sl2&tag=desconto.bot-20&linkId=94ccfced6784d3711ad8369dd9e7244e&th=1",
+      "detail_url": "/oferta?slug=kit-4-pacotes-cafe-especial-em-graos-coffee-mais-variedades-cerrado-mineiro-sul-de-minas-arara-e-classico-100-arabic-30588",
+      "price_collected_at": "2026-12-28T17:17:44.538114+00:00"
+    },
+    {
+      "id": 28511,
+      "slug": "camiseta-tommy-hilfiger-masculina-azul-marinho-original-28511",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Camiseta Tommy Hilfiger Masculina Azul Marinho - Original",
+      "short_description": "",
+      "current_price": "149.00",
+      "original_price": "279.00",
+      "discount_pct": "46.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_966572-MLB79075512784_092024-V-camiseta-tommy-hilfiger-masculina-azul-marinho-original.webp",
+      "affiliate_link": "https://meli.la/13jQQ4Y",
+      "detail_url": "/oferta?slug=camiseta-tommy-hilfiger-masculina-azul-marinho-original-28511",
+      "price_collected_at": "2026-12-28T17:17:39.509612+00:00"
+    },
+    {
+      "id": 3588,
+      "slug": "principia-creme-hidratante-facial-5-manteiga-de-karite-5-glicerina-2-niacinamida-ch-01-com-50g-3588",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Creme Facial Hidratante Principia, Com Manteiga de Karité, 50g | 5% de Manteiga de Karité, 5% Glicerina, 2% Niacinamida, H...",
+      "short_description": "",
+      "current_price": "35.03",
+      "original_price": "39.00",
+      "discount_pct": "10.00",
+      "image_url": "https://m.media-amazon.com/images/I/51rG6LTxvAL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0FBDLYLSZ?linkCode=sl2&tag=desconto.bot-20&linkId=5facc64094b54b9f66d48fe9d0d3ccd8&th=1",
+      "detail_url": "/oferta?slug=principia-creme-hidratante-facial-5-manteiga-de-karite-5-glicerina-2-niacinamida-ch-01-com-50g-3588",
+      "price_collected_at": "2026-12-28T17:17:34.884621+00:00"
+    },
+    {
+      "id": 30589,
+      "slug": "nescafe-cafe-soluvel-tradicao-100g-30589",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Nescafé Café Solúvel Tradição 100G",
+      "short_description": "",
+      "current_price": "17.81",
+      "original_price": "26.99",
+      "discount_pct": "34.00",
+      "image_url": "https://m.media-amazon.com/images/I/81MBqtxU5vL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B001ZDDJIQ?linkCode=sl2&tag=desconto.bot-20&linkId=98a965a3ff77a70512d6a2887c9f915f&th=1",
+      "detail_url": "/oferta?slug=nescafe-cafe-soluvel-tradicao-100g-30589",
+      "price_collected_at": "2026-12-28T17:17:23.418017+00:00"
+    },
+    {
+      "id": 25608,
+      "slug": "garoto-baton-creme-tablete-de-chocolate-ao-leite-recheado-90g-25608",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Garoto Baton Creme Tablete de Chocolate ao Leite Recheado 90g",
+      "short_description": "",
+      "current_price": "7.99",
+      "original_price": "10.59",
+      "discount_pct": "25.00",
+      "image_url": "https://m.media-amazon.com/images/I/71oc+Oqo3jL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0GSGWFGKF?linkCode=sl2&tag=desconto.bot-20&linkId=09021c32290e38a797ac6ba9e131b9fa&th=1",
+      "detail_url": "/oferta?slug=garoto-baton-creme-tablete-de-chocolate-ao-leite-recheado-90g-25608",
+      "price_collected_at": "2026-12-28T17:17:12.625029+00:00"
+    },
     {
       "id": 27524,
       "slug": "lava-roupas-liquido-omo-lavagem-perfeita-frasco-18l-27524",
@@ -479,23 +972,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B07MH3HHWK?linkCode=sl2&tag=desconto.bot-20&linkId=e46f00a9c061dd6023a14ba9d541113d&th=1",
       "detail_url": "/oferta?slug=nestle-cookie-gotas-de-chocolate-classic-60g-27152",
       "price_collected_at": "2026-12-28T16:57:43.036012+00:00"
-    },
-    {
-      "id": 28511,
-      "slug": "camiseta-tommy-hilfiger-masculina-azul-marinho-original-28511",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Camiseta Tommy Hilfiger Masculina Azul Marinho - Original",
-      "short_description": "",
-      "current_price": "149.00",
-      "original_price": "279.00",
-      "discount_pct": "46.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_966572-MLB79075512784_092024-V-camiseta-tommy-hilfiger-masculina-azul-marinho-original.webp",
-      "affiliate_link": "https://meli.la/13jQQ4Y",
-      "detail_url": "/oferta?slug=camiseta-tommy-hilfiger-masculina-azul-marinho-original-28511",
-      "price_collected_at": "2026-12-28T16:57:36.732105+00:00"
     },
     {
       "id": 30574,
@@ -7519,23 +7995,6 @@
       "price_collected_at": "2026-12-28T15:47:34.289812+00:00"
     },
     {
-      "id": 3588,
-      "slug": "principia-creme-hidratante-facial-5-manteiga-de-karite-5-glicerina-2-niacinamida-ch-01-com-50g-3588",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Creme Facial Hidratante Principia, Com Manteiga de Karité, 50g | 5% de Manteiga de Karité, 5% Glicerina, 2% Niacinamida, H...",
-      "short_description": "",
-      "current_price": "35.03",
-      "original_price": "39.00",
-      "discount_pct": "10.00",
-      "image_url": "https://m.media-amazon.com/images/I/51rG6LTxvAL._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B0FBDLYLSZ?linkCode=sl2&tag=desconto.bot-20&linkId=5facc64094b54b9f66d48fe9d0d3ccd8&th=1",
-      "detail_url": "/oferta?slug=principia-creme-hidratante-facial-5-manteiga-de-karite-5-glicerina-2-niacinamida-ch-01-com-50g-3588",
-      "price_collected_at": "2026-12-28T15:47:29.506398+00:00"
-    },
-    {
       "id": 13674,
       "slug": "fones-de-ouvido-para-jogos-sem-fio-redragon-h510-pro-h510-pro-pretos-com-luz-led-13674",
       "marketplace": {
@@ -8146,23 +8605,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B0F2TPY1KZ?linkCode=sl2&tag=desconto.bot-20&linkId=1f918ea3eee2609571b74568c2654b63&th=1",
       "detail_url": "/oferta?slug=dove-beauty-scrub-esfoliante-corporal-de-roma-e-manteiga-de-karite-280g-28000",
       "price_collected_at": "2026-12-28T15:02:11.894533+00:00"
-    },
-    {
-      "id": 5241,
-      "slug": "kit-3-shorts-masculino-bermuda-linho-verao-envio-imediato-5241",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Kit 3 Shorts Masculino Bermuda Linho Verão Envio Imediato",
-      "short_description": "",
-      "current_price": "78.00",
-      "original_price": "119.00",
-      "discount_pct": "34.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_742360-MLB93825750299_092025-V-kit-3-shorts-masculino-bermuda-linho-vero-envio-imediato.webp",
-      "affiliate_link": "https://produto.mercadolivre.com.br/MLB-5755197830-kit-3-shorts-masculino-bermuda-linho-vero-envio-imediato-_JM",
-      "detail_url": "/oferta?slug=kit-3-shorts-masculino-bermuda-linho-verao-envio-imediato-5241",
-      "price_collected_at": "2026-12-28T15:02:02.863630+00:00"
     },
     {
       "id": 30554,
@@ -16461,23 +16903,6 @@
       "price_collected_at": "2026-12-28T01:43:43.251877+00:00"
     },
     {
-      "id": 14702,
-      "slug": "supremacy-collectors-edition-afnan-perfume-arabe-eau-de-parfum-100ml-masculino-14702",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Supremacy Collector's Edition Afnan Perfume Árabe Eau De Parfum 100ml Masculino",
-      "short_description": "",
-      "current_price": "469.00",
-      "original_price": "629.00",
-      "discount_pct": "25.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_910008-MLA83455062587_042025-AB.webp",
-      "affiliate_link": "https://meli.la/33HKXkb",
-      "detail_url": "/oferta?slug=supremacy-collectors-edition-afnan-perfume-arabe-eau-de-parfum-100ml-masculino-14702",
-      "price_collected_at": "2026-12-28T01:43:43.244910+00:00"
-    },
-    {
       "id": 30460,
       "slug": "perfume-afterglow-snowlight-maison-alhambra-100ml-edp-30460",
       "marketplace": {
@@ -18788,23 +19213,6 @@
       "affiliate_link": "https://meli.la/1zqyn94",
       "detail_url": "/oferta?slug=natura-deo-parfum-essencial-oud-vanilla-masculino-100ml-23750",
       "price_collected_at": "2026-12-28T00:17:02.984409+00:00"
-    },
-    {
-      "id": 14986,
-      "slug": "perfume-arabe-maison-alhambra-jean-lowe-summer-vibes-100ml-14986",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Perfume Árabe - Maison Alhambra Jean Lowe Summer Vibes 100ml",
-      "short_description": "",
-      "current_price": "184.00",
-      "original_price": "381.00",
-      "discount_pct": "51.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_667704-MLA111493889831_052026-O.webp",
-      "affiliate_link": "https://meli.la/2M4mzFk",
-      "detail_url": "/oferta?slug=perfume-arabe-maison-alhambra-jean-lowe-summer-vibes-100ml-14986",
-      "price_collected_at": "2026-12-28T00:12:11.746378+00:00"
     },
     {
       "id": 30444,

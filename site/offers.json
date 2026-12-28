@@ -1,9 +1,281 @@
 {
   "version": "2.0",
-  "generated_at": "2026-12-28T15:22:47.474716+00:00",
+  "generated_at": "2026-12-28T15:33:10.368338+00:00",
   "site_base_url": "https://descontos-bot.vercel.app",
   "disclosure": "Como Associado da Amazon, ganho por compras qualificadas.",
   "offers": [
+    {
+      "id": 26275,
+      "slug": "givenchy-gentleman-society-ambree-100ml-26275",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Givenchy Gentleman Society Ambrèe 100ml",
+      "short_description": "",
+      "current_price": "643.00",
+      "original_price": "643.00",
+      "discount_pct": "0.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_971040-MLA82219170780_022025-O.webp",
+      "affiliate_link": "https://meli.la/12LFm3g",
+      "detail_url": "/oferta?slug=givenchy-gentleman-society-ambree-100ml-26275",
+      "price_collected_at": "2026-12-28T15:32:52.896941+00:00"
+    },
+    {
+      "id": 25084,
+      "slug": "perfume-valentino-born-in-roma-uomo-edt-100ml-para-hombre-25084",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Valentino Born In Roma Uomo EDT 100ml para hombre",
+      "short_description": "",
+      "current_price": "640.00",
+      "original_price": "640.00",
+      "discount_pct": "0.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_805135-MLU74333946999_012024-O.webp",
+      "affiliate_link": "https://meli.la/2bm2L2p",
+      "detail_url": "/oferta?slug=perfume-valentino-born-in-roma-uomo-edt-100ml-para-hombre-25084",
+      "price_collected_at": "2026-12-28T15:32:49.198707+00:00"
+    },
+    {
+      "id": 21935,
+      "slug": "perfume-giorgio-armani-si-feminino-eau-de-parfum-100ml-21935",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Giorgio Armani SÍ Feminino EAU De Parfum 100ml",
+      "short_description": "",
+      "current_price": "707.00",
+      "original_price": "1249.00",
+      "discount_pct": "43.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_745700-MLA100346215672_122025-O.webp",
+      "affiliate_link": "https://meli.la/2zNPzEp",
+      "detail_url": "/oferta?slug=perfume-giorgio-armani-si-feminino-eau-de-parfum-100ml-21935",
+      "price_collected_at": "2026-12-28T15:32:41.076811+00:00"
+    },
+    {
+      "id": 2960,
+      "slug": "kit-10-pote-hermeticos-empilhaveis-porta-mantimento-rebirth-2960",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Kit 10 Pote Herméticos Empilháveis Porta Mantimento Rebirth",
+      "short_description": "",
+      "current_price": "74.00",
+      "original_price": "199.00",
+      "discount_pct": "62.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_880391-MLA110075353803_042026-O.webp",
+      "affiliate_link": "https://produto.mercadolivre.com.br/MLB-4587388455",
+      "detail_url": "/oferta?slug=kit-10-pote-hermeticos-empilhaveis-porta-mantimento-rebirth-2960",
+      "price_collected_at": "2026-12-28T15:32:36.304074+00:00"
+    },
+    {
+      "id": 18593,
+      "slug": "anuncio-patrocinado-kit-de-mini-pinceis-fanstasy-real-technique-para-viagem-pinceis-de-maquiagem-mini-pinceis-de-taman-18593",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Kit de mini pincéis Fanstasy Real Technique para viagem, pincéis de maquiagem, mini pincéis de tamanho, perfeitos para via...",
+      "short_description": "",
+      "current_price": "113.00",
+      "original_price": "199.90",
+      "discount_pct": "43.00",
+      "image_url": "https://m.media-amazon.com/images/I/71lAw+CLzGL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B09VCMRN4Y?linkCode=sl2&tag=desconto.bot-20&linkId=c86246ee5206b4b6ee1b6a6c02b0dc54&th=1",
+      "detail_url": "/oferta?slug=anuncio-patrocinado-kit-de-mini-pinceis-fanstasy-real-technique-para-viagem-pinceis-de-maquiagem-mini-pinceis-de-taman-18593",
+      "price_collected_at": "2026-12-28T15:32:21.193214+00:00"
+    },
+    {
+      "id": 2547,
+      "slug": "nivea-tonico-facial-controle-do-brilho-200ml-tonifica-a-pele-remove-impurezas-reduz-oleosidade-pele-mista-e-oleosa-2547",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "NIVEA Tônico Facial Controle do Brilho 200ml, Tonifica e,Pele Mista e Oleosa",
+      "short_description": "",
+      "current_price": "25.03",
+      "original_price": "32.00",
+      "discount_pct": "22.00",
+      "image_url": "https://m.media-amazon.com/images/I/51nLDrbra9L._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B00D76IEJS?linkCode=sl2&tag=desconto.bot-20&linkId=2901c448e9394e7ef10a6f6878b75849&th=1",
+      "detail_url": "/oferta?slug=nivea-tonico-facial-controle-do-brilho-200ml-tonifica-a-pele-remove-impurezas-reduz-oleosidade-pele-mista-e-oleosa-2547",
+      "price_collected_at": "2026-12-28T15:32:09.468273+00:00"
+    },
+    {
+      "id": 640,
+      "slug": "kit-9-pares-meias-puma-sapatilha-soquete-invisivel-original-640",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Kit 9 Pares Meias Puma Algodão Sapatilha Invisível Original",
+      "short_description": "",
+      "current_price": "69.00",
+      "original_price": "199.00",
+      "discount_pct": "65.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_872253-MLB96642336275_102025-V-kit-9-pares-meias-puma-algodo-sapatilha-invisivel-original.webp",
+      "affiliate_link": "https://meli.la/2iUitRX",
+      "detail_url": "/oferta?slug=kit-9-pares-meias-puma-sapatilha-soquete-invisivel-original-640",
+      "price_collected_at": "2026-12-28T15:32:02.787169+00:00"
+    },
+    {
+      "id": 13766,
+      "slug": "conjunto-feminino-academia-top-short-duplo-cintura-alta-13766",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Conjunto Feminino Academia Top Short Duplo Cintura Alta",
+      "short_description": "",
+      "current_price": "73.00",
+      "original_price": "130.00",
+      "discount_pct": "43.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_964226-MLB113050028355_062026-V-conjunto-feminino-academia-top-short-duplo-cintura-alta.webp",
+      "affiliate_link": "https://meli.la/2265WTH",
+      "detail_url": "/oferta?slug=conjunto-feminino-academia-top-short-duplo-cintura-alta-13766",
+      "price_collected_at": "2026-12-28T15:28:01.174740+00:00"
+    },
+    {
+      "id": 17868,
+      "slug": "sandisk-sdssda3n-500g-g26-memoria-interna-500gb-17868",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "SanDisk SDSSDA3N-500G-G26 Memória Interna 500GB",
+      "short_description": "",
+      "current_price": "594.79",
+      "original_price": "1160.71",
+      "discount_pct": "49.00",
+      "image_url": "https://m.media-amazon.com/images/I/51E1sKuKDrL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0CN3PBS2Z?linkCode=sl2&tag=desconto.bot-20&linkId=ad04b4623fe30c0d6df7d6f3e9481937&th=1",
+      "detail_url": "/oferta?slug=sandisk-sdssda3n-500g-g26-memoria-interna-500gb-17868",
+      "price_collected_at": "2026-12-28T15:27:58.141736+00:00"
+    },
+    {
+      "id": 27767,
+      "slug": "robo-aspirador-rcv-1-karcher-27767",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Robô Aspirador RCV 1 Karcher",
+      "short_description": "",
+      "current_price": "545.25",
+      "original_price": "1039.20",
+      "discount_pct": "48.00",
+      "image_url": "https://m.media-amazon.com/images/I/51kiCWVglBL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0CZPP2X86?linkCode=sl2&tag=desconto.bot-20&linkId=2bfba81f7639e2852baa1f670f40fffa&th=1",
+      "detail_url": "/oferta?slug=robo-aspirador-rcv-1-karcher-27767",
+      "price_collected_at": "2026-12-28T15:27:45.223285+00:00"
+    },
+    {
+      "id": 30559,
+      "slug": "fritadeira-air-fryer-philco-11l-paf11c-preto-com-acabamento-em-inox-220v-30559",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Fritadeira Air Fryer Philco 11L Paf11c Preto Com Acabamento Em Inox 220v",
+      "short_description": "",
+      "current_price": "549.00",
+      "original_price": "999.00",
+      "discount_pct": "44.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_827374-MLA115138453150_082026-O.webp",
+      "affiliate_link": "https://produto.mercadolivre.com.br/MLB-7094021988",
+      "detail_url": "/oferta?slug=fritadeira-air-fryer-philco-11l-paf11c-preto-com-acabamento-em-inox-220v-30559",
+      "price_collected_at": "2026-12-28T15:27:38.637786+00:00"
+    },
+    {
+      "id": 30560,
+      "slug": "ar-condicionado-janela-7500-btus-eos-so-frio-eaj7500f-110v-30560",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Ar-condicionado Janela 7500 Btus Eos Só Frio Eaj7500f 110v",
+      "short_description": "",
+      "current_price": "1443.16",
+      "original_price": "1692.82",
+      "discount_pct": "15.00",
+      "image_url": "https://m.media-amazon.com/images/I/514Znq-IZFL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0F412BYQ5?linkCode=sl2&tag=desconto.bot-20&linkId=767f74817608ee42a3bdf2f035f58949&th=1",
+      "detail_url": "/oferta?slug=ar-condicionado-janela-7500-btus-eos-so-frio-eaj7500f-110v-30560",
+      "price_collected_at": "2026-12-28T15:27:34.265712+00:00"
+    },
+    {
+      "id": 30561,
+      "slug": "monitor-lg-fhd-gamer-office-tela-ips-27-1ms-mbr-144hz-nativo-freesync-hdr10-srgb-modo-leitura-flicker-safe-hdmi-black-stabilizer-dynamic-action-sync-preto-27u411b-30561",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Monitor LG FHD Gamer & Office tela IPS 27”, 1ms (MBR), 144Hz Nativo, FreeSync, HDR10, sRGB, Modo leitura, Flicker Safe, HDMI, Black Stabilizer, Dynamic Action Sync, Preto - 27U411B",
+      "short_description": "",
+      "current_price": "684.00",
+      "original_price": "799.00",
+      "discount_pct": "14.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_608077-MLA119592722277_102026-O.webp",
+      "affiliate_link": "https://produto.mercadolivre.com.br/MLB-7612044056",
+      "detail_url": "/oferta?slug=monitor-lg-fhd-gamer-office-tela-ips-27-1ms-mbr-144hz-nativo-freesync-hdr10-srgb-modo-leitura-flicker-safe-hdmi-black-stabilizer-dynamic-action-sync-preto-27u411b-30561",
+      "price_collected_at": "2026-12-28T15:27:26.620837+00:00"
+    },
+    {
+      "id": 28023,
+      "slug": "gillette-mach3-carga-para-aparelho-de-barbear-16-unidades-28023",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Gillette Mach3 Carga para Aparelho de Barbear 16 Unidades",
+      "short_description": "",
+      "current_price": "99.99",
+      "original_price": "151.92",
+      "discount_pct": "34.00",
+      "image_url": "https://m.media-amazon.com/images/I/71trWiva9mL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B08VCP7GMD?linkCode=sl2&tag=desconto.bot-20&linkId=9f9a26193cae32900ef322bc19d5b9b6&th=1",
+      "detail_url": "/oferta?slug=gillette-mach3-carga-para-aparelho-de-barbear-16-unidades-28023",
+      "price_collected_at": "2026-12-28T15:27:22.726305+00:00"
+    },
+    {
+      "id": 27544,
+      "slug": "console-playstation-5-slim-digital-825gb-27544",
+      "marketplace": {
+        "code": "shopee",
+        "name": "Shopee"
+      },
+      "title": "Console PlayStation 5 Slim Digital 825GB",
+      "short_description": "",
+      "current_price": "4599.00",
+      "original_price": "5167.42",
+      "discount_pct": "11.00",
+      "image_url": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfmltid9j6dj4f",
+      "affiliate_link": "https://s.shopee.com.br/6AnibuKtW6",
+      "detail_url": "/oferta?slug=console-playstation-5-slim-digital-825gb-27544",
+      "price_collected_at": "2026-12-28T15:27:13.014274+00:00"
+    },
+    {
+      "id": 5509,
+      "slug": "cif-cremoso-limpeza-milagrosa-remove-100-da-sujeira-450-ml-5509",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Saponáceo Cremoso Cif, 450ml | Limpeza Milagrosa, Remove 100% da Sujeira",
+      "short_description": "",
+      "current_price": "13.99",
+      "original_price": "22.40",
+      "discount_pct": "38.00",
+      "image_url": "https://m.media-amazon.com/images/I/611kXr75+ZL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B07DTNB6SY?linkCode=sl2&tag=desconto.bot-20&linkId=79baea872662340b5802ca4dab5b39f2&th=1",
+      "detail_url": "/oferta?slug=cif-cremoso-limpeza-milagrosa-remove-100-da-sujeira-450-ml-5509",
+      "price_collected_at": "2026-12-28T15:27:08.677858+00:00"
+    },
     {
       "id": 25132,
       "slug": "perfume-jean-paul-gaultier-scandal-absolu-parfum-concentre-for-him-100-ml-masculino-25132",
@@ -2451,23 +2723,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B07F1X5GSR?linkCode=sl2&tag=desconto.bot-20&linkId=fd0bb5571418e6abc6bd82bb0c15588e&th=1",
       "detail_url": "/oferta?slug=protetor-diario-carefree-com-fragrancia-80-unidades-almofada-absorvente-e-respiravel-protecao-diaria-18591",
       "price_collected_at": "2026-12-28T13:57:38.768719+00:00"
-    },
-    {
-      "id": 5509,
-      "slug": "cif-cremoso-limpeza-milagrosa-remove-100-da-sujeira-450-ml-5509",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Saponáceo Cremoso Cif, 450ml | Limpeza Milagrosa, Remove 100% da Sujeira",
-      "short_description": "",
-      "current_price": "13.99",
-      "original_price": "22.40",
-      "discount_pct": "38.00",
-      "image_url": "https://m.media-amazon.com/images/I/611kXr75+ZL._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B07DTNB6SY?linkCode=sl2&tag=desconto.bot-20&linkId=79baea872662340b5802ca4dab5b39f2&th=1",
-      "detail_url": "/oferta?slug=cif-cremoso-limpeza-milagrosa-remove-100-da-sujeira-450-ml-5509",
-      "price_collected_at": "2026-12-28T13:57:38.766209+00:00"
     },
     {
       "id": 4904,
@@ -19332,23 +19587,6 @@
       "affiliate_link": "https://meli.la/2HZj7kP",
       "detail_url": "/oferta?slug=conjunto-fitness-top-short-roupa-academia-feminino-treino-12243",
       "price_collected_at": "2026-12-27T20:27:10.253889+00:00"
-    },
-    {
-      "id": 13766,
-      "slug": "conjunto-feminino-academia-top-short-duplo-cintura-alta-13766",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Conjunto Feminino Academia Top Short Duplo Cintura Alta",
-      "short_description": "",
-      "current_price": "73.00",
-      "original_price": "130.00",
-      "discount_pct": "43.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_964226-MLB113050028355_062026-V-conjunto-feminino-academia-top-short-duplo-cintura-alta.webp",
-      "affiliate_link": "https://meli.la/2265WTH",
-      "detail_url": "/oferta?slug=conjunto-feminino-academia-top-short-duplo-cintura-alta-13766",
-      "price_collected_at": "2026-12-27T20:22:19.164007+00:00"
     },
     {
       "id": 29597,

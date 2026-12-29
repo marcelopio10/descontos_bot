@@ -1,9 +1,434 @@
 {
   "version": "2.0",
-  "generated_at": "2026-12-29T18:18:31.475921+00:00",
+  "generated_at": "2026-12-29T18:34:15.579515+00:00",
   "site_base_url": "https://descontos-bot.vercel.app",
   "disclosure": "Como Associado da Amazon, ganho por compras qualificadas.",
   "offers": [
+    {
+      "id": 30837,
+      "slug": "fone-de-ouvido-sem-fio-havit-tw982-bluetooth-ate-33-horas-de-duracao-da-bateria-branco-30837",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Fone de Ouvido Sem Fio HAVIT TW982 Bluetooth, Até 33 Horas de Duração da Bateria Branco",
+      "short_description": "",
+      "current_price": "74.95",
+      "original_price": "139.99",
+      "discount_pct": "46.00",
+      "image_url": "https://m.media-amazon.com/images/I/51zG3epivRL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0DGGWC139?linkCode=sl2&tag=desconto.bot-20&linkId=17c5c0dbed984d7cb92c61feccf10947&th=1",
+      "detail_url": "/oferta?slug=fone-de-ouvido-sem-fio-havit-tw982-bluetooth-ate-33-horas-de-duracao-da-bateria-branco-30837",
+      "price_collected_at": "2026-12-29T18:33:42.814001+00:00"
+    },
+    {
+      "id": 29012,
+      "slug": "cera-fixadora-em-bastao-ricca-29012",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Cera Fixadora Em Bastão - Ricca",
+      "short_description": "",
+      "current_price": "37.00",
+      "original_price": "74.00",
+      "discount_pct": "49.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_852151-MLA87447620537_072025-O.webp",
+      "affiliate_link": "https://meli.la/2BUEEcn",
+      "detail_url": "/oferta?slug=cera-fixadora-em-bastao-ricca-29012",
+      "price_collected_at": "2026-12-29T18:32:57.318799+00:00"
+    },
+    {
+      "id": 30930,
+      "slug": "matrix-shampoo-hidratante-food-for-soft-para-todos-os-tipos-de-cabelo-proporciona-7x-mais-hidratacao-com-toque-suave-30930",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Matrix, Shampoo Hidratante, Food For Soft, Para Todos Os Tipos De Cabelo, Proporciona 7x Mais Hidratação, Com Toque Suave,...",
+      "short_description": "",
+      "current_price": "57.49",
+      "original_price": "79.90",
+      "discount_pct": "28.00",
+      "image_url": "https://m.media-amazon.com/images/I/41KuqSYfovL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0BZZTZMRX?linkCode=sl2&tag=desconto.bot-20&linkId=3b74f187f0042043be5717de9b841e50&th=1",
+      "detail_url": "/oferta?slug=matrix-shampoo-hidratante-food-for-soft-para-todos-os-tipos-de-cabelo-proporciona-7x-mais-hidratacao-com-toque-suave-30930",
+      "price_collected_at": "2026-12-29T18:32:38.089410+00:00"
+    },
+    {
+      "id": 30695,
+      "slug": "geladeira-electrolux-frost-free-380l-autosense-inverter-black-inox-look-if41b-30695",
+      "marketplace": {
+        "code": "shopee",
+        "name": "Shopee"
+      },
+      "title": "Geladeira Electrolux Frost Free 380L AutoSense Inverter Black Inox Look (IF41B)",
+      "short_description": "",
+      "current_price": "2799.00",
+      "original_price": "3110.00",
+      "discount_pct": "10.00",
+      "image_url": "https://cf.shopee.com.br/file/sg-11134201-82634-mlqtugu9kkxx37",
+      "affiliate_link": "https://s.shopee.com.br/7VJ6gDxvLP",
+      "detail_url": "/oferta?slug=geladeira-electrolux-frost-free-380l-autosense-inverter-black-inox-look-if41b-30695",
+      "price_collected_at": "2026-12-29T18:32:27.055853+00:00"
+    },
+    {
+      "id": 525,
+      "slug": "fritadeira-eletrica-sem-oleoair-fryer-philco-pfr15pg-preto-43l-com-timer-525",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Fritadeira Air Fryer Philco Pfr15pg 4,4l 1500w Cesto Quadrado Antiaderente Preto 220v",
+      "short_description": "",
+      "current_price": "227.84",
+      "original_price": "391.00",
+      "discount_pct": "42.00",
+      "image_url": "https://m.media-amazon.com/images/I/41tKaUwd3HL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0CD14V4RQ?linkCode=sl2&tag=desconto.bot-20&linkId=b15a61c13f9f5c5ba569c0a238348737&th=1",
+      "detail_url": "/oferta?slug=fritadeira-eletrica-sem-oleoair-fryer-philco-pfr15pg-preto-43l-com-timer-525",
+      "price_collected_at": "2026-12-29T18:32:24.003197+00:00"
+    },
+    {
+      "id": 30929,
+      "slug": "geladeira-brastemp-duplex-frost-free-inverter-415l-brm52mk-inox-220v-30929",
+      "marketplace": {
+        "code": "shopee",
+        "name": "Shopee"
+      },
+      "title": "Geladeira Brastemp Duplex Frost Free Inverter 415L BRM52MK Inox 220V",
+      "short_description": "",
+      "current_price": "2839.00",
+      "original_price": "2839.00",
+      "discount_pct": "0.00",
+      "image_url": "https://cf.shopee.com.br/file/sg-11134201-8259j-mso9fx6rvevb20",
+      "affiliate_link": "https://s.shopee.com.br/AKdJMTcuRT",
+      "detail_url": "/oferta?slug=geladeira-brastemp-duplex-frost-free-inverter-415l-brm52mk-inox-220v-30929",
+      "price_collected_at": "2026-12-29T18:32:15.712970+00:00"
+    },
+    {
+      "id": 20450,
+      "slug": "smartwatch-samsung-galaxy-fit3-display-16-grafite64-offofertar-19500r19500der-54900r-54900-20450",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Smartwatch Samsung Galaxy Fit3 Display 1.6\" Grafite",
+      "short_description": "",
+      "current_price": "189.05",
+      "original_price": "549.00",
+      "discount_pct": "66.00",
+      "image_url": "https://m.media-amazon.com/images/I/61o3-pf41tL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0CVCLGV1W?linkCode=sl2&tag=desconto.bot-20&linkId=21e476ca6b142f6a7632ecaf08f0d8bd&th=1",
+      "detail_url": "/oferta?slug=smartwatch-samsung-galaxy-fit3-display-16-grafite64-offofertar-19500r19500der-54900r-54900-20450",
+      "price_collected_at": "2026-12-29T18:32:12.329819+00:00"
+    },
+    {
+      "id": 29720,
+      "slug": "mochila-training-linear-essentials-adidas-29720",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Mochila Training Linear Essentials adidas",
+      "short_description": "",
+      "current_price": "132.00",
+      "original_price": "249.00",
+      "discount_pct": "46.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_918066-MLA104190803881_012026-O.webp",
+      "affiliate_link": "https://meli.la/22zRDdd",
+      "detail_url": "/oferta?slug=mochila-training-linear-essentials-adidas-29720",
+      "price_collected_at": "2026-12-29T18:32:03.360224+00:00"
+    },
+    {
+      "id": 16236,
+      "slug": "chaveiro-localizador-smart-tag-kit-4-rastreador-ios-apple-gps-com-cordao-chaveiro-cor-preto-compativel-com-iphone-chrome-technology-16236",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Chaveiro Localizador Smart Tag Kit 4 Rastreador Ios Apple Gps Com Cordão Chaveiro Cor Preto Compatível Com iPhone Chrome Technology",
+      "short_description": "",
+      "current_price": "59.00",
+      "original_price": "78.00",
+      "discount_pct": "24.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_608506-MLA115583983684_092026-O.webp",
+      "affiliate_link": "https://meli.la/2XNo1Tz",
+      "detail_url": "/oferta?slug=chaveiro-localizador-smart-tag-kit-4-rastreador-ios-apple-gps-com-cordao-chaveiro-cor-preto-compativel-com-iphone-chrome-technology-16236",
+      "price_collected_at": "2026-12-29T18:27:58.546819+00:00"
+    },
+    {
+      "id": 19085,
+      "slug": "projetor-portatil-hy300-mini-4k-compativel-android-11-wi-fi-5g-bluetooth-smart-portatil-rotacao-180-tela-grande-para-filmes-series-jogos-aulas-e-apresentacoes-home-theater-cinema-hardline-19085",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Projetor Portátil HY300 Mini 4K Compatível Android 11 Wi-Fi 5G Bluetooth Smart Portátil Rotação 180° Tela Grande para Filmes Séries Jogos Aulas e Apresentações Home Theater Cinema - Hardline",
+      "short_description": "",
+      "current_price": "186.00",
+      "original_price": "299.00",
+      "discount_pct": "37.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_718535-MLA118804344680_102026-O.webp",
+      "affiliate_link": "https://meli.la/32e5Eet",
+      "detail_url": "/oferta?slug=projetor-portatil-hy300-mini-4k-compativel-android-11-wi-fi-5g-bluetooth-smart-portatil-rotacao-180-tela-grande-para-filmes-series-jogos-aulas-e-apresentacoes-home-theater-cinema-hardline-19085",
+      "price_collected_at": "2026-12-29T18:27:55.254687+00:00"
+    },
+    {
+      "id": 27091,
+      "slug": "celular-realme-15t-5g-8gb-256gb-smartphone-dual-sim-nfc-preto-27091",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Celular Realme 15t 5g 8gb 256gb Smartphone Dual Sim Nfc Preto",
+      "short_description": "",
+      "current_price": "1961.00",
+      "original_price": "3199.00",
+      "discount_pct": "38.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_974738-MLA97653923753_112025-O.webp",
+      "affiliate_link": "https://meli.la/1yomiP1",
+      "detail_url": "/oferta?slug=celular-realme-15t-5g-8gb-256gb-smartphone-dual-sim-nfc-preto-27091",
+      "price_collected_at": "2026-12-29T18:27:54.023279+00:00"
+    },
+    {
+      "id": 29367,
+      "slug": "perfume-natura-homem-dom-deo-parfum-masculino-100-ml-29367",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Natura Homem Dom Deo Parfum Masculino 100 mL",
+      "short_description": "",
+      "current_price": "165.00",
+      "original_price": "165.00",
+      "discount_pct": "0.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_946582-MLA84687509174_052025-O.webp",
+      "affiliate_link": "https://meli.la/1C5yNAh",
+      "detail_url": "/oferta?slug=perfume-natura-homem-dom-deo-parfum-masculino-100-ml-29367",
+      "price_collected_at": "2026-12-29T18:27:51.452441+00:00"
+    },
+    {
+      "id": 24605,
+      "slug": "chinelo-kenner-rakka-masculino-orak-sandalia-estilosa-summer-24605",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Chinelo Kenner Rakka Masculino Orak Sandalia Estilosa Summer",
+      "short_description": "",
+      "current_price": "96.00",
+      "original_price": "229.00",
+      "discount_pct": "58.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_781020-MLB116544888365_082026-V-chinelo-kenner-rakka-masculino-orak-sandalia-estilosa-summer.webp",
+      "affiliate_link": "https://meli.la/2smcShS",
+      "detail_url": "/oferta?slug=chinelo-kenner-rakka-masculino-orak-sandalia-estilosa-summer-24605",
+      "price_collected_at": "2026-12-29T18:27:43.565211+00:00"
+    },
+    {
+      "id": 27121,
+      "slug": "cadiveu-professional-kit-hydra-up-3-produtos-27121",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Cadiveu Professional Kit Hydra Up (3 Produtos)",
+      "short_description": "",
+      "current_price": "69.00",
+      "original_price": "164.00",
+      "discount_pct": "58.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_614907-MLB117422704025_092026-O.webp",
+      "affiliate_link": "https://meli.la/2P719Kq",
+      "detail_url": "/oferta?slug=cadiveu-professional-kit-hydra-up-3-produtos-27121",
+      "price_collected_at": "2026-12-29T18:27:42.129218+00:00"
+    },
+    {
+      "id": 25181,
+      "slug": "kit-4-falantes-6-polegadas-jbl-6trfx55-triaxial-220w-4-ohms-cor-preto-25181",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Kit 4 Falantes 6 Polegadas Jbl 6trfx55 Triaxial 220w 4 Ohms Cor Preto",
+      "short_description": "",
+      "current_price": "276.00",
+      "original_price": "347.00",
+      "discount_pct": "20.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_780135-MLA99450208864_112025-O.webp",
+      "affiliate_link": "https://meli.la/2f1Pnrm",
+      "detail_url": "/oferta?slug=kit-4-falantes-6-polegadas-jbl-6trfx55-triaxial-220w-4-ohms-cor-preto-25181",
+      "price_collected_at": "2026-12-29T18:27:40.117974+00:00"
+    },
+    {
+      "id": 11686,
+      "slug": "chinelo-sandalia-havaianas-masculino-top-max-comfort-11686",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Chinelo Sandália Havaianas Masculino Top Max Comfort",
+      "short_description": "",
+      "current_price": "54.00",
+      "original_price": "78.00",
+      "discount_pct": "30.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_744349-MLB117056188426_102026-V-chinelo-sandalia-havaianas-masculino-top-max-comfort.webp",
+      "affiliate_link": "https://meli.la/1gBoSTz",
+      "detail_url": "/oferta?slug=chinelo-sandalia-havaianas-masculino-top-max-comfort-11686",
+      "price_collected_at": "2026-12-29T18:27:12.681597+00:00"
+    },
+    {
+      "id": 24591,
+      "slug": "versace-dylan-blue-pour-homme-edt-perfume-masculino-100ml-24591",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Versace Dylan Blue Pour Homme Edt - Perfume Masculino 100ml",
+      "short_description": "",
+      "current_price": "467.00",
+      "original_price": "529.00",
+      "discount_pct": "11.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_871623-MLM31239470742_062019-O.webp",
+      "affiliate_link": "https://meli.la/11HpRkN",
+      "detail_url": "/oferta?slug=versace-dylan-blue-pour-homme-edt-perfume-masculino-100ml-24591",
+      "price_collected_at": "2026-12-29T18:22:56.761447+00:00"
+    },
+    {
+      "id": 16362,
+      "slug": "idole-lancome-perfume-feminino-eau-de-parfum-fragrancia-chipre-floral-com-notas-de-rosas-centifolia-damascena-e-jasmim-e-toque-frutado-cremoso-50ml-16362",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Idôle Lancôme, Perfume Feminino Eau de Parfum Fragrância Chipre Floral com Notas de Rosas Centifolia, Damascena e Jasmim e Toque Frutado Cremoso, 50ml",
+      "short_description": "",
+      "current_price": "488.00",
+      "original_price": "879.00",
+      "discount_pct": "44.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_851330-MLA118139113662_102026-O.webp",
+      "affiliate_link": "https://meli.la/1C8oSKW",
+      "detail_url": "/oferta?slug=idole-lancome-perfume-feminino-eau-de-parfum-fragrancia-chipre-floral-com-notas-de-rosas-centifolia-damascena-e-jasmim-e-toque-frutado-cremoso-50ml-16362",
+      "price_collected_at": "2026-12-29T18:22:42.721915+00:00"
+    },
+    {
+      "id": 30927,
+      "slug": "duo-blush-oceane-rosa-pink-com-acabamento-cremoso-e-em-po-30927",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Duo Blush Océane Rosa Pink com Acabamento Cremoso e em Pó",
+      "short_description": "",
+      "current_price": "52.00",
+      "original_price": "83.00",
+      "discount_pct": "37.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_867906-MLA93597344068_102025-O.webp",
+      "affiliate_link": "https://meli.la/2z7RU1Z",
+      "detail_url": "/oferta?slug=duo-blush-oceane-rosa-pink-com-acabamento-cremoso-e-em-po-30927",
+      "price_collected_at": "2026-12-29T18:22:37.744756+00:00"
+    },
+    {
+      "id": 3913,
+      "slug": "perfume-lattafa-khamrah-eau-de-parfum-100-ml-3913",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Lattafa Khamrah eau de parfum 100 ml",
+      "short_description": "",
+      "current_price": "155.00",
+      "original_price": "155.00",
+      "discount_pct": "0.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_642534-MLA80884762131_112024-O.webp",
+      "affiliate_link": "https://meli.la/1e4nVG9",
+      "detail_url": "/oferta?slug=perfume-lattafa-khamrah-eau-de-parfum-100-ml-3913",
+      "price_collected_at": "2026-12-29T18:22:34.294156+00:00"
+    },
+    {
+      "id": 25595,
+      "slug": "smart-tv-aoc-50-4k-uhd-50u706678g-com-roku-tv-hdr10-e-comando-de-voz-25595",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Smart TV AOC 50 4K UHD 50U7066/78G com Roku TV HDR10 e Comando de Voz",
+      "short_description": "",
+      "current_price": "1830.00",
+      "original_price": "1830.00",
+      "discount_pct": "0.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_817676-MLA115644044060_092026-O.webp",
+      "affiliate_link": "https://meli.la/1dhq8s1",
+      "detail_url": "/oferta?slug=smart-tv-aoc-50-4k-uhd-50u706678g-com-roku-tv-hdr10-e-comando-de-voz-25595",
+      "price_collected_at": "2026-12-29T18:22:29.180766+00:00"
+    },
+    {
+      "id": 30928,
+      "slug": "lattafa-asad-zanzibar-masculino-100ml-30928",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Lattafa Asad Zanzibar masculino 100ml",
+      "short_description": "",
+      "current_price": "159.00",
+      "original_price": "159.00",
+      "discount_pct": "0.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_691216-MLA117289328497_092026-O.webp",
+      "affiliate_link": "https://meli.la/1B482Kj",
+      "detail_url": "/oferta?slug=lattafa-asad-zanzibar-masculino-100ml-30928",
+      "price_collected_at": "2026-12-29T18:22:25.230339+00:00"
+    },
+    {
+      "id": 24802,
+      "slug": "perfume-masculino-banderas-the-icon-eau-de-toilette-200-ml-24802",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Masculino Banderas The Icon Eau de Toilette 200 ml",
+      "short_description": "",
+      "current_price": "167.00",
+      "original_price": "359.00",
+      "discount_pct": "53.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_921790-MLA101582098967_122025-O.webp",
+      "affiliate_link": "https://meli.la/21HPy4Z",
+      "detail_url": "/oferta?slug=perfume-masculino-banderas-the-icon-eau-de-toilette-200-ml-24802",
+      "price_collected_at": "2026-12-29T18:22:20.961902+00:00"
+    },
+    {
+      "id": 28694,
+      "slug": "hisense-smart-tv-uhd-4k-hi-qled-65-polegadas-65q6qv-processador-ai-hdr10-hlg-filmmaker-mode-dolby-gaming-dolby-at-28694",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Hisense Smart TV UHD 4K HI-QLED 65\" Polegadas 65Q6QV | Processador AI, HDR10+, HLG, Filmmaker Mode, Dolby Gaming, Dolby At...",
+      "short_description": "",
+      "current_price": "2999.90",
+      "original_price": "4099.00",
+      "discount_pct": "27.00",
+      "image_url": "https://m.media-amazon.com/images/I/81uh513gz+L._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0FL4VDVCV?linkCode=sl2&tag=desconto.bot-20&linkId=9f4432defa7e47bc5bd5a556f7a9c47d&th=1",
+      "detail_url": "/oferta?slug=hisense-smart-tv-uhd-4k-hi-qled-65-polegadas-65q6qv-processador-ai-hdr10-hlg-filmmaker-mode-dolby-gaming-dolby-at-28694",
+      "price_collected_at": "2026-12-29T18:22:10.761098+00:00"
+    },
+    {
+      "id": 13336,
+      "slug": "oculos-de-sol-saint-germain-dourado-harbor-aviador-uv400-lente-preto-desenho-espelho-13336",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Óculos De Sol Saint Germain Dourado Harbor Aviador Uv400 Lente Preto Desenho Espelho",
+      "short_description": "",
+      "current_price": "59.00",
+      "original_price": "183.00",
+      "discount_pct": "67.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_922132-MLA99949515241_112025-O.webp",
+      "affiliate_link": "https://meli.la/1V5LBkE",
+      "detail_url": "/oferta?slug=oculos-de-sol-saint-germain-dourado-harbor-aviador-uv400-lente-preto-desenho-espelho-13336",
+      "price_collected_at": "2026-12-29T18:22:03.143030+00:00"
+    },
     {
       "id": 290,
       "slug": "camisa-termica-voker-segunda-pele-protecao-solar-uv-dry-fit-290",
@@ -345,23 +770,6 @@
       "price_collected_at": "2026-12-29T18:05:56.734401+00:00"
     },
     {
-      "id": 29720,
-      "slug": "mochila-training-linear-essentials-adidas-29720",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Mochila Training Linear Essentials adidas",
-      "short_description": "",
-      "current_price": "132.00",
-      "original_price": "249.00",
-      "discount_pct": "46.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_918066-MLA104190803881_012026-O.webp",
-      "affiliate_link": "https://meli.la/22zRDdd",
-      "detail_url": "/oferta?slug=mochila-training-linear-essentials-adidas-29720",
-      "price_collected_at": "2026-12-29T18:05:46.834847+00:00"
-    },
-    {
       "id": 30920,
       "slug": "eps-9450-carregador-de-bateria-inteligente-12v-automotivo-amarelo-30920",
       "marketplace": {
@@ -377,23 +785,6 @@
       "affiliate_link": "https://meli.la/1dErAux",
       "detail_url": "/oferta?slug=eps-9450-carregador-de-bateria-inteligente-12v-automotivo-amarelo-30920",
       "price_collected_at": "2026-12-29T18:02:42.438287+00:00"
-    },
-    {
-      "id": 25595,
-      "slug": "smart-tv-aoc-50-4k-uhd-50u706678g-com-roku-tv-hdr10-e-comando-de-voz-25595",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Smart TV AOC 50 4K UHD 50U7066/78G com Roku TV HDR10 e Comando de Voz",
-      "short_description": "",
-      "current_price": "1830.00",
-      "original_price": "1830.00",
-      "discount_pct": "0.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_817676-MLA115644044060_092026-O.webp",
-      "affiliate_link": "https://meli.la/1dhq8s1",
-      "detail_url": "/oferta?slug=smart-tv-aoc-50-4k-uhd-50u706678g-com-roku-tv-hdr10-e-comando-de-voz-25595",
-      "price_collected_at": "2026-12-29T18:02:37.664500+00:00"
     },
     {
       "id": 30921,
@@ -2349,23 +2740,6 @@
       "affiliate_link": "https://meli.la/27H8uKE",
       "detail_url": "/oferta?slug=tv-stick-android-4k-com-wi-fi-dual-band-8gb-e-128gb-para-smart-tv-24750",
       "price_collected_at": "2026-12-29T17:04:28.518230+00:00"
-    },
-    {
-      "id": 19085,
-      "slug": "projetor-portatil-hy300-mini-4k-compativel-android-11-wi-fi-5g-bluetooth-smart-portatil-rotacao-180-tela-grande-para-filmes-series-jogos-aulas-e-apresentacoes-home-theater-cinema-hardline-19085",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Projetor Portátil HY300 Mini 4K Compatível Android 11 Wi-Fi 5G Bluetooth Smart Portátil Rotação 180° Tela Grande para Filmes Séries Jogos Aulas e Apresentações Home Theater Cinema - Hardline",
-      "short_description": "",
-      "current_price": "186.00",
-      "original_price": "299.00",
-      "discount_pct": "37.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_718535-MLA118804344680_102026-AB.webp",
-      "affiliate_link": "https://meli.la/32e5Eet",
-      "detail_url": "/oferta?slug=projetor-portatil-hy300-mini-4k-compativel-android-11-wi-fi-5g-bluetooth-smart-portatil-rotacao-180-tela-grande-para-filmes-series-jogos-aulas-e-apresentacoes-home-theater-cinema-hardline-19085",
-      "price_collected_at": "2026-12-29T17:04:28.515908+00:00"
     },
     {
       "id": 23724,
@@ -10885,23 +11259,6 @@
       "price_collected_at": "2026-12-29T16:17:19.378009+00:00"
     },
     {
-      "id": 24802,
-      "slug": "perfume-masculino-banderas-the-icon-eau-de-toilette-200-ml-24802",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Perfume Masculino Banderas The Icon Eau de Toilette 200 ml",
-      "short_description": "",
-      "current_price": "167.00",
-      "original_price": "359.00",
-      "discount_pct": "53.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_921790-MLA101582098967_122025-O.webp",
-      "affiliate_link": "https://meli.la/21HPy4Z",
-      "detail_url": "/oferta?slug=perfume-masculino-banderas-the-icon-eau-de-toilette-200-ml-24802",
-      "price_collected_at": "2026-12-29T16:17:13.728237+00:00"
-    },
-    {
       "id": 14587,
       "slug": "escova-secadora-de-cabelos-soft-beauty-cherry-philco-pec13-1300w-4-em-1-seca-alisa-modela-e-da-volume-14587",
       "marketplace": {
@@ -14266,23 +14623,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B07XPK2DMQ?linkCode=sl2&tag=desconto.bot-20&linkId=8c2432d85eccbb7451ea5085f02f0e7d&th=1",
       "detail_url": "/oferta?slug=guarana-antarctica-diet-lata-12-unidades-de-350ml-2776",
       "price_collected_at": "2026-12-29T14:27:09.171288+00:00"
-    },
-    {
-      "id": 30837,
-      "slug": "fone-de-ouvido-sem-fio-havit-tw982-bluetooth-ate-33-horas-de-duracao-da-bateria-branco-30837",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Fone de Ouvido Sem Fio HAVIT TW982 Bluetooth, Até 33 Horas de Duração da Bateria Branco",
-      "short_description": "",
-      "current_price": "74.95",
-      "original_price": "139.99",
-      "discount_pct": "46.00",
-      "image_url": "https://m.media-amazon.com/images/I/51zG3epivRL._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B0DGGWC139?linkCode=sl2&tag=desconto.bot-20&linkId=17c5c0dbed984d7cb92c61feccf10947&th=1",
-      "detail_url": "/oferta?slug=fone-de-ouvido-sem-fio-havit-tw982-bluetooth-ate-33-horas-de-duracao-da-bateria-branco-30837",
-      "price_collected_at": "2026-12-29T14:23:05.855069+00:00"
     },
     {
       "id": 30838,
@@ -18261,23 +18601,6 @@
       "affiliate_link": "https://meli.la/2JQm16E",
       "detail_url": "/oferta?slug=creatina-monohidratada-250g-growth-supplements-sem-sabor-em-po-75",
       "price_collected_at": "2026-12-29T12:17:03.120735+00:00"
-    },
-    {
-      "id": 11686,
-      "slug": "chinelo-sandalia-havaianas-masculino-top-max-comfort-11686",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Chinelo Sandália Havaianas Masculino Top Max Comfort",
-      "short_description": "",
-      "current_price": "54.00",
-      "original_price": "78.00",
-      "discount_pct": "30.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_744349-MLB117056188426_102026-V-chinelo-sandalia-havaianas-masculino-top-max-comfort.webp",
-      "affiliate_link": "https://meli.la/1gBoSTz",
-      "detail_url": "/oferta?slug=chinelo-sandalia-havaianas-masculino-top-max-comfort-11686",
-      "price_collected_at": "2026-12-29T12:12:35.505667+00:00"
     },
     {
       "id": 184,
@@ -22836,23 +23159,6 @@
       "price_collected_at": "2026-12-28T22:42:12.709572+00:00"
     },
     {
-      "id": 30695,
-      "slug": "geladeira-electrolux-frost-free-380l-autosense-inverter-black-inox-look-if41b-30695",
-      "marketplace": {
-        "code": "shopee",
-        "name": "Shopee"
-      },
-      "title": "Geladeira Electrolux Frost Free 380L AutoSense Inverter Black Inox Look (IF41B)",
-      "short_description": "",
-      "current_price": "2799.00",
-      "original_price": "3110.00",
-      "discount_pct": "10.00",
-      "image_url": "https://cf.shopee.com.br/file/sg-11134201-82634-mlqtugu9kkxx37",
-      "affiliate_link": "https://s.shopee.com.br/7VJ6gDxvLP",
-      "detail_url": "/oferta?slug=geladeira-electrolux-frost-free-380l-autosense-inverter-black-inox-look-if41b-30695",
-      "price_collected_at": "2026-12-28T22:42:06.844293+00:00"
-    },
-    {
       "id": 5898,
       "slug": "camiseta-esportiva-lupo-masculina-dry-academia-confortavel-5898",
       "marketplace": {
@@ -25352,23 +25658,6 @@
       "price_collected_at": "2026-12-28T20:02:19.861361+00:00"
     },
     {
-      "id": 13336,
-      "slug": "oculos-de-sol-saint-germain-dourado-harbor-aviador-uv400-lente-preto-desenho-espelho-13336",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Óculos De Sol Saint Germain Dourado Harbor Aviador Uv400 Lente Preto Desenho Espelho",
-      "short_description": "",
-      "current_price": "59.00",
-      "original_price": "183.00",
-      "discount_pct": "67.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_922132-MLA99949515241_112025-O.webp",
-      "affiliate_link": "https://meli.la/1V5LBkE",
-      "detail_url": "/oferta?slug=oculos-de-sol-saint-germain-dourado-harbor-aviador-uv400-lente-preto-desenho-espelho-13336",
-      "price_collected_at": "2026-12-28T20:02:14.986469+00:00"
-    },
-    {
       "id": 30404,
       "slug": "ar-condicionado-split-samsung-windfree-ai-pro-ar60h09d1-9000-btus-inverter-30404",
       "marketplace": {
@@ -25622,23 +25911,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B0HGG9M7LY?linkCode=sl2&tag=desconto.bot-20&linkId=cfd79399ce89c4a94f2559d01444a696&th=1",
       "detail_url": "/oferta?slug=tanquinho-de-lavar-roupa-mueller-10kg-aquatec-nao-transborda-mlt10f-sistema-aquatec-exclusivo-controle-de-entrada-e-sai-30642",
       "price_collected_at": "2026-12-28T19:32:29.685380+00:00"
-    },
-    {
-      "id": 20450,
-      "slug": "smartwatch-samsung-galaxy-fit3-display-16-grafite64-offofertar-19500r19500der-54900r-54900-20450",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Smartwatch Samsung Galaxy Fit3 Display 1.6\" Grafite",
-      "short_description": "",
-      "current_price": "189.05",
-      "original_price": "549.00",
-      "discount_pct": "66.00",
-      "image_url": "https://m.media-amazon.com/images/I/61o3-pf41tL._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B0CVCLGV1W?linkCode=sl2&tag=desconto.bot-20&linkId=21e476ca6b142f6a7632ecaf08f0d8bd&th=1",
-      "detail_url": "/oferta?slug=smartwatch-samsung-galaxy-fit3-display-16-grafite64-offofertar-19500r19500der-54900r-54900-20450",
-      "price_collected_at": "2026-12-28T19:32:16.898542+00:00"
     },
     {
       "id": 28721,
@@ -27832,23 +28104,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B0G6M52S14?linkCode=sl2&tag=desconto.bot-20&linkId=2e9b4f428cd168a15e8352eed7bc95bc&th=1",
       "detail_url": "/oferta?slug=kit-fran-by-franciny-ehlke-bride-25353",
       "price_collected_at": "2026-12-28T18:17:54.326501+00:00"
-    },
-    {
-      "id": 27091,
-      "slug": "celular-realme-15t-5g-8gb-256gb-smartphone-dual-sim-nfc-preto-27091",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Celular Realme 15t 5g 8gb 256gb Smartphone Dual Sim Nfc Preto",
-      "short_description": "",
-      "current_price": "1961.00",
-      "original_price": "3199.00",
-      "discount_pct": "38.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_974738-MLA97653923753_112025-O.webp",
-      "affiliate_link": "https://meli.la/1yomiP1",
-      "detail_url": "/oferta?slug=celular-realme-15t-5g-8gb-256gb-smartphone-dual-sim-nfc-preto-27091",
-      "price_collected_at": "2026-12-28T18:17:47.113850+00:00"
     },
     {
       "id": 30607,

@@ -1,9 +1,485 @@
 {
   "version": "2.0",
-  "generated_at": "2026-12-29T14:48:23.095648+00:00",
+  "generated_at": "2026-12-29T15:08:19.431142+00:00",
   "site_base_url": "https://descontos-bot.vercel.app",
   "disclosure": "Como Associado da Amazon, ganho por compras qualificadas.",
   "offers": [
+    {
+      "id": 20945,
+      "slug": "perfume-arabe-blind-ecstasy-100ml-bidaya-edp-20945",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Bidaya Parfum Blind Ecstasy 100ml original",
+      "short_description": "",
+      "current_price": "269.00",
+      "original_price": "409.00",
+      "discount_pct": "33.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_686948-MLA108240062270_032026-O.webp",
+      "affiliate_link": "https://meli.la/1CXeMYb",
+      "detail_url": "/oferta?slug=perfume-arabe-blind-ecstasy-100ml-bidaya-edp-20945",
+      "price_collected_at": "2026-12-29T15:07:52.865418+00:00"
+    },
+    {
+      "id": 20085,
+      "slug": "camisas-termica-feminina-voker-protecao-uv-dry-fit-academia-20085",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Camisas Térmica Feminina Voker Proteção Uv Dry Fit Academia",
+      "short_description": "",
+      "current_price": "36.00",
+      "original_price": "49.00",
+      "discount_pct": "26.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_625165-MLB120692535685_112026-V-camisas-termica-feminina-voker-proteco-uv-dry-fit-academia.webp",
+      "affiliate_link": "https://meli.la/2oyzTYG",
+      "detail_url": "/oferta?slug=camisas-termica-feminina-voker-protecao-uv-dry-fit-academia-20085",
+      "price_collected_at": "2026-12-29T15:07:43.344293+00:00"
+    },
+    {
+      "id": 12742,
+      "slug": "camiseta-vans-masculina-full-patch-back-preta-12742",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Camiseta Vans Masculina Full Patch Back Preta",
+      "short_description": "",
+      "current_price": "96.00",
+      "original_price": "169.00",
+      "discount_pct": "43.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_933959-MLB93425651740_092025-V-camiseta-vans-masculina-full-patch-back-preta.webp",
+      "affiliate_link": "https://meli.la/1e8Hkgw",
+      "detail_url": "/oferta?slug=camiseta-vans-masculina-full-patch-back-preta-12742",
+      "price_collected_at": "2026-12-29T15:07:36.248444+00:00"
+    },
+    {
+      "id": 12716,
+      "slug": "kit-6-pares-meia-soquete-mash-sapatilha-cano-baixo-12716",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Kit 6 Pares Meia Soquete Mash Sapatilha Cano Baixo",
+      "short_description": "",
+      "current_price": "32.00",
+      "original_price": "72.00",
+      "discount_pct": "55.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_875248-MLB122565530209_112026-V-kit-6-pares-meia-soquete-mash-sapatilha-cano-baixo.webp",
+      "affiliate_link": "https://meli.la/2sQE9EX",
+      "detail_url": "/oferta?slug=kit-6-pares-meia-soquete-mash-sapatilha-cano-baixo-12716",
+      "price_collected_at": "2026-12-29T15:07:32.084413+00:00"
+    },
+    {
+      "id": 2735,
+      "slug": "trapiche-vinho-tinto-vineyards-cabernet-sauvignon-750-ml-cabernet-sauvignon-2735",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Vinho Tinto Trapiche Vineyards, Cabernet Sauvignon, 750ml",
+      "short_description": "",
+      "current_price": "29.65",
+      "original_price": "48.12",
+      "discount_pct": "38.00",
+      "image_url": "https://m.media-amazon.com/images/I/61O-60X123L._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B08DPLQZCZ?linkCode=sl2&tag=desconto.bot-20&linkId=1a9c99b3899bad3906c7a692a676b490&th=1",
+      "detail_url": "/oferta?slug=trapiche-vinho-tinto-vineyards-cabernet-sauvignon-750-ml-cabernet-sauvignon-2735",
+      "price_collected_at": "2026-12-29T15:07:22.607926+00:00"
+    },
+    {
+      "id": 30853,
+      "slug": "chinelo-havaianas-brasil-twist-30853",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Chinelo Havaianas Brasil Twist",
+      "short_description": "",
+      "current_price": "45.12",
+      "original_price": "94.99",
+      "discount_pct": "53.00",
+      "image_url": "https://m.media-amazon.com/images/I/61zxnxw2FKL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0GQ3R4VRC?linkCode=sl2&tag=desconto.bot-20&linkId=0d0167170c9c6772474523269b221763&th=1",
+      "detail_url": "/oferta?slug=chinelo-havaianas-brasil-twist-30853",
+      "price_collected_at": "2026-12-29T15:07:10.272206+00:00"
+    },
+    {
+      "id": 4726,
+      "slug": "creatina-hardcore-100-pura-120-capsulas-energia-e-forca-integralmedica-sem-sabor-4726",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Creatina Integralmédica Hardcore em cápsula Sem sabor x 105g de 120 un",
+      "short_description": "",
+      "current_price": "33.00",
+      "original_price": "58.00",
+      "discount_pct": "42.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_833789-MLA100590939374_122025-O.webp",
+      "affiliate_link": "https://meli.la/1fCvWM7",
+      "detail_url": "/oferta?slug=creatina-hardcore-100-pura-120-capsulas-energia-e-forca-integralmedica-sem-sabor-4726",
+      "price_collected_at": "2026-12-29T15:07:02.351025+00:00"
+    },
+    {
+      "id": 20923,
+      "slug": "kerastase-blond-absolu-cicaplasme-serum-termoprotector-para-cabelo-loiro-tingido-ou-descolorido-sem-enxague-com-filtro-uv-protege-nutre-e-controla-o-frizz-150-ml-20923",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Kérastase Blond Absolu Cicaplasme Sérum Termoprotector para Cabelo Loiro, Tingido ou Descolorido, Sem Enxágue, com Filtro UV, Protege, Nutre e Controla o Frizz, 150 ml",
+      "short_description": "",
+      "current_price": "273.00",
+      "original_price": "357.00",
+      "discount_pct": "23.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_966550-MLA99425749888_112025-O.webp",
+      "affiliate_link": "https://meli.la/1eyxmy4",
+      "detail_url": "/oferta?slug=kerastase-blond-absolu-cicaplasme-serum-termoprotector-para-cabelo-loiro-tingido-ou-descolorido-sem-enxague-com-filtro-uv-protege-nutre-e-controla-o-frizz-150-ml-20923",
+      "price_collected_at": "2026-12-29T15:02:55.033213+00:00"
+    },
+    {
+      "id": 3101,
+      "slug": "notebook-samsung-galaxy-book4-intel-u300-120-ghz-ate-44ghz-8-mb-l3-cache-windows-11-home-8gb-256gb-ssd-uhd-graphics-156-full-hd-led-155kg-grafite-3101",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Notebook Samsung Galaxy Book4 Intel® U300 (1.20 Ghz, até 4.4GHz, 8 MB L3 Cache), Windows 11 Home, 8GB, 256GB SSD, UHD Graphics, 15.6'' Full HD LED, 1.55kg",
+      "short_description": "",
+      "current_price": "3100.00",
+      "original_price": "3299.00",
+      "discount_pct": "6.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_821317-MLA113071923402_072026-O.webp",
+      "affiliate_link": "https://meli.la/333dENi",
+      "detail_url": "/oferta?slug=notebook-samsung-galaxy-book4-intel-u300-120-ghz-ate-44ghz-8-mb-l3-cache-windows-11-home-8gb-256gb-ssd-uhd-graphics-156-full-hd-led-155kg-grafite-3101",
+      "price_collected_at": "2026-12-29T15:02:42.133271+00:00"
+    },
+    {
+      "id": 16814,
+      "slug": "maquininha-3-em-1-kemei-km-1910-aparador-pelo-corpo-agua-resistente-16814",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Maquininha 3 Em 1 Kemei KM-1910 Aparador Pelo Corpo Água Resistente",
+      "short_description": "",
+      "current_price": "58.00",
+      "original_price": "58.00",
+      "discount_pct": "0.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_916108-MLA99449118580_112025-O.webp",
+      "affiliate_link": "https://meli.la/185efN5",
+      "detail_url": "/oferta?slug=maquininha-3-em-1-kemei-km-1910-aparador-pelo-corpo-agua-resistente-16814",
+      "price_collected_at": "2026-12-29T15:02:37.905274+00:00"
+    },
+    {
+      "id": 25565,
+      "slug": "perfume-masculino-jpg-le-beau-narcisse-edp-75-ml-25565",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume masculino Jpg Le Beau Narcisse Edp 75 ml",
+      "short_description": "",
+      "current_price": "638.00",
+      "original_price": "709.00",
+      "discount_pct": "10.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_644556-MLA112739186419_062026-O.webp",
+      "affiliate_link": "https://meli.la/2sDDx23",
+      "detail_url": "/oferta?slug=perfume-masculino-jpg-le-beau-narcisse-edp-75-ml-25565",
+      "price_collected_at": "2026-12-29T15:02:32.991297+00:00"
+    },
+    {
+      "id": 1482,
+      "slug": "calca-sarja-social-masculina-esporte-fino-com-elastano-1482",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Calça Sarja Social Masculina Esporte Fino Com Elastano",
+      "short_description": "",
+      "current_price": "78.00",
+      "original_price": "85.00",
+      "discount_pct": "8.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_797798-MLB117746531181_092026-V-calca-sarja-social-masculina-esporte-fino-com-elastano.webp",
+      "affiliate_link": "https://meli.la/33gtPJj",
+      "detail_url": "/oferta?slug=calca-sarja-social-masculina-esporte-fino-com-elastano-1482",
+      "price_collected_at": "2026-12-29T15:02:28.123261+00:00"
+    },
+    {
+      "id": 30851,
+      "slug": "relogio-esportivo-betdow-fb060-tela-hd-a-prova-ip68-139-preto-30851",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Relógio Esportivo Betdow Fb060 Tela Hd A Prova Ip68 1.39 Preto",
+      "short_description": "",
+      "current_price": "399.00",
+      "original_price": "399.00",
+      "discount_pct": "0.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_940970-MLB113647199773_062026-V-relogio-esportivo-betdow-fb060-tela-hd-a-prova-ip68-139-preto.webp",
+      "affiliate_link": "https://produto.mercadolivre.com.br/MLB-4787857779-relogio-esportivo-betdow-fb060-tela-hd-a-prova-ip68-139-preto-_JM",
+      "detail_url": "/oferta?slug=relogio-esportivo-betdow-fb060-tela-hd-a-prova-ip68-139-preto-30851",
+      "price_collected_at": "2026-12-29T15:02:20.133421+00:00"
+    },
+    {
+      "id": 88,
+      "slug": "creatina-monohidratada-1kg-soldiers-nutrition-100-pura-importada-alta-performance-musculo-treino-sem-sabor-88",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Creatina Soldiers Nutrition em pó Sem sabor x 1kg",
+      "short_description": "",
+      "current_price": "68.00",
+      "original_price": "99.00",
+      "discount_pct": "31.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_688379-MLB118205018580_102026-O.webp",
+      "affiliate_link": "https://meli.la/2kicsTn",
+      "detail_url": "/oferta?slug=creatina-monohidratada-1kg-soldiers-nutrition-100-pura-importada-alta-performance-musculo-treino-sem-sabor-88",
+      "price_collected_at": "2026-12-29T15:02:15.673910+00:00"
+    },
+    {
+      "id": 30852,
+      "slug": "bebida-mista-brutal-fruit-spritzer-ruby-apple-long-neck-275ml-30852",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Bebida Mista Brutal Fruit Spritzer, Ruby Apple, Long Neck 275ml",
+      "short_description": "",
+      "current_price": "8.72",
+      "original_price": "10.99",
+      "discount_pct": "21.00",
+      "image_url": "https://m.media-amazon.com/images/I/51HKu4Bj5xL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0F4MJ6YCS?linkCode=sl2&tag=desconto.bot-20&linkId=6cc0030f1ce7b02b2951fb692ac478c3&th=1",
+      "detail_url": "/oferta?slug=bebida-mista-brutal-fruit-spritzer-ruby-apple-long-neck-275ml-30852",
+      "price_collected_at": "2026-12-29T15:02:10.210355+00:00"
+    },
+    {
+      "id": 2393,
+      "slug": "cadeira-escritorio-presidente-ergonomica-arcanis-preto-marqs-home-com-suporte-apoio-lombar-tecido-mesh-premium-resistente-profissional-regulagem-ajuste-de-altura-malha-2393",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Cadeira De Escritorio Ergonomica Nr17 Presidente Arcanis Marqs Home 180kg Resistente Reclinavel Giratoria Com Tecido Respirável Mesh Suporte Lombar Apoio Cabeça Confortavel Para Home Office Preta",
+      "short_description": "",
+      "current_price": "459.00",
+      "original_price": "799.00",
+      "discount_pct": "42.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_759378-MLA122837602092_122026-O.webp",
+      "affiliate_link": "https://meli.la/1sU2Adj",
+      "detail_url": "/oferta?slug=cadeira-escritorio-presidente-ergonomica-arcanis-preto-marqs-home-com-suporte-apoio-lombar-tecido-mesh-premium-resistente-profissional-regulagem-ajuste-de-altura-malha-2393",
+      "price_collected_at": "2026-12-29T14:57:49.388983+00:00"
+    },
+    {
+      "id": 24846,
+      "slug": "perfume-nautica-voyage-sport-eau-de-toilette-masculino-100ml-24846",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Perfume Nautica Voyage Sport Eau de Toilette Masculino 100ml",
+      "short_description": "",
+      "current_price": "86.00",
+      "original_price": "86.00",
+      "discount_pct": "0.00",
+      "image_url": "https://m.media-amazon.com/images/I/51qs6+IaX-L._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B01HT60GU6?linkCode=sl2&tag=desconto.bot-20&linkId=d06b5c8f9f46594f4c525dcb16d448ec&th=1",
+      "detail_url": "/oferta?slug=perfume-nautica-voyage-sport-eau-de-toilette-masculino-100ml-24846",
+      "price_collected_at": "2026-12-29T14:57:44.923226+00:00"
+    },
+    {
+      "id": 29253,
+      "slug": "coffee-mais-cafe-super-especial-arara-em-graos-100-arabica-torra-media-250g-29253",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Coffee Mais │Café Super Especial ARARA em Grãos │100% Arábica │ Torra Média │250g",
+      "short_description": "",
+      "current_price": "23.18",
+      "original_price": "28.90",
+      "discount_pct": "20.00",
+      "image_url": "https://m.media-amazon.com/images/I/71UsilxHuVL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B09MWN12GJ?linkCode=sl2&tag=desconto.bot-20&linkId=26073a2b88288a96005fd245b6a46eba&th=1",
+      "detail_url": "/oferta?slug=coffee-mais-cafe-super-especial-arara-em-graos-100-arabica-torra-media-250g-29253",
+      "price_collected_at": "2026-12-29T14:57:35.204690+00:00"
+    },
+    {
+      "id": 30594,
+      "slug": "tenis-under-armour-charged-endless-30594",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Tênis Under Armour Charged Endless",
+      "short_description": "",
+      "current_price": "254.90",
+      "original_price": "399.99",
+      "discount_pct": "36.00",
+      "image_url": "https://m.media-amazon.com/images/I/519TnpFRBfL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0HKYGFG71?linkCode=sl2&tag=desconto.bot-20&linkId=7ffecd3472d52186e8b2d6cf9ce19482&th=1",
+      "detail_url": "/oferta?slug=tenis-under-armour-charged-endless-30594",
+      "price_collected_at": "2026-12-29T14:57:25.428805+00:00"
+    },
+    {
+      "id": 23372,
+      "slug": "havaianas-top-branca-original-em-promocao-23372",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Havaianas Top Branca Original Em Promoção",
+      "short_description": "",
+      "current_price": "36.00",
+      "original_price": "64.00",
+      "discount_pct": "43.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_988567-MLB72406048595_102023-V-havaianas-top-branca-original-em-promoco.webp",
+      "affiliate_link": "https://meli.la/1pXL5ak",
+      "detail_url": "/oferta?slug=havaianas-top-branca-original-em-promocao-23372",
+      "price_collected_at": "2026-12-29T14:57:17.599251+00:00"
+    },
+    {
+      "id": 30850,
+      "slug": "aparelho-de-jantarcha-porto-brasil-organico-petroleum-stoneware-30-pecas-cinza-30850",
+      "marketplace": {
+        "code": "shopee",
+        "name": "Shopee"
+      },
+      "title": "Aparelho de Jantar/Chá Porto Brasil Orgânico Petroleum | Stoneware, 30 Peças, Cinza",
+      "short_description": "",
+      "current_price": "629.90",
+      "original_price": "636.26",
+      "discount_pct": "1.00",
+      "image_url": "https://cf.shopee.com.br/file/sg-11134201-824io-mpia1kayhurm91",
+      "affiliate_link": "https://s.shopee.com.br/5LEdBCs4ip",
+      "detail_url": "/oferta?slug=aparelho-de-jantarcha-porto-brasil-organico-petroleum-stoneware-30-pecas-cinza-30850",
+      "price_collected_at": "2026-12-29T14:57:12.298752+00:00"
+    },
+    {
+      "id": 19423,
+      "slug": "heinz-maionese-tradicional-390g-19423",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Heinz Maionese Tradicional 390G",
+      "short_description": "",
+      "current_price": "10.30",
+      "original_price": "14.89",
+      "discount_pct": "31.00",
+      "image_url": "https://m.media-amazon.com/images/I/51+3P6T31HL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B07YN9ZY5D?linkCode=sl2&tag=desconto.bot-20&linkId=31ee3a87f0411359056ae0722e5a9238&th=1",
+      "detail_url": "/oferta?slug=heinz-maionese-tradicional-390g-19423",
+      "price_collected_at": "2026-12-29T14:57:08.690789+00:00"
+    },
+    {
+      "id": 30848,
+      "slug": "macarico-portatil-lideranca-com-2-refis-para-gas-butano-e-culinaria-30848",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Maçarico Portátil Liderança com 2 Refis Para Gás Butano e Culinária",
+      "short_description": "",
+      "current_price": "36.00",
+      "original_price": "66.00",
+      "discount_pct": "45.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_998818-MLA117112636462_102026-O.webp",
+      "affiliate_link": "https://meli.la/1NhDxqM",
+      "detail_url": "/oferta?slug=macarico-portatil-lideranca-com-2-refis-para-gas-butano-e-culinaria-30848",
+      "price_collected_at": "2026-12-29T14:52:54.928616+00:00"
+    },
+    {
+      "id": 12469,
+      "slug": "kit-presente-eudora-kiss-me-now-perfume-feminino-gloss-lapis-12469",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Kit Presente Eudora Kiss Me Now Colônia Gloss e Lápis",
+      "short_description": "",
+      "current_price": "98.00",
+      "original_price": "98.00",
+      "discount_pct": "0.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_846475-MLA111085373245_042026-O.webp",
+      "affiliate_link": "https://meli.la/2ESwixu",
+      "detail_url": "/oferta?slug=kit-presente-eudora-kiss-me-now-perfume-feminino-gloss-lapis-12469",
+      "price_collected_at": "2026-12-29T14:52:46.636368+00:00"
+    },
+    {
+      "id": 25930,
+      "slug": "palmilha-de-gel-anatomica-confortavel-25930",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Palmilha De Gel Anatomica Confortável",
+      "short_description": "",
+      "current_price": "23.00",
+      "original_price": "26.00",
+      "discount_pct": "11.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_688971-MLB90551657526_082025-V-palmilha-de-gel-anatomica-confortavel.webp",
+      "affiliate_link": "https://meli.la/1BYa8XK",
+      "detail_url": "/oferta?slug=palmilha-de-gel-anatomica-confortavel-25930",
+      "price_collected_at": "2026-12-29T14:52:41.820088+00:00"
+    },
+    {
+      "id": 30849,
+      "slug": "espumante-salton-poetica-rose-demisec-750-ml-30849",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Espumante Salton Poetica Rose Demisec 750 ml",
+      "short_description": "",
+      "current_price": "29.99",
+      "original_price": "42.00",
+      "discount_pct": "29.00",
+      "image_url": "https://m.media-amazon.com/images/I/31Ql4SMz-9L._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0H4S4F9V3?linkCode=sl2&tag=desconto.bot-20&linkId=f9217020965ee30e2ff3a211599e834a&th=1",
+      "detail_url": "/oferta?slug=espumante-salton-poetica-rose-demisec-750-ml-30849",
+      "price_collected_at": "2026-12-29T14:52:15.828862+00:00"
+    },
+    {
+      "id": 19435,
+      "slug": "kit-2-chinelos-estampados-polo-wear-19435",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Kit 2 Chinelos Estampados Polo Wear",
+      "short_description": "",
+      "current_price": "59.00",
+      "original_price": "99.00",
+      "discount_pct": "40.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_695648-MLB118262083275_092026-V-kit-2-chinelos-estampados-polo-wear.webp",
+      "affiliate_link": "https://meli.la/2YmMQdU",
+      "detail_url": "/oferta?slug=kit-2-chinelos-estampados-polo-wear-19435",
+      "price_collected_at": "2026-12-29T14:52:10.799506+00:00"
+    },
+    {
+      "id": 30841,
+      "slug": "camiseta-calvin-klein-jeans-reissue-peito-masculina-30841",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Camiseta Calvin Klein Jeans Reissue Peito Masculina",
+      "short_description": "",
+      "current_price": "75.99",
+      "original_price": "199.00",
+      "discount_pct": "61.00",
+      "image_url": "https://m.media-amazon.com/images/I/514PCY8drDL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B08T9V8RJX?linkCode=sl2&tag=desconto.bot-20&linkId=2729a3fd6af7911d2e0be58cfff9b1d8&th=1",
+      "detail_url": "/oferta?slug=camiseta-calvin-klein-jeans-reissue-peito-masculina-30841",
+      "price_collected_at": "2026-12-29T14:52:05.410788+00:00"
+    },
     {
       "id": 21073,
       "slug": "wap-aspirador-de-po-automotivo-car-12v2-portatil-420ml-com-recipiente-removivel-e-filtro-lavavel-180w-12vdc-21073",
@@ -226,23 +702,6 @@
       "price_collected_at": "2026-12-29T14:40:46.894324+00:00"
     },
     {
-      "id": 19435,
-      "slug": "kit-2-chinelos-estampados-polo-wear-19435",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Kit 2 Chinelos Estampados Polo Wear",
-      "short_description": "",
-      "current_price": "59.00",
-      "original_price": "99.00",
-      "discount_pct": "40.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_695648-MLB118262083275_092026-V-kit-2-chinelos-estampados-polo-wear.webp",
-      "affiliate_link": "https://meli.la/2YmMQdU",
-      "detail_url": "/oferta?slug=kit-2-chinelos-estampados-polo-wear-19435",
-      "price_collected_at": "2026-12-29T14:40:39.702274+00:00"
-    },
-    {
       "id": 9483,
       "slug": "protetor-solar-em-bastao-com-cor-fps-9530-9483",
       "marketplace": {
@@ -462,23 +921,6 @@
       "affiliate_link": "https://meli.la/21GGT4m",
       "detail_url": "/oferta?slug=protetor-solar-facial-loreal-paris-antirrugas-fps-30-40g-30840",
       "price_collected_at": "2026-12-29T14:32:35.520396+00:00"
-    },
-    {
-      "id": 30841,
-      "slug": "camiseta-calvin-klein-jeans-reissue-peito-masculina-30841",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Camiseta Calvin Klein Jeans Reissue Peito Masculina",
-      "short_description": "",
-      "current_price": "75.99",
-      "original_price": "199.00",
-      "discount_pct": "61.00",
-      "image_url": "https://m.media-amazon.com/images/I/514PCY8drDL._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B08T9V8RJX?linkCode=sl2&tag=desconto.bot-20&linkId=2729a3fd6af7911d2e0be58cfff9b1d8&th=1",
-      "detail_url": "/oferta?slug=camiseta-calvin-klein-jeans-reissue-peito-masculina-30841",
-      "price_collected_at": "2026-12-29T14:32:10.363091+00:00"
     },
     {
       "id": 999,
@@ -751,23 +1193,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B005JNT6LM?linkCode=sl2&tag=desconto.bot-20&linkId=793733a72c4edc97d88b033db716f9d2&th=1",
       "detail_url": "/oferta?slug=barilla-molho-de-tomate-napoletana-400g-25900",
       "price_collected_at": "2026-12-29T14:17:41.808943+00:00"
-    },
-    {
-      "id": 20085,
-      "slug": "camisas-termica-feminina-voker-protecao-uv-dry-fit-academia-20085",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Camisas Térmica Feminina Voker Proteção Uv Dry Fit Academia",
-      "short_description": "",
-      "current_price": "36.00",
-      "original_price": "49.00",
-      "discount_pct": "26.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_625165-MLB120692535685_112026-V-camisas-termica-feminina-voker-proteco-uv-dry-fit-academia.webp",
-      "affiliate_link": "https://meli.la/2oyzTYG",
-      "detail_url": "/oferta?slug=camisas-termica-feminina-voker-protecao-uv-dry-fit-academia-20085",
-      "price_collected_at": "2026-12-29T14:17:33.437998+00:00"
     },
     {
       "id": 25161,
@@ -1144,23 +1569,6 @@
       "price_collected_at": "2026-12-29T14:02:09.237754+00:00"
     },
     {
-      "id": 4726,
-      "slug": "creatina-hardcore-100-pura-120-capsulas-energia-e-forca-integralmedica-sem-sabor-4726",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Creatina Integralmédica Hardcore em cápsula Sem sabor x 105g de 120 un",
-      "short_description": "",
-      "current_price": "33.00",
-      "original_price": "58.00",
-      "discount_pct": "42.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_833789-MLA100590939374_122025-O.webp",
-      "affiliate_link": "https://meli.la/1fCvWM7",
-      "detail_url": "/oferta?slug=creatina-hardcore-100-pura-120-capsulas-energia-e-forca-integralmedica-sem-sabor-4726",
-      "price_collected_at": "2026-12-29T14:02:03.174666+00:00"
-    },
-    {
       "id": 384,
       "slug": "gato-panda-kit-5-potes-de-vidro-retangular-com-tampa-hermetica-640ml-branco-ou-azul-384",
       "marketplace": {
@@ -1193,23 +1601,6 @@
       "affiliate_link": "https://meli.la/1yt331P",
       "detail_url": "/oferta?slug=shoulder-bag-mini-bolsa-transversal-esportiva-resistente-16476",
       "price_collected_at": "2026-12-29T13:55:35.626847+00:00"
-    },
-    {
-      "id": 23372,
-      "slug": "havaianas-top-branca-original-em-promocao-23372",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Havaianas Top Branca Original Em Promoção",
-      "short_description": "",
-      "current_price": "36.00",
-      "original_price": "64.00",
-      "discount_pct": "43.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_988567-MLB72406048595_102023-V-havaianas-top-branca-original-em-promoco.webp",
-      "affiliate_link": "https://meli.la/1pXL5ak",
-      "detail_url": "/oferta?slug=havaianas-top-branca-original-em-promocao-23372",
-      "price_collected_at": "2026-12-29T13:55:18.228138+00:00"
     },
     {
       "id": 23044,
@@ -12228,23 +12619,6 @@
       "price_collected_at": "2026-12-29T11:57:14.102758+00:00"
     },
     {
-      "id": 24846,
-      "slug": "perfume-nautica-voyage-sport-eau-de-toilette-masculino-100ml-24846",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Perfume Nautica Voyage Sport Eau de Toilette Masculino 100ml",
-      "short_description": "",
-      "current_price": "86.00",
-      "original_price": "86.00",
-      "discount_pct": "0.00",
-      "image_url": "https://m.media-amazon.com/images/I/51qs6+IaX-L._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B01HT60GU6?linkCode=sl2&tag=desconto.bot-20&linkId=d06b5c8f9f46594f4c525dcb16d448ec&th=1",
-      "detail_url": "/oferta?slug=perfume-nautica-voyage-sport-eau-de-toilette-masculino-100ml-24846",
-      "price_collected_at": "2026-12-29T11:57:09.747841+00:00"
-    },
-    {
       "id": 16377,
       "slug": "coqueteleira-shaker-branca-academia-600ml-3vs-nutrition-16377",
       "marketplace": {
@@ -15864,23 +16238,6 @@
       "affiliate_link": "https://meli.la/2eqA5dq",
       "detail_url": "/oferta?slug=deo-parfum-natura-essencial-desejos-feminino-100ml-30707",
       "price_collected_at": "2026-12-28T23:42:06.865266+00:00"
-    },
-    {
-      "id": 12716,
-      "slug": "kit-6-pares-meia-soquete-mash-sapatilha-cano-baixo-12716",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Kit 6 Pares Meia Soquete Mash Sapatilha Cano Baixo",
-      "short_description": "",
-      "current_price": "32.00",
-      "original_price": "72.00",
-      "discount_pct": "55.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_875248-MLB122565530209_112026-V-kit-6-pares-meia-soquete-mash-sapatilha-cano-baixo.webp",
-      "affiliate_link": "https://meli.la/2sQE9EX",
-      "detail_url": "/oferta?slug=kit-6-pares-meia-soquete-mash-sapatilha-cano-baixo-12716",
-      "price_collected_at": "2026-12-28T23:42:02.979033+00:00"
     },
     {
       "id": 30706,
@@ -24043,23 +24400,6 @@
       "price_collected_at": "2026-12-28T17:57:12.584416+00:00"
     },
     {
-      "id": 30594,
-      "slug": "tenis-under-armour-charged-endless-30594",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Tênis Under Armour Charged Endless",
-      "short_description": "",
-      "current_price": "254.90",
-      "original_price": "399.99",
-      "discount_pct": "36.00",
-      "image_url": "https://m.media-amazon.com/images/I/519TnpFRBfL._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B0HKYGFG71?linkCode=sl2&tag=desconto.bot-20&linkId=7ffecd3472d52186e8b2d6cf9ce19482&th=1",
-      "detail_url": "/oferta?slug=tenis-under-armour-charged-endless-30594",
-      "price_collected_at": "2026-12-28T17:53:06.978779+00:00"
-    },
-    {
       "id": 30595,
       "slug": "kit-organizador-de-mala-8-pecas-packing-cubes-com-compressao-porta-sapatos-necessaire-transparente-roupas-sujas-para-viage-30595",
       "marketplace": {
@@ -28274,23 +28614,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B07XTR3YQ6?linkCode=sl2&tag=desconto.bot-20&linkId=9a31c651a3b1cb62f3d4a24b55e6a3f6&th=1",
       "detail_url": "/oferta?slug=salton-espumante-prosecco-brut-750-ml-26941",
       "price_collected_at": "2026-12-28T13:07:40.815373+00:00"
-    },
-    {
-      "id": 2735,
-      "slug": "trapiche-vinho-tinto-vineyards-cabernet-sauvignon-750-ml-cabernet-sauvignon-2735",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Vinho Tinto Trapiche Vineyards, Cabernet Sauvignon, 750ml",
-      "short_description": "",
-      "current_price": "32.11",
-      "original_price": "48.12",
-      "discount_pct": "33.00",
-      "image_url": "https://m.media-amazon.com/images/I/61O-60X123L._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B08DPLQZCZ?linkCode=sl2&tag=desconto.bot-20&linkId=1a9c99b3899bad3906c7a692a676b490&th=1",
-      "detail_url": "/oferta?slug=trapiche-vinho-tinto-vineyards-cabernet-sauvignon-750-ml-cabernet-sauvignon-2735",
-      "price_collected_at": "2026-12-28T13:07:31.916236+00:00"
     },
     {
       "id": 26362,

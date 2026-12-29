@@ -1,9 +1,587 @@
 {
   "version": "2.0",
-  "generated_at": "2026-12-29T17:54:12.710031+00:00",
+  "generated_at": "2026-12-29T18:18:31.475921+00:00",
   "site_base_url": "https://descontos-bot.vercel.app",
   "disclosure": "Como Associado da Amazon, ganho por compras qualificadas.",
   "offers": [
+    {
+      "id": 290,
+      "slug": "camisa-termica-voker-segunda-pele-protecao-solar-uv-dry-fit-290",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Camisa Térmica Voker Segunda Pele Proteção Solar Uv Dry Fit",
+      "short_description": "",
+      "current_price": "38.00",
+      "original_price": "54.00",
+      "discount_pct": "29.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_749887-MLB93844774361_092025-V-camisa-termica-voker-segunda-pele-proteco-solar-uv-dry-fit.webp",
+      "affiliate_link": "https://meli.la/1uJYVmC",
+      "detail_url": "/oferta?slug=camisa-termica-voker-segunda-pele-protecao-solar-uv-dry-fit-290",
+      "price_collected_at": "2026-12-29T18:18:01.634254+00:00"
+    },
+    {
+      "id": 11654,
+      "slug": "colonia-club-6-fever-95ml-eudora-11654",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Colônia Club 6 Fever 95ml - Eudora",
+      "short_description": "",
+      "current_price": "98.00",
+      "original_price": "98.00",
+      "discount_pct": "0.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_654116-MLU77791384719_072024-O.webp",
+      "affiliate_link": "https://meli.la/2uqcWkz",
+      "detail_url": "/oferta?slug=colonia-club-6-fever-95ml-eudora-11654",
+      "price_collected_at": "2026-12-29T18:17:57.004088+00:00"
+    },
+    {
+      "id": 25626,
+      "slug": "homem-identidad-100ml-aroma-a-ti-25626",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Homem Identidad 100ml - Aroma A Ti",
+      "short_description": "",
+      "current_price": "179.00",
+      "original_price": "179.00",
+      "discount_pct": "0.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_901803-MLA110853841057_042026-O.webp",
+      "affiliate_link": "https://meli.la/2iBC19P",
+      "detail_url": "/oferta?slug=homem-identidad-100ml-aroma-a-ti-25626",
+      "price_collected_at": "2026-12-29T18:17:51.980213+00:00"
+    },
+    {
+      "id": 30785,
+      "slug": "ar-condicionado-aiwa-split-high-wall-high-inverter-12000-btus-frio-aws-ac-12f-eu-220v-30785",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Ar Condicionado AIWA Split High Wall High Inverter 12.000 BTUs Frio AWS-AC-12F-EU 220V",
+      "short_description": "",
+      "current_price": "2071.53",
+      "original_price": "2199.00",
+      "discount_pct": "6.00",
+      "image_url": "https://m.media-amazon.com/images/I/510HZmqavkL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0FYJ1RKKP?linkCode=sl2&tag=desconto.bot-20&linkId=b585305116361c9a6d8000e72bac9e22&th=1",
+      "detail_url": "/oferta?slug=ar-condicionado-aiwa-split-high-wall-high-inverter-12000-btus-frio-aws-ac-12f-eu-220v-30785",
+      "price_collected_at": "2026-12-29T18:17:48.120136+00:00"
+    },
+    {
+      "id": 30925,
+      "slug": "pampers-shampoo-glicerina-400ml-embalagem-com-3-30925",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Pampers Shampoo Glicerina 400ml (Embalagem com 3)",
+      "short_description": "",
+      "current_price": "53.97",
+      "original_price": "89.70",
+      "discount_pct": "40.00",
+      "image_url": "https://m.media-amazon.com/images/I/71LY0vqENLL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0HK29V5KB?linkCode=sl2&tag=desconto.bot-20&linkId=916ff69371e5556f03c3f6d144087403&th=1",
+      "detail_url": "/oferta?slug=pampers-shampoo-glicerina-400ml-embalagem-com-3-30925",
+      "price_collected_at": "2026-12-29T18:17:36.401023+00:00"
+    },
+    {
+      "id": 27399,
+      "slug": "dove-sabonete-em-barra-original-90g-6-unidades-limpeza-diaria-fragrancia-pack-dove-27399",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Dove Sabonete em Barra Original 90g 6 Unidades | Limpeza diária, fragrância pack dove",
+      "short_description": "",
+      "current_price": "23.39",
+      "original_price": "37.11",
+      "discount_pct": "37.00",
+      "image_url": "https://m.media-amazon.com/images/I/61rVNinkHTL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B07LFFGZ93?linkCode=sl2&tag=desconto.bot-20&linkId=3317615ab17f2b0f2595507fa8a330aa&th=1",
+      "detail_url": "/oferta?slug=dove-sabonete-em-barra-original-90g-6-unidades-limpeza-diaria-fragrancia-pack-dove-27399",
+      "price_collected_at": "2026-12-29T18:17:24.510624+00:00"
+    },
+    {
+      "id": 27664,
+      "slug": "pasta-de-amendoim-power-one-1kg-integral-natural-27664",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Pasta De Amendoim Power One 1kg Integral Natural",
+      "short_description": "",
+      "current_price": "29.00",
+      "original_price": "29.00",
+      "discount_pct": "0.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_963210-MLB119118044941_102026-V-pasta-de-amendoim-power-one-1kg-integral-natural.webp",
+      "affiliate_link": "https://meli.la/2Z21WXv",
+      "detail_url": "/oferta?slug=pasta-de-amendoim-power-one-1kg-integral-natural-27664",
+      "price_collected_at": "2026-12-29T18:17:18.576679+00:00"
+    },
+    {
+      "id": 30926,
+      "slug": "smart-tv-55-haier-h55k85gux-ai-4k-google-tv-60hz-30926",
+      "marketplace": {
+        "code": "shopee",
+        "name": "Shopee"
+      },
+      "title": "Smart TV 55 Haier H55K85GUX AI 4K Google TV 60Hz",
+      "short_description": "",
+      "current_price": "2199.00",
+      "original_price": "2416.48",
+      "discount_pct": "9.00",
+      "image_url": "https://cf.shopee.com.br/file/sg-11134201-8259d-mwu0yb8gsyyvfb",
+      "affiliate_link": "https://s.shopee.com.br/9fNcYuEjSY",
+      "detail_url": "/oferta?slug=smart-tv-55-haier-h55k85gux-ai-4k-google-tv-60hz-30926",
+      "price_collected_at": "2026-12-29T18:17:13.824868+00:00"
+    },
+    {
+      "id": 8596,
+      "slug": "omo-lavagem-perfeita-sabao-liquido-5l-8596",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Omo Sabão Líquido Lavagem Perfeita 5l - Tampa pode Variar",
+      "short_description": "",
+      "current_price": "52.98",
+      "original_price": "67.53",
+      "discount_pct": "22.00",
+      "image_url": "https://m.media-amazon.com/images/I/71spMnMKUAL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B07DYHDXX8?linkCode=sl2&tag=desconto.bot-20&linkId=ac5d4f7f977bc287fa8ab62fca1f0c21&th=1",
+      "detail_url": "/oferta?slug=omo-lavagem-perfeita-sabao-liquido-5l-8596",
+      "price_collected_at": "2026-12-29T18:17:08.831259+00:00"
+    },
+    {
+      "id": 18571,
+      "slug": "anuncio-patrocinado-armani-beauty-stronger-with-you-eau-de-toilette-giorgio-armani-perfume-masculino-fragrancia-fouge-18571",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Armani Beauty, Stronger With You Eau de Toilette, Giorgio Armani Perfume Masculino, Fragrância Fougère Amadeirada com Nota...",
+      "short_description": "",
+      "current_price": "438.11",
+      "original_price": "689.00",
+      "discount_pct": "36.00",
+      "image_url": "https://m.media-amazon.com/images/I/71DinFbXpBL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B071SGZ7CK?linkCode=sl2&tag=desconto.bot-20&linkId=7319f66f669b3edc59f45682bcda6f86&th=1",
+      "detail_url": "/oferta?slug=anuncio-patrocinado-armani-beauty-stronger-with-you-eau-de-toilette-giorgio-armani-perfume-masculino-fragrancia-fouge-18571",
+      "price_collected_at": "2026-12-29T18:13:03.032092+00:00"
+    },
+    {
+      "id": 30923,
+      "slug": "polo-black-ralph-lauren-perfume-masculino-eau-de-toilette-125ml-30923",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Polo Black Ralph Lauren - Perfume Masculino - Eau de Toilette 125ml",
+      "short_description": "",
+      "current_price": "488.25",
+      "original_price": "579.00",
+      "discount_pct": "16.00",
+      "image_url": "https://m.media-amazon.com/images/I/41RuvaJt6iL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B000C1W3JS?linkCode=sl2&tag=desconto.bot-20&linkId=cf8dfa419fbb13f1eb5c62f17e70423b&th=1",
+      "detail_url": "/oferta?slug=polo-black-ralph-lauren-perfume-masculino-eau-de-toilette-125ml-30923",
+      "price_collected_at": "2026-12-29T18:12:52.777993+00:00"
+    },
+    {
+      "id": 30924,
+      "slug": "aoc-acs4321-caixa-de-som-bluetooth-30w-tws-rgb-resistente-a-poeira-e-aqua-ipx5-bateria-de-ate-12h-entradas-usbtf-30924",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "AOC ACS4321 Caixa de Som Bluetooth, 30W, TWS | RGB, Resistente a Poeira e Aqua IPX5, Bateria de ate 12h, Entradas USB/TF, ...",
+      "short_description": "",
+      "current_price": "152.95",
+      "original_price": "179.65",
+      "discount_pct": "15.00",
+      "image_url": "https://m.media-amazon.com/images/I/81Jv+v6HMQL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0G3H3MVXZ?linkCode=sl2&tag=desconto.bot-20&linkId=1652887784c5e1dd3d946fa0af2d51f3&th=1",
+      "detail_url": "/oferta?slug=aoc-acs4321-caixa-de-som-bluetooth-30w-tws-rgb-resistente-a-poeira-e-aqua-ipx5-bateria-de-ate-12h-entradas-usbtf-30924",
+      "price_collected_at": "2026-12-29T18:12:40.977260+00:00"
+    },
+    {
+      "id": 27373,
+      "slug": "kit-v-floc-shampoo-neutro-super-concentrado-automotivo-cera-liquida-protetora-tok-final-vonixx-luva-pano-microfibra-27373",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Kit V-Floc Shampoo Neutro Super Concentrado Automotivo + Cera Liquida Protetora Tok Final Vonixx Luva Pano Microfibra",
+      "short_description": "",
+      "current_price": "69.27",
+      "original_price": "78.92",
+      "discount_pct": "12.00",
+      "image_url": "https://m.media-amazon.com/images/I/71By6LODSNL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0CGGBT8FN?linkCode=sl2&tag=desconto.bot-20&linkId=03f519ad4c412d5ee9d9606a169cf16c&th=1",
+      "detail_url": "/oferta?slug=kit-v-floc-shampoo-neutro-super-concentrado-automotivo-cera-liquida-protetora-tok-final-vonixx-luva-pano-microfibra-27373",
+      "price_collected_at": "2026-12-29T18:12:20.054206+00:00"
+    },
+    {
+      "id": 20591,
+      "slug": "anuncio-patrocinado-ugreen-fones-de-ouvido-sem-fio-com-diadema-bluetooth-54-com-cancelamento-ativo-de-ruido-anc-som-20591",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "UGREEN Fones de Ouvido Sem Fio com Diadema, Bluetooth 5.4 com Cancelamento Ativo de Ruído (ANC), Som de Alta Resolução, 75...",
+      "short_description": "",
+      "current_price": "170.04",
+      "original_price": "199.00",
+      "discount_pct": "15.00",
+      "image_url": "https://m.media-amazon.com/images/I/61LpMoTSNzL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0CWV5LG6M?linkCode=sl2&tag=desconto.bot-20&linkId=147fb566674b06b1143e779492883fbf&th=1",
+      "detail_url": "/oferta?slug=anuncio-patrocinado-ugreen-fones-de-ouvido-sem-fio-com-diadema-bluetooth-54-com-cancelamento-ativo-de-ruido-anc-som-20591",
+      "price_collected_at": "2026-12-29T18:12:09.614988+00:00"
+    },
+    {
+      "id": 11629,
+      "slug": "samsung-galaxy-buds-core-fone-de-ouvido-sem-fio-cancelamento-de-ruido-interprete-inteligente-11629",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Samsung Galaxy Buds Core, Fone de Ouvido, sem fio, cancelamento de ruído, interprete inteligente",
+      "short_description": "",
+      "current_price": "173.39",
+      "original_price": "399.00",
+      "discount_pct": "57.00",
+      "image_url": "https://m.media-amazon.com/images/I/31GMcveipGL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0FP8KDP36?linkCode=sl2&tag=desconto.bot-20&linkId=2cd25f1ddfa1a2bfaca23dcab4b1c80b&th=1",
+      "detail_url": "/oferta?slug=samsung-galaxy-buds-core-fone-de-ouvido-sem-fio-cancelamento-de-ruido-interprete-inteligente-11629",
+      "price_collected_at": "2026-12-29T18:07:12.380030+00:00"
+    },
+    {
+      "id": 24716,
+      "slug": "monitor-gamer-tcl-25-polegadas-qd-mini-led-full-hd-g64-300hz-1ms-gtg-freesync-hdr-600-nits-25g64-24716",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Monitor Gamer TCL 25 Polegadas QD-Mini LED Full HD G64 300Hz 1ms (GtG) Freesync HDR 600 nits 25G64",
+      "short_description": "",
+      "current_price": "1158.05",
+      "original_price": "1799.00",
+      "discount_pct": "36.00",
+      "image_url": "https://m.media-amazon.com/images/I/91P194qjQmL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0FPDW9PLB?linkCode=sl2&tag=desconto.bot-20&linkId=477c2553fa06d7cfd1de29f402e6c949&th=1",
+      "detail_url": "/oferta?slug=monitor-gamer-tcl-25-polegadas-qd-mini-led-full-hd-g64-300hz-1ms-gtg-freesync-hdr-600-nits-25g64-24716",
+      "price_collected_at": "2026-12-29T18:07:04.950293+00:00"
+    },
+    {
+      "id": 4629,
+      "slug": "deo-parfum-natura-homem-tato-100-ml-4629",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Deo Parfum Natura Homem Tato 100 Ml",
+      "short_description": "",
+      "current_price": "142.00",
+      "original_price": "244.00",
+      "discount_pct": "42.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_928132-MLA84539863934_052025-O.webp",
+      "affiliate_link": "https://meli.la/2VNVAWn",
+      "detail_url": "/oferta?slug=deo-parfum-natura-homem-tato-100-ml-4629",
+      "price_collected_at": "2026-12-29T18:06:07.853766+00:00"
+    },
+    {
+      "id": 82,
+      "slug": "creatina-monohidratada-pura-1kg-dark-lab-unidade-sem-sabor-82",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Creatina Monohidratada 1kg 100% Pura - Dark Lab",
+      "short_description": "",
+      "current_price": "68.00",
+      "original_price": "159.00",
+      "discount_pct": "56.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_603981-MLA115262802698_082026-O.webp",
+      "affiliate_link": "https://meli.la/2i5dnGY",
+      "detail_url": "/oferta?slug=creatina-monohidratada-pura-1kg-dark-lab-unidade-sem-sabor-82",
+      "price_collected_at": "2026-12-29T18:06:03.804445+00:00"
+    },
+    {
+      "id": 15849,
+      "slug": "kit-2-camisetas-new-fluid-masculina-dry-alpha-15849",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Kit 2 Camisetas New Fluid Masculina Dry Alpha",
+      "short_description": "",
+      "current_price": "58.00",
+      "original_price": "99.00",
+      "discount_pct": "40.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_685971-MLB101655969279_122025-V-kit-2-camisetas-new-fluid-masculina-dry-alpha.webp",
+      "affiliate_link": "https://meli.la/2BJ1TVB",
+      "detail_url": "/oferta?slug=kit-2-camisetas-new-fluid-masculina-dry-alpha-15849",
+      "price_collected_at": "2026-12-29T18:05:59.965000+00:00"
+    },
+    {
+      "id": 10480,
+      "slug": "cadeira-de-escritorio-columbus-presidente-ergonomica-cinza-mesh-10480",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Cadeira de Escritório Presidente Columbus Cinza NR17 120kg Ergonômica Giratória com Tela Mesh HomeNow",
+      "short_description": "",
+      "current_price": "339.00",
+      "original_price": "594.00",
+      "discount_pct": "42.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_905570-MLA95700627584_102025-O.webp",
+      "affiliate_link": "https://meli.la/1P9a8fq",
+      "detail_url": "/oferta?slug=cadeira-de-escritorio-columbus-presidente-ergonomica-cinza-mesh-10480",
+      "price_collected_at": "2026-12-29T18:05:56.734401+00:00"
+    },
+    {
+      "id": 29720,
+      "slug": "mochila-training-linear-essentials-adidas-29720",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Mochila Training Linear Essentials adidas",
+      "short_description": "",
+      "current_price": "132.00",
+      "original_price": "249.00",
+      "discount_pct": "46.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_918066-MLA104190803881_012026-O.webp",
+      "affiliate_link": "https://meli.la/22zRDdd",
+      "detail_url": "/oferta?slug=mochila-training-linear-essentials-adidas-29720",
+      "price_collected_at": "2026-12-29T18:05:46.834847+00:00"
+    },
+    {
+      "id": 30920,
+      "slug": "eps-9450-carregador-de-bateria-inteligente-12v-automotivo-amarelo-30920",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Eps-9450 Carregador De Bateria Inteligente 12v Automotivo Amarelo",
+      "short_description": "",
+      "current_price": "43.00",
+      "original_price": "78.00",
+      "discount_pct": "45.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_883514-MLA115103227410_082026-O.webp",
+      "affiliate_link": "https://meli.la/1dErAux",
+      "detail_url": "/oferta?slug=eps-9450-carregador-de-bateria-inteligente-12v-automotivo-amarelo-30920",
+      "price_collected_at": "2026-12-29T18:02:42.438287+00:00"
+    },
+    {
+      "id": 25595,
+      "slug": "smart-tv-aoc-50-4k-uhd-50u706678g-com-roku-tv-hdr10-e-comando-de-voz-25595",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Smart TV AOC 50 4K UHD 50U7066/78G com Roku TV HDR10 e Comando de Voz",
+      "short_description": "",
+      "current_price": "1830.00",
+      "original_price": "1830.00",
+      "discount_pct": "0.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_817676-MLA115644044060_092026-O.webp",
+      "affiliate_link": "https://meli.la/1dhq8s1",
+      "detail_url": "/oferta?slug=smart-tv-aoc-50-4k-uhd-50u706678g-com-roku-tv-hdr10-e-comando-de-voz-25595",
+      "price_collected_at": "2026-12-29T18:02:37.664500+00:00"
+    },
+    {
+      "id": 30921,
+      "slug": "kit-furadeira-parafusadera-esmerilhadeira-lixadeira-220v-30921",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Kit Furadeira Parafusadera + Esmerilhadeira Lixadeira 220v",
+      "short_description": "",
+      "current_price": "199.00",
+      "original_price": "499.00",
+      "discount_pct": "60.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_945821-MLB101964586693_122025-O.webp",
+      "affiliate_link": "https://meli.la/2YuXuB4",
+      "detail_url": "/oferta?slug=kit-furadeira-parafusadera-esmerilhadeira-lixadeira-220v-30921",
+      "price_collected_at": "2026-12-29T18:02:32.082734+00:00"
+    },
+    {
+      "id": 25576,
+      "slug": "perfume-arabe-fakhar-platin-masculino-100ml-com-nf-25576",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Arabe Fakhar Platin Masculino 100ML Com Nf",
+      "short_description": "",
+      "current_price": "196.00",
+      "original_price": "239.00",
+      "discount_pct": "18.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_955175-MLA113986071572_072026-O.webp",
+      "affiliate_link": "https://meli.la/2bKeGcn",
+      "detail_url": "/oferta?slug=perfume-arabe-fakhar-platin-masculino-100ml-com-nf-25576",
+      "price_collected_at": "2026-12-29T18:02:27.061517+00:00"
+    },
+    {
+      "id": 18142,
+      "slug": "philips-oneblade-qp142510-com-pente-aparador-5-em-1-18142",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Philips OneBlade Aparador e Barbeador Elétrico com Pente Ajustável 5 em 1 | Raspa, Apara e Contorna | Uso Seco e Molhado | 100% À Prova d'Água | Sem Fio | Bivolt | QP1425/10",
+      "short_description": "",
+      "current_price": "159.00",
+      "original_price": "212.00",
+      "discount_pct": "25.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_750670-MLA118429558724_102026-O.webp",
+      "affiliate_link": "https://meli.la/1SCteBJ",
+      "detail_url": "/oferta?slug=philips-oneblade-qp142510-com-pente-aparador-5-em-1-18142",
+      "price_collected_at": "2026-12-29T18:02:23.008518+00:00"
+    },
+    {
+      "id": 30922,
+      "slug": "capacete-moto-pro-tork-fechado-viseira-fume-street-promocao-30922",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Capacete Moto Pro Tork Fechado Viseira Fumê Street Promoção",
+      "short_description": "",
+      "current_price": "171.00",
+      "original_price": "254.00",
+      "discount_pct": "32.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_879221-MLB118815674413_102026-V-capacete-moto-pro-tork-fechado-viseira-fum-street-promoco.webp",
+      "affiliate_link": "https://meli.la/1pLChcp",
+      "detail_url": "/oferta?slug=capacete-moto-pro-tork-fechado-viseira-fume-street-promocao-30922",
+      "price_collected_at": "2026-12-29T18:02:19.030896+00:00"
+    },
+    {
+      "id": 27746,
+      "slug": "drone-profissional-gt8-4k-ultra-hd-camera-dupla-fpv-controle-com-display-2-baterias-recarregaveis-gps-sensor-obstaculos-motor-brushless-dobravel-estavel-alta-distancia-27746",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Drone Profissional GT8 4K Ultra HD Câmera Dupla FPV Controle Com Display 2 Baterias Recarregáveis GPS Sensor Obstáculos Motor Brushless Dobrável Estável Alta Distância",
+      "short_description": "",
+      "current_price": "599.00",
+      "original_price": "2499.00",
+      "discount_pct": "75.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_652294-MLA116382175089_082026-O.webp",
+      "affiliate_link": "https://meli.la/1XDpnqP",
+      "detail_url": "/oferta?slug=drone-profissional-gt8-4k-ultra-hd-camera-dupla-fpv-controle-com-display-2-baterias-recarregaveis-gps-sensor-obstaculos-motor-brushless-dobravel-estavel-alta-distancia-27746",
+      "price_collected_at": "2026-12-29T17:57:52.417241+00:00"
+    },
+    {
+      "id": 7829,
+      "slug": "melatonina-fini-gomas-para-com-sabor-morango-veganas-e-sem-gluten-120-unidades-7829",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Melatonina Fini: Gomas Para Com Sabor Morango, Veganas e Sem Glúten - 120 Unidades",
+      "short_description": "",
+      "current_price": "78.00",
+      "original_price": "78.00",
+      "discount_pct": "0.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_899987-MLA105699383573_012026-O.webp",
+      "affiliate_link": "https://meli.la/18YgikF",
+      "detail_url": "/oferta?slug=melatonina-fini-gomas-para-com-sabor-morango-veganas-e-sem-gluten-120-unidades-7829",
+      "price_collected_at": "2026-12-29T17:57:47.061171+00:00"
+    },
+    {
+      "id": 22860,
+      "slug": "perfume-le-male-elixir-parfum-jean-paul-gaultier-200ml-22860",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Le Male Elixir Parfum Jean Paul Gaultier 200ml",
+      "short_description": "",
+      "current_price": "792.00",
+      "original_price": "1218.00",
+      "discount_pct": "35.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_840602-MLU79078393449_092024-O.webp",
+      "affiliate_link": "https://meli.la/2f9s98i",
+      "detail_url": "/oferta?slug=perfume-le-male-elixir-parfum-jean-paul-gaultier-200ml-22860",
+      "price_collected_at": "2026-12-29T17:57:42.129379+00:00"
+    },
+    {
+      "id": 30918,
+      "slug": "perfume-arabe-masculino-al-wataniah-bareeq-al-dhahab-100ml-eau-de-parfum-30918",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Árabe Masculino Al Wataniah Bareeq Al Dhahab 100ml Eau de Parfum",
+      "short_description": "",
+      "current_price": "149.00",
+      "original_price": "272.00",
+      "discount_pct": "45.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_676189-MLB50908282837_072022-O.webp",
+      "affiliate_link": "https://meli.la/1aezwJm",
+      "detail_url": "/oferta?slug=perfume-arabe-masculino-al-wataniah-bareeq-al-dhahab-100ml-eau-de-parfum-30918",
+      "price_collected_at": "2026-12-29T17:57:36.662760+00:00"
+    },
+    {
+      "id": 29419,
+      "slug": "jogo-de-toalha-standard-4-pecas-mercado-livre-basics-29419",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Jogo De Toalha Standard (4 Peças) Mercado Livre Basics",
+      "short_description": "",
+      "current_price": "60.00",
+      "original_price": "111.00",
+      "discount_pct": "46.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_955786-MLA116663686889_082026-O.webp",
+      "affiliate_link": "https://meli.la/1BXyekm",
+      "detail_url": "/oferta?slug=jogo-de-toalha-standard-4-pecas-mercado-livre-basics-29419",
+      "price_collected_at": "2026-12-29T17:57:28.630818+00:00"
+    },
+    {
+      "id": 30919,
+      "slug": "capacete-lego-editions-formula-1-43023-793-lando-norris-30919",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Capacete Lego Editions Formula 1 43023 793 Lando Norris",
+      "short_description": "",
+      "current_price": "535.00",
+      "original_price": "799.00",
+      "discount_pct": "33.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_849825-MLA113414778605_062026-O.webp",
+      "affiliate_link": "https://meli.la/2f9MEAk",
+      "detail_url": "/oferta?slug=capacete-lego-editions-formula-1-43023-793-lando-norris-30919",
+      "price_collected_at": "2026-12-29T17:57:24.580878+00:00"
+    },
+    {
+      "id": 29483,
+      "slug": "memoria-ram-fury-preto-8gb-1-hyperx-hx424c15fb8-udimm-29483",
+      "marketplace": {
+        "code": "shopee",
+        "name": "Shopee"
+      },
+      "title": "Memória RAM Fury preto 8GB 1 HyperX HX424C15FB/8 UDIMM",
+      "short_description": "",
+      "current_price": "339.00",
+      "original_price": "339.00",
+      "discount_pct": "0.00",
+      "image_url": "https://cf.shopee.com.br/file/br-11134207-81zu3-ml51964t998me4",
+      "affiliate_link": "https://s.shopee.com.br/7AgHYvoBpz",
+      "detail_url": "/oferta?slug=memoria-ram-fury-preto-8gb-1-hyperx-hx424c15fb8-udimm-29483",
+      "price_collected_at": "2026-12-29T17:57:07.563693+00:00"
+    },
     {
       "id": 25240,
       "slug": "calvin-klein-ck-be-eau-de-toilette-200ml-25240",
@@ -71,23 +649,6 @@
       "affiliate_link": "https://meli.la/1YthwSG",
       "detail_url": "/oferta?slug=vittak-conjunto-3-bowls-de-inox-com-tampas-plasticas-utensilios-de-cozinha-tamanhos-variados-25841",
       "price_collected_at": "2026-12-29T17:52:52.905502+00:00"
-    },
-    {
-      "id": 15849,
-      "slug": "kit-2-camisetas-new-fluid-masculina-dry-alpha-15849",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Kit 2 Camisetas New Fluid Masculina Dry Alpha",
-      "short_description": "",
-      "current_price": "58.00",
-      "original_price": "99.00",
-      "discount_pct": "40.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_685971-MLB101655969279_122025-V-kit-2-camisetas-new-fluid-masculina-dry-alpha.webp",
-      "affiliate_link": "https://meli.la/2BJ1TVB",
-      "detail_url": "/oferta?slug=kit-2-camisetas-new-fluid-masculina-dry-alpha-15849",
-      "price_collected_at": "2026-12-29T17:52:48.574082+00:00"
     },
     {
       "id": 11613,
@@ -700,23 +1261,6 @@
       "affiliate_link": "https://meli.la/1qu93QN",
       "detail_url": "/oferta?slug=cabo-flexivel-4mm-rolo-100-metros-750v-unipolar-27766",
       "price_collected_at": "2026-12-29T17:21:51.174377+00:00"
-    },
-    {
-      "id": 29720,
-      "slug": "mochila-training-linear-essentials-adidas-29720",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Mochila Training Linear Essentials adidas",
-      "short_description": "",
-      "current_price": "132.00",
-      "original_price": "249.00",
-      "discount_pct": "46.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_918066-MLA104190803881_012026-O.webp",
-      "affiliate_link": "https://meli.la/22zRDdd",
-      "detail_url": "/oferta?slug=mochila-training-linear-essentials-adidas-29720",
-      "price_collected_at": "2026-12-29T17:21:35.522420+00:00"
     },
     {
       "id": 30904,
@@ -12840,23 +13384,6 @@
       "price_collected_at": "2026-12-29T15:17:48.312896+00:00"
     },
     {
-      "id": 25576,
-      "slug": "perfume-arabe-fakhar-platin-masculino-100ml-com-nf-25576",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Perfume Arabe Fakhar Platin Masculino 100ML Com Nf",
-      "short_description": "",
-      "current_price": "196.00",
-      "original_price": "239.00",
-      "discount_pct": "18.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_955175-MLA113986071572_072026-O.webp",
-      "affiliate_link": "https://meli.la/2bKeGcn",
-      "detail_url": "/oferta?slug=perfume-arabe-fakhar-platin-masculino-100ml-com-nf-25576",
-      "price_collected_at": "2026-12-29T15:17:42.632293+00:00"
-    },
-    {
       "id": 8211,
       "slug": "kit-bermuda-lobocamiseta-lobo-dry-fitness-academia-alpha-8211",
       "marketplace": {
@@ -13450,23 +13977,6 @@
       "affiliate_link": "https://meli.la/2XwJQaB",
       "detail_url": "/oferta?slug=perfume-feminino-lancome-la-vie-est-belle-lelixir-eau-de-parfum-100ml-22124",
       "price_collected_at": "2026-12-29T14:47:12.353615+00:00"
-    },
-    {
-      "id": 11629,
-      "slug": "samsung-galaxy-buds-core-fone-de-ouvido-sem-fio-cancelamento-de-ruido-interprete-inteligente-11629",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Samsung Galaxy Buds Core, Fone de Ouvido, sem fio, cancelamento de ruído, interprete inteligente",
-      "short_description": "",
-      "current_price": "173.39",
-      "original_price": "399.00",
-      "discount_pct": "57.00",
-      "image_url": "https://m.media-amazon.com/images/I/31GMcveipGL._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B0FP8KDP36?linkCode=sl2&tag=desconto.bot-20&linkId=2cd25f1ddfa1a2bfaca23dcab4b1c80b&th=1",
-      "detail_url": "/oferta?slug=samsung-galaxy-buds-core-fone-de-ouvido-sem-fio-cancelamento-de-ruido-interprete-inteligente-11629",
-      "price_collected_at": "2026-12-29T14:47:08.788293+00:00"
     },
     {
       "id": 30846,
@@ -15900,23 +16410,6 @@
       "price_collected_at": "2026-12-29T13:25:55.038436+00:00"
     },
     {
-      "id": 8596,
-      "slug": "omo-lavagem-perfeita-sabao-liquido-5l-8596",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Omo Sabão Líquido Lavagem Perfeita 5l - Tampa pode Variar",
-      "short_description": "",
-      "current_price": "52.98",
-      "original_price": "67.53",
-      "discount_pct": "22.00",
-      "image_url": "https://m.media-amazon.com/images/I/71spMnMKUAL._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B07DYHDXX8?linkCode=sl2&tag=desconto.bot-20&linkId=ac5d4f7f977bc287fa8ab62fca1f0c21&th=1",
-      "detail_url": "/oferta?slug=omo-lavagem-perfeita-sabao-liquido-5l-8596",
-      "price_collected_at": "2026-12-29T13:25:55.031227+00:00"
-    },
-    {
       "id": 30724,
       "slug": "final-fantasy-resonance-nintendo-switch-exclusivo-amazon-30724",
       "marketplace": {
@@ -16646,23 +17139,6 @@
       "affiliate_link": "https://meli.la/2RHjYg8",
       "detail_url": "/oferta?slug=short-gkd-sem-costura-na-frente-zero-transparencia-original-21131",
       "price_collected_at": "2026-12-29T13:03:00.517254+00:00"
-    },
-    {
-      "id": 30785,
-      "slug": "ar-condicionado-aiwa-split-high-wall-high-inverter-12000-btus-frio-aws-ac-12f-eu-220v-30785",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Ar Condicionado AIWA Split High Wall High Inverter 12.000 BTUs Frio AWS-AC-12F-EU 220V",
-      "short_description": "",
-      "current_price": "1946.70",
-      "original_price": "2199.00",
-      "discount_pct": "11.00",
-      "image_url": "https://m.media-amazon.com/images/I/510HZmqavkL._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B0FYJ1RKKP?linkCode=sl2&tag=desconto.bot-20&linkId=b585305116361c9a6d8000e72bac9e22&th=1",
-      "detail_url": "/oferta?slug=ar-condicionado-aiwa-split-high-wall-high-inverter-12000-btus-frio-aws-ac-12f-eu-220v-30785",
-      "price_collected_at": "2026-12-29T13:02:56.804239+00:00"
     },
     {
       "id": 1222,
@@ -19351,23 +19827,6 @@
       "price_collected_at": "2026-12-29T01:32:09.134049+00:00"
     },
     {
-      "id": 22860,
-      "slug": "perfume-le-male-elixir-parfum-jean-paul-gaultier-200ml-22860",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Perfume Le Male Elixir Parfum Jean Paul Gaultier 200ml",
-      "short_description": "",
-      "current_price": "792.00",
-      "original_price": "1218.00",
-      "discount_pct": "35.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_840602-MLU79078393449_092024-O.webp",
-      "affiliate_link": "https://meli.la/2f9s98i",
-      "detail_url": "/oferta?slug=perfume-le-male-elixir-parfum-jean-paul-gaultier-200ml-22860",
-      "price_collected_at": "2026-12-29T01:27:17.692566+00:00"
-    },
-    {
       "id": 4838,
       "slug": "tenis-nike-sb-chron-2-masculino-4838",
       "marketplace": {
@@ -21236,23 +21695,6 @@
       "affiliate_link": "https://meli.la/17XwsYu",
       "detail_url": "/oferta?slug=dior-homme-100-ml-edt-100ml-para-masculino-25931",
       "price_collected_at": "2026-12-28T23:17:11.134965+00:00"
-    },
-    {
-      "id": 82,
-      "slug": "creatina-monohidratada-pura-1kg-dark-lab-unidade-sem-sabor-82",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Creatina Monohidratada 1kg 100% Pura - Dark Lab",
-      "short_description": "",
-      "current_price": "78.00",
-      "original_price": "159.00",
-      "discount_pct": "50.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_603981-MLA115262802698_082026-O.webp",
-      "affiliate_link": "https://meli.la/2i5dnGY",
-      "detail_url": "/oferta?slug=creatina-monohidratada-pura-1kg-dark-lab-unidade-sem-sabor-82",
-      "price_collected_at": "2026-12-28T23:17:03.059001+00:00"
     },
     {
       "id": 30701,
@@ -24468,23 +24910,6 @@
       "price_collected_at": "2026-12-28T20:42:09.880924+00:00"
     },
     {
-      "id": 25626,
-      "slug": "homem-identidad-100ml-aroma-a-ti-25626",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Homem Identidad 100ml - Aroma A Ti",
-      "short_description": "",
-      "current_price": "158.00",
-      "original_price": "158.00",
-      "discount_pct": "0.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_901803-MLA110853841057_042026-O.webp",
-      "affiliate_link": "https://meli.la/2JXbUak",
-      "detail_url": "/oferta?slug=homem-identidad-100ml-aroma-a-ti-25626",
-      "price_collected_at": "2026-12-28T20:42:02.661218+00:00"
-    },
-    {
       "id": 29011,
       "slug": "anuncio-patrocinado-smart-tv-tcl-55-polegadas-qled-4k-p7k-wifi-bluetooth-google-tv-hdr10-dolby-atmos-dolby-vision-55p7k-29011",
       "marketplace": {
@@ -27239,23 +27664,6 @@
       "price_collected_at": "2026-12-28T18:29:33.554442+00:00"
     },
     {
-      "id": 4629,
-      "slug": "deo-parfum-natura-homem-tato-100-ml-4629",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Deo Parfum Natura Homem Tato 100 Ml",
-      "short_description": "",
-      "current_price": "146.00",
-      "original_price": "146.00",
-      "discount_pct": "0.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_928132-MLA84539863934_052025-O.webp",
-      "affiliate_link": "https://meli.la/2VNVAWn",
-      "detail_url": "/oferta?slug=deo-parfum-natura-homem-tato-100-ml-4629",
-      "price_collected_at": "2026-12-28T18:27:28.049523+00:00"
-    },
-    {
       "id": 16776,
       "slug": "tenis-reserva-logan-masculino-basico-lancamento-macio-16776",
       "marketplace": {
@@ -28597,23 +29005,6 @@
       "affiliate_link": "https://produto.mercadolivre.com.br/MLB-5539893422",
       "detail_url": "/oferta?slug=stick-boca-rosa-gyn-cor-multifuncional-6g-30590",
       "price_collected_at": "2026-12-28T17:22:48.503677+00:00"
-    },
-    {
-      "id": 11654,
-      "slug": "colonia-club-6-fever-95ml-eudora-11654",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Colônia Club 6 Fever 95ml - Eudora",
-      "short_description": "",
-      "current_price": "98.00",
-      "original_price": "98.00",
-      "discount_pct": "0.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_654116-MLU77791384719_072024-O.webp",
-      "affiliate_link": "https://meli.la/1avRRD2",
-      "detail_url": "/oferta?slug=colonia-club-6-fever-95ml-eudora-11654",
-      "price_collected_at": "2026-12-28T17:22:38.232202+00:00"
     },
     {
       "id": 1948,

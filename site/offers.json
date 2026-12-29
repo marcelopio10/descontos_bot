@@ -1,9 +1,553 @@
 {
   "version": "2.0",
-  "generated_at": "2026-12-29T19:13:58.282435+00:00",
+  "generated_at": "2026-12-29T19:38:33.910980+00:00",
   "site_base_url": "https://descontos-bot.vercel.app",
   "disclosure": "Como Associado da Amazon, ganho por compras qualificadas.",
   "offers": [
+    {
+      "id": 12121,
+      "slug": "perfume-banderas-king-of-seduction-absolute-eau-de-toilette-100-ml-12121",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Banderas King of Seduction Absolute Eau de Toilette 100 ml",
+      "short_description": "",
+      "current_price": "120.00",
+      "original_price": "239.00",
+      "discount_pct": "49.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_855844-MLA79832614472_102024-O.webp",
+      "affiliate_link": "https://meli.la/1pMwMqW",
+      "detail_url": "/oferta?slug=perfume-banderas-king-of-seduction-absolute-eau-de-toilette-100-ml-12121",
+      "price_collected_at": "2026-12-29T19:38:01.401873+00:00"
+    },
+    {
+      "id": 22535,
+      "slug": "cadeira-de-escritorio-presidente-travis-healer-preto-22535",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Cadeira de escritório Presidente Travis Healer Preto",
+      "short_description": "",
+      "current_price": "387.00",
+      "original_price": "1290.00",
+      "discount_pct": "69.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_810373-MLA120066944560_112026-O.webp",
+      "affiliate_link": "https://meli.la/2LjdPh8",
+      "detail_url": "/oferta?slug=cadeira-de-escritorio-presidente-travis-healer-preto-22535",
+      "price_collected_at": "2026-12-29T19:37:59.232418+00:00"
+    },
+    {
+      "id": 30954,
+      "slug": "anuncio-patrocinado-insmeer-bolsa-termica-grande-lancheira-de-20-litros-a-prova-de-vazamentos-alca-de-ombro-femin-30954",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Anúncio patrocinado – INSMEER Bolsa Termica Grande -Lancheira De 20 Litros - À Prova De Vazamentos - Alça De Ombro - Femin...",
+      "short_description": "",
+      "current_price": "123.49",
+      "original_price": "179.99",
+      "discount_pct": "31.00",
+      "image_url": "https://m.media-amazon.com/images/I/81SVkVCCUoL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0BXT5YHLT?linkCode=sl2&tag=desconto.bot-20&linkId=97e18cd0c9d2b17bfc1757b8402621e2&th=1",
+      "detail_url": "/oferta?slug=anuncio-patrocinado-insmeer-bolsa-termica-grande-lancheira-de-20-litros-a-prova-de-vazamentos-alca-de-ombro-femin-30954",
+      "price_collected_at": "2026-12-29T19:37:56.543667+00:00"
+    },
+    {
+      "id": 24531,
+      "slug": "calca-masculina-slim-fit-esportiva-fitness-com-elastano-24531",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Calça Masculina Slim Fit Esportiva Fitness Com Elastano",
+      "short_description": "",
+      "current_price": "46.00",
+      "original_price": "78.00",
+      "discount_pct": "40.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_962895-MLB122372099006_122026-V-calca-masculina-slim-fit-esportiva-fitness-com-elastano.webp",
+      "affiliate_link": "https://meli.la/1KDvJk5",
+      "detail_url": "/oferta?slug=calca-masculina-slim-fit-esportiva-fitness-com-elastano-24531",
+      "price_collected_at": "2026-12-29T19:37:50.648703+00:00"
+    },
+    {
+      "id": 435,
+      "slug": "kit-3-bermudas-lisas-amarracao-shorts-academia-treino-praia-435",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Kit 3 Bermudas Lisas Amarração Shorts Academia Treino Praia",
+      "short_description": "",
+      "current_price": "77.00",
+      "original_price": "117.00",
+      "discount_pct": "33.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_668467-MLB96965784135_112025-V-kit-3-bermudas-lisas-amarraco-shorts-academia-treino-praia.webp",
+      "affiliate_link": "https://meli.la/2CaG9b4",
+      "detail_url": "/oferta?slug=kit-3-bermudas-lisas-amarracao-shorts-academia-treino-praia-435",
+      "price_collected_at": "2026-12-29T19:37:39.675800+00:00"
+    },
+    {
+      "id": 30955,
+      "slug": "tenis-olympikus-veloz-3-30955",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Tênis Olympikus Veloz 3",
+      "short_description": "",
+      "current_price": "189.05",
+      "original_price": "229.99",
+      "discount_pct": "18.00",
+      "image_url": "https://m.media-amazon.com/images/I/51+6g-dDs0L._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0DDRRL6GW?linkCode=sl2&tag=desconto.bot-20&linkId=f2f13e9f6ef3e5118dbb1a376120db9c&th=1",
+      "detail_url": "/oferta?slug=tenis-olympikus-veloz-3-30955",
+      "price_collected_at": "2026-12-29T19:37:36.581294+00:00"
+    },
+    {
+      "id": 30952,
+      "slug": "meia-calca-fio-80-opaca-preta-peluciada-cintura-alta-termica-30952",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Meia Calça Fio 80 Opaca Preta Peluciada Cintura Alta Térmica",
+      "short_description": "",
+      "current_price": "20.00",
+      "original_price": "25.00",
+      "discount_pct": "20.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_981781-MLB86471462593_062025-V-meia-calca-fio-80-opaca-preta-peluciada-cintura-alta-termica.webp",
+      "affiliate_link": "https://produto.mercadolivre.com.br/MLB-4100922067-meia-calca-fio-80-opaca-preta-peluciada-cintura-alta-termica-_JM",
+      "detail_url": "/oferta?slug=meia-calca-fio-80-opaca-preta-peluciada-cintura-alta-termica-30952",
+      "price_collected_at": "2026-12-29T19:37:30.179236+00:00"
+    },
+    {
+      "id": 3289,
+      "slug": "beefeater-gin-pink-700-ml-3289",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Beefeater Gin Pink 700 Ml",
+      "short_description": "",
+      "current_price": "79.90",
+      "original_price": "123.90",
+      "discount_pct": "36.00",
+      "image_url": "https://m.media-amazon.com/images/I/51GeHhsiLEL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0763W2SN6?linkCode=sl2&tag=desconto.bot-20&linkId=f2ebda04cd2f24258bafb02ee520e9c9&th=1",
+      "detail_url": "/oferta?slug=beefeater-gin-pink-700-ml-3289",
+      "price_collected_at": "2026-12-29T19:37:25.938027+00:00"
+    },
+    {
+      "id": 30956,
+      "slug": "garrafa-termica-1-litro-verde-com-termometro-digital-led-para-cafe-cha-agua-medidor-de-temperatura-facil-uso-luvinco-30956",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Garrafa Térmica 1 Litro Verde Com Termômetro Digital Led Para Café Chá Água Medidor de Temperatura Fácil Uso LuvinCo",
+      "short_description": "",
+      "current_price": "45.00",
+      "original_price": "199.00",
+      "discount_pct": "77.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_946162-MLA117876895001_092026-O.webp",
+      "affiliate_link": "https://produto.mercadolivre.com.br/MLB-7664825506",
+      "detail_url": "/oferta?slug=garrafa-termica-1-litro-verde-com-termometro-digital-led-para-cafe-cha-agua-medidor-de-temperatura-facil-uso-luvinco-30956",
+      "price_collected_at": "2026-12-29T19:37:18.295309+00:00"
+    },
+    {
+      "id": 30957,
+      "slug": "realme-c75-5g-dual-sim-8gb-ram-256gb-dimensity-6300-tela-667-120hz-50mp-5828mah-45w-ip69-loja-autorizada-nf-30957",
+      "marketplace": {
+        "code": "shopee",
+        "name": "Shopee"
+      },
+      "title": "Realme C75 5G Dual Sim 8GB RAM 256GB Dimensity 6300 Tela 6,67\" 120Hz 50MP 5828mAh 45W IP69 Loja Autorizada NF",
+      "short_description": "",
+      "current_price": "1599.00",
+      "original_price": "2498.44",
+      "discount_pct": "36.00",
+      "image_url": "https://cf.shopee.com.br/file/br-11134207-820l9-mut9npuye60z4f",
+      "affiliate_link": "https://s.shopee.com.br/20yBWJOpKm",
+      "detail_url": "/oferta?slug=realme-c75-5g-dual-sim-8gb-ram-256gb-dimensity-6300-tela-667-120hz-50mp-5828mah-45w-ip69-loja-autorizada-nf-30957",
+      "price_collected_at": "2026-12-29T19:37:14.160941+00:00"
+    },
+    {
+      "id": 26580,
+      "slug": "torneira-gourmet-de-cozinha-monocomando-com-mola-mangueira-trancada-prateada-ducha-flexivel-bica-giratoria-360-agua-q-26580",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Torneira Gourmet de Cozinha Monocomando com Mola, Mangueira Trançada Prateada, Ducha Flexível, Bica Giratória 360°, Água Q...",
+      "short_description": "",
+      "current_price": "179.55",
+      "original_price": "189.00",
+      "discount_pct": "5.00",
+      "image_url": "https://m.media-amazon.com/images/I/61wtCJlR80L._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0HJZ6VT8K?linkCode=sl2&tag=desconto.bot-20&linkId=cd1572d86bcb1b247dadb0f6a63f153d&th=1",
+      "detail_url": "/oferta?slug=torneira-gourmet-de-cozinha-monocomando-com-mola-mangueira-trancada-prateada-ducha-flexivel-bica-giratoria-360-agua-q-26580",
+      "price_collected_at": "2026-12-29T19:37:10.120004+00:00"
+    },
+    {
+      "id": 21291,
+      "slug": "camiseta-nike-sportswear-club-masculina-21291",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Camiseta Nike Sportswear Club Masculina",
+      "short_description": "",
+      "current_price": "89.00",
+      "original_price": "129.00",
+      "discount_pct": "30.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_747220-MLB113962997989_062026-V-camiseta-nike-sportswear-club-masculina.webp",
+      "affiliate_link": "https://produto.mercadolivre.com.br/MLB-5133740898-camiseta-nike-sportswear-club-masculina-_JM",
+      "detail_url": "/oferta?slug=camiseta-nike-sportswear-club-masculina-21291",
+      "price_collected_at": "2026-12-29T19:32:52.112141+00:00"
+    },
+    {
+      "id": 21422,
+      "slug": "perfume-mercedes-benz-club-black-eau-de-toilette-masculino-100-ml-21422",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Mercedes-Benz Club Black Eau de Toilette Masculino 100 ml",
+      "short_description": "",
+      "current_price": "320.00",
+      "original_price": "320.00",
+      "discount_pct": "0.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_720915-MLA80300682687_102024-O.webp",
+      "affiliate_link": "https://meli.la/1aASsKs",
+      "detail_url": "/oferta?slug=perfume-mercedes-benz-club-black-eau-de-toilette-masculino-100-ml-21422",
+      "price_collected_at": "2026-12-29T19:32:46.660880+00:00"
+    },
+    {
+      "id": 3979,
+      "slug": "armario-de-cozinha-completa-aereo-7-portas-e-2-gavetas-planejada-suspenso-branco-off-white-ripado-carvalho-nature-amadeirado-off-ripado-off-ripado-3979",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Armário de Cozinha Completa Aéreo 7 Portas e 2 Gavetas Planejada Suspenso Branco Off White Ripado 3D Carvalho Nature Amadeirado Juliana",
+      "short_description": "",
+      "current_price": "425.00",
+      "original_price": "799.00",
+      "discount_pct": "46.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_720684-MLA99386192146_112025-O.webp",
+      "affiliate_link": "https://meli.la/223BEc1",
+      "detail_url": "/oferta?slug=armario-de-cozinha-completa-aereo-7-portas-e-2-gavetas-planejada-suspenso-branco-off-white-ripado-carvalho-nature-amadeirado-off-ripado-off-ripado-3979",
+      "price_collected_at": "2026-12-29T19:32:38.897011+00:00"
+    },
+    {
+      "id": 27149,
+      "slug": "perfume-nautica-voyage-eau-de-toilette-masculino-100ml-27149",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Nautica Voyage Eau De Toilette Masculino 100ml",
+      "short_description": "",
+      "current_price": "106.00",
+      "original_price": "199.00",
+      "discount_pct": "46.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_917458-MLA121114630255_112026-O.webp",
+      "affiliate_link": "https://meli.la/28iYABS",
+      "detail_url": "/oferta?slug=perfume-nautica-voyage-eau-de-toilette-masculino-100ml-27149",
+      "price_collected_at": "2026-12-29T19:32:31.663522+00:00"
+    },
+    {
+      "id": 10297,
+      "slug": "malek-mawwal-perfume-arabe-100ml-eau-de-parfum-unissex-10297",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Arabe Mawwal Malek 100ml Eau De Parfum Unissex",
+      "short_description": "",
+      "current_price": "199.00",
+      "original_price": "454.00",
+      "discount_pct": "55.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_640300-MLA108034565348_032026-O.webp",
+      "affiliate_link": "https://meli.la/1qBpUrx",
+      "detail_url": "/oferta?slug=malek-mawwal-perfume-arabe-100ml-eau-de-parfum-unissex-10297",
+      "price_collected_at": "2026-12-29T19:32:19.330361+00:00"
+    },
+    {
+      "id": 30953,
+      "slug": "aparador-de-pelos-britania-multigroom-11-em-1-preto-bap23-30953",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Aparador de Pelos Britânia Multigroom 11 em 1 Preto BAP23",
+      "short_description": "",
+      "current_price": "117.00",
+      "original_price": "149.00",
+      "discount_pct": "21.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_775734-MLA79923420184_102024-O.webp",
+      "affiliate_link": "https://produto.mercadolivre.com.br/MLB-5361170786",
+      "detail_url": "/oferta?slug=aparador-de-pelos-britania-multigroom-11-em-1-preto-bap23-30953",
+      "price_collected_at": "2026-12-29T19:32:15.025006+00:00"
+    },
+    {
+      "id": 30581,
+      "slug": "oceane-hidratante-labial-menta-lip-balm-15g-30581",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Océane Hidratante Labial Menta - Lip Balm 15g",
+      "short_description": "",
+      "current_price": "39.00",
+      "original_price": "81.00",
+      "discount_pct": "51.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_928482-MLU74387237465_022024-O.webp",
+      "affiliate_link": "https://meli.la/1Vm7LdU",
+      "detail_url": "/oferta?slug=oceane-hidratante-labial-menta-lip-balm-15g-30581",
+      "price_collected_at": "2026-12-29T19:32:10.523342+00:00"
+    },
+    {
+      "id": 25567,
+      "slug": "sallve-hidratante-facial-40g-beta-glucan-phytoesqualano-25567",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Sallve Hidratante Facial 40G - Beta-Glucan Phytoesqualano",
+      "short_description": "",
+      "current_price": "42.32",
+      "original_price": "59.90",
+      "discount_pct": "29.00",
+      "image_url": "https://m.media-amazon.com/images/I/41W0EJDOwJL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0BLSTVJVD?linkCode=sl2&tag=desconto.bot-20&linkId=1fa19d0d88dfdaa075cf047117592dd9&th=1",
+      "detail_url": "/oferta?slug=sallve-hidratante-facial-40g-beta-glucan-phytoesqualano-25567",
+      "price_collected_at": "2026-12-29T19:32:06.368407+00:00"
+    },
+    {
+      "id": 5869,
+      "slug": "egeo-bomb-o-boticario-black-desodorante-colonia-90-ml-5869",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "O Boticário Egeo Bomb Black Masculino",
+      "short_description": "",
+      "current_price": "132.00",
+      "original_price": "132.00",
+      "discount_pct": "0.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_725580-MLA84545221476_052025-O.webp",
+      "affiliate_link": "https://meli.la/1AZzNH3",
+      "detail_url": "/oferta?slug=egeo-bomb-o-boticario-black-desodorante-colonia-90-ml-5869",
+      "price_collected_at": "2026-12-29T19:27:50.480801+00:00"
+    },
+    {
+      "id": 30072,
+      "slug": "perfume-masculino-boss-the-scent-elixir-parfum-intense-vidro-com-50ml-hugo-boss-30072",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Masculino Boss The Scent Elixir Parfum Intense Vidro Com 50ml Hugo Boss",
+      "short_description": "",
+      "current_price": "432.00",
+      "original_price": "789.00",
+      "discount_pct": "45.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_936738-MLA92209867583_092025-O.webp",
+      "affiliate_link": "https://meli.la/27XhDUG",
+      "detail_url": "/oferta?slug=perfume-masculino-boss-the-scent-elixir-parfum-intense-vidro-com-50ml-hugo-boss-30072",
+      "price_collected_at": "2026-12-29T19:27:43.650205+00:00"
+    },
+    {
+      "id": 30951,
+      "slug": "chave-de-impacto-a-bateria-atverce-300-nm-12-brushless-com-soquete-bordo-30951",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Chave De Impacto A Bateria Atverce 300 Nm 1/2 Brushless Com Soquete Bordô",
+      "short_description": "",
+      "current_price": "410.00",
+      "original_price": "410.00",
+      "discount_pct": "0.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_977518-MLA116528649395_082026-V-chave-de-impacto-a-bateria-atverce-300-nm-12-brushless-com-soquete-bord.webp",
+      "affiliate_link": "https://produto.mercadolivre.com.br/MLB-5109680657-chave-de-impacto-a-bateria-atverce-300-nm-12-brushless-com-soquete-bord-_JM",
+      "detail_url": "/oferta?slug=chave-de-impacto-a-bateria-atverce-300-nm-12-brushless-com-soquete-bordo-30951",
+      "price_collected_at": "2026-12-29T19:27:35.812040+00:00"
+    },
+    {
+      "id": 29309,
+      "slug": "geladeira-consul-frost-free-455-litros-duplex-branca-crm56mb-29309",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Geladeira Consul Frost Free 455 Litros Duplex Branca - CRM56MB",
+      "short_description": "",
+      "current_price": "2886.00",
+      "original_price": "3332.00",
+      "discount_pct": "13.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_755118-MLA94379321280_102025-O.webp",
+      "affiliate_link": "https://meli.la/2ZGa4fE",
+      "detail_url": "/oferta?slug=geladeira-consul-frost-free-455-litros-duplex-branca-crm56mb-29309",
+      "price_collected_at": "2026-12-29T19:22:15.610417+00:00"
+    },
+    {
+      "id": 467,
+      "slug": "philips-smart-tv-ambilight-65-4k-65pug810078-comando-de-voz-hdr10dolby-atmos-vrrallm-bluetooth-467",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "PHILIPS, Smart TV Ambilight 65\" 4K, Titan OS, 65PUG8100/78, Comando de Voz, HDR10+/Dolby Atmos, VRR/ALLM, Bluetooth",
+      "short_description": "",
+      "current_price": "2986.24",
+      "original_price": "4299.00",
+      "discount_pct": "31.00",
+      "image_url": "https://m.media-amazon.com/images/I/61-b5p1Qg-L._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0FPBPDWZQ?linkCode=sl2&tag=desconto.bot-20&linkId=6be2bcafbeeca45bc777f5fb783873c4&th=1",
+      "detail_url": "/oferta?slug=philips-smart-tv-ambilight-65-4k-65pug810078-comando-de-voz-hdr10dolby-atmos-vrrallm-bluetooth-467",
+      "price_collected_at": "2026-12-29T19:22:09.856144+00:00"
+    },
+    {
+      "id": 30948,
+      "slug": "shampoo-e-condicionador-kerasys-repairing-2x180ml-hidratacao-30948",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Shampoo e Condicionador Kerasys Repairing 2x180ml | Hidratação",
+      "short_description": "",
+      "current_price": "113.90",
+      "original_price": "133.45",
+      "discount_pct": "15.00",
+      "image_url": "https://m.media-amazon.com/images/I/51cJ2LmipQL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B09XSZ3X7X?linkCode=sl2&tag=desconto.bot-20&linkId=a014bd74c0c5fea1c7fee4a5afeb1451&th=1",
+      "detail_url": "/oferta?slug=shampoo-e-condicionador-kerasys-repairing-2x180ml-hidratacao-30948",
+      "price_collected_at": "2026-12-29T19:17:27.305874+00:00"
+    },
+    {
+      "id": 28042,
+      "slug": "camisa-ii-flamengo-shopee-2026-28042",
+      "marketplace": {
+        "code": "shopee",
+        "name": "Shopee"
+      },
+      "title": "Camisa II Flamengo & Shopee 2026",
+      "short_description": "",
+      "current_price": "149.90",
+      "original_price": "149.90",
+      "discount_pct": "0.00",
+      "image_url": "https://cf.shopee.com.br/file/br-11134207-820lk-mv387fqpgs8zac",
+      "affiliate_link": "https://s.shopee.com.br/1qejjrjhAH",
+      "detail_url": "/oferta?slug=camisa-ii-flamengo-shopee-2026-28042",
+      "price_collected_at": "2026-12-29T19:17:13.761754+00:00"
+    },
+    {
+      "id": 44,
+      "slug": "philips-smart-tv-ambilight-50-4k-50pug810078-comando-de-voz-hdr10dolby-atmos-vrrallm-bluetooth-44",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "PHILIPS, Smart TV Ambilight 50\" 4K, Titan OS, 50PUG8100/78, Comando de Voz, HDR10+/Dolby Atmos, VRR/ALLM, Bluetooth",
+      "short_description": "",
+      "current_price": "2188.89",
+      "original_price": "2899.00",
+      "discount_pct": "24.00",
+      "image_url": "https://m.media-amazon.com/images/I/61hTC1qv92L._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0FPBR8V26?linkCode=sl2&tag=desconto.bot-20&linkId=dfe14b7aeded3541cf5250fd22d71989&th=1",
+      "detail_url": "/oferta?slug=philips-smart-tv-ambilight-50-4k-50pug810078-comando-de-voz-hdr10dolby-atmos-vrrallm-bluetooth-44",
+      "price_collected_at": "2026-12-29T19:17:09.812553+00:00"
+    },
+    {
+      "id": 30539,
+      "slug": "geladeira-frost-free-inverse-435l-inverter-cor-black-inox-mi-preto-bivolt-30539",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Geladeira Frost Free Inverse 435l Inverter Cor Black Inox Mi Preto Bivolt",
+      "short_description": "",
+      "current_price": "3219.00",
+      "original_price": "3999.00",
+      "discount_pct": "19.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_687529-MLA115764438224_092026-O.webp",
+      "affiliate_link": "https://meli.la/2avqJag",
+      "detail_url": "/oferta?slug=geladeira-frost-free-inverse-435l-inverter-cor-black-inox-mi-preto-bivolt-30539",
+      "price_collected_at": "2026-12-29T19:14:39.190241+00:00"
+    },
+    {
+      "id": 30949,
+      "slug": "geladeira-frost-free-duplex-consul-crm44mb-30949",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Geladeira Frost Free Duplex Consul - Crm44mb",
+      "short_description": "",
+      "current_price": "2464.00",
+      "original_price": "2679.00",
+      "discount_pct": "8.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_817716-MLB121606208067_112026-V-geladeira-frost-free-duplex-consul-crm44mb.webp",
+      "affiliate_link": "https://meli.la/1uCWjoc",
+      "detail_url": "/oferta?slug=geladeira-frost-free-duplex-consul-crm44mb-30949",
+      "price_collected_at": "2026-12-29T19:14:33.378943+00:00"
+    },
+    {
+      "id": 27701,
+      "slug": "furadeira-parafusadeira-impacto-12v-maleta-pi-10ma-mondial-27701",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Furadeira Parafusadeira Impacto 12v Maleta Pi-10ma Mondial",
+      "short_description": "",
+      "current_price": "83.00",
+      "original_price": "159.00",
+      "discount_pct": "47.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_736366-MLA99992480267_112025-O.webp",
+      "affiliate_link": "https://meli.la/1i3YJJB",
+      "detail_url": "/oferta?slug=furadeira-parafusadeira-impacto-12v-maleta-pi-10ma-mondial-27701",
+      "price_collected_at": "2026-12-29T19:14:27.867275+00:00"
+    },
+    {
+      "id": 12808,
+      "slug": "parafusadeira-e-furadeira-de-impacto-wap-wf-12k42-com-indicador-de-nivel-de-bateria-e-maleta-12808",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Parafusadeira e Furadeira de Impacto Wap Wf 12k4.2 com Indicador de Nível de Bateria e Maleta",
+      "short_description": "",
+      "current_price": "123.00",
+      "original_price": "490.00",
+      "discount_pct": "74.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_821967-MLA116028609907_082026-O.webp",
+      "affiliate_link": "https://meli.la/1zzWXty",
+      "detail_url": "/oferta?slug=parafusadeira-e-furadeira-de-impacto-wap-wf-12k42-com-indicador-de-nivel-de-bateria-e-maleta-12808",
+      "price_collected_at": "2026-12-29T19:14:17.958934+00:00"
+    },
+    {
+      "id": 30950,
+      "slug": "liz-intenso-colonia-100ml-perfume-o-boticario-30950",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Liz Intenso Colônia 100ml Perfume O Boticário",
+      "short_description": "",
+      "current_price": "114.00",
+      "original_price": "189.00",
+      "discount_pct": "39.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_627594-MLA79322690944_092024-O.webp",
+      "affiliate_link": "https://meli.la/2M4T9BF",
+      "detail_url": "/oferta?slug=liz-intenso-colonia-100ml-perfume-o-boticario-30950",
+      "price_collected_at": "2026-12-29T19:14:08.630370+00:00"
+    },
     {
       "id": 28417,
       "slug": "perfume-banderas-the-golden-secret-eau-de-toilette-100-ml-28417",
@@ -564,23 +1108,6 @@
       "affiliate_link": "https://meli.la/2ahqgKL",
       "detail_url": "/oferta?slug=aparador-barbeador-kemei-km-6558-recarregavel-3-em-1-cabecas-removiveis-bivolt-11687",
       "price_collected_at": "2026-12-29T18:47:47.592614+00:00"
-    },
-    {
-      "id": 467,
-      "slug": "philips-smart-tv-ambilight-65-4k-65pug810078-comando-de-voz-hdr10dolby-atmos-vrrallm-bluetooth-467",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "PHILIPS, Smart TV Ambilight 65\" 4K, Titan OS, 65PUG8100/78, Comando de Voz, HDR10+/Dolby Atmos, VRR/ALLM, Bluetooth",
-      "short_description": "",
-      "current_price": "2986.24",
-      "original_price": "4299.00",
-      "discount_pct": "31.00",
-      "image_url": "https://m.media-amazon.com/images/I/61-b5p1Qg-L._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B0FPBPDWZQ?linkCode=sl2&tag=desconto.bot-20&linkId=6be2bcafbeeca45bc777f5fb783873c4&th=1",
-      "detail_url": "/oferta?slug=philips-smart-tv-ambilight-65-4k-65pug810078-comando-de-voz-hdr10dolby-atmos-vrrallm-bluetooth-467",
-      "price_collected_at": "2026-12-29T18:47:43.303432+00:00"
     },
     {
       "id": 22083,
@@ -1858,23 +2385,6 @@
       "price_collected_at": "2026-12-29T17:52:32.166407+00:00"
     },
     {
-      "id": 44,
-      "slug": "philips-smart-tv-ambilight-50-4k-50pug810078-comando-de-voz-hdr10dolby-atmos-vrrallm-bluetooth-44",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "PHILIPS, Smart TV Ambilight 50\" 4K, Titan OS, 50PUG8100/78, Comando de Voz, HDR10+/Dolby Atmos, VRR/ALLM, Bluetooth",
-      "short_description": "",
-      "current_price": "2188.89",
-      "original_price": "2899.00",
-      "discount_pct": "24.00",
-      "image_url": "https://m.media-amazon.com/images/I/61hTC1qv92L._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B0FPBR8V26?linkCode=sl2&tag=desconto.bot-20&linkId=dfe14b7aeded3541cf5250fd22d71989&th=1",
-      "detail_url": "/oferta?slug=philips-smart-tv-ambilight-50-4k-50pug810078-comando-de-voz-hdr10dolby-atmos-vrrallm-bluetooth-44",
-      "price_collected_at": "2026-12-29T17:52:19.833774+00:00"
-    },
-    {
       "id": 30915,
       "slug": "tenis-under-armour-charged-endless-30915",
       "marketplace": {
@@ -2009,23 +2519,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B0GYPVFH2P?linkCode=sl2&tag=desconto.bot-20&linkId=3b503718023bb8e6f688fee89153fdfd&th=1",
       "detail_url": "/oferta?slug=kit-12-pares-meia-soquete-curta-sandrini-algodao-confortavel-30913",
       "price_collected_at": "2026-12-29T17:42:05.403339+00:00"
-    },
-    {
-      "id": 12121,
-      "slug": "perfume-banderas-king-of-seduction-absolute-eau-de-toilette-100-ml-12121",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Perfume Banderas King of Seduction Absolute Eau de Toilette 100 ml",
-      "short_description": "",
-      "current_price": "120.00",
-      "original_price": "239.00",
-      "discount_pct": "49.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_855844-MLA79832614472_102024-O.webp",
-      "affiliate_link": "https://meli.la/1pMwMqW",
-      "detail_url": "/oferta?slug=perfume-banderas-king-of-seduction-absolute-eau-de-toilette-100-ml-12121",
-      "price_collected_at": "2026-12-29T17:41:54.538563+00:00"
     },
     {
       "id": 20085,
@@ -11633,23 +12126,6 @@
       "price_collected_at": "2026-12-29T16:42:25.161341+00:00"
     },
     {
-      "id": 435,
-      "slug": "kit-3-bermudas-lisas-amarracao-shorts-academia-treino-praia-435",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Kit 3 Bermudas Lisas Amarração Shorts Academia Treino Praia",
-      "short_description": "",
-      "current_price": "77.00",
-      "original_price": "117.00",
-      "discount_pct": "33.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_668467-MLB96965784135_112025-V-kit-3-bermudas-lisas-amarraco-shorts-academia-treino-praia.webp",
-      "affiliate_link": "https://meli.la/2CaG9b4",
-      "detail_url": "/oferta?slug=kit-3-bermudas-lisas-amarracao-shorts-academia-treino-praia-435",
-      "price_collected_at": "2026-12-29T16:42:20.457099+00:00"
-    },
-    {
       "id": 6285,
       "slug": "the-secret-edt-200ml-para-masculino-distribuidor-autorizado-6285",
       "marketplace": {
@@ -11971,6 +12447,23 @@
       "affiliate_link": "https://meli.la/2W49M1W",
       "detail_url": "/oferta?slug=escova-secadora-de-cabelos-soft-beauty-cherry-philco-pec13-1300w-4-em-1-seca-alisa-modela-e-da-volume-14587",
       "price_collected_at": "2026-12-29T16:17:08.329754+00:00"
+    },
+    {
+      "id": 30616,
+      "slug": "whey-protein-max-titanium-dr-peanut-100-whey-900g-sabor-pacoca-30616",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Whey Protein Max Titanium Dr. Peanut 100% Whey 900g Sabor Paçoca",
+      "short_description": "",
+      "current_price": "159.00",
+      "original_price": "349.00",
+      "discount_pct": "54.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_650551-MLA114978101305_072026-O.webp",
+      "affiliate_link": "https://meli.la/1T8fUMR",
+      "detail_url": "/oferta?slug=whey-protein-max-titanium-dr-peanut-100-whey-900g-sabor-pacoca-30616",
+      "price_collected_at": "2026-12-29T16:12:23.643345+00:00"
     },
     {
       "id": 15879,
@@ -12498,23 +12991,6 @@
       "affiliate_link": "https://meli.la/2NqzTuA",
       "detail_url": "/oferta?slug=headset-gamer-redragon-zeus-lite-preto-drivers-53mm-com-microfone-removivel-30183",
       "price_collected_at": "2026-12-29T15:28:04.316317+00:00"
-    },
-    {
-      "id": 3979,
-      "slug": "armario-de-cozinha-completa-aereo-7-portas-e-2-gavetas-planejada-suspenso-branco-off-white-ripado-carvalho-nature-amadeirado-off-ripado-off-ripado-3979",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Armário de Cozinha Completa Aéreo 7 Portas e 2 Gavetas Planejada Suspenso Branco Off White Ripado 3D Carvalho Nature Amadeirado Juliana",
-      "short_description": "",
-      "current_price": "425.00",
-      "original_price": "799.00",
-      "discount_pct": "46.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_720684-MLA99386192146_112025-O.webp",
-      "affiliate_link": "https://meli.la/223BEc1",
-      "detail_url": "/oferta?slug=armario-de-cozinha-completa-aereo-7-portas-e-2-gavetas-planejada-suspenso-branco-off-white-ripado-carvalho-nature-amadeirado-off-ripado-off-ripado-3979",
-      "price_collected_at": "2026-12-29T15:28:01.712423+00:00"
     },
     {
       "id": 10273,
@@ -22156,23 +22632,6 @@
       "price_collected_at": "2026-12-29T00:37:11.468924+00:00"
     },
     {
-      "id": 30581,
-      "slug": "oceane-hidratante-labial-menta-lip-balm-15g-30581",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Océane Hidratante Labial Menta - Lip Balm 15g",
-      "short_description": "",
-      "current_price": "39.00",
-      "original_price": "81.00",
-      "discount_pct": "51.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_928482-MLU74387237465_022024-O.webp",
-      "affiliate_link": "https://meli.la/1Vm7LdU",
-      "detail_url": "/oferta?slug=oceane-hidratante-labial-menta-lip-balm-15g-30581",
-      "price_collected_at": "2026-12-29T00:32:29.358985+00:00"
-    },
-    {
       "id": 30553,
       "slug": "base-liquida-lancome-teint-idole-ultra-wear-245c-30553",
       "marketplace": {
@@ -22851,23 +23310,6 @@
       "affiliate_link": "https://meli.la/2XdSq4B",
       "detail_url": "/oferta?slug=fritadeira-air-fryer-philco-11l-paf11c-preto-com-acabamento-em-inox-220v-30559",
       "price_collected_at": "2026-12-28T22:48:17.520241+00:00"
-    },
-    {
-      "id": 30616,
-      "slug": "whey-protein-max-titanium-dr-peanut-100-whey-900g-sabor-pacoca-30616",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Whey Protein Max Titanium Dr. Peanut 100% Whey 900g Sabor Paçoca",
-      "short_description": "",
-      "current_price": "159.00",
-      "original_price": "349.00",
-      "discount_pct": "54.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_650551-MLA114978101305_072026-O.webp",
-      "affiliate_link": "https://meli.la/1T8fUMR",
-      "detail_url": "/oferta?slug=whey-protein-max-titanium-dr-peanut-100-whey-900g-sabor-pacoca-30616",
-      "price_collected_at": "2026-12-28T22:48:13.845031+00:00"
     },
     {
       "id": 30685,
@@ -24381,23 +24823,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B07YMHVYZ2?linkCode=sl2&tag=desconto.bot-20&linkId=e5d0f6baa953521a777d874460af302c&th=1",
       "detail_url": "/oferta?slug=chilano-vinho-chileno-tinto-carmenere-750ml-28770",
       "price_collected_at": "2026-12-28T21:42:21.503237+00:00"
-    },
-    {
-      "id": 3289,
-      "slug": "beefeater-gin-pink-700-ml-3289",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Beefeater Gin Pink 700 Ml",
-      "short_description": "",
-      "current_price": "79.90",
-      "original_price": "123.90",
-      "discount_pct": "36.00",
-      "image_url": "https://m.media-amazon.com/images/I/51GeHhsiLEL._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B0763W2SN6?linkCode=sl2&tag=desconto.bot-20&linkId=f2ebda04cd2f24258bafb02ee520e9c9&th=1",
-      "detail_url": "/oferta?slug=beefeater-gin-pink-700-ml-3289",
-      "price_collected_at": "2026-12-28T21:42:08.871604+00:00"
     },
     {
       "id": 29792,
@@ -26302,23 +26727,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B0FNF6PGDK?linkCode=sl2&tag=desconto.bot-20&linkId=0b33d46e83099d76ecfedfe88e9c826d&th=1",
       "detail_url": "/oferta?slug=dove-shampoo-uv-repair-glow-ferulico-370ml-25778",
       "price_collected_at": "2026-12-28T19:48:18.438251+00:00"
-    },
-    {
-      "id": 28042,
-      "slug": "camisa-ii-flamengo-shopee-2026-28042",
-      "marketplace": {
-        "code": "shopee",
-        "name": "Shopee"
-      },
-      "title": "Camisa II Flamengo & Shopee 2026",
-      "short_description": "",
-      "current_price": "149.90",
-      "original_price": "149.90",
-      "discount_pct": "0.00",
-      "image_url": "https://cf.shopee.com.br/file/br-11134207-820lk-mv387fqpgs8zac",
-      "affiliate_link": "https://s.shopee.com.br/1qejjrjhAH",
-      "detail_url": "/oferta?slug=camisa-ii-flamengo-shopee-2026-28042",
-      "price_collected_at": "2026-12-28T19:48:10.809182+00:00"
     },
     {
       "id": 25943,
@@ -32373,23 +32781,6 @@
       "price_collected_at": "2026-12-28T13:57:27.421189+00:00"
     },
     {
-      "id": 30539,
-      "slug": "geladeira-frost-free-inverse-435l-inverter-cor-black-inox-mi-preto-bivolt-30539",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Geladeira Frost Free Inverse 435l Inverter Cor Black Inox Mi Preto Bivolt",
-      "short_description": "",
-      "current_price": "3499.00",
-      "original_price": "3999.00",
-      "discount_pct": "12.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_687529-MLA115764438224_092026-O.webp",
-      "affiliate_link": "https://produto.mercadolivre.com.br/MLB-5240333271",
-      "detail_url": "/oferta?slug=geladeira-frost-free-inverse-435l-inverter-cor-black-inox-mi-preto-bivolt-30539",
-      "price_collected_at": "2026-12-28T13:57:22.054840+00:00"
-    },
-    {
       "id": 30151,
       "slug": "camiseta-manga-curta-new-york-yankees-logo-frontal-new-era-30151",
       "marketplace": {
@@ -32762,23 +33153,6 @@
       "affiliate_link": "https://meli.la/2MuQUx6",
       "detail_url": "/oferta?slug=tenis-softride-exo-puma-23113",
       "price_collected_at": "2026-12-28T13:22:45.390859+00:00"
-    },
-    {
-      "id": 27149,
-      "slug": "perfume-nautica-voyage-eau-de-toilette-masculino-100ml-27149",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Perfume Nautica Voyage Eau De Toilette Masculino 100ml",
-      "short_description": "",
-      "current_price": "106.00",
-      "original_price": "199.00",
-      "discount_pct": "46.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_917458-MLA121114630255_112026-O.webp",
-      "affiliate_link": "https://meli.la/28iYABS",
-      "detail_url": "/oferta?slug=perfume-nautica-voyage-eau-de-toilette-masculino-100ml-27149",
-      "price_collected_at": "2026-12-28T13:22:40.510313+00:00"
     },
     {
       "id": 30519,

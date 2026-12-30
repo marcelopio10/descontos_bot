@@ -1,9 +1,77 @@
 {
   "version": "2.0",
-  "generated_at": "2026-12-30T18:59:20.648036+00:00",
+  "generated_at": "2026-12-30T19:03:13.286248+00:00",
   "site_base_url": "https://descontos-bot.vercel.app",
   "disclosure": "Como Associado da Amazon, ganho por compras qualificadas.",
   "offers": [
+    {
+      "id": 22860,
+      "slug": "perfume-le-male-elixir-parfum-jean-paul-gaultier-200ml-22860",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Le Male Elixir Parfum Jean Paul Gaultier 200ml",
+      "short_description": "",
+      "current_price": "792.00",
+      "original_price": "1218.00",
+      "discount_pct": "35.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_840602-MLU79078393449_092024-O.webp",
+      "affiliate_link": "https://meli.la/2f9s98i",
+      "detail_url": "/oferta?slug=perfume-le-male-elixir-parfum-jean-paul-gaultier-200ml-22860",
+      "price_collected_at": "2026-12-30T19:02:34.690810+00:00"
+    },
+    {
+      "id": 8211,
+      "slug": "kit-bermuda-lobocamiseta-lobo-dry-fitness-academia-alpha-8211",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Kit Bermuda Lobo+camiseta Lobo Dry Fitness Academia Alpha",
+      "short_description": "",
+      "current_price": "73.00",
+      "original_price": "119.00",
+      "discount_pct": "38.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_852153-MLB104911095090_012026-V-kit-bermuda-lobocamiseta-lobo-dry-fitness-academia-alpha.webp",
+      "affiliate_link": "https://meli.la/2KBTL8x",
+      "detail_url": "/oferta?slug=kit-bermuda-lobocamiseta-lobo-dry-fitness-academia-alpha-8211",
+      "price_collected_at": "2026-12-30T19:02:24.487382+00:00"
+    },
+    {
+      "id": 25344,
+      "slug": "grill-eletrico-mallory-asteria-compact-127-volts-multifuncao-luzes-indicadoras-alca-com-toque-frio-trava-de-seguranca-25344",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Grill Elétrico Mallory Asteria Compact, 127 volts | Multifunção, Luzes Indicadoras, Alça com Toque-Frio, Trava de Segurança",
+      "short_description": "",
+      "current_price": "91.10",
+      "original_price": "188.99",
+      "discount_pct": "52.00",
+      "image_url": "https://m.media-amazon.com/images/I/41hu9I+i25L._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B08TRM2YNX?linkCode=sl2&tag=desconto.bot-20&linkId=373099d258f52efdd29b416df7fadf9d&th=1",
+      "detail_url": "/oferta?slug=grill-eletrico-mallory-asteria-compact-127-volts-multifuncao-luzes-indicadoras-alca-com-toque-frio-trava-de-seguranca-25344",
+      "price_collected_at": "2026-12-30T19:02:20.428129+00:00"
+    },
+    {
+      "id": 24618,
+      "slug": "kit-2x-creatina-300g-max-titanium-24618",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Kit 2x Creatina 300g Max Titanium",
+      "short_description": "",
+      "current_price": "68.40",
+      "original_price": "72.00",
+      "discount_pct": "5.00",
+      "image_url": "https://m.media-amazon.com/images/I/51F1qwaF45L._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B08T6KMBXK?linkCode=sl2&tag=desconto.bot-20&linkId=09bdd9c841fc9abb65e2d1f728ee2493&th=1",
+      "detail_url": "/oferta?slug=kit-2x-creatina-300g-max-titanium-24618",
+      "price_collected_at": "2026-12-30T19:02:09.842539+00:00"
+    },
     {
       "id": 27749,
       "slug": "anuncio-patrocinado-harman-kardon-go-play-3-caixa-de-som-bluetooth-preta-ate-8h-de-bateria-sistema-estereo-de-3-via-27749",
@@ -24570,23 +24638,6 @@
       "price_collected_at": "2026-12-29T21:17:36.239742+00:00"
     },
     {
-      "id": 24618,
-      "slug": "kit-2x-creatina-300g-max-titanium-24618",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Kit 2x Creatina 300g Max Titanium",
-      "short_description": "",
-      "current_price": "68.40",
-      "original_price": "75.90",
-      "discount_pct": "10.00",
-      "image_url": "https://m.media-amazon.com/images/I/51F1qwaF45L._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B08T6KMBXK?linkCode=sl2&tag=desconto.bot-20&linkId=09bdd9c841fc9abb65e2d1f728ee2493&th=1",
-      "detail_url": "/oferta?slug=kit-2x-creatina-300g-max-titanium-24618",
-      "price_collected_at": "2026-12-29T21:17:25.040439+00:00"
-    },
-    {
       "id": 25960,
       "slug": "gillette-mach3-carga-para-aparelho-de-barbear-com-3-laminas-8-unidades-25960",
       "marketplace": {
@@ -28019,23 +28070,6 @@
       "affiliate_link": "https://meli.la/18YgikF",
       "detail_url": "/oferta?slug=melatonina-fini-gomas-para-com-sabor-morango-veganas-e-sem-gluten-120-unidades-7829",
       "price_collected_at": "2026-12-29T17:57:47.061171+00:00"
-    },
-    {
-      "id": 22860,
-      "slug": "perfume-le-male-elixir-parfum-jean-paul-gaultier-200ml-22860",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Perfume Le Male Elixir Parfum Jean Paul Gaultier 200ml",
-      "short_description": "",
-      "current_price": "792.00",
-      "original_price": "1218.00",
-      "discount_pct": "35.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_840602-MLU79078393449_092024-O.webp",
-      "affiliate_link": "https://meli.la/2f9s98i",
-      "detail_url": "/oferta?slug=perfume-le-male-elixir-parfum-jean-paul-gaultier-200ml-22860",
-      "price_collected_at": "2026-12-29T17:57:42.129379+00:00"
     },
     {
       "id": 30919,
@@ -31861,23 +31895,6 @@
       "affiliate_link": "https://meli.la/1NhDxqM",
       "detail_url": "/oferta?slug=macarico-portatil-lideranca-com-2-refis-para-gas-butano-e-culinaria-30848",
       "price_collected_at": "2026-12-29T15:17:55.610396+00:00"
-    },
-    {
-      "id": 8211,
-      "slug": "kit-bermuda-lobocamiseta-lobo-dry-fitness-academia-alpha-8211",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Kit Bermuda Lobo+camiseta Lobo Dry Fitness Academia Alpha",
-      "short_description": "",
-      "current_price": "73.00",
-      "original_price": "119.00",
-      "discount_pct": "38.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_852153-MLB104911095090_012026-V-kit-bermuda-lobocamiseta-lobo-dry-fitness-academia-alpha.webp",
-      "affiliate_link": "https://meli.la/2KBTL8x",
-      "detail_url": "/oferta?slug=kit-bermuda-lobocamiseta-lobo-dry-fitness-academia-alpha-8211",
-      "price_collected_at": "2026-12-29T15:17:36.907543+00:00"
     },
     {
       "id": 27337,

@@ -1,9 +1,77 @@
 {
   "version": "2.0",
-  "generated_at": "2026-12-30T12:48:27.701918+00:00",
+  "generated_at": "2026-12-30T12:54:05.627719+00:00",
   "site_base_url": "https://descontos-bot.vercel.app",
   "disclosure": "Como Associado da Amazon, ganho por compras qualificadas.",
   "offers": [
+    {
+      "id": 3828,
+      "slug": "aperitivo-aperol-750ml-3828",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Aperitivo Aperol 750ml",
+      "short_description": "",
+      "current_price": "42.99",
+      "original_price": "71.39",
+      "discount_pct": "40.00",
+      "image_url": "https://m.media-amazon.com/images/I/71aVsAhM3lL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B07HM62BR7?linkCode=sl2&tag=desconto.bot-20&linkId=e10179d0d55e88a4ae591d2074c3eaaf&th=1",
+      "detail_url": "/oferta?slug=aperitivo-aperol-750ml-3828",
+      "price_collected_at": "2026-12-30T12:52:06.028882+00:00"
+    },
+    {
+      "id": 29776,
+      "slug": "relogio-mondaine-masculino-prata-fundo-azul-analogico-social-e-casual-elegante-moderno-luxo-prova-dagua-original-29776",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Relógio Mondaine Masculino Prata Fundo Azul Analógico Social E Casual Elegante Moderno Luxo Prova D'água Original",
+      "short_description": "",
+      "current_price": "183.00",
+      "original_price": "448.00",
+      "discount_pct": "59.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_837462-MLA116836444412_092026-O.webp",
+      "affiliate_link": "https://meli.la/1g5Y3hF",
+      "detail_url": "/oferta?slug=relogio-mondaine-masculino-prata-fundo-azul-analogico-social-e-casual-elegante-moderno-luxo-prova-dagua-original-29776",
+      "price_collected_at": "2026-12-30T12:51:10.977250+00:00"
+    },
+    {
+      "id": 140,
+      "slug": "tenis-kappa-pulse-unissex-academia-caminhada-140",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Tênis Kappa Pulse Unissex Academia Caminhada",
+      "short_description": "",
+      "current_price": "108.00",
+      "original_price": "229.00",
+      "discount_pct": "52.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_874454-MLB121862583274_122026-V-tnis-kappa-pulse-unissex-academia-caminhada.webp",
+      "affiliate_link": "https://meli.la/1j2hbP6",
+      "detail_url": "/oferta?slug=tenis-kappa-pulse-unissex-academia-caminhada-140",
+      "price_collected_at": "2026-12-30T12:51:00.664331+00:00"
+    },
+    {
+      "id": 11786,
+      "slug": "conjunto-de-bowls-tigela-inox-com-tampa-plastica-bumper-cinza-11786",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Conjunto De Bowls Tigela Inox Com Tampa Plástica Bumper Cinza",
+      "short_description": "",
+      "current_price": "59.00",
+      "original_price": "179.00",
+      "discount_pct": "66.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_891843-MLA113249837434_072026-O.webp",
+      "affiliate_link": "https://meli.la/2s9S2vK",
+      "detail_url": "/oferta?slug=conjunto-de-bowls-tigela-inox-com-tampa-plastica-bumper-cinza-11786",
+      "price_collected_at": "2026-12-30T12:50:56.344218+00:00"
+    },
     {
       "id": 30136,
       "slug": "monitor-gamer-samsung-odyssey-g5-32-qhd-165hz-1ms-hdmi-dp-30136",
@@ -54,23 +122,6 @@
       "affiliate_link": "https://meli.la/2kB25ML",
       "detail_url": "/oferta?slug=kit-3-regata-dry-fit-lisa-masculina-sandrini-academia-casual-12971",
       "price_collected_at": "2026-12-30T12:47:51.047952+00:00"
-    },
-    {
-      "id": 29776,
-      "slug": "relogio-mondaine-masculino-prata-fundo-azul-analogico-social-e-casual-elegante-moderno-luxo-prova-dagua-original-29776",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Relógio Mondaine Masculino Prata Fundo Azul Analógico Social E Casual Elegante Moderno Luxo Prova D'água Original",
-      "short_description": "",
-      "current_price": "183.00",
-      "original_price": "448.00",
-      "discount_pct": "59.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_837462-MLA116836444412_092026-O.webp",
-      "affiliate_link": "https://meli.la/1g5Y3hF",
-      "detail_url": "/oferta?slug=relogio-mondaine-masculino-prata-fundo-azul-analogico-social-e-casual-elegante-moderno-luxo-prova-dagua-original-29776",
-      "price_collected_at": "2026-12-30T12:47:42.528879+00:00"
     },
     {
       "id": 338,
@@ -139,23 +190,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B0F3L6MXMW?linkCode=sl2&tag=desconto.bot-20&linkId=df47f3b40d6805a611cc746becbdec6f&th=1",
       "detail_url": "/oferta?slug=mawwal-shams-eau-de-parfum-masculino-100ml-31084",
       "price_collected_at": "2026-12-30T12:47:15.423101+00:00"
-    },
-    {
-      "id": 11786,
-      "slug": "conjunto-de-bowls-tigela-inox-com-tampa-plastica-bumper-cinza-11786",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Conjunto De Bowls Tigela Inox Com Tampa Plástica Bumper Cinza",
-      "short_description": "",
-      "current_price": "59.00",
-      "original_price": "179.00",
-      "discount_pct": "66.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_891843-MLA113249837434_072026-O.webp",
-      "affiliate_link": "https://meli.la/2s9S2vK",
-      "detail_url": "/oferta?slug=conjunto-de-bowls-tigela-inox-com-tampa-plastica-bumper-cinza-11786",
-      "price_collected_at": "2026-12-30T12:43:06.575401+00:00"
     },
     {
       "id": 15988,
@@ -3012,23 +3046,6 @@
       "affiliate_link": "https://meli.la/1dp2LAU",
       "detail_url": "/oferta?slug=calca-basica-masculina-chino-slim-em-sarja-elastano-hering-25220",
       "price_collected_at": "2026-12-30T12:03:58.356788+00:00"
-    },
-    {
-      "id": 140,
-      "slug": "tenis-kappa-pulse-unissex-academia-caminhada-140",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Tênis Kappa Pulse Unissex Academia Caminhada",
-      "short_description": "",
-      "current_price": "108.00",
-      "original_price": "229.00",
-      "discount_pct": "52.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_874454-MLB121862583274_122026-AB-tnis-kappa-pulse-unissex-academia-caminhada.webp",
-      "affiliate_link": "https://meli.la/1j2hbP6",
-      "detail_url": "/oferta?slug=tenis-kappa-pulse-unissex-academia-caminhada-140",
-      "price_collected_at": "2026-12-30T12:03:58.351872+00:00"
     },
     {
       "id": 2093,

@@ -1,9 +1,94 @@
 {
   "version": "2.0",
-  "generated_at": "2026-12-30T13:48:25.747166+00:00",
+  "generated_at": "2026-12-30T13:53:29.445473+00:00",
   "site_base_url": "https://descontos-bot.vercel.app",
   "disclosure": "Como Associado da Amazon, ganho por compras qualificadas.",
   "offers": [
+    {
+      "id": 16222,
+      "slug": "perfume-masculino-armani-code-eau-de-toilette-refilavel-125ml-16222",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Masculino Armani Code Eau de Toilette Refilável, 125ml",
+      "short_description": "",
+      "current_price": "635.00",
+      "original_price": "1019.00",
+      "discount_pct": "37.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_666002-MLA92296026438_092025-O.webp",
+      "affiliate_link": "https://meli.la/2NDCuEz",
+      "detail_url": "/oferta?slug=perfume-masculino-armani-code-eau-de-toilette-refilavel-125ml-16222",
+      "price_collected_at": "2026-12-30T13:52:58.816231+00:00"
+    },
+    {
+      "id": 27404,
+      "slug": "perfume-arabe-masculino-khamrah-qahwa-eau-de-parfum-100ml-27404",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Arabe Masculino Khamrah Qahwa Eau De Parfum 100ml",
+      "short_description": "",
+      "current_price": "198.00",
+      "original_price": "253.00",
+      "discount_pct": "22.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_827170-MLA121576001464_122026-O.webp",
+      "affiliate_link": "https://meli.la/1Dped5T",
+      "detail_url": "/oferta?slug=perfume-arabe-masculino-khamrah-qahwa-eau-de-parfum-100ml-27404",
+      "price_collected_at": "2026-12-30T13:52:42.546760+00:00"
+    },
+    {
+      "id": 31111,
+      "slug": "camiseta-calvin-klein-jeans-light-omega-logo-preta-original-31111",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Camiseta Calvin Klein Jeans Light Omega Logo Preta Original",
+      "short_description": "",
+      "current_price": "104.00",
+      "original_price": "219.00",
+      "discount_pct": "52.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_941664-MLB115718308313_082026-V-camiseta-calvin-klein-jeans-light-omega-logo-preta-original.webp",
+      "affiliate_link": "https://meli.la/2X9rBui",
+      "detail_url": "/oferta?slug=camiseta-calvin-klein-jeans-light-omega-logo-preta-original-31111",
+      "price_collected_at": "2026-12-30T13:52:32.268317+00:00"
+    },
+    {
+      "id": 25034,
+      "slug": "jack-daniels-tennessee-fire-700ml-25034",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Jack Daniel's Tennessee Fire 700mL",
+      "short_description": "",
+      "current_price": "79.90",
+      "original_price": "144.90",
+      "discount_pct": "45.00",
+      "image_url": "https://m.media-amazon.com/images/I/71G+x+hUYuL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B07F8JQYLL?linkCode=sl2&tag=desconto.bot-20&linkId=c404c0c5f94dbda80cb58b8252fcfd19&th=1",
+      "detail_url": "/oferta?slug=jack-daniels-tennessee-fire-700ml-25034",
+      "price_collected_at": "2026-12-30T13:52:21.845108+00:00"
+    },
+    {
+      "id": 26426,
+      "slug": "nivea-locao-deo-hidratante-corporal-milk-400ml-72h-de-hidratacao-cuidado-intensivo-26426",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "NIVEA Loção Deo-Hidratante Corporal Milk 400ml, 72h de hidratação, Cuidado Intensivo",
+      "short_description": "",
+      "current_price": "19.94",
+      "original_price": "21.90",
+      "discount_pct": "9.00",
+      "image_url": "https://m.media-amazon.com/images/I/61LEiMBPQ5L._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B079VQTK2M?linkCode=sl2&tag=desconto.bot-20&linkId=74c5611a604cc82ee78abd53a94fed9a&th=1",
+      "detail_url": "/oferta?slug=nivea-locao-deo-hidratante-corporal-milk-400ml-72h-de-hidratacao-cuidado-intensivo-26426",
+      "price_collected_at": "2026-12-30T13:52:10.046167+00:00"
+    },
     {
       "id": 6152,
       "slug": "kit-3-meias-new-balance-cano-longo-39-ao-42-unissex-conforto-6152",
@@ -71,23 +156,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B0781CTJF6?linkCode=sl2&tag=desconto.bot-20&linkId=57c37a826fccf393c9caefe1c690796c&th=1",
       "detail_url": "/oferta?slug=piquitucho-toalhinhas-umed-premium-1-unidade-com-120-lencos-umedecidos-27315",
       "price_collected_at": "2026-12-30T13:47:40.195942+00:00"
-    },
-    {
-      "id": 31111,
-      "slug": "camiseta-calvin-klein-jeans-light-omega-logo-preta-original-31111",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Camiseta Calvin Klein Jeans Light Omega Logo Preta Original",
-      "short_description": "",
-      "current_price": "104.00",
-      "original_price": "219.00",
-      "discount_pct": "52.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_941664-MLB115718308313_082026-V-camiseta-calvin-klein-jeans-light-omega-logo-preta-original.webp",
-      "affiliate_link": "https://meli.la/2X9rBui",
-      "detail_url": "/oferta?slug=camiseta-calvin-klein-jeans-light-omega-logo-preta-original-31111",
-      "price_collected_at": "2026-12-30T13:47:35.094749+00:00"
     },
     {
       "id": 5995,
@@ -23839,23 +23907,6 @@
       "price_collected_at": "2026-12-29T16:27:11.517953+00:00"
     },
     {
-      "id": 16222,
-      "slug": "perfume-masculino-armani-code-eau-de-toilette-refilavel-125ml-16222",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Perfume Masculino Armani Code Eau de Toilette Refilável, 125ml",
-      "short_description": "",
-      "current_price": "635.00",
-      "original_price": "1019.00",
-      "discount_pct": "37.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_666002-MLA92296026438_092025-O.webp",
-      "affiliate_link": "https://meli.la/2NDCuEz",
-      "detail_url": "/oferta?slug=perfume-masculino-armani-code-eau-de-toilette-refilavel-125ml-16222",
-      "price_collected_at": "2026-12-29T16:22:23.936165+00:00"
-    },
-    {
       "id": 24650,
       "slug": "oculos-de-sol-esportivo-estilo-radar-ciclismo-ev-espelhado-24650",
       "marketplace": {
@@ -30144,23 +30195,6 @@
       "affiliate_link": "https://meli.la/28BpLdo",
       "detail_url": "/oferta?slug=deo-parfum-homem-coragio-elixir-masculino-100ml-22315",
       "price_collected_at": "2026-12-29T01:57:02.501499+00:00"
-    },
-    {
-      "id": 28831,
-      "slug": "camiseta-dudalina-v-neck-essential-gray-icon-branca-28831",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Camiseta Dudalina V-neck Essential Gray Icon Branca",
-      "short_description": "",
-      "current_price": "129.00",
-      "original_price": "199.00",
-      "discount_pct": "35.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_712611-MLB91202621909_082025-V-camiseta-dudalina-v-neck-essential-gray-icon-branca.webp",
-      "affiliate_link": "https://meli.la/24QjZBo",
-      "detail_url": "/oferta?slug=camiseta-dudalina-v-neck-essential-gray-icon-branca-28831",
-      "price_collected_at": "2026-12-29T01:52:06.412951+00:00"
     }
   ]
 }

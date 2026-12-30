@@ -1,9 +1,26 @@
 {
   "version": "2.0",
-  "generated_at": "2026-12-30T11:28:01.587070+00:00",
+  "generated_at": "2026-12-30T11:32:40.035909+00:00",
   "site_base_url": "https://descontos-bot.vercel.app",
   "disclosure": "Como Associado da Amazon, ganho por compras qualificadas.",
   "offers": [
+    {
+      "id": 387,
+      "slug": "bicicleta-ergometrica-com-monitor-lcdd-z-006-387",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Bicicleta ergométrica com monitor LCDD Z-006",
+      "short_description": "",
+      "current_price": "565.84",
+      "original_price": "839.00",
+      "discount_pct": "33.00",
+      "image_url": "https://m.media-amazon.com/images/I/61sVh-5E1sL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0CQNSVCX4?linkCode=sl2&tag=desconto.bot-20&linkId=17fd1fdbbd93becd0bc356151c278306&th=1",
+      "detail_url": "/oferta?slug=bicicleta-ergometrica-com-monitor-lcdd-z-006-387",
+      "price_collected_at": "2026-12-30T11:32:05.155545+00:00"
+    },
     {
       "id": 30979,
       "slug": "relogio-feminino-oval-prata-saint-germain-solene-22x33mm-prata-claro-30979",
@@ -28036,23 +28053,6 @@
       "affiliate_link": "https://meli.la/2iPBLH4",
       "detail_url": "/oferta?slug=fone-de-ouvido-qcy-t13-com-4-microfones-e-bluetooth-51-cor-preto-6969",
       "price_collected_at": "2026-12-28T23:37:03.415220+00:00"
-    },
-    {
-      "id": 6165,
-      "slug": "anuncio-patrocinado-pantene-pro-v-miracles-oleo-capilar-milagroso-queratina-nutricao-brilho-e-protecao-95ml-6165",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Pantene Pro-V Óleo Capilar Queratina Milagroso Finalizador Leave-in 95 ml",
-      "short_description": "",
-      "current_price": "29.90",
-      "original_price": "38.95",
-      "discount_pct": "23.00",
-      "image_url": "https://m.media-amazon.com/images/I/51wwacDg3kL._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B0CVXT2K1S?linkCode=sl2&tag=desconto.bot-20&linkId=4b83931cb4c824d26865249a32894607&th=1",
-      "detail_url": "/oferta?slug=anuncio-patrocinado-pantene-pro-v-miracles-oleo-capilar-milagroso-queratina-nutricao-brilho-e-protecao-95ml-6165",
-      "price_collected_at": "2026-12-28T23:32:05.704894+00:00"
     }
   ]
 }

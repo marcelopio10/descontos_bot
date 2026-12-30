@@ -1,9 +1,196 @@
 {
   "version": "2.0",
-  "generated_at": "2026-12-30T20:37:39.638747+00:00",
+  "generated_at": "2026-12-30T20:43:32.505469+00:00",
   "site_base_url": "https://descontos-bot.vercel.app",
   "disclosure": "Como Associado da Amazon, ganho por compras qualificadas.",
   "offers": [
+    {
+      "id": 31284,
+      "slug": "gordons-gin-gordons-pink-700ml-31284",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "GORDON'S Gin Gordon'S Pink 700Ml",
+      "short_description": "",
+      "current_price": "54.99",
+      "original_price": "78.90",
+      "discount_pct": "30.00",
+      "image_url": "https://m.media-amazon.com/images/I/51OUgT-S60L._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B071RN67DQ?linkCode=sl2&tag=desconto.bot-20&linkId=2564a343119414abc42ea7aacf688fd6&th=1",
+      "detail_url": "/oferta?slug=gordons-gin-gordons-pink-700ml-31284",
+      "price_collected_at": "2026-12-30T20:43:06.226406+00:00"
+    },
+    {
+      "id": 144,
+      "slug": "calca-jeans-wide-leg-feminina-cintura-alta-sem-lycra-stillge-144",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Calça Jeans Wide Leg Feminina Pantalona Larga Cintura Alta",
+      "short_description": "",
+      "current_price": "51.00",
+      "original_price": "109.00",
+      "discount_pct": "52.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_715684-MLB121520504880_122026-V-calca-jeans-wide-leg-feminina-pantalona-larga-cintura-alta.webp",
+      "affiliate_link": "https://meli.la/2Z67dRN",
+      "detail_url": "/oferta?slug=calca-jeans-wide-leg-feminina-cintura-alta-sem-lycra-stillge-144",
+      "price_collected_at": "2026-12-30T20:43:01.513628+00:00"
+    },
+    {
+      "id": 3994,
+      "slug": "licor-importado-fireball-750ml-3994",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Licor de whisky com canela Fireball – 750ml | Fireball Cinnamon Whisky Licor, whisky canadense com canela real, 33% vol, 7...",
+      "short_description": "",
+      "current_price": "74.04",
+      "original_price": "78.90",
+      "discount_pct": "6.00",
+      "image_url": "https://m.media-amazon.com/images/I/51yZsCdhJcL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B004CYZ7ZI?linkCode=sl2&tag=desconto.bot-20&linkId=6738dab181507ad0eddbb9bde9a3455d&th=1",
+      "detail_url": "/oferta?slug=licor-importado-fireball-750ml-3994",
+      "price_collected_at": "2026-12-30T20:42:56.909486+00:00"
+    },
+    {
+      "id": 2701,
+      "slug": "whisky-johnnie-walker-black-label-12-anos-750ml-2701",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Whisky Johnnie Walker Black Label 12 Anos 750ml",
+      "short_description": "",
+      "current_price": "89.99",
+      "original_price": "177.90",
+      "discount_pct": "49.00",
+      "image_url": "https://m.media-amazon.com/images/I/510jpeJgzvL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B00861CC7Y?linkCode=sl2&tag=desconto.bot-20&linkId=df4f7892cf53f9dac43f55b2898c9f5c&th=1",
+      "detail_url": "/oferta?slug=whisky-johnnie-walker-black-label-12-anos-750ml-2701",
+      "price_collected_at": "2026-12-30T20:42:46.429408+00:00"
+    },
+    {
+      "id": 29000,
+      "slug": "kit-4-tapetes-magicos-antiderrapantes-banheiro-bekel-textil-cinza-60x40cm-29000",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Kit 4 Tapetes Mágicos Antiderrapantes Banheiro Bekel Textil Cinza 60x40cm",
+      "short_description": "",
+      "current_price": "39.00",
+      "original_price": "49.00",
+      "discount_pct": "19.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_849678-MLA99034469624_112025-O.webp",
+      "affiliate_link": "https://meli.la/2cxw1ip",
+      "detail_url": "/oferta?slug=kit-4-tapetes-magicos-antiderrapantes-banheiro-bekel-textil-cinza-60x40cm-29000",
+      "price_collected_at": "2026-12-30T20:42:38.875093+00:00"
+    },
+    {
+      "id": 31285,
+      "slug": "garrafa-termica-kouda-660ml-azul-marinho-ladakh-31285",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Garrafa Térmica Kouda 660ml Azul Marinho - Ladakh",
+      "short_description": "",
+      "current_price": "129.80",
+      "original_price": "195.00",
+      "discount_pct": "33.00",
+      "image_url": "https://m.media-amazon.com/images/I/61Z2NS7-CJL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0F6VQS31F?linkCode=sl2&tag=desconto.bot-20&linkId=55df2539a6de0e285934273496b91d15&th=1",
+      "detail_url": "/oferta?slug=garrafa-termica-kouda-660ml-azul-marinho-ladakh-31285",
+      "price_collected_at": "2026-12-30T20:42:34.304517+00:00"
+    },
+    {
+      "id": 1867,
+      "slug": "smartphone-oppo-a6t-128gb-12gb-ram-4gb-8gb-virtual-ram-bateria-gigante-de-6500mah-processador-snapdragon-tela-120hz-ai-camera-ip64-azul-cristal-1867",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Smartphone OPPO A6t 128gb, 12gb Ram (4gb + 8gb Virtual Ram), Bateria Gigante de 6500mAh, Processador Snapdragon, Tela 120Hz, AI Câmera, IP64 - Azul Cristal",
+      "short_description": "",
+      "current_price": "908.00",
+      "original_price": "1299.00",
+      "discount_pct": "30.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_907176-MLA107808596662_032026-O.webp",
+      "affiliate_link": "https://meli.la/2Jd9m2E",
+      "detail_url": "/oferta?slug=smartphone-oppo-a6t-128gb-12gb-ram-4gb-8gb-virtual-ram-bateria-gigante-de-6500mah-processador-snapdragon-tela-120hz-ai-camera-ip64-azul-cristal-1867",
+      "price_collected_at": "2026-12-30T20:42:27.475803+00:00"
+    },
+    {
+      "id": 25171,
+      "slug": "toshiba-smart-tv-qled-fhd-50-polegadas-50v45ss-com-processador-hg-inteligencia-toshiba-ai-e-audio-potente-multicanal-25171",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Toshiba Smart TV QLED FHD 50\" Polegadas 50V45SS com Processador HG Inteligência Toshiba AI e Áudio Potente multicanal",
+      "short_description": "",
+      "current_price": "1794.53",
+      "original_price": "2299.00",
+      "discount_pct": "22.00",
+      "image_url": "https://m.media-amazon.com/images/I/81xWZT8E1pL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0HCRDWF9C?linkCode=sl2&tag=desconto.bot-20&linkId=cfd67a520fc9aa0d7d3f2c397ec14618&th=1",
+      "detail_url": "/oferta?slug=toshiba-smart-tv-qled-fhd-50-polegadas-50v45ss-com-processador-hg-inteligencia-toshiba-ai-e-audio-potente-multicanal-25171",
+      "price_collected_at": "2026-12-30T20:42:24.154909+00:00"
+    },
+    {
+      "id": 3108,
+      "slug": "jogo-de-lencol-400-fios-ponto-palito-cama-queen-3-pcs-saldao-3108",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Jogo De Lençol 400 Fios Ponto Palito Cama Queen 3 Pçs Saldão",
+      "short_description": "",
+      "current_price": "31.00",
+      "original_price": "49.00",
+      "discount_pct": "35.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_996237-MLB91576387583_092025-V-jogo-de-lencol-400-fios-ponto-palito-cama-queen-3-pcs-saldo.webp",
+      "affiliate_link": "https://meli.la/25spS4R",
+      "detail_url": "/oferta?slug=jogo-de-lencol-400-fios-ponto-palito-cama-queen-3-pcs-saldao-3108",
+      "price_collected_at": "2026-12-30T20:42:16.404991+00:00"
+    },
+    {
+      "id": 27086,
+      "slug": "3-coracoes-capsula-cha-noites-tranquilas-tres-10-unidades-27086",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "3 Corações Cápsula Chá Noites Tranquilas TRES - 10 unidades",
+      "short_description": "",
+      "current_price": "16.15",
+      "original_price": "24.99",
+      "discount_pct": "35.00",
+      "image_url": "https://m.media-amazon.com/images/I/61S4pgVUVbL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0CM9WVFL3?linkCode=sl2&tag=desconto.bot-20&linkId=77416cf3309c8ade5e53354d5a6b47c9&th=1",
+      "detail_url": "/oferta?slug=3-coracoes-capsula-cha-noites-tranquilas-tres-10-unidades-27086",
+      "price_collected_at": "2026-12-30T20:42:11.017985+00:00"
+    },
+    {
+      "id": 22658,
+      "slug": "perfume-armaf-club-de-nuit-intense-man-105ml-eau-de-toilette-masculino-amadeirado-22658",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Armaf Club de Nuit Intense Man 105ml Eau de Toilette Masculino Amadeirado",
+      "short_description": "",
+      "current_price": "190.00",
+      "original_price": "255.00",
+      "discount_pct": "25.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_691569-MLA118266810697_092026-O.webp",
+      "affiliate_link": "https://meli.la/1NFqv2y",
+      "detail_url": "/oferta?slug=perfume-armaf-club-de-nuit-intense-man-105ml-eau-de-toilette-masculino-amadeirado-22658",
+      "price_collected_at": "2026-12-30T20:42:03.154120+00:00"
+    },
     {
       "id": 31283,
       "slug": "lola-cosmetics-morte-subita-intense-kit-3-produtos-31283",
@@ -2196,23 +2383,6 @@
       "affiliate_link": "https://meli.la/2tKKu7j",
       "detail_url": "/oferta?slug=secador-de-cabelo-profissional-1000w-secador-5-em-1-com-difusor-ar-quente-e-frio-3-velocidades-secagem-rapida-para-cachos-uso-em-salao-27964",
       "price_collected_at": "2026-12-30T19:15:06.709636+00:00"
-    },
-    {
-      "id": 22658,
-      "slug": "perfume-armaf-club-de-nuit-intense-man-105ml-eau-de-toilette-masculino-amadeirado-22658",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Perfume Armaf Club de Nuit Intense Man 105ml Eau de Toilette Masculino Amadeirado",
-      "short_description": "",
-      "current_price": "190.00",
-      "original_price": "255.00",
-      "discount_pct": "25.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_691569-MLA118266810697_092026-AB.webp",
-      "affiliate_link": "https://meli.la/1NFqv2y",
-      "detail_url": "/oferta?slug=perfume-armaf-club-de-nuit-intense-man-105ml-eau-de-toilette-masculino-amadeirado-22658",
-      "price_collected_at": "2026-12-30T19:15:06.697877+00:00"
     },
     {
       "id": 30484,
@@ -21493,23 +21663,6 @@
       "price_collected_at": "2026-12-30T12:27:57.058424+00:00"
     },
     {
-      "id": 25171,
-      "slug": "toshiba-smart-tv-qled-fhd-50-polegadas-50v45ss-com-processador-hg-inteligencia-toshiba-ai-e-audio-potente-multicanal-25171",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Toshiba Smart TV QLED FHD 50\" Polegadas 50V45SS com Processador HG Inteligência Toshiba AI e Áudio Potente multicanal",
-      "short_description": "",
-      "current_price": "1794.53",
-      "original_price": "2299.00",
-      "discount_pct": "22.00",
-      "image_url": "https://m.media-amazon.com/images/I/81xWZT8E1pL._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B0HCRDWF9C?linkCode=sl2&tag=desconto.bot-20&linkId=cfd67a520fc9aa0d7d3f2c397ec14618&th=1",
-      "detail_url": "/oferta?slug=toshiba-smart-tv-qled-fhd-50-polegadas-50v45ss-com-processador-hg-inteligencia-toshiba-ai-e-audio-potente-multicanal-25171",
-      "price_collected_at": "2026-12-30T12:27:52.610110+00:00"
-    },
-    {
       "id": 30183,
       "slug": "headset-gamer-redragon-zeus-lite-preto-drivers-53mm-com-microfone-removivel-30183",
       "marketplace": {
@@ -32099,23 +32252,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B07VXRYBD5?linkCode=sl2&tag=desconto.bot-20&linkId=48ccc0ac73f440d4838e92c5d8f1d4d7&th=1",
       "detail_url": "/oferta?slug=invicta-relogio-feminino-de-quartzo-pro-diver-30884",
       "price_collected_at": "2026-12-29T16:57:10.695197+00:00"
-    },
-    {
-      "id": 2701,
-      "slug": "whisky-johnnie-walker-black-label-12-anos-750ml-2701",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Whisky Johnnie Walker Black Label 12 Anos 750ml",
-      "short_description": "",
-      "current_price": "89.99",
-      "original_price": "177.90",
-      "discount_pct": "49.00",
-      "image_url": "https://m.media-amazon.com/images/I/510jpeJgzvL._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B00861CC7Y?linkCode=sl2&tag=desconto.bot-20&linkId=df4f7892cf53f9dac43f55b2898c9f5c&th=1",
-      "detail_url": "/oferta?slug=whisky-johnnie-walker-black-label-12-anos-750ml-2701",
-      "price_collected_at": "2026-12-29T16:53:04.885338+00:00"
     },
     {
       "id": 30878,

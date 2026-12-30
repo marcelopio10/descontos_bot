@@ -1,9 +1,332 @@
 {
   "version": "2.0",
-  "generated_at": "2026-12-30T12:38:48.617330+00:00",
+  "generated_at": "2026-12-30T12:48:27.701918+00:00",
   "site_base_url": "https://descontos-bot.vercel.app",
   "disclosure": "Como Associado da Amazon, ganho por compras qualificadas.",
   "offers": [
+    {
+      "id": 30136,
+      "slug": "monitor-gamer-samsung-odyssey-g5-32-qhd-165hz-1ms-hdmi-dp-30136",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Monitor Gamer Samsung Odyssey G5 32\" QHD 165Hz 1Ms HDMI DP",
+      "short_description": "",
+      "current_price": "1144.00",
+      "original_price": "1699.00",
+      "discount_pct": "32.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_987462-MLA99509630578_112025-O.webp",
+      "affiliate_link": "https://meli.la/25QCfPU",
+      "detail_url": "/oferta?slug=monitor-gamer-samsung-odyssey-g5-32-qhd-165hz-1ms-hdmi-dp-30136",
+      "price_collected_at": "2026-12-30T12:48:00.076331+00:00"
+    },
+    {
+      "id": 24695,
+      "slug": "perfume-arabe-afnan-turathi-electric-90ml-unissex-24695",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Árabe Afnan Turathi Electric (90ml) Unissex",
+      "short_description": "",
+      "current_price": "243.00",
+      "original_price": "243.00",
+      "discount_pct": "0.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_671525-MLA116161726192_092026-O.webp",
+      "affiliate_link": "https://meli.la/1MZr1jV",
+      "detail_url": "/oferta?slug=perfume-arabe-afnan-turathi-electric-90ml-unissex-24695",
+      "price_collected_at": "2026-12-30T12:47:55.681082+00:00"
+    },
+    {
+      "id": 12971,
+      "slug": "kit-3-regata-dry-fit-lisa-masculina-sandrini-academia-casual-12971",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Kit 3 Regata Dry-fit Lisa Masculina Sandrini Academia Treino",
+      "short_description": "",
+      "current_price": "69.00",
+      "original_price": "128.00",
+      "discount_pct": "45.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_828161-MLB97789482532_112025-V-kit-3-regata-dry-fit-lisa-masculina-sandrini-academia-treino.webp",
+      "affiliate_link": "https://meli.la/2kB25ML",
+      "detail_url": "/oferta?slug=kit-3-regata-dry-fit-lisa-masculina-sandrini-academia-casual-12971",
+      "price_collected_at": "2026-12-30T12:47:51.047952+00:00"
+    },
+    {
+      "id": 29776,
+      "slug": "relogio-mondaine-masculino-prata-fundo-azul-analogico-social-e-casual-elegante-moderno-luxo-prova-dagua-original-29776",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Relógio Mondaine Masculino Prata Fundo Azul Analógico Social E Casual Elegante Moderno Luxo Prova D'água Original",
+      "short_description": "",
+      "current_price": "183.00",
+      "original_price": "448.00",
+      "discount_pct": "59.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_837462-MLA116836444412_092026-O.webp",
+      "affiliate_link": "https://meli.la/1g5Y3hF",
+      "detail_url": "/oferta?slug=relogio-mondaine-masculino-prata-fundo-azul-analogico-social-e-casual-elegante-moderno-luxo-prova-dagua-original-29776",
+      "price_collected_at": "2026-12-30T12:47:42.528879+00:00"
+    },
+    {
+      "id": 338,
+      "slug": "conjunto-fitness-virginia-top-shorts-meia-coxa-cintura-alta-338",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Conjunto Fitness Virginia Top Shorts Meia Coxa Cintura Alta",
+      "short_description": "",
+      "current_price": "39.00",
+      "original_price": "69.00",
+      "discount_pct": "43.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_718401-MLB80817900517_112024-V-conjunto-fitness-virginia-top-shorts-meia-coxa-cintura-alta.webp",
+      "affiliate_link": "https://meli.la/1bjmmLJ",
+      "detail_url": "/oferta?slug=conjunto-fitness-virginia-top-shorts-meia-coxa-cintura-alta-338",
+      "price_collected_at": "2026-12-30T12:47:37.851532+00:00"
+    },
+    {
+      "id": 26697,
+      "slug": "bombom-garoto-sortido-caixa-220g-26697",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Anúncio patrocinado – Bombom GAROTO Sortido Caixa 220g",
+      "short_description": "",
+      "current_price": "11.99",
+      "original_price": "18.19",
+      "discount_pct": "34.00",
+      "image_url": "https://m.media-amazon.com/images/I/51Ux5i-+VwL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0GFG8BP9G?linkCode=sl2&tag=desconto.bot-20&linkId=5554ce8ddde04eedbb57378814d0d6d6&th=1",
+      "detail_url": "/oferta?slug=bombom-garoto-sortido-caixa-220g-26697",
+      "price_collected_at": "2026-12-30T12:47:28.612341+00:00"
+    },
+    {
+      "id": 24755,
+      "slug": "afnan-9-pm-night-out-extrait-de-parfum-perfume-arabe-100ml-24755",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Afnan 9 Pm Night Out Extrait De Parfum Perfume Árabe 100ml",
+      "short_description": "",
+      "current_price": "302.00",
+      "original_price": "450.00",
+      "discount_pct": "32.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_740478-MLA105653306070_012026-O.webp",
+      "affiliate_link": "https://meli.la/1yJx5Ys",
+      "detail_url": "/oferta?slug=afnan-9-pm-night-out-extrait-de-parfum-perfume-arabe-100ml-24755",
+      "price_collected_at": "2026-12-30T12:47:21.163632+00:00"
+    },
+    {
+      "id": 31084,
+      "slug": "mawwal-shams-eau-de-parfum-masculino-100ml-31084",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Mawwal - Shams Eau De Parfum Masculino 100ml",
+      "short_description": "",
+      "current_price": "165.51",
+      "original_price": "289.77",
+      "discount_pct": "43.00",
+      "image_url": "https://m.media-amazon.com/images/I/61x7z-5j9VL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0F3L6MXMW?linkCode=sl2&tag=desconto.bot-20&linkId=df47f3b40d6805a611cc746becbdec6f&th=1",
+      "detail_url": "/oferta?slug=mawwal-shams-eau-de-parfum-masculino-100ml-31084",
+      "price_collected_at": "2026-12-30T12:47:15.423101+00:00"
+    },
+    {
+      "id": 11786,
+      "slug": "conjunto-de-bowls-tigela-inox-com-tampa-plastica-bumper-cinza-11786",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Conjunto De Bowls Tigela Inox Com Tampa Plástica Bumper Cinza",
+      "short_description": "",
+      "current_price": "59.00",
+      "original_price": "179.00",
+      "discount_pct": "66.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_891843-MLA113249837434_072026-O.webp",
+      "affiliate_link": "https://meli.la/2s9S2vK",
+      "detail_url": "/oferta?slug=conjunto-de-bowls-tigela-inox-com-tampa-plastica-bumper-cinza-11786",
+      "price_collected_at": "2026-12-30T12:43:06.575401+00:00"
+    },
+    {
+      "id": 15988,
+      "slug": "conjunto-linho-feminino-camisa-e-short-linha-premium-15988",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Conjunto Linho Feminino Camisa E Short Linha Premium",
+      "short_description": "",
+      "current_price": "67.00",
+      "original_price": "156.00",
+      "discount_pct": "56.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_752107-MLB123825118221_122026-V-conjunto-linho-feminino-camisa-e-short-linha-premium.webp",
+      "affiliate_link": "https://meli.la/14ETVx5",
+      "detail_url": "/oferta?slug=conjunto-linho-feminino-camisa-e-short-linha-premium-15988",
+      "price_collected_at": "2026-12-30T12:43:01.058778+00:00"
+    },
+    {
+      "id": 15501,
+      "slug": "anuncio-patrocinado-boss-bottled-beyond-eau-de-parfum-for-him-100ml-15501",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Perfume Masculino Boss Bottled Beyond Eau de Parfum, 100ml | Notas de Madeira, Gengibre e Couro",
+      "short_description": "",
+      "current_price": "552.23",
+      "original_price": "857.21",
+      "discount_pct": "36.00",
+      "image_url": "https://m.media-amazon.com/images/I/61vvFxFRskL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0F1C2P82S?linkCode=sl2&tag=desconto.bot-20&linkId=40d6fd2ee001049e931a0ed44453d7ce&th=1",
+      "detail_url": "/oferta?slug=anuncio-patrocinado-boss-bottled-beyond-eau-de-parfum-for-him-100ml-15501",
+      "price_collected_at": "2026-12-30T12:42:55.852120+00:00"
+    },
+    {
+      "id": 23861,
+      "slug": "dolce-gabbana-light-blue-masc-40ml-volume-da-unidade-40-ml-23861",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Dolce Gabbana Light Blue Masc 40ml Volume da unidade 40 mL",
+      "short_description": "",
+      "current_price": "283.00",
+      "original_price": "819.00",
+      "discount_pct": "65.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_872527-MLA84557170524_052025-O.webp",
+      "affiliate_link": "https://meli.la/1U4B9ZY",
+      "detail_url": "/oferta?slug=dolce-gabbana-light-blue-masc-40ml-volume-da-unidade-40-ml-23861",
+      "price_collected_at": "2026-12-30T12:42:47.739810+00:00"
+    },
+    {
+      "id": 31082,
+      "slug": "ar-condicionado-split-hi-wall-hisense-eco-plus-18000-btus-frio-inverter-220-31082",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Ar Condicionado Split Hi-Wall Hisense Eco Plus 18000 BTUs Frio Inverter 220",
+      "short_description": "",
+      "current_price": "2564.04",
+      "original_price": "4599.00",
+      "discount_pct": "44.00",
+      "image_url": "https://m.media-amazon.com/images/I/51qxQpVw0JL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0HJ6LNY43?linkCode=sl2&tag=desconto.bot-20&linkId=bdd8e70c502df126193365cff05d32fa&th=1",
+      "detail_url": "/oferta?slug=ar-condicionado-split-hi-wall-hisense-eco-plus-18000-btus-frio-inverter-220-31082",
+      "price_collected_at": "2026-12-30T12:42:43.866519+00:00"
+    },
+    {
+      "id": 25194,
+      "slug": "shiyaaka-snow-khadlaj-100ml-25194",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Shiyaaka Snow Khadlaj 100ml",
+      "short_description": "",
+      "current_price": "318.00",
+      "original_price": "318.00",
+      "discount_pct": "0.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_939225-MLA99760539480_122025-V-shiyaaka-snow-khadlaj-100ml.webp",
+      "affiliate_link": "https://produto.mercadolivre.com.br/MLB-6667305168-shiyaaka-snow-khadlaj-100ml-_JM",
+      "detail_url": "/oferta?slug=shiyaaka-snow-khadlaj-100ml-25194",
+      "price_collected_at": "2026-12-30T12:42:36.507089+00:00"
+    },
+    {
+      "id": 31083,
+      "slug": "forno-eletrico-philco-44l-dupla-resistencia-pfe44p-127v-31083",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Forno Elétrico Philco 44L Dupla Resistência PFE44P 127V",
+      "short_description": "",
+      "current_price": "385.01",
+      "original_price": "413.97",
+      "discount_pct": "7.00",
+      "image_url": "https://m.media-amazon.com/images/I/61MlNqHVL4L._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0BZTB8GQ1?linkCode=sl2&tag=desconto.bot-20&linkId=471babef7622e81eb8c3ddc65a71d2a3&th=1",
+      "detail_url": "/oferta?slug=forno-eletrico-philco-44l-dupla-resistencia-pfe44p-127v-31083",
+      "price_collected_at": "2026-12-30T12:42:31.013846+00:00"
+    },
+    {
+      "id": 28583,
+      "slug": "smart-tv-rig-vizzion-50-4k-led-com-google-tv-e-dolby-audio-28583",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Smart TV Rig Vizzion 50\" 4K LED com Google TV e Dolby Audio",
+      "short_description": "",
+      "current_price": "1879.00",
+      "original_price": "3199.00",
+      "discount_pct": "41.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_707891-MLA118580356652_102026-O.webp",
+      "affiliate_link": "https://meli.la/11yUUcY",
+      "detail_url": "/oferta?slug=smart-tv-rig-vizzion-50-4k-led-com-google-tv-e-dolby-audio-28583",
+      "price_collected_at": "2026-12-30T12:42:24.374344+00:00"
+    },
+    {
+      "id": 28486,
+      "slug": "air-fryer-oven-philco-11l-8-funcoes-visor-1800w-paf11b-220v-28486",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Air Fryer Oven Philco 11L 8 Funções Visor 1800W PAF11B 220V",
+      "short_description": "",
+      "current_price": "332.40",
+      "original_price": "349.90",
+      "discount_pct": "5.00",
+      "image_url": "https://m.media-amazon.com/images/I/51d-zEpU9vL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0GHZC7RFV?linkCode=sl2&tag=desconto.bot-20&linkId=4cb55b141fce36556f7c269eed5c00d6&th=1",
+      "detail_url": "/oferta?slug=air-fryer-oven-philco-11l-8-funcoes-visor-1800w-paf11b-220v-28486",
+      "price_collected_at": "2026-12-30T12:42:19.507239+00:00"
+    },
+    {
+      "id": 6936,
+      "slug": "tenis-fila-freestyle-2-masculino-esportivo-leve-confortavel-6936",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Tênis Fila Freestyle 2 Masculino Esportivo Leve Confortável",
+      "short_description": "",
+      "current_price": "139.00",
+      "original_price": "392.00",
+      "discount_pct": "64.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_711114-MLB108433295675_032026-V-tnis-fila-freestyle-2-masculino-esportivo-leve-confortavel.webp",
+      "affiliate_link": "https://meli.la/2JZxRf9",
+      "detail_url": "/oferta?slug=tenis-fila-freestyle-2-masculino-esportivo-leve-confortavel-6936",
+      "price_collected_at": "2026-12-30T12:42:13.068137+00:00"
+    },
+    {
+      "id": 26517,
+      "slug": "kit-shampoo-v-floc-cera-tok-final-revitalizador-intense-240ml-vonixx-pretinho-vintex-26517",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "KIT SHAMPOO V-FLOC CERA TOK FINAL REVITALIZADOR INTENSE 240ML VONIXX PRETINHO VINTEX",
+      "short_description": "",
+      "current_price": "82.38",
+      "original_price": "102.79",
+      "discount_pct": "20.00",
+      "image_url": "https://m.media-amazon.com/images/I/71ZSd8p1KZL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0F9Z3D8TZ?linkCode=sl2&tag=desconto.bot-20&linkId=b7c1d7879a536d81f08e7614b54f0b02&th=1",
+      "detail_url": "/oferta?slug=kit-shampoo-v-floc-cera-tok-final-revitalizador-intense-240ml-vonixx-pretinho-vintex-26517",
+      "price_collected_at": "2026-12-30T12:42:09.461206+00:00"
+    },
     {
       "id": 20172,
       "slug": "lanterna-a-verdadeira-mais-forte-do-mundo-tatica-alcance-3km-super-potente-recarregavel-led-alta-potencia-zoom-telescopico-usb-c-profissional-militar-camping-pesca-trilha-emergencia-20172",
@@ -768,23 +1091,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B00104MLG6?linkCode=sl2&tag=desconto.bot-20&linkId=46eef32abac1b65ecd8cdf93ef58f2fa&th=1",
       "detail_url": "/oferta?slug=gillette-desodorante-antitranspirante-em-gel-cool-wave-113-g-24768",
       "price_collected_at": "2026-12-30T12:12:10.438905+00:00"
-    },
-    {
-      "id": 12971,
-      "slug": "kit-3-regata-dry-fit-lisa-masculina-sandrini-academia-casual-12971",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Kit 3 Regata Dry-fit Lisa Masculina Sandrini Academia Treino",
-      "short_description": "",
-      "current_price": "69.00",
-      "original_price": "128.00",
-      "discount_pct": "45.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_828161-MLB97789482532_112025-V-kit-3-regata-dry-fit-lisa-masculina-sandrini-academia-treino.webp",
-      "affiliate_link": "https://meli.la/2kB25ML",
-      "detail_url": "/oferta?slug=kit-3-regata-dry-fit-lisa-masculina-sandrini-academia-casual-12971",
-      "price_collected_at": "2026-12-30T12:12:03.043459+00:00"
     },
     {
       "id": 29778,
@@ -9525,23 +9831,6 @@
       "price_collected_at": "2026-12-30T11:48:51.158266+00:00"
     },
     {
-      "id": 28583,
-      "slug": "smart-tv-rig-vizzion-50-4k-led-com-google-tv-e-dolby-audio-28583",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Smart TV Rig Vizzion 50\" 4K LED com Google TV e Dolby Audio",
-      "short_description": "",
-      "current_price": "1899.00",
-      "original_price": "3199.00",
-      "discount_pct": "40.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_707891-MLA118580356652_102026-O.webp",
-      "affiliate_link": "https://meli.la/23r5ErD",
-      "detail_url": "/oferta?slug=smart-tv-rig-vizzion-50-4k-led-com-google-tv-e-dolby-audio-28583",
-      "price_collected_at": "2026-12-30T11:47:46.889425+00:00"
-    },
-    {
       "id": 4573,
       "slug": "copo-termico-gigante-12l-inox-com-tampa-e-inox-canudo-cor-preto-cor-pura-material-fosco-4573",
       "marketplace": {
@@ -13858,23 +14147,6 @@
       "affiliate_link": "https://produto.mercadolivre.com.br/MLB-5906825460",
       "detail_url": "/oferta?slug=cesto-organizador-de-roupa-bambu-eps-3903-com-tampa-forro-e-alcas-dobravel-epsilon-grande-25718",
       "price_collected_at": "2026-12-29T22:02:32.557710+00:00"
-    },
-    {
-      "id": 26517,
-      "slug": "kit-shampoo-v-floc-cera-tok-final-revitalizador-intense-240ml-vonixx-pretinho-vintex-26517",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "KIT SHAMPOO V-FLOC CERA TOK FINAL REVITALIZADOR INTENSE 240ML VONIXX PRETINHO VINTEX",
-      "short_description": "",
-      "current_price": "82.38",
-      "original_price": "102.79",
-      "discount_pct": "20.00",
-      "image_url": "https://m.media-amazon.com/images/I/71ZSd8p1KZL._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B0F9Z3D8TZ?linkCode=sl2&tag=desconto.bot-20&linkId=b7c1d7879a536d81f08e7614b54f0b02&th=1",
-      "detail_url": "/oferta?slug=kit-shampoo-v-floc-cera-tok-final-revitalizador-intense-240ml-vonixx-pretinho-vintex-26517",
-      "price_collected_at": "2026-12-29T22:02:22.907906+00:00"
     },
     {
       "id": 29702,
@@ -20932,23 +21204,6 @@
       "price_collected_at": "2026-12-29T17:02:31.349261+00:00"
     },
     {
-      "id": 25194,
-      "slug": "shiyaaka-snow-khadlaj-100ml-25194",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Shiyaaka Snow Khadlaj 100ml",
-      "short_description": "",
-      "current_price": "318.00",
-      "original_price": "318.00",
-      "discount_pct": "0.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_939225-MLA99760539480_122025-V-shiyaaka-snow-khadlaj-100ml.webp",
-      "affiliate_link": "https://produto.mercadolivre.com.br/MLB-6667305168-shiyaaka-snow-khadlaj-100ml-_JM",
-      "detail_url": "/oferta?slug=shiyaaka-snow-khadlaj-100ml-25194",
-      "price_collected_at": "2026-12-29T17:02:27.845190+00:00"
-    },
-    {
       "id": 24525,
       "slug": "perfume-masculino-eau-de-toilette-ralph-lauren-polo-blue-125-ml-24525",
       "marketplace": {
@@ -24043,23 +24298,6 @@
       "price_collected_at": "2026-12-29T15:12:32.438910+00:00"
     },
     {
-      "id": 6936,
-      "slug": "tenis-fila-freestyle-2-masculino-esportivo-leve-confortavel-6936",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Tênis Fila Freestyle 2 Masculino Esportivo Leve Confortável",
-      "short_description": "",
-      "current_price": "139.00",
-      "original_price": "392.00",
-      "discount_pct": "64.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_711114-MLB108433295675_032026-V-tnis-fila-freestyle-2-masculino-esportivo-leve-confortavel.webp",
-      "affiliate_link": "https://meli.la/2JZxRf9",
-      "detail_url": "/oferta?slug=tenis-fila-freestyle-2-masculino-esportivo-leve-confortavel-6936",
-      "price_collected_at": "2026-12-29T15:12:14.896044+00:00"
-    },
-    {
       "id": 30312,
       "slug": "chaleira-com-apito-roma-27l-inox-brinox-30312",
       "marketplace": {
@@ -24500,23 +24738,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B07KYVSKWR?linkCode=sl2&tag=desconto.bot-20&linkId=7334336b99202caac59316e88f13c3f0&th=1",
       "detail_url": "/oferta?slug=la-roche-posay-effaclar-gel-de-limpeza-facial-antiacne-concentrado-com-acido-salicilico-zinco-e-lha-limpeza-profunda-re-5055",
       "price_collected_at": "2026-12-29T14:42:05.473191+00:00"
-    },
-    {
-      "id": 15988,
-      "slug": "conjunto-linho-feminino-camisa-e-short-linha-premium-15988",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Conjunto Linho Feminino Camisa E Short Linha Premium",
-      "short_description": "",
-      "current_price": "67.00",
-      "original_price": "156.00",
-      "discount_pct": "56.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_752107-MLB123825118221_122026-V-conjunto-linho-feminino-camisa-e-short-linha-premium.webp",
-      "affiliate_link": "https://meli.la/14ETVx5",
-      "detail_url": "/oferta?slug=conjunto-linho-feminino-camisa-e-short-linha-premium-15988",
-      "price_collected_at": "2026-12-29T14:40:50.166695+00:00"
     },
     {
       "id": 14068,
@@ -26831,23 +27052,6 @@
       "price_collected_at": "2026-12-29T13:11:51.068776+00:00"
     },
     {
-      "id": 23861,
-      "slug": "dolce-gabbana-light-blue-masc-40ml-volume-da-unidade-40-ml-23861",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Dolce Gabbana Light Blue Masc 40ml Volume da unidade 40 mL",
-      "short_description": "",
-      "current_price": "283.00",
-      "original_price": "819.00",
-      "discount_pct": "65.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_872527-MLA84557170524_052025-O.webp",
-      "affiliate_link": "https://meli.la/1U4B9ZY",
-      "detail_url": "/oferta?slug=dolce-gabbana-light-blue-masc-40ml-volume-da-unidade-40-ml-23861",
-      "price_collected_at": "2026-12-29T13:11:27.659937+00:00"
-    },
-    {
       "id": 12016,
       "slug": "calca-legging-flare-bailarina-leg-boca-de-sino-cintura-alta-12016",
       "marketplace": {
@@ -27594,23 +27798,6 @@
       "affiliate_link": "https://meli.la/19kJVwL",
       "detail_url": "/oferta?slug=cadeira-escritorio-ergonomica-genebra-b500-luvinco-cor-preto-com-suporte-lombar-estofado-mesh-malha-203",
       "price_collected_at": "2026-12-29T12:22:59.294147+00:00"
-    },
-    {
-      "id": 30136,
-      "slug": "monitor-gamer-samsung-odyssey-g5-32-qhd-165hz-1ms-hdmi-dp-30136",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Monitor Gamer Samsung Odyssey G5 32\" QHD 165Hz 1Ms HDMI DP",
-      "short_description": "",
-      "current_price": "1144.00",
-      "original_price": "1699.00",
-      "discount_pct": "32.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_987462-MLA99509630578_112025-O.webp",
-      "affiliate_link": "https://meli.la/25QCfPU",
-      "detail_url": "/oferta?slug=monitor-gamer-samsung-odyssey-g5-32-qhd-165hz-1ms-hdmi-dp-30136",
-      "price_collected_at": "2026-12-29T12:22:50.298884+00:00"
     },
     {
       "id": 26400,
@@ -29753,74 +29940,6 @@
       "affiliate_link": "https://meli.la/25QJV8G",
       "detail_url": "/oferta?slug=gaabor-fritadeira-air-fryer-af-35m02a-1-28l-28508",
       "price_collected_at": "2026-12-29T00:57:30.560103+00:00"
-    },
-    {
-      "id": 30718,
-      "slug": "kit-jogo-lencol-casal-bordado-ingles-100-algodao-4-pecas-30718",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Kit Jogo Lençol Casal Bordado Inglês 100 Algodão 4 Peças",
-      "short_description": "",
-      "current_price": "73.00",
-      "original_price": "73.00",
-      "discount_pct": "0.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_900990-MLB78180829590_082024-V-kit-jogo-lencol-casal-bordado-ingls-100-algodo-4-pecas.webp",
-      "affiliate_link": "https://meli.la/2SKGqya",
-      "detail_url": "/oferta?slug=kit-jogo-lencol-casal-bordado-ingles-100-algodao-4-pecas-30718",
-      "price_collected_at": "2026-12-29T00:47:07.015505+00:00"
-    },
-    {
-      "id": 30715,
-      "slug": "eau-de-parfum-masculino-armaf-odyssey-spectra-100-ml-volume-unitario-de-34-fl-oz-30715",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Eau de Parfum masculino Armaf Odyssey Spectra, 100 ml, volume unitário de 3,4 fl oz",
-      "short_description": "",
-      "current_price": "199.00",
-      "original_price": "199.00",
-      "discount_pct": "0.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_859677-MLA80100296784_102024-O.webp",
-      "affiliate_link": "https://meli.la/2YdM9Yz",
-      "detail_url": "/oferta?slug=eau-de-parfum-masculino-armaf-odyssey-spectra-100-ml-volume-unitario-de-34-fl-oz-30715",
-      "price_collected_at": "2026-12-29T00:42:13.094594+00:00"
-    },
-    {
-      "id": 30716,
-      "slug": "miniatura-ferrari-sf-25-2025-charles-leclerc-f1-escala-143-30716",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Miniatura Ferrari Sf-25 2025 Charles Leclerc F1 Escala 1:43",
-      "short_description": "",
-      "current_price": "139.00",
-      "original_price": "139.00",
-      "discount_pct": "0.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_888587-MLA109172016518_042026-O.webp",
-      "affiliate_link": "https://meli.la/2RzwqWD",
-      "detail_url": "/oferta?slug=miniatura-ferrari-sf-25-2025-charles-leclerc-f1-escala-143-30716",
-      "price_collected_at": "2026-12-29T00:42:09.425567+00:00"
-    },
-    {
-      "id": 30717,
-      "slug": "smartphone-motorola-edge-70-fusion-5g-256gb-8gb-ram-16gb-ram-boost-camera-50mp-sony-lytia-710-tela-15k-extreme-amol-30717",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Smartphone Motorola Edge 70 Fusion 5G - 256GB 8GB RAM + 16GB RAM Boost, camera 50MP Sony Lytia 710, Tela 1.5K extreme Amol...",
-      "short_description": "",
-      "current_price": "1954.48",
-      "original_price": "2221.00",
-      "discount_pct": "12.00",
-      "image_url": "https://m.media-amazon.com/images/I/61eIELwbHcL._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B0GMKV5S6B?linkCode=sl2&tag=desconto.bot-20&linkId=cbba7996e3ae7472f1c88d2f193a5294&th=1",
-      "detail_url": "/oferta?slug=smartphone-motorola-edge-70-fusion-5g-256gb-8gb-ram-16gb-ram-boost-camera-50mp-sony-lytia-710-tela-15k-extreme-amol-30717",
-      "price_collected_at": "2026-12-29T00:42:05.021317+00:00"
     }
   ]
 }

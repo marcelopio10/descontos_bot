@@ -1,9 +1,60 @@
 {
   "version": "2.0",
-  "generated_at": "2026-12-31T21:42:29.373568+00:00",
+  "generated_at": "2026-12-31T21:47:36.009354+00:00",
   "site_base_url": "https://descontos-bot.vercel.app",
   "disclosure": "Como Associado da Amazon, ganho por compras qualificadas.",
   "offers": [
+    {
+      "id": 28774,
+      "slug": "lancome-la-vie-est-belle-edp-perfume-feminino-28774",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Lancôme, La Vie est Belle EDP, Perfume Feminino",
+      "short_description": "",
+      "current_price": "416.97",
+      "original_price": "809.00",
+      "discount_pct": "48.00",
+      "image_url": "https://m.media-amazon.com/images/I/71EoeGFUpHL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B008SBKTLI?linkCode=sl2&tag=desconto.bot-20&linkId=0c9dc0bf062c185ef2313408b16c5f46&th=1",
+      "detail_url": "/oferta?slug=lancome-la-vie-est-belle-edp-perfume-feminino-28774",
+      "price_collected_at": "2026-12-31T21:47:16.900881+00:00"
+    },
+    {
+      "id": 31569,
+      "slug": "perfume-rabanne-1-million-parfum-100-ml-masculino-couro-floral-31569",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Rabanne 1 Million Parfum 100 ml masculino Couro floral",
+      "short_description": "",
+      "current_price": "649.00",
+      "original_price": "869.00",
+      "discount_pct": "25.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_947482-MLA94949967817_102025-O.webp",
+      "affiliate_link": "https://meli.la/2gSPHLj",
+      "detail_url": "/oferta?slug=perfume-rabanne-1-million-parfum-100-ml-masculino-couro-floral-31569",
+      "price_collected_at": "2026-12-31T21:47:10.843002+00:00"
+    },
+    {
+      "id": 5587,
+      "slug": "max-titanium-creatina-300-gr-monohidratada-5587",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Max Titanium Creatina Monohidratada Pote 300g | 100% Pura",
+      "short_description": "",
+      "current_price": "38.00",
+      "original_price": "48.99",
+      "discount_pct": "22.00",
+      "image_url": "https://m.media-amazon.com/images/I/51gt4U5kD-L._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B07DVJC66X?linkCode=sl2&tag=desconto.bot-20&linkId=62eb3d06fb65c5748b366d2aaba6fe67&th=1",
+      "detail_url": "/oferta?slug=max-titanium-creatina-300-gr-monohidratada-5587",
+      "price_collected_at": "2026-12-31T21:47:06.389655+00:00"
+    },
     {
       "id": 29516,
       "slug": "perfume-bleu-de-chanel-edp-100ml-29516",

@@ -1,9 +1,196 @@
 {
   "version": "2.0",
-  "generated_at": "2026-12-31T14:06:05.416609+00:00",
+  "generated_at": "2026-12-31T14:12:46.740404+00:00",
   "site_base_url": "https://descontos-bot.vercel.app",
   "disclosure": "Como Associado da Amazon, ganho por compras qualificadas.",
   "offers": [
+    {
+      "id": 5,
+      "slug": "bravecto-caes-1000mg-antipulgas-e-carrapatos-caes-de-20-a-40kg-1-comp-mastigavel-msd-saude-animal-5",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Bravecto® 1000mg Comprimido Mastigável Antipulgas e Carrapatos para Cães de 20 a 40kg – 1 Comprimido – MSD Saúde Animal",
+      "short_description": "",
+      "current_price": "127.41",
+      "original_price": "323.00",
+      "discount_pct": "61.00",
+      "image_url": "https://m.media-amazon.com/images/I/511I-2ZvPqL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B07B3BCV1Q?linkCode=sl2&tag=desconto.bot-20&linkId=542cc8a8529005f09015155ed4e538f5&th=1",
+      "detail_url": "/oferta?slug=bravecto-caes-1000mg-antipulgas-e-carrapatos-caes-de-20-a-40kg-1-comp-mastigavel-msd-saude-animal-5",
+      "price_collected_at": "2026-12-31T14:12:11.673534+00:00"
+    },
+    {
+      "id": 18724,
+      "slug": "versace-eros-parfum-masculino-amadeirado-200ml-18724",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Versace Eros Parfum Masculino Amadeirado 200ml",
+      "short_description": "",
+      "current_price": "751.00",
+      "original_price": "1399.00",
+      "discount_pct": "46.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_736859-MLU73570680922_122023-O.webp",
+      "affiliate_link": "https://meli.la/1opxFCp",
+      "detail_url": "/oferta?slug=versace-eros-parfum-masculino-amadeirado-200ml-18724",
+      "price_collected_at": "2026-12-31T14:10:37.274347+00:00"
+    },
+    {
+      "id": 640,
+      "slug": "kit-9-pares-meias-puma-sapatilha-soquete-invisivel-original-640",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Kit 9 Pares Meias Puma Algodão Sapatilha Invisível Original",
+      "short_description": "",
+      "current_price": "69.00",
+      "original_price": "199.00",
+      "discount_pct": "65.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_872253-MLB96642336275_102025-V-kit-9-pares-meias-puma-algodo-sapatilha-invisivel-original.webp",
+      "affiliate_link": "https://meli.la/2iUitRX",
+      "detail_url": "/oferta?slug=kit-9-pares-meias-puma-sapatilha-soquete-invisivel-original-640",
+      "price_collected_at": "2026-12-31T14:10:32.920061+00:00"
+    },
+    {
+      "id": 31474,
+      "slug": "mascara-wella-invigo-color-brilliance-150ml-31474",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Máscara Wella Invigo Color Brilliance 150ml",
+      "short_description": "",
+      "current_price": "88.00",
+      "original_price": "136.00",
+      "discount_pct": "35.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_990128-MLA99439295990_112025-O.webp",
+      "affiliate_link": "https://meli.la/1s4L9Db",
+      "detail_url": "/oferta?slug=mascara-wella-invigo-color-brilliance-150ml-31474",
+      "price_collected_at": "2026-12-31T14:10:29.123603+00:00"
+    },
+    {
+      "id": 21430,
+      "slug": "aparelho-de-jantar-tramontina-arbo-porcelana-20-pecas-21430",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Aparelho De Jantar Tramontina Arbo Porcelana 20 Peças",
+      "short_description": "",
+      "current_price": "255.00",
+      "original_price": "255.00",
+      "discount_pct": "0.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_911558-MLA96136868935_102025-O.webp",
+      "affiliate_link": "https://meli.la/1miaAkS",
+      "detail_url": "/oferta?slug=aparelho-de-jantar-tramontina-arbo-porcelana-20-pecas-21430",
+      "price_collected_at": "2026-12-31T14:07:59.509516+00:00"
+    },
+    {
+      "id": 31473,
+      "slug": "aparelho-de-jantar-tramontina-floralis-porcelana-20-pecas-31473",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Aparelho de Jantar Tramontina Floralis Porcelana 20 peças",
+      "short_description": "",
+      "current_price": "236.00",
+      "original_price": "236.00",
+      "discount_pct": "0.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_919598-MLA95700717574_102025-O.webp",
+      "affiliate_link": "https://meli.la/2z8mF5s",
+      "detail_url": "/oferta?slug=aparelho-de-jantar-tramontina-floralis-porcelana-20-pecas-31473",
+      "price_collected_at": "2026-12-31T14:07:54.935231+00:00"
+    },
+    {
+      "id": 16628,
+      "slug": "o-boticario-malbec-eau-de-parfum-90ml-16628",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Malbec Eau De Parfum O Boticário 90ml",
+      "short_description": "",
+      "current_price": "217.00",
+      "original_price": "217.00",
+      "discount_pct": "0.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_718925-MLA115206200231_072026-O.webp",
+      "affiliate_link": "https://meli.la/2KX3kxV",
+      "detail_url": "/oferta?slug=o-boticario-malbec-eau-de-parfum-90ml-16628",
+      "price_collected_at": "2026-12-31T14:07:34.481293+00:00"
+    },
+    {
+      "id": 27568,
+      "slug": "iphone-17-pro-1tb-laranja-cosmico-distribuidor-autorizado-27568",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "iPhone 17 Pro 1TB - Laranja-cósmico - Distribuidor Autorizado",
+      "short_description": "",
+      "current_price": "9699.00",
+      "original_price": "14499.00",
+      "discount_pct": "33.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_645436-MLA94698803490_102025-O.webp",
+      "affiliate_link": "https://meli.la/2fFDnPF",
+      "detail_url": "/oferta?slug=iphone-17-pro-1tb-laranja-cosmico-distribuidor-autorizado-27568",
+      "price_collected_at": "2026-12-31T14:07:24.791488+00:00"
+    },
+    {
+      "id": 30072,
+      "slug": "perfume-masculino-boss-the-scent-elixir-parfum-intense-vidro-com-50ml-hugo-boss-30072",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Masculino Boss The Scent Elixir Parfum Intense Vidro Com 50ml Hugo Boss",
+      "short_description": "",
+      "current_price": "432.00",
+      "original_price": "789.00",
+      "discount_pct": "45.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_936738-MLA92209867583_092025-O.webp",
+      "affiliate_link": "https://meli.la/27XhDUG",
+      "detail_url": "/oferta?slug=perfume-masculino-boss-the-scent-elixir-parfum-intense-vidro-com-50ml-hugo-boss-30072",
+      "price_collected_at": "2026-12-31T14:07:19.715069+00:00"
+    },
+    {
+      "id": 29665,
+      "slug": "kit-2-bermuda-shorts-seda-elastico-secagem-rapida-masculino-29665",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Kit 2 Bermuda Shorts Seda Elástico Secagem Rápida Masculino",
+      "short_description": "",
+      "current_price": "53.00",
+      "original_price": "85.00",
+      "discount_pct": "37.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_899164-MLB82826380256_032025-V-kit-2-bermuda-shorts-seda-elastico-secagem-rapida-masculino.webp",
+      "affiliate_link": "https://meli.la/2UYxpUJ",
+      "detail_url": "/oferta?slug=kit-2-bermuda-shorts-seda-elastico-secagem-rapida-masculino-29665",
+      "price_collected_at": "2026-12-31T14:07:15.911282+00:00"
+    },
+    {
+      "id": 2344,
+      "slug": "fone-de-ouvido-headphone-dapon-h02d-bluetooth-51-over-ear-22-horas-de-bateria-cor-preto-2344",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Fone de Ouvido Bluetooth Dapon H02D,Modo Sem Fio e P2 3,5mm, Dobrável, Almofadas Macias,Microfone Integrado, Controle no Fone, Carregamento Tipo-C Preto",
+      "short_description": "",
+      "current_price": "70.00",
+      "original_price": "149.00",
+      "discount_pct": "52.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_673950-MLA99394598783_112025-O.webp",
+      "affiliate_link": "https://meli.la/2FTxeZ3",
+      "detail_url": "/oferta?slug=fone-de-ouvido-headphone-dapon-h02d-bluetooth-51-over-ear-22-horas-de-bateria-cor-preto-2344",
+      "price_collected_at": "2026-12-31T14:07:02.876468+00:00"
+    },
     {
       "id": 29776,
       "slug": "relogio-mondaine-masculino-prata-fundo-azul-analogico-social-e-casual-elegante-moderno-luxo-prova-dagua-original-29776",
@@ -600,23 +787,6 @@
       "price_collected_at": "2026-12-31T13:32:35.614465+00:00"
     },
     {
-      "id": 29665,
-      "slug": "kit-2-bermuda-shorts-seda-elastico-secagem-rapida-masculino-29665",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Kit 2 Bermuda Shorts Seda Elástico Secagem Rápida Masculino",
-      "short_description": "",
-      "current_price": "53.00",
-      "original_price": "85.00",
-      "discount_pct": "37.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_899164-MLB82826380256_032025-V-kit-2-bermuda-shorts-seda-elastico-secagem-rapida-masculino.webp",
-      "affiliate_link": "https://meli.la/2UYxpUJ",
-      "detail_url": "/oferta?slug=kit-2-bermuda-shorts-seda-elastico-secagem-rapida-masculino-29665",
-      "price_collected_at": "2026-12-31T13:32:32.119616+00:00"
-    },
-    {
       "id": 30906,
       "slug": "multiprocessador-powerchop-ri730092-philips-walita-preto-30906",
       "marketplace": {
@@ -921,23 +1091,6 @@
       "affiliate_link": "https://meli.la/1Bn8mYA",
       "detail_url": "/oferta?slug=perfume-khadlaj-shiyaaka-shadow-eau-de-parfum-100ml-24671",
       "price_collected_at": "2026-12-31T13:12:41.780933+00:00"
-    },
-    {
-      "id": 27568,
-      "slug": "iphone-17-pro-1tb-laranja-cosmico-distribuidor-autorizado-27568",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "iPhone 17 Pro 1TB - Laranja-cósmico - Distribuidor Autorizado",
-      "short_description": "",
-      "current_price": "9699.00",
-      "original_price": "14499.00",
-      "discount_pct": "33.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_645436-MLA94698803490_102025-O.webp",
-      "affiliate_link": "https://meli.la/2fFDnPF",
-      "detail_url": "/oferta?slug=iphone-17-pro-1tb-laranja-cosmico-distribuidor-autorizado-27568",
-      "price_collected_at": "2026-12-31T13:12:36.678219+00:00"
     },
     {
       "id": 13470,
@@ -9727,23 +9880,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B0FPBQQ4TN?linkCode=sl2&tag=desconto.bot-20&linkId=b3447d469c925df1c1504d8f20864d0d&th=1",
       "detail_url": "/oferta?slug=philips-smart-tv-ambilight-55-4k-55pug810078-comando-de-voz-hdr10dolby-atmos-vrrallm-bluetooth-515",
       "price_collected_at": "2026-12-31T12:47:08.370363+00:00"
-    },
-    {
-      "id": 2344,
-      "slug": "fone-de-ouvido-headphone-dapon-h02d-bluetooth-51-over-ear-22-horas-de-bateria-cor-preto-2344",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Fone de Ouvido Bluetooth Dapon H02D,Modo Sem Fio e P2 3,5mm, Dobrável, Almofadas Macias,Microfone Integrado, Controle no Fone, Carregamento Tipo-C Preto",
-      "short_description": "",
-      "current_price": "70.00",
-      "original_price": "149.00",
-      "discount_pct": "52.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_673950-MLA99394598783_112025-O.webp",
-      "affiliate_link": "https://meli.la/2FTxeZ3",
-      "detail_url": "/oferta?slug=fone-de-ouvido-headphone-dapon-h02d-bluetooth-51-over-ear-22-horas-de-bateria-cor-preto-2344",
-      "price_collected_at": "2026-12-31T12:47:03.118347+00:00"
     },
     {
       "id": 31439,
@@ -22581,23 +22717,6 @@
       "price_collected_at": "2026-12-30T19:07:12.176219+00:00"
     },
     {
-      "id": 640,
-      "slug": "kit-9-pares-meias-puma-sapatilha-soquete-invisivel-original-640",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Kit 9 Pares Meias Puma Algodão Sapatilha Invisível Original",
-      "short_description": "",
-      "current_price": "69.00",
-      "original_price": "199.00",
-      "discount_pct": "65.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_872253-MLB96642336275_102025-V-kit-9-pares-meias-puma-algodo-sapatilha-invisivel-original.webp",
-      "affiliate_link": "https://meli.la/2iUitRX",
-      "detail_url": "/oferta?slug=kit-9-pares-meias-puma-sapatilha-soquete-invisivel-original-640",
-      "price_collected_at": "2026-12-30T19:07:04.350190+00:00"
-    },
-    {
       "id": 22860,
       "slug": "perfume-le-male-elixir-parfum-jean-paul-gaultier-200ml-22860",
       "marketplace": {
@@ -23684,23 +23803,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B086WWQX1S?linkCode=sl2&tag=desconto.bot-20&linkId=d094d5e6a54264188976ffbe07eb8638&th=1",
       "detail_url": "/oferta?slug=oikos-kit-3-sacos-para-lavar-roupas-delicadas-pm-e-g-com-ziper-camisetas-protecao-dos-tecidos-roupas-intimas-maqui-27112",
       "price_collected_at": "2026-12-30T18:02:09.558079+00:00"
-    },
-    {
-      "id": 18724,
-      "slug": "versace-eros-parfum-masculino-amadeirado-200ml-18724",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Versace Eros Parfum Masculino Amadeirado 200ml",
-      "short_description": "",
-      "current_price": "751.00",
-      "original_price": "1399.00",
-      "discount_pct": "46.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_736859-MLU73570680922_122023-O.webp",
-      "affiliate_link": "https://meli.la/1opxFCp",
-      "detail_url": "/oferta?slug=versace-eros-parfum-masculino-amadeirado-200ml-18724",
-      "price_collected_at": "2026-12-30T17:57:48.655256+00:00"
     },
     {
       "id": 27061,
@@ -25707,23 +25809,6 @@
       "affiliate_link": "https://meli.la/1KqAKMM",
       "detail_url": "/oferta?slug=conjunto-feminino-academia-short-saia-com-top-sustentacao-25037",
       "price_collected_at": "2026-12-30T17:22:44.878058+00:00"
-    },
-    {
-      "id": 16628,
-      "slug": "o-boticario-malbec-eau-de-parfum-90ml-16628",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Malbec Eau De Parfum O Boticário 90ml",
-      "short_description": "",
-      "current_price": "201.00",
-      "original_price": "201.00",
-      "discount_pct": "0.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_718925-MLA115206200231_072026-O.webp",
-      "affiliate_link": "https://meli.la/2aQ6oHx",
-      "detail_url": "/oferta?slug=o-boticario-malbec-eau-de-parfum-90ml-16628",
-      "price_collected_at": "2026-12-30T17:22:34.081939+00:00"
     },
     {
       "id": 23660,
@@ -33221,23 +33306,6 @@
       "affiliate_link": "https://produto.mercadolivre.com.br/MLB-7939295536",
       "detail_url": "/oferta?slug=isotonico-hydramaxi-sudract-25-saches-de-20g-rico-em-vit-c-sabor-laranja-31042",
       "price_collected_at": "2026-12-30T02:52:08.284780+00:00"
-    },
-    {
-      "id": 17140,
-      "slug": "relogio-orient-mbss1171-classic-masculino-quartzo-17140",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Relógio Orient MBSS1171 Classic Masculino Quartzo",
-      "short_description": "",
-      "current_price": "234.00",
-      "original_price": "459.00",
-      "discount_pct": "48.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_992864-MLA122055328080_122026-O.webp",
-      "affiliate_link": "https://meli.la/1Lb5fQr",
-      "detail_url": "/oferta?slug=relogio-orient-mbss1171-classic-masculino-quartzo-17140",
-      "price_collected_at": "2026-12-30T02:07:13.374440+00:00"
     }
   ]
 }

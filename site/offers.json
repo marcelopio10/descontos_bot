@@ -1,9 +1,43 @@
 {
   "version": "2.0",
-  "generated_at": "2026-12-31T23:02:45.829382+00:00",
+  "generated_at": "2026-12-31T23:07:28.355326+00:00",
   "site_base_url": "https://descontos-bot.vercel.app",
   "disclosure": "Como Associado da Amazon, ganho por compras qualificadas.",
   "offers": [
+    {
+      "id": 31592,
+      "slug": "granado-colonia-vintage-lavanda-300ml-31592",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Granado Colônia, Vintage, Lavanda, 300ml",
+      "short_description": "",
+      "current_price": "175.62",
+      "original_price": "278.00",
+      "discount_pct": "37.00",
+      "image_url": "https://m.media-amazon.com/images/I/71nPnrSINHL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0F8KZDRJB?linkCode=sl2&tag=desconto.bot-20&linkId=2b62c00915adbcf43c91842e95d88e75&th=1",
+      "detail_url": "/oferta?slug=granado-colonia-vintage-lavanda-300ml-31592",
+      "price_collected_at": "2026-12-31T23:07:10.427809+00:00"
+    },
+    {
+      "id": 31593,
+      "slug": "deo-parfum-essencial-safran-masculino-100ml-31593",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Deo Parfum Essencial Safran Masculino 100ml",
+      "short_description": "",
+      "current_price": "247.00",
+      "original_price": "247.00",
+      "discount_pct": "0.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_836844-MLA112895814651_062026-V-deo-parfum-essencial-safran-masculino-100ml.webp",
+      "affiliate_link": "https://produto.mercadolivre.com.br/MLB-6564549544-deo-parfum-essencial-safran-masculino-100ml-_JM",
+      "detail_url": "/oferta?slug=deo-parfum-essencial-safran-masculino-100ml-31593",
+      "price_collected_at": "2026-12-31T23:07:02.847339+00:00"
+    },
     {
       "id": 31286,
       "slug": "lava-loucas-8-servicos-brastemp-blf08bs-31286",
@@ -38899,57 +38933,6 @@
       "affiliate_link": "https://meli.la/2GNiAz6",
       "detail_url": "/oferta?slug=cor-de-fundo-do-relogio-masculino-opk-8157-quartz-original-preto-30964",
       "price_collected_at": "2026-12-30T11:22:30.235039+00:00"
-    },
-    {
-      "id": 30753,
-      "slug": "kit-2-cafe-especial-em-graos-coffee-mais-chapada-de-minas-e-arara-100-arabica-torra-media-2x250g-30753",
-      "marketplace": {
-        "code": "shopee",
-        "name": "Shopee"
-      },
-      "title": "Kit 2 Café Especial em Grãos Coffee Mais Chapada de Minas e Arara 100% Arábica Torra Média - 2x250g",
-      "short_description": "",
-      "current_price": "44.90",
-      "original_price": "99.78",
-      "discount_pct": "55.00",
-      "image_url": "https://cf.shopee.com.br/file/br-11134207-820m3-mv7vlbx76dc1f9",
-      "affiliate_link": "https://s.shopee.com.br/3LTa8Q4Weu",
-      "detail_url": "/oferta?slug=kit-2-cafe-especial-em-graos-coffee-mais-chapada-de-minas-e-arara-100-arabica-torra-media-2x250g-30753",
-      "price_collected_at": "2026-12-30T11:04:03.589757+00:00"
-    },
-    {
-      "id": 30831,
-      "slug": "earbud-aiwa-aws-eb-05-w-bivolt-30831",
-      "marketplace": {
-        "code": "shopee",
-        "name": "Shopee"
-      },
-      "title": "Earbud Aiwa AWS-EB-05-W Bivolt",
-      "short_description": "",
-      "current_price": "86.00",
-      "original_price": "200.00",
-      "discount_pct": "57.00",
-      "image_url": "https://cf.shopee.com.br/file/br-11134207-820ld-mnmvufzjh5a832",
-      "affiliate_link": "https://s.shopee.com.br/5AvEJmKIC2",
-      "detail_url": "/oferta?slug=earbud-aiwa-aws-eb-05-w-bivolt-30831",
-      "price_collected_at": "2026-12-30T11:03:55.549633+00:00"
-    },
-    {
-      "id": 30971,
-      "slug": "sotiay-tenda-de-praia-sotiay-gazebo-2-2m-metros-protecao-uv-lado-aberto-30971",
-      "marketplace": {
-        "code": "shopee",
-        "name": "Shopee"
-      },
-      "title": "Sotiay Tenda De Praia Sotiay Gazebo 2 * 2M Metros Proteção UV Lado Aberto",
-      "short_description": "",
-      "current_price": "179.00",
-      "original_price": "1376.92",
-      "discount_pct": "87.00",
-      "image_url": "https://cf.shopee.com.br/file/br-11134207-820lg-muypoeh79lhf91",
-      "affiliate_link": "https://s.shopee.com.br/4VfXWXnhXd",
-      "detail_url": "/oferta?slug=sotiay-tenda-de-praia-sotiay-gazebo-2-2m-metros-protecao-uv-lado-aberto-30971",
-      "price_collected_at": "2026-12-30T11:03:46.346324+00:00"
     }
   ]
 }

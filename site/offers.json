@@ -1,9 +1,77 @@
 {
   "version": "2.0",
-  "generated_at": "2026-12-31T14:12:46.740404+00:00",
+  "generated_at": "2026-12-31T14:19:00.298382+00:00",
   "site_base_url": "https://descontos-bot.vercel.app",
   "disclosure": "Como Associado da Amazon, ganho por compras qualificadas.",
   "offers": [
+    {
+      "id": 14753,
+      "slug": "perfume-banderas-the-icon-eau-de-toilette-100-ml-14753",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Banderas The Icon Eau de Toilette 100 ml",
+      "short_description": "",
+      "current_price": "152.00",
+      "original_price": "269.00",
+      "discount_pct": "43.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_719512-MLU74624487574_022024-O.webp",
+      "affiliate_link": "https://meli.la/1wCxTaC",
+      "detail_url": "/oferta?slug=perfume-banderas-the-icon-eau-de-toilette-100-ml-14753",
+      "price_collected_at": "2026-12-31T14:17:43.427282+00:00"
+    },
+    {
+      "id": 27568,
+      "slug": "iphone-17-pro-1tb-laranja-cosmico-distribuidor-autorizado-27568",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "iPhone 17 Pro 1TB - Laranja-cósmico - Distribuidor Autorizado",
+      "short_description": "",
+      "current_price": "9699.00",
+      "original_price": "14499.00",
+      "discount_pct": "33.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_645436-MLA94698803490_102025-O.webp",
+      "affiliate_link": "https://meli.la/2fFDnPF",
+      "detail_url": "/oferta?slug=iphone-17-pro-1tb-laranja-cosmico-distribuidor-autorizado-27568",
+      "price_collected_at": "2026-12-31T14:17:28.725502+00:00"
+    },
+    {
+      "id": 30266,
+      "slug": "stanley-garrafa-termica-quick-flip-frost-710ml-30266",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Stanley Garrafa Térmica Quick Flip Frost 710ml",
+      "short_description": "",
+      "current_price": "158.00",
+      "original_price": "269.00",
+      "discount_pct": "41.00",
+      "image_url": "https://m.media-amazon.com/images/I/51XjLYM-leL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0HF1N8QGR?linkCode=sl2&tag=desconto.bot-20&linkId=86e251ce896befa5b95a9f65c38cc2bb&th=1",
+      "detail_url": "/oferta?slug=stanley-garrafa-termica-quick-flip-frost-710ml-30266",
+      "price_collected_at": "2026-12-31T14:17:18.910857+00:00"
+    },
+    {
+      "id": 14963,
+      "slug": "perfume-arabe-maison-alhambra-philos-pura-eau-de-parfum-100ml-14963",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Árabe Maison Alhambra Philos Pura Eau de Parfum 100ml",
+      "short_description": "",
+      "current_price": "149.00",
+      "original_price": "321.00",
+      "discount_pct": "53.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_873322-MLA118429523296_102026-O.webp",
+      "affiliate_link": "https://meli.la/1DGZc8W",
+      "detail_url": "/oferta?slug=perfume-arabe-maison-alhambra-philos-pura-eau-de-parfum-100ml-14963",
+      "price_collected_at": "2026-12-31T14:17:08.485543+00:00"
+    },
     {
       "id": 5,
       "slug": "bravecto-caes-1000mg-antipulgas-e-carrapatos-caes-de-20-a-40kg-1-comp-mastigavel-msd-saude-animal-5",
@@ -122,23 +190,6 @@
       "affiliate_link": "https://meli.la/2KX3kxV",
       "detail_url": "/oferta?slug=o-boticario-malbec-eau-de-parfum-90ml-16628",
       "price_collected_at": "2026-12-31T14:07:34.481293+00:00"
-    },
-    {
-      "id": 27568,
-      "slug": "iphone-17-pro-1tb-laranja-cosmico-distribuidor-autorizado-27568",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "iPhone 17 Pro 1TB - Laranja-cósmico - Distribuidor Autorizado",
-      "short_description": "",
-      "current_price": "9699.00",
-      "original_price": "14499.00",
-      "discount_pct": "33.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_645436-MLA94698803490_102025-O.webp",
-      "affiliate_link": "https://meli.la/2fFDnPF",
-      "detail_url": "/oferta?slug=iphone-17-pro-1tb-laranja-cosmico-distribuidor-autorizado-27568",
-      "price_collected_at": "2026-12-31T14:07:24.791488+00:00"
     },
     {
       "id": 30072,
@@ -24194,23 +24245,6 @@
       "affiliate_link": "https://meli.la/2thVvUG",
       "detail_url": "/oferta?slug=mixer-de-mao-200w-compacto-leve-e-ergonomico-mix1001-elgin-12748",
       "price_collected_at": "2026-12-30T17:33:07.205990+00:00"
-    },
-    {
-      "id": 14753,
-      "slug": "perfume-banderas-the-icon-eau-de-toilette-100-ml-14753",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Perfume Banderas The Icon Eau de Toilette 100 ml",
-      "short_description": "",
-      "current_price": "152.00",
-      "original_price": "269.00",
-      "discount_pct": "43.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_719512-MLU74624487574_022024-O.webp",
-      "affiliate_link": "https://meli.la/1wCxTaC",
-      "detail_url": "/oferta?slug=perfume-banderas-the-icon-eau-de-toilette-100-ml-14753",
-      "price_collected_at": "2026-12-30T17:33:01.113978+00:00"
     },
     {
       "id": 4051,

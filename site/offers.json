@@ -1,9 +1,43 @@
 {
   "version": "2.0",
-  "generated_at": "2026-12-31T22:02:47.311877+00:00",
+  "generated_at": "2026-12-31T22:07:41.603762+00:00",
   "site_base_url": "https://descontos-bot.vercel.app",
   "disclosure": "Como Associado da Amazon, ganho por compras qualificadas.",
   "offers": [
+    {
+      "id": 28205,
+      "slug": "perfume-lattafa-teriaq-intense-eau-de-parfum-100ml-28205",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Lattafa Teriaq Intense Eau De Parfum 100ml",
+      "short_description": "",
+      "current_price": "267.00",
+      "original_price": "267.00",
+      "discount_pct": "0.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_701954-MLA81055380223_112024-O.webp",
+      "affiliate_link": "https://meli.la/2bFa468",
+      "detail_url": "/oferta?slug=perfume-lattafa-teriaq-intense-eau-de-parfum-100ml-28205",
+      "price_collected_at": "2026-12-31T22:07:15.138630+00:00"
+    },
+    {
+      "id": 2552,
+      "slug": "lola-cosmetics-rapunzel-tonico-capilar-230ml-2552",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Tônico Capilar Rapunzel Lola Cosmetics, 230ml | Fortalece a raiz, versão rapunzel",
+      "short_description": "",
+      "current_price": "29.79",
+      "original_price": "69.90",
+      "discount_pct": "57.00",
+      "image_url": "https://m.media-amazon.com/images/I/71E7coyfT1L._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B074LVMLNG?linkCode=sl2&tag=desconto.bot-20&linkId=9be55e4d326fea901533bad696bf4efd&th=1",
+      "detail_url": "/oferta?slug=lola-cosmetics-rapunzel-tonico-capilar-230ml-2552",
+      "price_collected_at": "2026-12-31T22:07:05.869895+00:00"
+    },
     {
       "id": 5002,
       "slug": "oculos-de-sol-uv400-original-acetato-unissex-premium-case-5002",

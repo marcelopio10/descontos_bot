@@ -1,9 +1,230 @@
 {
   "version": "2.0",
-  "generated_at": "2026-12-31T12:44:31.988034+00:00",
+  "generated_at": "2026-12-31T12:54:19.166090+00:00",
   "site_base_url": "https://descontos-bot.vercel.app",
   "disclosure": "Como Associado da Amazon, ganho por compras qualificadas.",
   "offers": [
+    {
+      "id": 25114,
+      "slug": "perfume-arabe-khadlaj-island-dreams-100-ml-25114",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Arabé Khadlaj Island Dreams 100 ML",
+      "short_description": "",
+      "current_price": "219.00",
+      "original_price": "219.00",
+      "discount_pct": "0.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_838687-MLA92505254399_092025-O.webp",
+      "affiliate_link": "https://meli.la/2Qp6qSE",
+      "detail_url": "/oferta?slug=perfume-arabe-khadlaj-island-dreams-100-ml-25114",
+      "price_collected_at": "2026-12-31T12:52:53.767814+00:00"
+    },
+    {
+      "id": 203,
+      "slug": "cadeira-escritorio-ergonomica-genebra-b500-luvinco-cor-preto-com-suporte-lombar-estofado-mesh-malha-203",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Cadeira Escritório Ergonômica Genebra B500 NR-17 Luvinco Cor Preto Com Suporte Lombar Estofado Mesh",
+      "short_description": "",
+      "current_price": "507.00",
+      "original_price": "906.00",
+      "discount_pct": "44.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_764756-MLA96570589252_112025-O.webp",
+      "affiliate_link": "https://meli.la/19kJVwL",
+      "detail_url": "/oferta?slug=cadeira-escritorio-ergonomica-genebra-b500-luvinco-cor-preto-com-suporte-lombar-estofado-mesh-malha-203",
+      "price_collected_at": "2026-12-31T12:52:42.546242+00:00"
+    },
+    {
+      "id": 10222,
+      "slug": "perfume-arabe-mawwal-najma-100ml-eau-de-parfum-unissex-original-10222",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Árabe Mawwal Najma 100ml Eau De Parfum Unissex Original",
+      "short_description": "",
+      "current_price": "199.00",
+      "original_price": "454.00",
+      "discount_pct": "56.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_876397-MLA106704704516_022026-O.webp",
+      "affiliate_link": "https://meli.la/27xwD6L",
+      "detail_url": "/oferta?slug=perfume-arabe-mawwal-najma-100ml-eau-de-parfum-unissex-original-10222",
+      "price_collected_at": "2026-12-31T12:52:28.211818+00:00"
+    },
+    {
+      "id": 26721,
+      "slug": "kit-trilho-1m-4-spots-10w-pretobranco-6500k-4000k-3000k-26721",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Kit Trilho 1m + 4 Spots 10w Preto/branco 6500k 4000k 3000k",
+      "short_description": "",
+      "current_price": "62.00",
+      "original_price": "62.00",
+      "discount_pct": "0.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_766452-MLB95592349677_102025-V-kit-trilho-1m-4-spots-10w-pretobranco-6500k-4000k-3000k.webp",
+      "affiliate_link": "https://meli.la/2cPXrJE",
+      "detail_url": "/oferta?slug=kit-trilho-1m-4-spots-10w-pretobranco-6500k-4000k-3000k-26721",
+      "price_collected_at": "2026-12-31T12:52:24.466865+00:00"
+    },
+    {
+      "id": 17267,
+      "slug": "kit-6-cuecas-boxer-sem-costura-polo-wear-microfibra-17267",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Kit 6 Cuecas Boxer Sem Costura Polo Wear Microfibra",
+      "short_description": "",
+      "current_price": "58.00",
+      "original_price": "99.00",
+      "discount_pct": "41.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_907119-MLB111848616249_052026-V-kit-6-cuecas-boxer-sem-costura-polo-wear-microfibra.webp",
+      "affiliate_link": "https://meli.la/1RtJ58x",
+      "detail_url": "/oferta?slug=kit-6-cuecas-boxer-sem-costura-polo-wear-microfibra-17267",
+      "price_collected_at": "2026-12-31T12:52:18.673249+00:00"
+    },
+    {
+      "id": 31442,
+      "slug": "batom-liquido-matte-fran-by-franciny-ehlke-sensualizani-31442",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "BATOM LÍQUIDO MATTE FRAN BY FRANCINY EHLKE SENSUALIZANI",
+      "short_description": "",
+      "current_price": "23.73",
+      "original_price": "39.90",
+      "discount_pct": "41.00",
+      "image_url": "https://m.media-amazon.com/images/I/51f1jpopqrL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B09SXN1SML?linkCode=sl2&tag=desconto.bot-20&linkId=c419d28550248e872711f80ff364eb95&th=1",
+      "detail_url": "/oferta?slug=batom-liquido-matte-fran-by-franciny-ehlke-sensualizani-31442",
+      "price_collected_at": "2026-12-31T12:52:10.122818+00:00"
+    },
+    {
+      "id": 11800,
+      "slug": "air-fryer-oven-philco-11l-8-funcoes-visor-1800w-paf11b-11800",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Fritadeira Air Fryer Oven 11 Litros 1800w 8 Funções Philco PAF11B",
+      "short_description": "",
+      "current_price": "319.00",
+      "original_price": "414.00",
+      "discount_pct": "22.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_633098-MLA92276027266_092025-O.webp",
+      "affiliate_link": "https://meli.la/2yZ4bWE",
+      "detail_url": "/oferta?slug=air-fryer-oven-philco-11l-8-funcoes-visor-1800w-paf11b-11800",
+      "price_collected_at": "2026-12-31T12:47:47.818714+00:00"
+    },
+    {
+      "id": 30906,
+      "slug": "multiprocessador-powerchop-ri730092-philips-walita-preto-30906",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Multiprocessador Powerchop Ri7300/92 Philips Walita Preto",
+      "short_description": "",
+      "current_price": "187.00",
+      "original_price": "450.00",
+      "discount_pct": "58.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_967550-MLA99506622230_112025-O.webp",
+      "affiliate_link": "https://meli.la/2paxaT5",
+      "detail_url": "/oferta?slug=multiprocessador-powerchop-ri730092-philips-walita-preto-30906",
+      "price_collected_at": "2026-12-31T12:47:43.840943+00:00"
+    },
+    {
+      "id": 27594,
+      "slug": "calca-pantalona-wide-leg-feminina-calca-duna-elegante-casual-27594",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Calça Pantalona Wide Leg Feminina Calça Duna Elegante Casual",
+      "short_description": "",
+      "current_price": "54.00",
+      "original_price": "159.00",
+      "discount_pct": "65.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_940361-MLB122834690534_122026-V-calca-pantalona-wide-leg-feminina-calca-duna-elegante-casual.webp",
+      "affiliate_link": "https://meli.la/2kgHwqr",
+      "detail_url": "/oferta?slug=calca-pantalona-wide-leg-feminina-calca-duna-elegante-casual-27594",
+      "price_collected_at": "2026-12-31T12:47:38.196806+00:00"
+    },
+    {
+      "id": 6742,
+      "slug": "creatina-creapure-120-comprimidos-growth-supplements-neutro-6742",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Creatina Growth Supplements em comprimidos Sem sabor de 120 un",
+      "short_description": "",
+      "current_price": "74.00",
+      "original_price": "119.00",
+      "discount_pct": "37.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_983185-MLA112115896554_062026-O.webp",
+      "affiliate_link": "https://meli.la/1uyjqCj",
+      "detail_url": "/oferta?slug=creatina-creapure-120-comprimidos-growth-supplements-neutro-6742",
+      "price_collected_at": "2026-12-31T12:47:30.514172+00:00"
+    },
+    {
+      "id": 19239,
+      "slug": "video-porteiro-campainha-com-audio-monitor-sem-fio-interfone-bidirecional-wireless-hd-cor-cinza-escuro-casa-segura-vlx-19239",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Vídeo Porteiro Campainha com Áudio Monitor Sem Fio Interfone Bidirecional Wireless Hd Cor Cinza-escuro Casa Segura VLX",
+      "short_description": "",
+      "current_price": "177.00",
+      "original_price": "229.00",
+      "discount_pct": "23.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_826427-MLA113005179246_072026-O.webp",
+      "affiliate_link": "https://meli.la/1qZhdmo",
+      "detail_url": "/oferta?slug=video-porteiro-campainha-com-audio-monitor-sem-fio-interfone-bidirecional-wireless-hd-cor-cinza-escuro-casa-segura-vlx-19239",
+      "price_collected_at": "2026-12-31T12:47:25.357491+00:00"
+    },
+    {
+      "id": 515,
+      "slug": "philips-smart-tv-ambilight-55-4k-55pug810078-comando-de-voz-hdr10dolby-atmos-vrrallm-bluetooth-515",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "PHILIPS, Smart TV Ambilight 55\" 4K, Titan OS, 55PUG8100/78, Comando de Voz, HDR10+/Dolby Atmos, VRR/ALLM, Bluetooth",
+      "short_description": "",
+      "current_price": "2499.00",
+      "original_price": "2499.00",
+      "discount_pct": "0.00",
+      "image_url": "https://m.media-amazon.com/images/I/61HN+7ldJnL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0FPBQQ4TN?linkCode=sl2&tag=desconto.bot-20&linkId=b3447d469c925df1c1504d8f20864d0d&th=1",
+      "detail_url": "/oferta?slug=philips-smart-tv-ambilight-55-4k-55pug810078-comando-de-voz-hdr10dolby-atmos-vrrallm-bluetooth-515",
+      "price_collected_at": "2026-12-31T12:47:08.370363+00:00"
+    },
+    {
+      "id": 2344,
+      "slug": "fone-de-ouvido-headphone-dapon-h02d-bluetooth-51-over-ear-22-horas-de-bateria-cor-preto-2344",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Fone de Ouvido Bluetooth Dapon H02D,Modo Sem Fio e P2 3,5mm, Dobrável, Almofadas Macias,Microfone Integrado, Controle no Fone, Carregamento Tipo-C Preto",
+      "short_description": "",
+      "current_price": "70.00",
+      "original_price": "149.00",
+      "discount_pct": "52.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_673950-MLA99394598783_112025-O.webp",
+      "affiliate_link": "https://meli.la/2FTxeZ3",
+      "detail_url": "/oferta?slug=fone-de-ouvido-headphone-dapon-h02d-bluetooth-51-over-ear-22-horas-de-bateria-cor-preto-2344",
+      "price_collected_at": "2026-12-31T12:47:03.118347+00:00"
+    },
     {
       "id": 31439,
       "slug": "nivea-kit-sun-facial-beauty-oleosidade-fps60-50ml-agua-micelar-efeito-matte-200ml-31439",
@@ -105,23 +326,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B07KY3ZN6B?linkCode=sl2&tag=desconto.bot-20&linkId=97c3751303a75d684fa71d68961e7258&th=1",
       "detail_url": "/oferta?slug=celite-1647230010300-kit-bacia-com-caixa-assento-polipropileno-e-complementos-de-instalacao-like-36-x-61-x-74-cm-branco-27597",
       "price_collected_at": "2026-12-31T12:42:17.722072+00:00"
-    },
-    {
-      "id": 2344,
-      "slug": "fone-de-ouvido-headphone-dapon-h02d-bluetooth-51-over-ear-22-horas-de-bateria-cor-preto-2344",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Fone de Ouvido Bluetooth Dapon H02D,Modo Sem Fio e P2 3,5mm, Dobrável, Almofadas Macias,Microfone Integrado, Controle no Fone, Carregamento Tipo-C Preto",
-      "short_description": "",
-      "current_price": "70.00",
-      "original_price": "149.00",
-      "discount_pct": "52.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_673950-MLA99394598783_112025-O.webp",
-      "affiliate_link": "https://meli.la/2FTxeZ3",
-      "detail_url": "/oferta?slug=fone-de-ouvido-headphone-dapon-h02d-bluetooth-51-over-ear-22-horas-de-bateria-cor-preto-2344",
-      "price_collected_at": "2026-12-31T12:42:13.233642+00:00"
     },
     {
       "id": 27593,
@@ -3454,23 +3658,6 @@
       "affiliate_link": "https://meli.la/2iLLuNe",
       "detail_url": "/oferta?slug=cadeira-de-escritorio-noble-presidente-ergonomica-couro-sintetico-com-apoio-de-pes-cor-preta-vincere-brasil-10470",
       "price_collected_at": "2026-12-31T11:04:53.671197+00:00"
-    },
-    {
-      "id": 203,
-      "slug": "cadeira-escritorio-ergonomica-genebra-b500-luvinco-cor-preto-com-suporte-lombar-estofado-mesh-malha-203",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Cadeira Escritório Ergonômica Genebra B500 NR-17 Luvinco Cor Preto Com Suporte Lombar Estofado Mesh",
-      "short_description": "",
-      "current_price": "507.00",
-      "original_price": "906.00",
-      "discount_pct": "44.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_764756-MLA96570589252_112025-AB.webp",
-      "affiliate_link": "https://meli.la/19kJVwL",
-      "detail_url": "/oferta?slug=cadeira-escritorio-ergonomica-genebra-b500-luvinco-cor-preto-com-suporte-lombar-estofado-mesh-malha-203",
-      "price_collected_at": "2026-12-31T11:04:53.668677+00:00"
     },
     {
       "id": 24444,
@@ -9780,23 +9967,6 @@
       "price_collected_at": "2026-12-31T02:27:44.313926+00:00"
     },
     {
-      "id": 26721,
-      "slug": "kit-trilho-1m-4-spots-10w-pretobranco-6500k-4000k-3000k-26721",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Kit Trilho 1m + 4 Spots 10w Preto/branco 6500k 4000k 3000k",
-      "short_description": "",
-      "current_price": "55.00",
-      "original_price": "62.00",
-      "discount_pct": "10.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_766452-MLB95592349677_102025-V-kit-trilho-1m-4-spots-10w-pretobranco-6500k-4000k-3000k.webp",
-      "affiliate_link": "https://meli.la/2cPXrJE",
-      "detail_url": "/oferta?slug=kit-trilho-1m-4-spots-10w-pretobranco-6500k-4000k-3000k-26721",
-      "price_collected_at": "2026-12-31T02:27:36.286218+00:00"
-    },
-    {
       "id": 28417,
       "slug": "perfume-banderas-the-golden-secret-eau-de-toilette-100-ml-28417",
       "marketplace": {
@@ -13263,23 +13433,6 @@
       "affiliate_link": "https://meli.la/2bKeGcn",
       "detail_url": "/oferta?slug=perfume-arabe-fakhar-platin-masculino-100ml-com-nf-25576",
       "price_collected_at": "2026-12-30T23:52:03.196135+00:00"
-    },
-    {
-      "id": 10222,
-      "slug": "perfume-arabe-mawwal-najma-100ml-eau-de-parfum-unissex-original-10222",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Perfume Árabe Mawwal Najma 100ml Eau De Parfum Unissex Original",
-      "short_description": "",
-      "current_price": "199.00",
-      "original_price": "454.00",
-      "discount_pct": "56.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_876397-MLA106704704516_022026-O.webp",
-      "affiliate_link": "https://meli.la/27xwD6L",
-      "detail_url": "/oferta?slug=perfume-arabe-mawwal-najma-100ml-eau-de-parfum-unissex-original-10222",
-      "price_collected_at": "2026-12-30T23:47:13.172810+00:00"
     },
     {
       "id": 31240,
@@ -30027,23 +30180,6 @@
       "price_collected_at": "2026-12-30T12:28:01.981217+00:00"
     },
     {
-      "id": 25114,
-      "slug": "perfume-arabe-khadlaj-island-dreams-100-ml-25114",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Perfume Arabé Khadlaj Island Dreams 100 ML",
-      "short_description": "",
-      "current_price": "187.00",
-      "original_price": "199.00",
-      "discount_pct": "6.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_838687-MLA92505254399_092025-O.webp",
-      "affiliate_link": "https://meli.la/2DnmHu5",
-      "detail_url": "/oferta?slug=perfume-arabe-khadlaj-island-dreams-100-ml-25114",
-      "price_collected_at": "2026-12-30T12:27:57.058424+00:00"
-    },
-    {
       "id": 30183,
       "slug": "headset-gamer-redragon-zeus-lite-preto-drivers-53mm-com-microfone-removivel-30183",
       "marketplace": {
@@ -32082,40 +32218,6 @@
       "affiliate_link": "https://meli.la/2b4PwEL",
       "detail_url": "/oferta?slug=regata-de-linho-feminina-decote-v-hering-25509",
       "price_collected_at": "2026-12-30T01:02:10.610376+00:00"
-    },
-    {
-      "id": 26944,
-      "slug": "integralmedica-whey-crisp-bar-trufa-avela-12-unidades-praticidade-no-consumo-26944",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Integralmedica Whey Crisp Bar Trufa Avelã 12 Unidades | Praticidade no consumo",
-      "short_description": "",
-      "current_price": "78.90",
-      "original_price": "125.27",
-      "discount_pct": "37.00",
-      "image_url": "https://m.media-amazon.com/images/I/812An8rogfL._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B07G7KBWBW?linkCode=sl2&tag=desconto.bot-20&linkId=8e998942e832f83aa83172425bebd97c&th=1",
-      "detail_url": "/oferta?slug=integralmedica-whey-crisp-bar-trufa-avela-12-unidades-praticidade-no-consumo-26944",
-      "price_collected_at": "2026-12-30T00:52:09.783732+00:00"
-    },
-    {
-      "id": 14740,
-      "slug": "guitarra-eletrica-konig-st-stratocaster-brilhante-6c-14740",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Guitarra Elétrica Konig St Stratocaster Brilhante 6c",
-      "short_description": "",
-      "current_price": "478.00",
-      "original_price": "616.00",
-      "discount_pct": "22.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_727922-MLB120419866200_112026-V-guitarra-eletrica-konig-st-stratocaster-brilhante-6c.webp",
-      "affiliate_link": "https://meli.la/1Nx62vp",
-      "detail_url": "/oferta?slug=guitarra-eletrica-konig-st-stratocaster-brilhante-6c-14740",
-      "price_collected_at": "2026-12-30T00:52:02.691374+00:00"
     }
   ]
 }

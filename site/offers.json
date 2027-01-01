@@ -1,9 +1,128 @@
 {
   "version": "2.0",
-  "generated_at": "2027-01-01T20:47:37.905024+00:00",
+  "generated_at": "2027-01-01T21:02:26.189696+00:00",
   "site_base_url": "https://descontos-bot.vercel.app",
   "disclosure": "Como Associado da Amazon, ganho por compras qualificadas.",
   "offers": [
+    {
+      "id": 28685,
+      "slug": "pack-racao-umida-pedigree-sache-carne-ao-molho-para-caes-adultos-100-g-36-unidades-28685",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Pack Ração Úmida Pedigree Sachê Carne ao Molho para Cães Adultos 100 g - 36 unidades",
+      "short_description": "",
+      "current_price": "58.04",
+      "original_price": "125.64",
+      "discount_pct": "54.00",
+      "image_url": "https://m.media-amazon.com/images/I/81xWlu+l8cL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0D2JGT8HQ?linkCode=sl2&tag=desconto.bot-20&linkId=69d7b09d48e38de337d356a8f0ded321&th=1",
+      "detail_url": "/oferta?slug=pack-racao-umida-pedigree-sache-carne-ao-molho-para-caes-adultos-100-g-36-unidades-28685",
+      "price_collected_at": "2027-01-01T21:02:10.521070+00:00"
+    },
+    {
+      "id": 2173,
+      "slug": "kit-3-oversized-masculina-stretwear-basica-lisa-premium-2173",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Kit 3 Oversized Masculina Stretwear Básica Lisa Premium",
+      "short_description": "",
+      "current_price": "49.00",
+      "original_price": "159.00",
+      "discount_pct": "68.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_951727-MLB88466120628_072025-V-kit-3-oversized-masculina-stretwear-basica-lisa-premium.webp",
+      "affiliate_link": "https://meli.la/2s4UeEt",
+      "detail_url": "/oferta?slug=kit-3-oversized-masculina-stretwear-basica-lisa-premium-2173",
+      "price_collected_at": "2027-01-01T21:02:02.746196+00:00"
+    },
+    {
+      "id": 26871,
+      "slug": "loreal-paris-revitalift-serum-facial-noturno-com-retinol-puro-corrige-rugas-profundas-uniformiza-o-tom-da-pele-melhora-26871",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "L'Oréal Paris Revitalift Sérum Facial Noturno com Retinol Puro, Corrige Rugas Profundas, Uniformiza o Tom da Pele, Melhora...",
+      "short_description": "",
+      "current_price": "62.60",
+      "original_price": "69.78",
+      "discount_pct": "10.00",
+      "image_url": "https://m.media-amazon.com/images/I/81Mx99CTb4L._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0B46TH84S?linkCode=sl2&tag=desconto.bot-20&linkId=04cb700f200b6bb7df498fda600932e0&th=1",
+      "detail_url": "/oferta?slug=loreal-paris-revitalift-serum-facial-noturno-com-retinol-puro-corrige-rugas-profundas-uniformiza-o-tom-da-pele-melhora-26871",
+      "price_collected_at": "2027-01-01T20:57:18.831504+00:00"
+    },
+    {
+      "id": 14986,
+      "slug": "perfume-arabe-maison-alhambra-jean-lowe-summer-vibes-100ml-14986",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Árabe - Maison Alhambra Jean Lowe Summer Vibes 100ml",
+      "short_description": "",
+      "current_price": "209.00",
+      "original_price": "209.00",
+      "discount_pct": "0.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_667704-MLA111493889831_052026-O.webp",
+      "affiliate_link": "https://meli.la/1oo6xyc",
+      "detail_url": "/oferta?slug=perfume-arabe-maison-alhambra-jean-lowe-summer-vibes-100ml-14986",
+      "price_collected_at": "2027-01-01T20:57:11.164889+00:00"
+    },
+    {
+      "id": 2680,
+      "slug": "whisky-johnnie-walker-red-label-750ml-2680",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Whisky Johnnie Walker Red Label 750ml",
+      "short_description": "",
+      "current_price": "99.49",
+      "original_price": "99.49",
+      "discount_pct": "0.00",
+      "image_url": "https://m.media-amazon.com/images/I/41C6vb-0vwL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0086LLUG8?linkCode=sl2&tag=desconto.bot-20&linkId=ab7372bd0a9772741a5a5994a0111fea&th=1",
+      "detail_url": "/oferta?slug=whisky-johnnie-walker-red-label-750ml-2680",
+      "price_collected_at": "2027-01-01T20:57:05.997905+00:00"
+    },
+    {
+      "id": 27467,
+      "slug": "biore-marshmallow-whip-moisture-sabonete-facial-150ml-27467",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Bioré Marshmallow Whip Moisture - Sabonete Facial 150ml",
+      "short_description": "",
+      "current_price": "36.09",
+      "original_price": "38.19",
+      "discount_pct": "5.00",
+      "image_url": "https://m.media-amazon.com/images/I/71FaiudbUZL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B003G05K6K?linkCode=sl2&tag=desconto.bot-20&linkId=d863a8acb88d0cc13eb9a03434dfb0f1&th=1",
+      "detail_url": "/oferta?slug=biore-marshmallow-whip-moisture-sabonete-facial-150ml-27467",
+      "price_collected_at": "2027-01-01T20:52:10.920618+00:00"
+    },
+    {
+      "id": 24755,
+      "slug": "afnan-9-pm-night-out-extrait-de-parfum-perfume-arabe-100ml-24755",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Afnan 9 Pm Night Out Extrait De Parfum Perfume Árabe 100ml",
+      "short_description": "",
+      "current_price": "285.00",
+      "original_price": "469.00",
+      "discount_pct": "39.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_740478-MLA105653306070_012026-O.webp",
+      "affiliate_link": "https://meli.la/1cUNEXX",
+      "detail_url": "/oferta?slug=afnan-9-pm-night-out-extrait-de-parfum-perfume-arabe-100ml-24755",
+      "price_collected_at": "2027-01-01T20:52:02.853935+00:00"
+    },
     {
       "id": 31730,
       "slug": "tinta-acrilica-kemtone-fosco-18l-sherwin-williams-31730",
@@ -2349,23 +2468,6 @@
       "affiliate_link": "https://meli.la/2Yc52Un",
       "detail_url": "/oferta?slug=calca-cargo-masculina-poly-rip-tatica-original-reforcada-18153",
       "price_collected_at": "2027-01-01T18:32:31.633544+00:00"
-    },
-    {
-      "id": 2173,
-      "slug": "kit-3-oversized-masculina-stretwear-basica-lisa-premium-2173",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Kit 3 Oversized Masculina Stretwear Básica Lisa Premium",
-      "short_description": "",
-      "current_price": "49.00",
-      "original_price": "159.00",
-      "discount_pct": "68.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_951727-MLB88466120628_072025-AB-kit-3-oversized-masculina-stretwear-basica-lisa-premium.webp",
-      "affiliate_link": "https://meli.la/2s4UeEt",
-      "detail_url": "/oferta?slug=kit-3-oversized-masculina-stretwear-basica-lisa-premium-2173",
-      "price_collected_at": "2027-01-01T18:32:31.629986+00:00"
     },
     {
       "id": 31709,
@@ -15490,23 +15592,6 @@
       "affiliate_link": "https://meli.la/1mKixnQ",
       "detail_url": "/oferta?slug=estufa-manicure-esterilizador-de-alicates-pedicure-mega-bell-cor-branco-31640",
       "price_collected_at": "2027-01-01T11:05:25.106737+00:00"
-    },
-    {
-      "id": 24755,
-      "slug": "afnan-9-pm-night-out-extrait-de-parfum-perfume-arabe-100ml-24755",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Afnan 9 Pm Night Out Extrait De Parfum Perfume Árabe 100ml",
-      "short_description": "",
-      "current_price": "285.00",
-      "original_price": "469.00",
-      "discount_pct": "39.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_740478-MLA105653306070_012026-AB.webp",
-      "affiliate_link": "https://meli.la/1cUNEXX",
-      "detail_url": "/oferta?slug=afnan-9-pm-night-out-extrait-de-parfum-perfume-arabe-100ml-24755",
-      "price_collected_at": "2027-01-01T11:05:25.104382+00:00"
     },
     {
       "id": 28148,

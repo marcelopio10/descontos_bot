@@ -1,9 +1,26 @@
 {
   "version": "2.0",
-  "generated_at": "2027-01-01T23:48:26.300235+00:00",
+  "generated_at": "2027-01-01T23:52:17.255238+00:00",
   "site_base_url": "https://descontos-bot.vercel.app",
   "disclosure": "Como Associado da Amazon, ganho por compras qualificadas.",
   "offers": [
+    {
+      "id": 27981,
+      "slug": "off-family-locao-repelente-de-insetos-e-mosquitos-200ml-27981",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "OFF! Family Loção Repelente de Insetos e Mosquitos, 200ml",
+      "short_description": "",
+      "current_price": "17.09",
+      "original_price": "23.20",
+      "discount_pct": "26.00",
+      "image_url": "https://m.media-amazon.com/images/I/51tOnEh+kZL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B08SFMNZF6?linkCode=sl2&tag=desconto.bot-20&linkId=ec0df46dc583b0701f1cd499640c6b52&th=1",
+      "detail_url": "/oferta?slug=off-family-locao-repelente-de-insetos-e-mosquitos-200ml-27981",
+      "price_collected_at": "2027-01-01T23:52:05.524820+00:00"
+    },
     {
       "id": 2715,
       "slug": "sierra-batuco-vinho-tinto-chileno-cabernet-sauvignon-seco-750ml-2715",
@@ -30773,23 +30790,6 @@
       "affiliate_link": "https://meli.la/2JQm16E",
       "detail_url": "/oferta?slug=creatina-monohidratada-250g-growth-supplements-sem-sabor-em-po-75",
       "price_collected_at": "2026-12-31T11:57:04.041752+00:00"
-    },
-    {
-      "id": 26613,
-      "slug": "3-coracoes-cafe-torrado-e-moido-tradicional-500g-vacuo-26613",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "3 Corações Café Torrado e Moído Tradicional, 500g vácuo",
-      "short_description": "",
-      "current_price": "22.90",
-      "original_price": "22.90",
-      "discount_pct": "0.00",
-      "image_url": "https://m.media-amazon.com/images/I/516lAg1L-iL._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B08S1NXKS1?linkCode=sl2&tag=desconto.bot-20&linkId=55b7726c499d4ff6491644fb37035fcc&th=1",
-      "detail_url": "/oferta?slug=3-coracoes-cafe-torrado-e-moido-tradicional-500g-vacuo-26613",
-      "price_collected_at": "2026-12-31T11:52:05.879335+00:00"
     }
   ]
 }

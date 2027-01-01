@@ -1,9 +1,26 @@
 {
   "version": "2.0",
-  "generated_at": "2027-01-01T23:52:17.255238+00:00",
+  "generated_at": "2027-01-01T23:57:17.305003+00:00",
   "site_base_url": "https://descontos-bot.vercel.app",
   "disclosure": "Como Associado da Amazon, ganho por compras qualificadas.",
   "offers": [
+    {
+      "id": 31837,
+      "slug": "cerveja-sem-alcool-budweiser-lata-350ml-pack-com-8-unidades-31837",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Cerveja Sem Álcool Budweiser, Lata 350ml, Pack com 8 unidades",
+      "short_description": "",
+      "current_price": "26.80",
+      "original_price": "36.72",
+      "discount_pct": "27.00",
+      "image_url": "https://m.media-amazon.com/images/I/61oOqi-kXJL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0BWNN2482?linkCode=sl2&tag=desconto.bot-20&linkId=af1edbeb7ca135a881aaec303815950e&th=1",
+      "detail_url": "/oferta?slug=cerveja-sem-alcool-budweiser-lata-350ml-pack-com-8-unidades-31837",
+      "price_collected_at": "2027-01-01T23:57:05.746903+00:00"
+    },
     {
       "id": 27981,
       "slug": "off-family-locao-repelente-de-insetos-e-mosquitos-200ml-27981",
@@ -30773,23 +30790,6 @@
       "affiliate_link": "https://meli.la/2bUmoak",
       "detail_url": "/oferta?slug=sapato-social-masculino-confortavel-anti-stress-macio-24448",
       "price_collected_at": "2026-12-31T12:02:13.623258+00:00"
-    },
-    {
-      "id": 75,
-      "slug": "creatina-monohidratada-250g-growth-supplements-sem-sabor-em-po-75",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Growth Supplements Creatina Monohidratada 100% Pura Pó 250g",
-      "short_description": "",
-      "current_price": "37.00",
-      "original_price": "64.00",
-      "discount_pct": "41.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_662415-MLA97812910758_112025-O.webp",
-      "affiliate_link": "https://meli.la/2JQm16E",
-      "detail_url": "/oferta?slug=creatina-monohidratada-250g-growth-supplements-sem-sabor-em-po-75",
-      "price_collected_at": "2026-12-31T11:57:04.041752+00:00"
     }
   ]
 }

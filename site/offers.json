@@ -1,9 +1,77 @@
 {
   "version": "2.0",
-  "generated_at": "2027-01-01T23:42:22.811243+00:00",
+  "generated_at": "2027-01-01T23:48:26.300235+00:00",
   "site_base_url": "https://descontos-bot.vercel.app",
   "disclosure": "Como Associado da Amazon, ganho por compras qualificadas.",
   "offers": [
+    {
+      "id": 2715,
+      "slug": "sierra-batuco-vinho-tinto-chileno-cabernet-sauvignon-seco-750ml-2715",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Sierra Batuco Vinho Tinto Chileno Cabernet Sauvignon, seco, 750Ml",
+      "short_description": "",
+      "current_price": "31.50",
+      "original_price": "35.00",
+      "discount_pct": "10.00",
+      "image_url": "https://m.media-amazon.com/images/I/61eVN+Ff39L._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0BNQSFV8T?linkCode=sl2&tag=desconto.bot-20&linkId=4a703df3ba20ec4dc4687903c927f9a6&th=1",
+      "detail_url": "/oferta?slug=sierra-batuco-vinho-tinto-chileno-cabernet-sauvignon-seco-750ml-2715",
+      "price_collected_at": "2027-01-01T23:47:23.482946+00:00"
+    },
+    {
+      "id": 25613,
+      "slug": "short-volei-logo-polo-wear-lateral-25613",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Short Vôlei Logo Polo Wear Lateral",
+      "short_description": "",
+      "current_price": "69.00",
+      "original_price": "89.00",
+      "discount_pct": "22.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_882494-MLB116710407484_092026-V-short-vlei-logo-polo-wear-lateral.webp",
+      "affiliate_link": "https://meli.la/1BPbCVF",
+      "detail_url": "/oferta?slug=short-volei-logo-polo-wear-lateral-25613",
+      "price_collected_at": "2027-01-01T23:47:14.753353+00:00"
+    },
+    {
+      "id": 5588,
+      "slug": "creatine-turbo-sem-sabor-pote-300g-black-skull-suplementacao-para-treino-performance-ganho-muscular-hipertrofi-5588",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Creatine Turbo – sem sabor - Pote 300g - Black Skull - Suplementação para Treino, Performance, Ganho Muscular, Hipertrofi...",
+      "short_description": "",
+      "current_price": "27.85",
+      "original_price": "53.46",
+      "discount_pct": "48.00",
+      "image_url": "https://m.media-amazon.com/images/I/6165ojDGBPL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B087WLJH8Y?linkCode=sl2&tag=desconto.bot-20&linkId=c4bdb72847e760464c390da2f8a27a38&th=1",
+      "detail_url": "/oferta?slug=creatine-turbo-sem-sabor-pote-300g-black-skull-suplementacao-para-treino-performance-ganho-muscular-hipertrofi-5588",
+      "price_collected_at": "2027-01-01T23:47:11.560028+00:00"
+    },
+    {
+      "id": 21510,
+      "slug": "eau-de-parfum-jean-paul-gaultier-divine-feminino-30-ml-21510",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Eau de Parfum Jean Paul Gaultier Divine Feminino 30 mL",
+      "short_description": "",
+      "current_price": "321.00",
+      "original_price": "549.00",
+      "discount_pct": "41.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_698840-MLA99902359374_122025-O.webp",
+      "affiliate_link": "https://meli.la/2htqyis",
+      "detail_url": "/oferta?slug=eau-de-parfum-jean-paul-gaultier-divine-feminino-30-ml-21510",
+      "price_collected_at": "2027-01-01T23:47:02.944437+00:00"
+    },
     {
       "id": 26679,
       "slug": "pack-nestle-purina-friskies-racao-umida-para-gatos-adultos-carne-ao-molho-com-15-saches-85g-26679",
@@ -71,23 +139,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B07VMBN63R?linkCode=sl2&tag=desconto.bot-20&linkId=965319951522e9ca1e5ca5bb24c9c79f&th=1",
       "detail_url": "/oferta?slug=pigmentbio-foaming-limpeza-clareadora-para-rosto-e-corpo-bioderma-200-ml-19632",
       "price_collected_at": "2027-01-01T23:37:10.557791+00:00"
-    },
-    {
-      "id": 25613,
-      "slug": "short-volei-logo-polo-wear-lateral-25613",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Short Vôlei Logo Polo Wear Lateral",
-      "short_description": "",
-      "current_price": "69.00",
-      "original_price": "89.00",
-      "discount_pct": "22.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_882494-MLB116710407484_092026-V-short-vlei-logo-polo-wear-lateral.webp",
-      "affiliate_link": "https://meli.la/1BPbCVF",
-      "detail_url": "/oferta?slug=short-volei-logo-polo-wear-lateral-25613",
-      "price_collected_at": "2027-01-01T23:37:02.785061+00:00"
     },
     {
       "id": 24839,
@@ -12107,23 +12158,6 @@
       "affiliate_link": "https://meli.la/1fTPRey",
       "detail_url": "/oferta?slug=armani-beauty-perfume-masculino-stronger-with-you-parfum-100ml-16240",
       "price_collected_at": "2027-01-01T17:52:16.245610+00:00"
-    },
-    {
-      "id": 21510,
-      "slug": "eau-de-parfum-jean-paul-gaultier-divine-feminino-30-ml-21510",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Eau de Parfum Jean Paul Gaultier Divine Feminino 30 mL",
-      "short_description": "",
-      "current_price": "321.00",
-      "original_price": "549.00",
-      "discount_pct": "41.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_698840-MLA99902359374_122025-O.webp",
-      "affiliate_link": "https://meli.la/2htqyis",
-      "detail_url": "/oferta?slug=eau-de-parfum-jean-paul-gaultier-divine-feminino-30-ml-21510",
-      "price_collected_at": "2027-01-01T17:52:11.033830+00:00"
     },
     {
       "id": 21833,
@@ -30756,91 +30790,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B08S1NXKS1?linkCode=sl2&tag=desconto.bot-20&linkId=55b7726c499d4ff6491644fb37035fcc&th=1",
       "detail_url": "/oferta?slug=3-coracoes-cafe-torrado-e-moido-tradicional-500g-vacuo-26613",
       "price_collected_at": "2026-12-31T11:52:05.879335+00:00"
-    },
-    {
-      "id": 31428,
-      "slug": "relogio-de-pulso-seculus-masculino-44020gpskda1k1-dourado-prateado-31428",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Relógio De Pulso Seculus Masculino 44020gpskda1k1 Dourado Prateado",
-      "short_description": "",
-      "current_price": "127.00",
-      "original_price": "440.00",
-      "discount_pct": "70.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_657054-MLA112371827224_062026-O.webp",
-      "affiliate_link": "https://meli.la/1m1ZyBs",
-      "detail_url": "/oferta?slug=relogio-de-pulso-seculus-masculino-44020gpskda1k1-dourado-prateado-31428",
-      "price_collected_at": "2026-12-31T11:47:15.077531+00:00"
-    },
-    {
-      "id": 31423,
-      "slug": "maquina-de-lavar-colormaq-13kg-com-turbo-lavagem-e-16-programas-branca-lca13abranac-127v-31423",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Máquina de Lavar Colormaq 13kg com Turbo Lavagem e 16 Programas Branca Lca13abranac 127v",
-      "short_description": "",
-      "current_price": "1250.65",
-      "original_price": "2199.00",
-      "discount_pct": "43.00",
-      "image_url": "https://m.media-amazon.com/images/I/41W+6ympVgL._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B0HJTHSTWH?linkCode=sl2&tag=desconto.bot-20&linkId=64d03c753612db52d2884d6394bf4f1e&th=1",
-      "detail_url": "/oferta?slug=maquina-de-lavar-colormaq-13kg-com-turbo-lavagem-e-16-programas-branca-lca13abranac-127v-31423",
-      "price_collected_at": "2026-12-31T11:43:04.911386+00:00"
-    },
-    {
-      "id": 26534,
-      "slug": "geladeira-frost-free-duplex-333-litros-branca-consul-crm40mb-220v-26534",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Geladeira Frost Free Duplex 333 Litros Branca Consul - CRM40MB 220v",
-      "short_description": "",
-      "current_price": "1942.48",
-      "original_price": "2409.00",
-      "discount_pct": "19.00",
-      "image_url": "https://m.media-amazon.com/images/I/31HZgOYr7AL._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B0G448L8S1?linkCode=sl2&tag=desconto.bot-20&linkId=940c0b7f27b337501bb65523c4a32ac6&th=1",
-      "detail_url": "/oferta?slug=geladeira-frost-free-duplex-333-litros-branca-consul-crm40mb-220v-26534",
-      "price_collected_at": "2026-12-31T11:42:43.589132+00:00"
-    },
-    {
-      "id": 25998,
-      "slug": "smart-tv-4k-85-lg-qned-mini-led-ai-qned70-2026-processador-7-ger9-hdr10-xbox-bluetooth-wi-fi-ai-search-google-gemini-webos-26-85qned70bsa-25998",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Smart TV 4K 85\" LG QNED Mini LED AI QNED70 2026 Processador α7 Ger9 HDR10 Xbox Bluetooth Wi-Fi AI Search Google Gemini webOS 26 - 85QNED70BSA",
-      "short_description": "",
-      "current_price": "5776.00",
-      "original_price": "8749.00",
-      "discount_pct": "33.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_779651-MLA115054068762_082026-O.webp",
-      "affiliate_link": "https://meli.la/1ChDn7A",
-      "detail_url": "/oferta?slug=smart-tv-4k-85-lg-qned-mini-led-ai-qned70-2026-processador-7-ger9-hdr10-xbox-bluetooth-wi-fi-ai-search-google-gemini-webos-26-85qned70bsa-25998",
-      "price_collected_at": "2026-12-31T11:42:36.691347+00:00"
-    },
-    {
-      "id": 31425,
-      "slug": "toca-discos-audio-technica-automatico-at-lp60x-bw-marrom-31425",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Toca-discos Audio-technica Automático At-lp60x-bw Marrom",
-      "short_description": "",
-      "current_price": "1259.00",
-      "original_price": "2999.00",
-      "discount_pct": "58.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_648053-MLA114078091296_072026-O.webp",
-      "affiliate_link": "https://meli.la/1Y67Naj",
-      "detail_url": "/oferta?slug=toca-discos-audio-technica-automatico-at-lp60x-bw-marrom-31425",
-      "price_collected_at": "2026-12-31T11:42:25.165893+00:00"
     }
   ]
 }

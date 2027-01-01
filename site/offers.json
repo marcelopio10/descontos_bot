@@ -1,9 +1,26 @@
 {
   "version": "2.0",
-  "generated_at": "2027-01-01T23:37:32.608217+00:00",
+  "generated_at": "2027-01-01T23:42:22.811243+00:00",
   "site_base_url": "https://descontos-bot.vercel.app",
   "disclosure": "Como Associado da Amazon, ganho por compras qualificadas.",
   "offers": [
+    {
+      "id": 26679,
+      "slug": "pack-nestle-purina-friskies-racao-umida-para-gatos-adultos-carne-ao-molho-com-15-saches-85g-26679",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Pack Nestlé Purina Friskies Ração Úmida Para Gatos Adultos Carne Ao Molho - Com 15 Sachês 85g",
+      "short_description": "",
+      "current_price": "35.49",
+      "original_price": "55.90",
+      "discount_pct": "37.00",
+      "image_url": "https://m.media-amazon.com/images/I/61mNnwoG-EL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B07PN67ZGJ?linkCode=sl2&tag=desconto.bot-20&linkId=faba7da0e747ccac9e61292a816a09c5&th=1",
+      "detail_url": "/oferta?slug=pack-nestle-purina-friskies-racao-umida-para-gatos-adultos-carne-ao-molho-com-15-saches-85g-26679",
+      "price_collected_at": "2027-01-01T23:42:11.660711+00:00"
+    },
     {
       "id": 25370,
       "slug": "molho-barbecue-defumado-hellmanns-supreme-squeeze-280g-25370",
@@ -30824,40 +30841,6 @@
       "affiliate_link": "https://meli.la/1Y67Naj",
       "detail_url": "/oferta?slug=toca-discos-audio-technica-automatico-at-lp60x-bw-marrom-31425",
       "price_collected_at": "2026-12-31T11:42:25.165893+00:00"
-    },
-    {
-      "id": 31426,
-      "slug": "heinz-ketchup-zero-acucar-373-g-1-unidade-31426",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Heinz, Ketchup Zero Açúcar, 373 g - 1 Unidade",
-      "short_description": "",
-      "current_price": "11.90",
-      "original_price": "15.79",
-      "discount_pct": "25.00",
-      "image_url": "https://m.media-amazon.com/images/I/51Y4kQF3wSL._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B0GSC5NLYW?linkCode=sl2&tag=desconto.bot-20&linkId=b4652bfc2b4b81f0fe9990d2c3b8a591&th=1",
-      "detail_url": "/oferta?slug=heinz-ketchup-zero-acucar-373-g-1-unidade-31426",
-      "price_collected_at": "2026-12-31T11:42:19.360618+00:00"
-    },
-    {
-      "id": 31166,
-      "slug": "kriska-flores-natura-deo-colonia-100ml-relancamento-100-ml-31166",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Kriska Flores Natura Deo Colônia 100ml Relançamento 100 mL",
-      "short_description": "",
-      "current_price": "67.00",
-      "original_price": "169.00",
-      "discount_pct": "60.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_991185-MLA87452184979_072025-O.webp",
-      "affiliate_link": "https://meli.la/1h1T6dW",
-      "detail_url": "/oferta?slug=kriska-flores-natura-deo-colonia-100ml-relancamento-100-ml-31166",
-      "price_collected_at": "2026-12-31T11:42:03.180198+00:00"
     }
   ]
 }

@@ -1,9 +1,60 @@
 {
   "version": "2.0",
-  "generated_at": "2027-01-01T21:57:22.577390+00:00",
+  "generated_at": "2027-01-01T22:02:28.186190+00:00",
   "site_base_url": "https://descontos-bot.vercel.app",
   "disclosure": "Como Associado da Amazon, ganho por compras qualificadas.",
   "offers": [
+    {
+      "id": 26153,
+      "slug": "bem-dita-ghee-mascara-capilar-hidratacao-banana-350g-lola-from-rio-tratamento-intensivo-para-fios-350g-26153",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Be(m) dita Ghee Máscara Capilar Hidratação Banana 350g - Lola from Rio | Cuidado pessoal diário, versão ghee",
+      "short_description": "",
+      "current_price": "33.90",
+      "original_price": "69.90",
+      "discount_pct": "52.00",
+      "image_url": "https://m.media-amazon.com/images/I/81wnurx-GbL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B077C1G4JJ?linkCode=sl2&tag=desconto.bot-20&linkId=7a89950245689fd05d7822f5e92d8314&th=1",
+      "detail_url": "/oferta?slug=bem-dita-ghee-mascara-capilar-hidratacao-banana-350g-lola-from-rio-tratamento-intensivo-para-fios-350g-26153",
+      "price_collected_at": "2027-01-01T22:02:16.286799+00:00"
+    },
+    {
+      "id": 19807,
+      "slug": "perfume-lattafa-fakhar-black-masculino-eau-de-parfum-de-100ml-19807",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Lattafa Fakhar Black Masculino Eau de Parfum de 100ml",
+      "short_description": "",
+      "current_price": "418.00",
+      "original_price": "418.00",
+      "discount_pct": "0.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_801965-MLA116116555643_082026-O.webp",
+      "affiliate_link": "https://meli.la/1QGMkfg",
+      "detail_url": "/oferta?slug=perfume-lattafa-fakhar-black-masculino-eau-de-parfum-de-100ml-19807",
+      "price_collected_at": "2027-01-01T22:02:10.203624+00:00"
+    },
+    {
+      "id": 28159,
+      "slug": "amaciante-de-roupa-concentrado-downy-frescor-da-primavera-3l-rende-12l-28159",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Amaciante de Roupa Concentrado Downy Frescor da Primavera, 3l | Rende 12L",
+      "short_description": "",
+      "current_price": "59.80",
+      "original_price": "71.82",
+      "discount_pct": "17.00",
+      "image_url": "https://m.media-amazon.com/images/I/6128SQWxddL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B07MLQ34YP?linkCode=sl2&tag=desconto.bot-20&linkId=cf6392b5b2b9e6cf81c4f65d8539f1d7&th=1",
+      "detail_url": "/oferta?slug=amaciante-de-roupa-concentrado-downy-frescor-da-primavera-3l-rende-12l-28159",
+      "price_collected_at": "2027-01-01T22:02:04.627902+00:00"
+    },
     {
       "id": 31825,
       "slug": "fechadura-digital-de-sobrepor-abertura-por-senha-ou-tag-pop-preta-ds1100v-elsys-31825",
@@ -21782,23 +21833,6 @@
       "price_collected_at": "2026-12-31T22:02:24.202854+00:00"
     },
     {
-      "id": 140,
-      "slug": "tenis-kappa-pulse-unissex-academia-caminhada-140",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Tênis Kappa Pulse Unissex Academia Caminhada",
-      "short_description": "",
-      "current_price": "108.00",
-      "original_price": "229.00",
-      "discount_pct": "52.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_874454-MLB121862583274_122026-V-tnis-kappa-pulse-unissex-academia-caminhada.webp",
-      "affiliate_link": "https://meli.la/1j2hbP6",
-      "detail_url": "/oferta?slug=tenis-kappa-pulse-unissex-academia-caminhada-140",
-      "price_collected_at": "2026-12-31T22:02:19.732549+00:00"
-    },
-    {
       "id": 30382,
       "slug": "perfume-arabe-armaf-precieux-club-de-nuit-masculino-55ml-30382",
       "marketplace": {
@@ -22205,6 +22239,23 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B0DCP9VSX5?linkCode=sl2&tag=desconto.bot-20&linkId=1a7497e352db9e1ed6d44bfa07ec8411&th=1",
       "detail_url": "/oferta?slug=gel-de-limpeza-facial-neutrogena-purified-skin-300g-com-acido-glicolico-ideal-para-peles-mistas-e-oleosas-dermatologi-29372",
       "price_collected_at": "2026-12-31T21:17:04.797296+00:00"
+    },
+    {
+      "id": 140,
+      "slug": "tenis-kappa-pulse-unissex-academia-caminhada-140",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Tênis Kappa Pulse Unissex Academia Caminhada",
+      "short_description": "",
+      "current_price": "108.00",
+      "original_price": "229.00",
+      "discount_pct": "52.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_874454-MLB121862583274_122026-V-tnis-kappa-pulse-unissex-academia-caminhada.webp",
+      "affiliate_link": "https://meli.la/1j2hbP6",
+      "detail_url": "/oferta?slug=tenis-kappa-pulse-unissex-academia-caminhada-140",
+      "price_collected_at": "2026-12-31T21:16:54.226952+00:00"
     },
     {
       "id": 31111,
@@ -26047,23 +26098,6 @@
       "affiliate_link": "https://meli.la/1qP5FQB",
       "detail_url": "/oferta?slug=placa-mae-asus-tuf-gaming-b550m-plus-ddr4-amd-am4-matx-rgb-29785",
       "price_collected_at": "2026-12-31T16:02:29.538983+00:00"
-    },
-    {
-      "id": 19807,
-      "slug": "perfume-lattafa-fakhar-black-masculino-eau-de-parfum-de-100ml-19807",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Perfume Lattafa Fakhar Black Masculino Eau de Parfum de 100ml",
-      "short_description": "",
-      "current_price": "189.00",
-      "original_price": "418.00",
-      "discount_pct": "54.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_801965-MLA116116555643_082026-O.webp",
-      "affiliate_link": "https://meli.la/1QGMkfg",
-      "detail_url": "/oferta?slug=perfume-lattafa-fakhar-black-masculino-eau-de-parfum-de-100ml-19807",
-      "price_collected_at": "2026-12-31T16:02:18.614351+00:00"
     },
     {
       "id": 30183,

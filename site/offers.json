@@ -1,9 +1,111 @@
 {
   "version": "2.0",
-  "generated_at": "2027-01-02T00:17:17.094138+00:00",
+  "generated_at": "2027-01-02T00:32:26.242784+00:00",
   "site_base_url": "https://descontos-bot.vercel.app",
   "disclosure": "Como Associado da Amazon, ganho por compras qualificadas.",
   "offers": [
+    {
+      "id": 12097,
+      "slug": "jean-paul-gaultier-le-beau-perfume-eau-de-parfum-intense-125-ml-12097",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Jean Paul Gaultier Le Beau Perfume Eau De Parfum Intense 125 ml",
+      "short_description": "",
+      "current_price": "735.00",
+      "original_price": "929.00",
+      "discount_pct": "20.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_739181-MLA93896048973_102025-O.webp",
+      "affiliate_link": "https://meli.la/1iSPj8J",
+      "detail_url": "/oferta?slug=jean-paul-gaultier-le-beau-perfume-eau-de-parfum-intense-125-ml-12097",
+      "price_collected_at": "2027-01-02T00:32:13.534562+00:00"
+    },
+    {
+      "id": 25384,
+      "slug": "serum-hidratante-corporal-48h-de-hidratacao-regenerativa-dove-firmador-com-pro-retinol-e-niacinamida-recupera-a-firmeza-e-25384",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Sérum Hidratante Corporal 48h de Hidratação Regenerativa Dove Firmador Com Pró-Retinol e Niacinamida, Recupera a Firmeza e...",
+      "short_description": "",
+      "current_price": "19.96",
+      "original_price": "26.87",
+      "discount_pct": "26.00",
+      "image_url": "https://m.media-amazon.com/images/I/41S22ZywQwL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0D8X4C7QR?linkCode=sl2&tag=desconto.bot-20&linkId=952e2880056b815fa734ee52a63d68f9&th=1",
+      "detail_url": "/oferta?slug=serum-hidratante-corporal-48h-de-hidratacao-regenerativa-dove-firmador-com-pro-retinol-e-niacinamida-recupera-a-firmeza-e-25384",
+      "price_collected_at": "2027-01-02T00:32:08.016254+00:00"
+    },
+    {
+      "id": 31590,
+      "slug": "deo-parfum-far-away-original-50ml-emb-nova-avon-31590",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Deo Parfum Far Away Original 50ml (emb. Nova) - Avon",
+      "short_description": "",
+      "current_price": "67.00",
+      "original_price": "119.00",
+      "discount_pct": "43.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_635019-MLB79726629955_102024-V-deo-parfum-far-away-original-50ml-emb-nova-avon.webp",
+      "affiliate_link": "https://produto.mercadolivre.com.br/MLB-3867624673-deo-parfum-far-away-original-50ml-emb-nova-avon-_JM",
+      "detail_url": "/oferta?slug=deo-parfum-far-away-original-50ml-emb-nova-avon-31590",
+      "price_collected_at": "2027-01-02T00:27:36.580347+00:00"
+    },
+    {
+      "id": 2728,
+      "slug": "don-nicolas-vinho-branco-argentino-chardonnay-750ml-2728",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Don Nicolás Vinho Branco Argentino Chardonnay 750Ml",
+      "short_description": "",
+      "current_price": "35.91",
+      "original_price": "39.90",
+      "discount_pct": "10.00",
+      "image_url": "https://m.media-amazon.com/images/I/51cMMveF+pL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0CFKBLTVK?linkCode=sl2&tag=desconto.bot-20&linkId=41806e8e42c6cded64d5aae9abf4d1dc&th=1",
+      "detail_url": "/oferta?slug=don-nicolas-vinho-branco-argentino-chardonnay-750ml-2728",
+      "price_collected_at": "2027-01-02T00:27:21.378568+00:00"
+    },
+    {
+      "id": 29355,
+      "slug": "ar-condicionado-split-hi-wall-hisense-eco-plus-ii-9000-btus-frio-as-09tw2rurck00-inverter-220v-29355",
+      "marketplace": {
+        "code": "shopee",
+        "name": "Shopee"
+      },
+      "title": "Ar Condicionado Split Hi-wall Hisense Eco Plus Ii 9000 Btus Frio As-09tw2rurck00 Inverter 220v",
+      "short_description": "",
+      "current_price": "1619.57",
+      "original_price": "3239.14",
+      "discount_pct": "50.00",
+      "image_url": "https://cf.shopee.com.br/file/sg-11134201-8258g-mtqxqzkqa1hk31",
+      "affiliate_link": "https://s.shopee.com.br/BWcRX4kgJ",
+      "detail_url": "/oferta?slug=ar-condicionado-split-hi-wall-hisense-eco-plus-ii-9000-btus-frio-as-09tw2rurck00-inverter-220v-29355",
+      "price_collected_at": "2027-01-02T00:27:16.213398+00:00"
+    },
+    {
+      "id": 27577,
+      "slug": "samsung-lavadora-de-roupas-digital-inverter-porta-black-ww11t-branca-11kg-127v-27577",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Samsung Lavadora de Roupas Digital Inverter Porta Black WW11T Branca 11kg 127V",
+      "short_description": "",
+      "current_price": "2748.99",
+      "original_price": "3577.89",
+      "discount_pct": "23.00",
+      "image_url": "https://m.media-amazon.com/images/I/51Hw5cBatiL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0D9YQNT3Y?linkCode=sl2&tag=desconto.bot-20&linkId=5867ca2cdd92fa27f1543cf481bf2075&th=1",
+      "detail_url": "/oferta?slug=samsung-lavadora-de-roupas-digital-inverter-porta-black-ww11t-branca-11kg-127v-27577",
+      "price_collected_at": "2027-01-02T00:27:05.915218+00:00"
+    },
     {
       "id": 26908,
       "slug": "dove-shampoo-bond-intense-repair-peptideo-350ml-26908",
@@ -122,23 +224,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B095JL2PNK?linkCode=sl2&tag=desconto.bot-20&linkId=164a799d281bd5ba0eb0ba833de0e9af&th=1",
       "detail_url": "/oferta?slug=colgate-total-gengiva-saudavel-creme-dental-anticarie-com-fluor-3-x-90-g-prevencao-ativa-de-problemas-na-gengiva-25887",
       "price_collected_at": "2027-01-02T00:07:05.791806+00:00"
-    },
-    {
-      "id": 31590,
-      "slug": "deo-parfum-far-away-original-50ml-emb-nova-avon-31590",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Deo Parfum Far Away Original 50ml (emb. Nova) - Avon",
-      "short_description": "",
-      "current_price": "67.00",
-      "original_price": "119.00",
-      "discount_pct": "43.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_635019-MLB79726629955_102024-V-deo-parfum-far-away-original-50ml-emb-nova-avon.webp",
-      "affiliate_link": "https://produto.mercadolivre.com.br/MLB-3867624673-deo-parfum-far-away-original-50ml-emb-nova-avon-_JM",
-      "detail_url": "/oferta?slug=deo-parfum-far-away-original-50ml-emb-nova-avon-31590",
-      "price_collected_at": "2027-01-02T00:06:28.370918+00:00"
     },
     {
       "id": 4357,
@@ -26338,23 +26423,6 @@
       "price_collected_at": "2026-12-31T18:32:09.325145+00:00"
     },
     {
-      "id": 12097,
-      "slug": "jean-paul-gaultier-le-beau-perfume-eau-de-parfum-intense-125-ml-12097",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Jean Paul Gaultier Le Beau Perfume Eau De Parfum Intense 125 ml",
-      "short_description": "",
-      "current_price": "696.00",
-      "original_price": "928.00",
-      "discount_pct": "25.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_739181-MLA93896048973_102025-O.webp",
-      "affiliate_link": "https://meli.la/1EUdMU9",
-      "detail_url": "/oferta?slug=jean-paul-gaultier-le-beau-perfume-eau-de-parfum-intense-125-ml-12097",
-      "price_collected_at": "2026-12-31T18:27:11.351740+00:00"
-    },
-    {
       "id": 18315,
       "slug": "perfume-212-vip-black-200-ml-carolina-herrera-edp-masculino-18315",
       "marketplace": {
@@ -31419,91 +31487,6 @@
       "affiliate_link": "https://meli.la/15MPLFW",
       "detail_url": "/oferta?slug=lavitan-melatonina-021mg-150-comprimidos-mastigaveis-maracuja-15158",
       "price_collected_at": "2026-12-31T12:32:39.247195+00:00"
-    },
-    {
-      "id": 26246,
-      "slug": "ar-condicionado-split-hi-wall-samsung-windfree-ai-inverter-12000-btus-frio-220v-r-32-26246",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Ar Condicionado Split Hi Wall Samsung WindFree AI Inverter 12.000 Btus Frio 220v R-32",
-      "short_description": "",
-      "current_price": "2611.55",
-      "original_price": "2749.00",
-      "discount_pct": "5.00",
-      "image_url": "https://m.media-amazon.com/images/I/61SqDV4ba2L._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B0DSLQP69S?linkCode=sl2&tag=desconto.bot-20&linkId=fd26963adf1317a0799ed73c703aa70a&th=1",
-      "detail_url": "/oferta?slug=ar-condicionado-split-hi-wall-samsung-windfree-ai-inverter-12000-btus-frio-220v-r-32-26246",
-      "price_collected_at": "2026-12-31T12:32:09.419384+00:00"
-    },
-    {
-      "id": 27584,
-      "slug": "mini-adega-aramado-metaltru-para-20-garrafas-de-vinho-27584",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Mini Adega Aramado Metaltru para 20 garrafas de vinho",
-      "short_description": "",
-      "current_price": "78.00",
-      "original_price": "299.00",
-      "discount_pct": "73.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_993120-MLA95495341466_102025-O.webp",
-      "affiliate_link": "https://meli.la/1T41R1D",
-      "detail_url": "/oferta?slug=mini-adega-aramado-metaltru-para-20-garrafas-de-vinho-27584",
-      "price_collected_at": "2026-12-31T12:27:18.333412+00:00"
-    },
-    {
-      "id": 7430,
-      "slug": "kit-3-camisetas-termicas-masculina-termica-protecao-solauv50-7430",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Kit 3 Camisetas Térmicas Masculina Térmica Proteção Solauv50",
-      "short_description": "",
-      "current_price": "45.00",
-      "original_price": "199.00",
-      "discount_pct": "76.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_684866-MLB111932114311_052026-V-kit-3-camisetas-termicas-masculina-termica-proteco-solauv50.webp",
-      "affiliate_link": "https://meli.la/2ubwAWd",
-      "detail_url": "/oferta?slug=kit-3-camisetas-termicas-masculina-termica-protecao-solauv50-7430",
-      "price_collected_at": "2026-12-31T12:27:03.535975+00:00"
-    },
-    {
-      "id": 31437,
-      "slug": "santino-mala-de-bordo-10kg-chicago-rigida-abs-padrao-anac-pequena-leve-pratica-moderna-estilosa-rodas-duplas-360-segredo-31437",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "SANTINO Mala de Bordo 10kg Chicago Rígida ABS Padrão ANAC | Pequena Leve Prática Moderna Estilosa Rodas Duplas 360 Segredo...",
-      "short_description": "",
-      "current_price": "189.05",
-      "original_price": "399.99",
-      "discount_pct": "53.00",
-      "image_url": "https://m.media-amazon.com/images/I/81PxC6m9G2L._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B0GWLYGT3W?linkCode=sl2&tag=desconto.bot-20&linkId=bdb6fcfc8f5c7cde5b234352f97a87a6&th=1",
-      "detail_url": "/oferta?slug=santino-mala-de-bordo-10kg-chicago-rigida-abs-padrao-anac-pequena-leve-pratica-moderna-estilosa-rodas-duplas-360-segredo-31437",
-      "price_collected_at": "2026-12-31T12:22:24.532616+00:00"
-    },
-    {
-      "id": 25915,
-      "slug": "saponaceo-cremoso-cif-original-250ml-limpeza-milagrosa-remove-100-da-sujeira-dificil-sem-esforco-25915",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Saponáceo Cremoso Cif, Original, 250ml | Limpeza Milagrosa, Remove 100% da Sujeira Difícil, Sem Esforço",
-      "short_description": "",
-      "current_price": "8.31",
-      "original_price": "14.80",
-      "discount_pct": "44.00",
-      "image_url": "https://m.media-amazon.com/images/I/41nB8ah9vrL._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B07DTLSF61?linkCode=sl2&tag=desconto.bot-20&linkId=024488a3bdab32eeee5ecfa18eff2834&th=1",
-      "detail_url": "/oferta?slug=saponaceo-cremoso-cif-original-250ml-limpeza-milagrosa-remove-100-da-sujeira-dificil-sem-esforco-25915",
-      "price_collected_at": "2026-12-31T12:22:09.469005+00:00"
     }
   ]
 }

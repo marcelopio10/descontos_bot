@@ -1,9 +1,77 @@
 {
   "version": "2.0",
-  "generated_at": "2027-01-02T00:07:51.416399+00:00",
+  "generated_at": "2027-01-02T00:17:17.094138+00:00",
   "site_base_url": "https://descontos-bot.vercel.app",
   "disclosure": "Como Associado da Amazon, ganho por compras qualificadas.",
   "offers": [
+    {
+      "id": 26908,
+      "slug": "dove-shampoo-bond-intense-repair-peptideo-350ml-26908",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Dove Shampoo Bond Intense Repair + Peptídeo 350ml",
+      "short_description": "",
+      "current_price": "18.24",
+      "original_price": "26.59",
+      "discount_pct": "31.00",
+      "image_url": "https://m.media-amazon.com/images/I/51e-AUTdD5L._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0CXB4D2LB?linkCode=sl2&tag=desconto.bot-20&linkId=b02caee665604436e75e0aac4af8af98&th=1",
+      "detail_url": "/oferta?slug=dove-shampoo-bond-intense-repair-peptideo-350ml-26908",
+      "price_collected_at": "2027-01-02T00:17:05.868794+00:00"
+    },
+    {
+      "id": 31862,
+      "slug": "ar-condicionado-haier-split-12000btus-inverter-frio-31862",
+      "marketplace": {
+        "code": "shopee",
+        "name": "Shopee"
+      },
+      "title": "Ar Condicionado Haier Split 12000BTUs Inverter Frio",
+      "short_description": "",
+      "current_price": "1899.00",
+      "original_price": "2041.94",
+      "discount_pct": "7.00",
+      "image_url": "https://cf.shopee.com.br/file/sg-11134201-825ai-mvx88oxgk4jr5c",
+      "affiliate_link": "https://s.shopee.com.br/20yGbrwkIG",
+      "detail_url": "/oferta?slug=ar-condicionado-haier-split-12000btus-inverter-frio-31862",
+      "price_collected_at": "2027-01-02T00:12:14.149701+00:00"
+    },
+    {
+      "id": 26493,
+      "slug": "palmolive-luminous-oils-sensacao-refrescante-sabonete-corporal-250ml-banho-refrescante-com-oleos-26493",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Palmolive Luminous Oils Sensação Refrescante Sabonete Corporal, 250ml | Banho refrescante com óleos",
+      "short_description": "",
+      "current_price": "13.69",
+      "original_price": "15.16",
+      "discount_pct": "10.00",
+      "image_url": "https://m.media-amazon.com/images/I/61OuMPf91LL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B08XXWMG44?linkCode=sl2&tag=desconto.bot-20&linkId=66b5fd62d1af31f220a816cc0055852f&th=1",
+      "detail_url": "/oferta?slug=palmolive-luminous-oils-sensacao-refrescante-sabonete-corporal-250ml-banho-refrescante-com-oleos-26493",
+      "price_collected_at": "2027-01-02T00:12:08.733943+00:00"
+    },
+    {
+      "id": 24365,
+      "slug": "perfume-arabe-fragrancia-lattafa-pride-pisa-edp-100ml-original-24365",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Árabe Fragrância Lattafa Pride Pisa Edp 100ml Original",
+      "short_description": "",
+      "current_price": "387.00",
+      "original_price": "387.00",
+      "discount_pct": "0.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_735346-MLU78661619854_092024-O.webp",
+      "affiliate_link": "https://meli.la/13PgLaN",
+      "detail_url": "/oferta?slug=perfume-arabe-fragrancia-lattafa-pride-pisa-edp-100ml-original-24365",
+      "price_collected_at": "2027-01-02T00:12:02.321628+00:00"
+    },
     {
       "id": 25132,
       "slug": "perfume-jean-paul-gaultier-scandal-absolu-parfum-concentre-for-him-100-ml-masculino-25132",
@@ -26525,23 +26593,6 @@
       "price_collected_at": "2026-12-31T17:52:17.490043+00:00"
     },
     {
-      "id": 24365,
-      "slug": "perfume-arabe-fragrancia-lattafa-pride-pisa-edp-100ml-original-24365",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Perfume Árabe Fragrância Lattafa Pride Pisa Edp 100ml Original",
-      "short_description": "",
-      "current_price": "348.00",
-      "original_price": "348.00",
-      "discount_pct": "0.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_735346-MLU78661619854_092024-O.webp",
-      "affiliate_link": "https://meli.la/2YCUQUY",
-      "detail_url": "/oferta?slug=perfume-arabe-fragrancia-lattafa-pride-pisa-edp-100ml-original-24365",
-      "price_collected_at": "2026-12-31T17:52:13.331533+00:00"
-    },
-    {
       "id": 31537,
       "slug": "mascara-para-cilios-tubing-6g-oceane-edition-cor-ruby-31537",
       "marketplace": {
@@ -31453,108 +31504,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B07DTLSF61?linkCode=sl2&tag=desconto.bot-20&linkId=024488a3bdab32eeee5ecfa18eff2834&th=1",
       "detail_url": "/oferta?slug=saponaceo-cremoso-cif-original-250ml-limpeza-milagrosa-remove-100-da-sujeira-dificil-sem-esforco-25915",
       "price_collected_at": "2026-12-31T12:22:09.469005+00:00"
-    },
-    {
-      "id": 31434,
-      "slug": "suporte-de-mesa-para-celular-ajustavel-articulado-tablet-smartphone-branco-31434",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Suporte de Mesa para Celular Ajustável Articulado Tablet Smartphone (Branco)",
-      "short_description": "",
-      "current_price": "7.80",
-      "original_price": "15.90",
-      "discount_pct": "51.00",
-      "image_url": "https://m.media-amazon.com/images/I/41ASwlyDv4L._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B08R9S8WNS?linkCode=sl2&tag=desconto.bot-20&linkId=1025d9bdb1afb021efdbf24c7600cb98&th=1",
-      "detail_url": "/oferta?slug=suporte-de-mesa-para-celular-ajustavel-articulado-tablet-smartphone-branco-31434",
-      "price_collected_at": "2026-12-31T12:17:11.825917+00:00"
-    },
-    {
-      "id": 28206,
-      "slug": "tenis-lacoste-feminino-l004-de-couro-28206",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Tênis Lacoste Feminino L004 De Couro",
-      "short_description": "",
-      "current_price": "296.00",
-      "original_price": "549.00",
-      "discount_pct": "46.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_730763-MLB117262989608_102026-V-tnis-lacoste-feminino-l004-de-couro.webp",
-      "affiliate_link": "https://meli.la/1eTJMAg",
-      "detail_url": "/oferta?slug=tenis-lacoste-feminino-l004-de-couro-28206",
-      "price_collected_at": "2026-12-31T12:15:49.858972+00:00"
-    },
-    {
-      "id": 31433,
-      "slug": "colchao-inflavel-solteiro-garag-azul-fole-embutido-casa-camping-trilha-barraca-multiuso-portatil-leve-31433",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Colchão Inflável Solteiro Garag Azul Fole Embutido Casa Camping Trilha Barraca Multiuso Portátil Leve",
-      "short_description": "",
-      "current_price": "61.00",
-      "original_price": "65.00",
-      "discount_pct": "5.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_954791-MLA104874805210_012026-O.webp",
-      "affiliate_link": "https://meli.la/22gJ2hD",
-      "detail_url": "/oferta?slug=colchao-inflavel-solteiro-garag-azul-fole-embutido-casa-camping-trilha-barraca-multiuso-portatil-leve-31433",
-      "price_collected_at": "2026-12-31T12:12:20.219269+00:00"
-    },
-    {
-      "id": 2330,
-      "slug": "whey-one-baunilha-pro-com-bcaa-e-aminoacidos-900g-dark-lab-2330",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Proteína Dark Lab One Whey em pó sabor Baunilha x 900g",
-      "short_description": "",
-      "current_price": "59.00",
-      "original_price": "78.00",
-      "discount_pct": "24.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_707488-MLA118708669214_102026-O.webp",
-      "affiliate_link": "https://meli.la/1vT1eG3",
-      "detail_url": "/oferta?slug=whey-one-baunilha-pro-com-bcaa-e-aminoacidos-900g-dark-lab-2330",
-      "price_collected_at": "2026-12-31T12:12:05.791462+00:00"
-    },
-    {
-      "id": 29082,
-      "slug": "interruptor-inteligente-de-3-botoes-touch-forestory-wi-fi-para-alexa-e-google-home-29082",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Interruptor Inteligente de 3 Botões Touch Forestory Wi-Fi para Alexa e Google Home",
-      "short_description": "",
-      "current_price": "50.00",
-      "original_price": "150.00",
-      "discount_pct": "66.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_734441-MLA115661994928_092026-O.webp",
-      "affiliate_link": "https://meli.la/1kYKbG5",
-      "detail_url": "/oferta?slug=interruptor-inteligente-de-3-botoes-touch-forestory-wi-fi-para-alexa-e-google-home-29082",
-      "price_collected_at": "2026-12-31T12:08:09.209534+00:00"
-    },
-    {
-      "id": 31338,
-      "slug": "gel-pos-sol-sundown-hidratante-antioxidante-140g-31338",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Gel Pós-Sol Sundown Hidratante Antioxidante, 140g",
-      "short_description": "",
-      "current_price": "33.69",
-      "original_price": "50.99",
-      "discount_pct": "34.00",
-      "image_url": "https://m.media-amazon.com/images/I/51GktChIYvL._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B08DHJ54HX?linkCode=sl2&tag=desconto.bot-20&linkId=9376bfb7cd1ffac9d2a420c81672ff15&th=1",
-      "detail_url": "/oferta?slug=gel-pos-sol-sundown-hidratante-antioxidante-140g-31338",
-      "price_collected_at": "2026-12-31T12:07:59.226428+00:00"
     }
   ]
 }

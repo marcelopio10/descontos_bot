@@ -1,9 +1,43 @@
 {
   "version": "2.0",
-  "generated_at": "2027-01-01T23:57:17.305003+00:00",
+  "generated_at": "2027-01-02T00:02:25.339918+00:00",
   "site_base_url": "https://descontos-bot.vercel.app",
   "disclosure": "Como Associado da Amazon, ganho por compras qualificadas.",
   "offers": [
+    {
+      "id": 24447,
+      "slug": "kit-camisetas-tommy-hilfiger-basica-2-unidades-original-24447",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Kit Camisetas Tommy Hilfiger Básica 2 Unidades Original",
+      "short_description": "",
+      "current_price": "256.00",
+      "original_price": "528.00",
+      "discount_pct": "51.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_922792-MLB116988570334_102026-V-kit-camisetas-tommy-hilfiger-basica-2-unidades-original.webp",
+      "affiliate_link": "https://meli.la/1N2aVfS",
+      "detail_url": "/oferta?slug=kit-camisetas-tommy-hilfiger-basica-2-unidades-original-24447",
+      "price_collected_at": "2027-01-02T00:02:13.877204+00:00"
+    },
+    {
+      "id": 30665,
+      "slug": "vonder-parafusadeirafuradeira-com-impacto-a-bateria-12v-litio-38-30665",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "Vonder, Parafusadeira/Furadeira com Impacto à Bateria 12V Lítio 3/8",
+      "short_description": "",
+      "current_price": "233.88",
+      "original_price": "504.18",
+      "discount_pct": "54.00",
+      "image_url": "https://m.media-amazon.com/images/I/81W3txK-SCL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B07G2MJJYQ?linkCode=sl2&tag=desconto.bot-20&linkId=80ab39dd6f89620f0d50920a1f1c0f3e&th=1",
+      "detail_url": "/oferta?slug=vonder-parafusadeirafuradeira-com-impacto-a-bateria-12v-litio-38-30665",
+      "price_collected_at": "2027-01-02T00:02:08.618165+00:00"
+    },
     {
       "id": 31837,
       "slug": "cerveja-sem-alcool-budweiser-lata-350ml-pack-com-8-unidades-31837",
@@ -30773,23 +30807,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B096ZSTRJC?linkCode=sl2&tag=desconto.bot-20&linkId=239f12cb7a39ee3f976c5ce970b5b769&th=1",
       "detail_url": "/oferta?slug=tira-manchas-em-po-para-roupas-brancas-vanish-oxi-action-25kg-crystal-white-refil-sem-cloro-com-percarbonato-remov-27865",
       "price_collected_at": "2026-12-31T12:07:08.854393+00:00"
-    },
-    {
-      "id": 24448,
-      "slug": "sapato-social-masculino-confortavel-anti-stress-macio-24448",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Sapato Social Masculino Confortavel Anti-stress Macio",
-      "short_description": "",
-      "current_price": "71.00",
-      "original_price": "75.00",
-      "discount_pct": "6.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_866929-MLB115195824499_072026-V-sapato-social-masculino-confortavel-anti-stress-macio.webp",
-      "affiliate_link": "https://meli.la/2bUmoak",
-      "detail_url": "/oferta?slug=sapato-social-masculino-confortavel-anti-stress-macio-24448",
-      "price_collected_at": "2026-12-31T12:02:13.623258+00:00"
     }
   ]
 }

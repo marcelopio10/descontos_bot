@@ -1,9 +1,43 @@
 {
   "version": "2.0",
-  "generated_at": "2027-01-02T01:47:26.268752+00:00",
+  "generated_at": "2027-01-02T01:52:19.508749+00:00",
   "site_base_url": "https://descontos-bot.vercel.app",
   "disclosure": "Como Associado da Amazon, ganho por compras qualificadas.",
   "offers": [
+    {
+      "id": 24655,
+      "slug": "jungle-isotonico-electrolytes-morango-e-limao-500ml-06-unidades-24655",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "JUNGLE - Isotônico Electrolytes Morango e Limão - 500ml - 06 Unidades",
+      "short_description": "",
+      "current_price": "43.22",
+      "original_price": "50.94",
+      "discount_pct": "15.00",
+      "image_url": "https://m.media-amazon.com/images/I/51snoUxg9fL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B0DSLQVTT7?linkCode=sl2&tag=desconto.bot-20&linkId=03dd2093f250349a1fa4f0c4793277c8&th=1",
+      "detail_url": "/oferta?slug=jungle-isotonico-electrolytes-morango-e-limao-500ml-06-unidades-24655",
+      "price_collected_at": "2027-01-02T01:52:04.686859+00:00"
+    },
+    {
+      "id": 30617,
+      "slug": "perfume-jean-paul-gaultier-le-male-in-blue-eau-de-parfum-masculino-125ml-aromatico-apimentado-edicao-limitada-30617",
+      "marketplace": {
+        "code": "mercadolivre",
+        "name": "Mercado Livre"
+      },
+      "title": "Perfume Jean Paul Gaultier Le Male In Blue Eau de Parfum Masculino 125ml Aromático Apimentado - Edição Limitada",
+      "short_description": "",
+      "current_price": "509.00",
+      "original_price": "839.00",
+      "discount_pct": "39.00",
+      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_630242-MLA107996369088_032026-O.webp",
+      "affiliate_link": "https://meli.la/12C8of1",
+      "detail_url": "/oferta?slug=perfume-jean-paul-gaultier-le-male-in-blue-eau-de-parfum-masculino-125ml-aromatico-apimentado-edicao-limitada-30617",
+      "price_collected_at": "2027-01-02T01:50:35.884504+00:00"
+    },
     {
       "id": 24179,
       "slug": "kit-de-gloss-labial-e-lapis-labial-fran-love-by-franciny-ehlke-24179",
@@ -30773,40 +30807,6 @@
       "affiliate_link": "https://www.amazon.com.br/dp/B0D2Z3GGCY?linkCode=sl2&tag=desconto.bot-20&linkId=abb7e4699c563e951099cef5052f5d5f&th=1",
       "detail_url": "/oferta?slug=creme-em-capsulas-medicube-deep-vita-c-55g-29521",
       "price_collected_at": "2026-12-31T13:57:24.883810+00:00"
-    },
-    {
-      "id": 31466,
-      "slug": "relogio-casio-masculino-digital-f-201wa-9adf-preto-vintage-lcd-positivo-10-anos-de-bateria-cronometro-calendario-visor-noturno-31466",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Relógio Casio Masculino Digital F-201wa-9adf Preto Vintage Lcd Positivo 10 Anos De Bateria Cronômetro Calendário Visor Noturno",
-      "short_description": "",
-      "current_price": "117.00",
-      "original_price": "300.00",
-      "discount_pct": "60.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_668089-MLA120012203899_102026-O.webp",
-      "affiliate_link": "https://meli.la/1AANb5e",
-      "detail_url": "/oferta?slug=relogio-casio-masculino-digital-f-201wa-9adf-preto-vintage-lcd-positivo-10-anos-de-bateria-cronometro-calendario-visor-noturno-31466",
-      "price_collected_at": "2026-12-31T13:52:03.963478+00:00"
-    },
-    {
-      "id": 31082,
-      "slug": "ar-condicionado-split-hi-wall-hisense-eco-plus-18000-btus-frio-inverter-220-31082",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "Ar Condicionado Split Hi-Wall Hisense Eco Plus 18000 BTUs Frio Inverter 220",
-      "short_description": "",
-      "current_price": "2564.04",
-      "original_price": "4599.00",
-      "discount_pct": "44.00",
-      "image_url": "https://m.media-amazon.com/images/I/51qxQpVw0JL._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B0HJ6LNY43?linkCode=sl2&tag=desconto.bot-20&linkId=bdd8e70c502df126193365cff05d32fa&th=1",
-      "detail_url": "/oferta?slug=ar-condicionado-split-hi-wall-hisense-eco-plus-18000-btus-frio-inverter-220-31082",
-      "price_collected_at": "2026-12-31T13:48:30.427098+00:00"
     }
   ]
 }

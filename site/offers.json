@@ -1,9 +1,26 @@
 {
   "version": "2.0",
-  "generated_at": "2027-01-02T00:52:29.234302+00:00",
+  "generated_at": "2027-01-02T00:57:17.315010+00:00",
   "site_base_url": "https://descontos-bot.vercel.app",
   "disclosure": "Como Associado da Amazon, ganho por compras qualificadas.",
   "offers": [
+    {
+      "id": 29678,
+      "slug": "vitao-psyllium-100g-fibra-natural-sem-gluten-para-alimentacao-equilibrada-e-uso-versatil-29678",
+      "marketplace": {
+        "code": "amazon",
+        "name": "Amazon"
+      },
+      "title": "VITAO Psyllium 100g – Fibra Natural Sem Glúten para Alimentação Equilibrada e Uso Versátil",
+      "short_description": "",
+      "current_price": "19.20",
+      "original_price": "23.90",
+      "discount_pct": "20.00",
+      "image_url": "https://m.media-amazon.com/images/I/71jbjfjoPeL._AC_SL1000_.jpg",
+      "affiliate_link": "https://www.amazon.com.br/dp/B07VXB5996?linkCode=sl2&tag=desconto.bot-20&linkId=69072098ec714abf9078abae54e11c61&th=1",
+      "detail_url": "/oferta?slug=vitao-psyllium-100g-fibra-natural-sem-gluten-para-alimentacao-equilibrada-e-uso-versatil-29678",
+      "price_collected_at": "2027-01-02T00:57:05.226041+00:00"
+    },
     {
       "id": 28691,
       "slug": "adidas-desodorante-aerossol-control-feminino-adidas-branco-150-ml-protecao-controlada-para-mulheres-28691",
@@ -31300,40 +31317,6 @@
       "affiliate_link": "https://meli.la/23fMTXR",
       "detail_url": "/oferta?slug=perfume-arabe-preto-french-avenue-royal-blend-100ml-veoquiero-31441",
       "price_collected_at": "2026-12-31T12:57:21.160651+00:00"
-    },
-    {
-      "id": 24877,
-      "slug": "brspices-sal-de-parrilla-classico-br-spices-pote-500g-24877",
-      "marketplace": {
-        "code": "amazon",
-        "name": "Amazon"
-      },
-      "title": "BrSpices - Sal De Parrilla Clássico BR Spices Pote 500G",
-      "short_description": "",
-      "current_price": "13.59",
-      "original_price": "13.59",
-      "discount_pct": "0.00",
-      "image_url": "https://m.media-amazon.com/images/I/61JcKqjrywL._AC_SL1000_.jpg",
-      "affiliate_link": "https://www.amazon.com.br/dp/B0CZM7W5G4?linkCode=sl2&tag=desconto.bot-20&linkId=bbe36790e8136ea6f40239ac5273d50d&th=1",
-      "detail_url": "/oferta?slug=brspices-sal-de-parrilla-classico-br-spices-pote-500g-24877",
-      "price_collected_at": "2026-12-31T12:57:11.592193+00:00"
-    },
-    {
-      "id": 24533,
-      "slug": "smartphone-motorola-moto-g06-64gb-4gb-ram-8gb-ram-boost-camera-50mp-com-ai-bateria-de-5200-mah-e-tela-69-laranja-24533",
-      "marketplace": {
-        "code": "mercadolivre",
-        "name": "Mercado Livre"
-      },
-      "title": "Smartphone Motorola Moto G06 - 64GB 4GB RAM + 8GB Ram Boost, Camera 50MP com AI, Bateria de 5200 mAh e Tela 6.9\" - Laranja",
-      "short_description": "",
-      "current_price": "698.00",
-      "original_price": "1599.00",
-      "discount_pct": "56.00",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_2X_770686-MLA116321303142_092026-O.webp",
-      "affiliate_link": "https://meli.la/2ZkeAWC",
-      "detail_url": "/oferta?slug=smartphone-motorola-moto-g06-64gb-4gb-ram-8gb-ram-boost-camera-50mp-com-ai-bateria-de-5200-mah-e-tela-69-laranja-24533",
-      "price_collected_at": "2026-12-31T12:57:03.166833+00:00"
     }
   ]
 }
